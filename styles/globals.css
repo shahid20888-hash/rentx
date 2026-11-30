@@ -126,23 +126,28 @@ main {
   @apply font-semibold text-ink;
 }
 
-.mdx-prose a {
+.mdx-prose a:not(.not-prose a) {
   @apply font-medium text-sign underline decoration-sign/30 underline-offset-4 hover:decoration-sign;
+}
+
+/* Data tables and charts inside articles keep their own component styling. */
+.mdx-prose .not-prose th a {
+  @apply text-ink no-underline hover:text-sign;
 }
 
 .mdx-prose blockquote {
   @apply my-8 border-l-4 border-amber bg-amber-soft/60 px-5 py-4 italic text-ink;
 }
 
-.mdx-prose table {
+.mdx-prose table:not(.not-prose table) {
   @apply my-6 w-full border-collapse font-sans text-sm;
 }
 
-.mdx-prose th {
+.mdx-prose th:not(.not-prose th) {
   @apply border-b-2 border-ink px-3 py-2 text-left font-semibold;
 }
 
-.mdx-prose td {
+.mdx-prose td:not(.not-prose td) {
   @apply border-b border-line px-3 py-2;
 }
 

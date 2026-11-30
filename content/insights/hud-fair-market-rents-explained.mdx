@@ -1,0 +1,92 @@
+Every year the Department of Housing and Urban Development publishes a rent figure for every metro area and rural county in the United States, broken down by number of bedrooms. These Fair Market Rents, or FMRs, decide how much rent a housing voucher will cover, cap rents in several federal programs, and quietly shape what landlords think a "normal" rent is. Most renters never look at them. This guide explains how HUD builds them, what they are used for, and how an ordinary renter, with or without a voucher, can put them to work.
+
+## What an FMR is, in one sentence
+
+An FMR is HUD's estimate of the rent, including utilities, that a household moving today would pay for a modest, decent-quality home of a given size in a given area. HUD's own documentation on [huduser.gov](https://www.huduser.gov/portal/datasets/fmr.html) describes the standard as the 40th percentile of gross rents for standard-quality units occupied by recent movers.
+
+Each part of that definition matters:
+
+- **40th percentile**, not the median. Four in ten comparable units rent for less, six in ten for more. The figure is meant to point to a modest home, not a typical one.
+- **Gross rent**, meaning contract rent plus utilities the tenant pays. A unit with all utilities included and one where the tenant pays electricity and gas are compared on the same basis.
+- **Recent movers.** Long-standing tenants often pay below-market rents. Focusing on people who moved recently gets closer to what you would be quoted today.
+- **Standard quality.** Units that lack complete plumbing or kitchens are excluded so that the benchmark is not pulled down by substandard housing.
+
+## How HUD builds the number
+
+HUD starts from the Census Bureau's American Community Survey, the same survey RentX uses for median rents. It then adjusts those survey rents forward, because ACS data describes past years and FMRs take effect for HUD's coming fiscal year, which begins on October 1. The adjustments use inflation data and, where available, local rent surveys. HUD then publishes a two-bedroom base figure for each area and derives the other bedroom sizes from it.
+
+The areas themselves follow metropolitan boundaries in most places, though HUD sometimes splits a large metro into several FMR areas so that an expensive core and a cheaper fringe are not averaged together. Rural counties get their own figures.
+
+Because each step is documented, HUD publishes the full calculation for every area. On the FMR documentation system you can choose your county and read exactly which survey data and adjustment factors produced its number. Few official statistics are this transparent; it is worth a look.
+
+## Small Area FMRs: rents by ZIP code
+
+A single metro-wide FMR creates a problem. In a metro with expensive and cheap neighborhoods, a voucher pegged to the metro average buys a home only in the cheaper areas. To address this, HUD publishes [Small Area Fair Market Rents](https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html) at ZIP-code level. HUD requires their use for vouchers in a list of designated metros, and other housing agencies can choose to adopt them.
+
+For a renter, Small Area FMRs are useful even without a voucher: they are one of the few free, official, neighborhood-level rent benchmarks published anywhere.
+
+## How FMRs compare with median rents
+
+FMRs and the median gross rents on RentX come from the same survey but answer different questions. The ACS median describes every renting household, including people who have stayed in one apartment for a decade. FMRs describe recent movers at the 40th percentile.
+
+That is why the two can sit close together in one market and far apart in another. In a metro where rents rose quickly, long-tenure renters pull the median down, and the recent-mover FMR can be higher than the median despite using a lower percentile. Where rents have been flat, the 40th-percentile FMR tends to sit below the median.
+
+<MetroTable caption="Median gross rent in the largest metros (all renters, ACS 2020–2024)" columns={["rent", "housing", "rentShare"]} sortBy="population" order="desc" limit={10} />
+
+Use the table as context for the FMR in your own area. If your metro's two-bedroom FMR is well above the median gross rent shown here, rents for new leases have probably moved faster than the survey average, and that is useful to know before you start apartment hunting.
+
+## What FMRs are used for
+
+FMRs feed into several federal programs:
+
+- **Housing Choice Vouchers.** Local public housing agencies set "payment standards," the maximum subsidy for each unit size, generally between 90% and 110% of the FMR. HUD can approve standards outside that range in some cases.
+- **HOME and other affordable housing programs.** Rent limits for units built or rehabilitated with certain federal funds are tied to FMRs.
+- **Some project-based Section 8 contracts and homeless assistance programs**, which use FMRs to set or test rent levels.
+
+## A worked example: how a voucher payment works
+
+The amounts below are illustrative, chosen to show the arithmetic. They are not real figures for any area.
+
+Suppose a housing agency's payment standard for a two-bedroom is $1,500. A family with an adjusted monthly income of $2,000 finds a unit renting for $1,600 including utilities.
+
+1. The family's basic contribution is 30% of adjusted monthly income: $2,000 × 0.30 = $600.
+2. The unit's rent exceeds the payment standard by $1,600 − $1,500 = $100, so the family also pays that difference.
+3. The family's share is $700. The agency pays the landlord the rest: $1,600 − $700 = **$900**.
+
+There is a guardrail. When a family first leases a unit with a voucher, its share cannot exceed 40% of adjusted monthly income. Here that limit is $800, and $700 is under it, so the lease can be approved. If the unit rented for $1,750, the family's share would be $600 + $250 = $850, above the limit, and the agency could not approve that unit at initial lease-up.
+
+The practical lesson for voucher holders: know your agency's payment standard before you search, and treat it as your rent ceiling.
+
+## How renters without a voucher can use FMRs
+
+You do not need to be in a federal program for FMRs to help.
+
+1. **Benchmark an asking rent.** Look up the FMR for your area and bedroom count. If a listing is far above it, you are looking at the upper part of the market. That may be fine, but it should be a choice, not an accident.
+2. **Check gross, not contract rent.** Because FMRs include utilities, add your expected utility bills to an asking rent before comparing.
+3. **Compare neighborhoods.** In metros with Small Area FMRs, the ZIP-code figures show where modest housing is relatively cheap or expensive, before you spend weekends touring.
+4. **Plan a move.** When comparing two metros, compare the same bedroom count in both. The ratio gives you a rent-specific adjustment, separate from the overall price level BEA publishes.
+
+## Questions to ask your housing agency
+
+If you hold a voucher or are on a waiting list, the payment standard is only one of the numbers that decides where you can live. These questions, asked early, save wasted viewings:
+
+1. **What is the payment standard for my voucher size, and does it vary by ZIP code?** Agencies using Small Area FMRs may have dozens of different standards.
+2. **What utility allowance applies to the unit types I am considering?** The agency counts an allowance for tenant-paid utilities toward gross rent, and it differs for gas versus electric heat.
+3. **How long do I have to find a unit, and can the search period be extended?** Search periods are set by each agency.
+4. **Will the agency consider a higher payment standard as a reasonable accommodation?** For a household member with a disability, agencies can approve exceptions in some situations.
+5. **How long does the inspection and approval process take?** Landlords are more willing to wait when they know the timeline.
+
+Write down the answers with the date and the name of the person you spoke to. Payment standards and utility allowances change, usually once a year after new FMRs are published, and a written record avoids confusion if your lease-up falls near the changeover.
+
+## Common mistakes
+
+- **Treating the FMR as a rent cap.** For most private rentals, the FMR is a benchmark, not a legal limit. Landlords can charge more.
+- **Comparing a one-bedroom FMR with a two-bedroom listing.** Always match bedroom counts.
+- **Forgetting the fiscal year.** New FMRs take effect on October 1. A figure you looked up in August may change in two months.
+- **Using the metro figure in a Small Area metro.** If your area uses ZIP-code FMRs for vouchers, the metro number is not what your agency will apply.
+
+## Where to find yours
+
+Go to HUD's [Fair Market Rents page](https://www.huduser.gov/portal/datasets/fmr.html), choose the current fiscal year, and select your state and county. For a voucher, ask your local public housing agency for its payment standards; HUD keeps a [directory of agencies](https://www.hud.gov/program_offices/public_indian_housing/pha/contacts). And if rent is already stretching your budget, a [HUD-approved housing counselor](https://www.consumerfinance.gov/find-a-housing-counselor/) can review your options for free or at low cost.
+
+For the rent and income figures for any city RentX covers, open its page from the [city list](/cities).

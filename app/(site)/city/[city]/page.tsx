@@ -14,7 +14,7 @@ import { GUIDES } from "@/lib/guides";
 import { LeadForm } from "@/components/LeadForm";
 import { AdSlot } from "@/components/AdSlot";
 import { LocalHelp } from "@/components/LocalHelp";
-import { indexSentence } from "@/components/IndexMeter";
+import { indexPhrase, indexSentence } from "@/components/IndexMeter";
 import { DollarTable } from "@/components/DollarTable";
 import { CompareBars, TrendChart } from "@/components/PriceCharts";
 import { SourceNote } from "@/components/SourceNote";
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
   const local = city.cityAcs ?? city.metro.acs;
   return buildMetadata({
     title: `Cost of living in ${city.cityName}, ${city.stateCode}`,
-    description: `${city.cityName} metro prices are ${indexSentence(city.metro.rpp.all).toLowerCase()} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(
+    description: `${city.cityName} metro prices are ${indexPhrase(city.metro.rpp.all)} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(
       local.medianRent
     )}/month, median household income ${usd.format(local.medianIncome)} (Census ACS).`,
     path: `/city/${city.slug}/`
@@ -83,9 +83,9 @@ export default async function CityPage({ params }: CityPageProps) {
   const faqs = [
     {
       question: `Is ${city.cityName} expensive to live in?`,
-      answer: `BEA's ${LATEST_RPP_YEAR} price level for the ${shortMetro} metro area is ${m.rpp.all.toFixed(1)}, ${indexSentence(
+      answer: `BEA's ${LATEST_RPP_YEAR} price level for the ${shortMetro} metro area is ${m.rpp.all.toFixed(1)}, ${indexPhrase(
         m.rpp.all
-      ).toLowerCase()}. That ranks ${ordinal(rank)} of the ${of} cities on RentX, where 1st is the least expensive.`
+      )}. That ranks ${ordinal(rank)} of the ${of} cities on RentX, where 1st is the least expensive.`
     },
     {
       question: `What is the median rent in ${city.cityName}?`,
@@ -125,8 +125,8 @@ export default async function CityPage({ params }: CityPageProps) {
             Cost of living in {city.cityName}, {city.stateCode}
           </h1>
           <p className="max-w-2xl text-lg leading-relaxed text-white/90">
-            Prices across the {shortMetro} metro area are {indexSentence(m.rpp.all).toLowerCase()}, and rents are{" "}
-            {indexSentence(m.rpp.housing).toLowerCase()}. The metro is home to {populationLine(city)}.
+            Prices across the {shortMetro} metro area are {indexPhrase(m.rpp.all)}, and rents are{" "}
+            {indexPhrase(m.rpp.housing)}. The metro is home to {populationLine(city)}.
           </p>
         </div>
         <StatPills

@@ -105,6 +105,8 @@ type ArticleInput = {
   datePublished?: string;
   dateModified?: string;
   section?: "guides" | "insights";
+  author?: string;
+  image?: string;
 };
 
 export function articleSchema(guide: ArticleInput) {
@@ -120,6 +122,12 @@ export function articleSchema(guide: ArticleInput) {
     mainEntityOfPage: url,
     datePublished: guide.datePublished,
     dateModified: guide.dateModified ?? guide.datePublished,
+    author: {
+      "@type": "Person",
+      name: guide.author ?? "Shahid Saleem",
+      url: `${SITE_URL}/about/`
+    },
+    ...(guide.image ? { image: `${SITE_URL}${guide.image}` } : {}),
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,

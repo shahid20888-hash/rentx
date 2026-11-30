@@ -1,0 +1,105 @@
+"How much do I need to earn there?" is the most common question people ask before a move, and the most common answer, multiplying your salary by the ratio of two cost-of-living indexes, is often wrong by thousands of dollars. The error comes from treating your budget as one number when it is really several, each of which changes by a different amount when you move. This article sets out a five-step method using public federal data, works through two complete examples, and lists the mistakes that most often throw the answer off.
+
+## Why the one-line formula falls short
+
+The one-line version looks like this:
+
+new salary = current salary × (destination price level ÷ origin price level)
+
+It uses BEA's overall [Regional Price Parity](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) for each place, and it is a reasonable first guess. It has three problems.
+
+1. **It scales taxes as if they were prices.** Income tax depends on your income and your state's rules, not on local prices.
+2. **It scales savings as if they were prices.** If you save $8,000 a year now, you probably want to keep saving $8,000, not "$8,000 adjusted for local prices."
+3. **It hides the rent effect.** The overall price level blends rent with everything else using national average weights. If rent is a bigger share of your budget than average, or if rents differ between the two places much more than other prices do, the overall ratio understates the change.
+
+The method below fixes all three.
+
+## The five-step method
+
+**Step 1. Split your current take-home pay into four parts.** Rent (or housing payment), everything else you spend, what you save, and what you pay in taxes. Use last year's pay stubs or bank statements. The four parts should add up to your gross salary.
+
+**Step 2. Scale your rent by the rent level ratio.** Use BEA's housing price parity, which compares rents for similar homes: new rent = current rent × (destination rent level ÷ origin rent level).
+
+**Step 3. Scale everything else you spend by the overall price ratio.** new other spending = current other spending × (destination overall level ÷ origin overall level).
+
+**Step 4. Keep savings fixed in dollars.** Or set a new target, but decide it deliberately.
+
+**Step 5. Work back from take-home pay to a gross salary,** using the tax rules of the destination state. The quick version divides by one minus your effective tax rate; the accurate version uses a paycheck calculator with the destination state's rules.
+
+## Worked example 1: Columbus to Denver
+
+A household in the Columbus, Ohio metro earns $85,000 a year. Their budget, from last year's records:
+
+- Rent: $1,400 a month, $16,800 a year
+- Other spending: $43,200 a year
+- Savings: $8,000 a year
+- Taxes (federal, state, local and payroll): $17,000 a year, an effective rate of 20%
+
+They have a job offer in Denver.
+
+<MetroTable caption="Columbus and Denver metros, 2024" columns={["all", "housing", "rent", "income"]} only={["columbus-oh", "denver-co"]} />
+
+**Step 2, rent:** $1,400 × (146.9 ÷ 87.9) = $2,340 a month, or $28,076 a year.
+
+**Step 3, other spending:** $43,200 × (105.8 ÷ 95.5) = $47,859.
+
+**Step 4, savings:** $8,000, unchanged.
+
+Take-home pay needed: $28,076 + $47,859 + $8,000 = **$83,935**.
+
+**Step 5, taxes:** at the same 20% effective rate, $83,935 ÷ 0.80 = **$104,920** gross.
+
+Now compare with the one-line formula: $85,000 × (105.8 ÷ 95.5) = $94,168. The five-step answer is about $10,750 higher. Almost all of the difference comes from rent: Denver's rent level is 67% above Columbus's, while its overall price level is only 11% higher. A household spending a fifth of its income on rent feels the bigger number.
+
+Step 5 deserves one more look. At a higher salary, the household's effective tax rate will be somewhat higher, and Colorado's and Ohio's income tax rules differ. For the final answer, use each state's revenue department rates or a paycheck calculator. But the order of magnitude is clear: an offer of $95,000 would leave this household worse off than it is today.
+
+## Worked example 2: a remote worker asked to take a location cut
+
+Some employers adjust pay when a remote employee moves to a cheaper area. Here the method answers a different question: is the cut fair?
+
+A renter in San Francisco earns $160,000, pays $3,000 a month in rent and spends $60,000 a year on everything else. They want to move to Sacramento, and their employer proposes reducing pay by the ratio of overall price levels.
+
+<MetroTable caption="San Francisco and Sacramento metros, 2024" columns={["all", "housing", "rent", "income"]} only={["san-francisco-ca", "sacramento-ca"]} />
+
+**The employer's proposal:** $160,000 × (106.7 ÷ 115.6) = $147,682, a cut of about $12,300 before tax.
+
+**What the move saves:**
+- Rent: $3,000 × (130.2 ÷ 194.7) = $2,006 a month, or $24,074 a year, saving $11,926
+- Other spending: $60,000 × (106.7 ÷ 115.6) = $55,381, saving $4,619
+- Total spending falls from $96,000 to $79,455, a saving of about **$16,545** a year, after tax
+
+The cut is about $12,300 before tax, which is worth less than that after tax. The saving is $16,545 in take-home terms. So even with the proposed cut, the move leaves this person better off, and the method gives them a specific number to cite if they want to negotiate the cut down. Both cities are in California, so state income tax rules do not change.
+
+## Worked example 3: the minimum the household can live on
+
+The method also works in reverse, to find the lowest income that keeps a household's life the same after a move to a cheaper place. That number matters when one partner will need to find a new local job.
+
+A two-earner couple in the Chicago metro pays $2,000 a month in rent, spends $50,000 a year on everything else and saves $10,000. Their take-home pay covers exactly that: $84,000. One of them can keep a remote job in Indianapolis; the other would have to find work there.
+
+<MetroTable caption="Chicago and Indianapolis metros, 2024" columns={["all", "housing", "rent", "income"]} only={["chicago-il", "indianapolis-in"]} />
+
+- Rent: $2,000 × (88.9 ÷ 112.0) = $1,588 a month, or $19,050 a year
+- Other spending: $50,000 × (95.7 ÷ 103.6) = $46,187
+- Savings: $10,000
+- Take-home pay needed in Indianapolis: **$75,237**
+
+The move lowers the take-home pay they need by about $8,760 a year. If the remote partner's take-home pay is unchanged, the second partner's new job can pay about $8,760 a year less after tax than their Chicago job, and the household comes out even. Anything above that is a gain. Framing the job search that way gives the second partner a concrete floor, which is far more useful than a vague sense that "things are cheaper there."
+
+## Taking the number into a negotiation
+
+A figure you can show your working for is far more persuasive than "it's more expensive there." When you discuss pay for a move, bring three things on one page: the two metros' overall and rent price levels with the source and year, your own budget split into rent, other spending and savings, and the resulting take-home figure. An employer may use a different index or a fixed relocation policy, but a transparent calculation built on BEA's public numbers gives both sides something concrete to check and adjust, rather than a negotiation over impressions.
+
+## Common mistakes
+
+1. **Comparing gross salary with net costs.** Costs are paid from take-home pay. Always convert gross to net before comparing, and back again at the end.
+2. **Using the city's index when you will live in the suburbs.** BEA price levels are metro-wide. If you plan to live somewhere cheaper or pricier than the metro average, adjust your rent step with real listings.
+3. **Forgetting one-time moving costs.** Deposits, movers, a car registration and overlapping rent can add up to several thousand dollars. Add them as a separate line, spread over the first year.
+4. **Assuming you will live the same way.** If you will rent a bigger place in the cheaper city, scale the rent from the bigger place's current equivalent, not your current home.
+5. **Ignoring benefits.** Health insurance premiums, retirement matches and commuting subsidies differ between employers and can be worth thousands. Compare total compensation, not just salary.
+6. **Using old data.** Rent levels moved a lot after 2020. BEA's 2024 rent levels differ from their 2019 values by more than 10 points in 23 of the 101 large metros. Use the latest year.
+
+## A shortcut you can use now
+
+You do not need a spreadsheet for the first two steps. On every RentX city page, the budget translator asks where you live now, your monthly rent and your other monthly spending, and applies exactly the rent-level and overall-level scaling described above. It returns the comparable monthly total in the destination. Add your savings target and taxes, and you have the salary you need.
+
+For a side-by-side comparison of two cities, including the salary needed to keep the same buying power at three income levels, use the [compare tool](/compare). The formulas behind both are documented on the [methodology page](/methodology).

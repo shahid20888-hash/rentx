@@ -1,0 +1,93 @@
+A higher salary in an expensive place can leave you with less than a lower salary somewhere cheap. That sentence is repeated so often that it has become a cliché, but it is rarely checked against real numbers. This article checks it, for every state and for the 100 largest metro areas, by dividing what households actually earn by what things actually cost there.
+
+The answer is more interesting than the cliché. In some expensive places, incomes are high enough to more than make up for prices. In some cheap places, they are not. And one of the most popular relocation states lands near the bottom.
+
+## The calculation
+
+We take two federal numbers for each place:
+
+- **Median household income** from the Census Bureau's [American Community Survey](https://data.census.gov/table/ACSDT5Y2024.B19013) (5-year estimates, 2020–2024, in 2024 dollars).
+- **The overall price level** from the Bureau of Economic Analysis's [Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) for 2024, where the US average is 100.
+
+Then we divide: income ÷ (price level ÷ 100). The result is the median income expressed in "national-average dollars," meaning what that income would be worth if prices in that state were exactly at the US average. BEA itself publishes a related measure, real personal income per capita, built the same way. We use household medians instead of per-capita averages because a median is closer to what a typical family experiences; averages are pulled up by very high earners.
+
+For reference, the US median household income in the same survey is $80,734.
+
+## States where the typical household is best off
+
+<StateTable caption="Highest median household income after adjusting for prices" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="desc" limit={12} rank />
+
+The top of this list is not the cheap states. It is the expensive, high-income ones. The District of Columbia has the second-highest price level in the country (109.9), yet its median household income of $109,870 still works out to $99,973 in national-average dollars, the highest of any state. Maryland ($98,741), Massachusetts ($98,261) and Utah ($96,224) follow.
+
+Utah is the most interesting name in that group. Its price level of 98.9 is just below average, and its median income of $95,166 is well above it, so it lands near the top without the high prices that come with the Northeast entries. Minnesota ($90,327) is similar: a price level of 98.6, an income of $89,062, and a comfortable position above the national median.
+
+## States where the typical household is worst off
+
+<StateTable caption="Lowest median household income after adjusting for prices" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="asc" limit={12} rank />
+
+Mississippi has the second-lowest price level in the country (87.0), but its median income of $56,447 is so low that the adjustment cannot close the gap: in national-average dollars it is $64,882, the lowest of any state. West Virginia ($66,601), Louisiana ($68,884), New Mexico ($69,478) and Arkansas ($69,934) follow.
+
+The surprise is **Florida**. With a price level of 103.4 and a median household income of $74,568, Florida's adjusted figure is $72,116, the eighth-lowest in the country and the lowest of any state on the East Coast. Florida combines above-average prices, driven by a rent level of 122.1, with below-average incomes. Its renters feel this most directly: a year of median rent takes 26.9% of median household income, the highest share of any state.
+
+## Expensive but worth it, cheap but not
+
+Plot income against prices and four groups appear.
+
+1. **Expensive and still ahead**: DC, Maryland, Massachusetts, New Jersey ($95,180), New Hampshire ($95,039), Connecticut ($92,453), Washington ($91,721), Colorado ($92,599). Prices are well above average, but incomes are higher still.
+2. **Cheap and ahead**: Iowa ($85,489), North Dakota ($86,131), South Dakota ($84,742), Nebraska ($84,878), Kansas ($82,436). These Plains states combine prices about 10% below average with incomes near the national median.
+3. **Cheap but behind**: Mississippi, West Virginia, Louisiana, Arkansas, Kentucky ($70,650), Alabama ($72,071). Low prices, but lower incomes.
+4. **Expensive and behind**: Florida, and to a smaller degree New York ($79,679) and Nevada ($78,260). New York is worth a closer look: its nominal median income of $85,974 is above the national median, but after its 107.9 price level, it falls just below.
+
+California sits on the border of groups one and four. Its median income of $99,122 becomes $89,541 after adjustment, still above the national median, but far less impressive than the nominal figure.
+
+## The metro view
+
+States average together very different places, so the same calculation for metro areas is more useful if you are choosing a city.
+
+<MetroTable caption="Large metros with the highest price-adjusted median income" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="desc" limit={10} rank />
+
+San Jose is in a league of its own. Its median household income of $162,111 is the highest of any large metro, and even after a price level of 110.4 it is worth $146,840 in national-average dollars. San Francisco ($117,670) and Washington, DC ($116,331) follow. Further down the top ten are some less obvious names: Provo, Utah ($102,550), Austin ($102,376), Raleigh ($101,938) and Ogden, Utah ($100,900) all clear $100,000 and sit just behind Seattle ($103,670).
+
+<MetroTable caption="Large metros with the lowest price-adjusted median income" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="asc" limit={10} rank />
+
+McAllen, Texas has the lowest price level of any large metro (85.9), and still the lowest adjusted income ($63,257). Miami is the striking entry. It has the second-highest price level of the 100 largest metros (114.2), behind only San Francisco, but a median household income of $76,527, so its adjusted figure is $67,011, third-lowest on the list. Four other Florida metros, Lakeland, Cape Coral, Deltona and Tampa, appear in the bottom 20.
+
+## The renter's version of the same question
+
+Price-adjusted income blends every kind of spending together. Renters often want a narrower question answered: how much of a typical income does a typical rent take? Dividing a year of median gross rent by median household income gives that share directly, with no price index involved.
+
+<StateTable caption="States where median rent takes the largest share of median income" columns={["rent", "income", "rentShare"]} sortBy="rentShare" order="desc" limit={8} rank />
+
+Florida again tops the list at 26.9%, followed by California (24.6%), Nevada (24.5%) and Hawaii (23.6%). At the other end, North Dakota (14.9%), South Dakota (15.1%), Iowa (15.5%) and Wyoming (15.6%) have median rents that take barely a sixth of median income.
+
+Two cautions apply. Median rent and median income describe different groups: renters, on average, earn less than homeowners, so the share for an actual renting household is higher than this ratio. And HUD's definition of cost burden, paying more than 30% of income for housing, applies to individual households, not to medians. A state average of 25% still means many renting households there are above 30%.
+
+The ranking is still a useful filter. If two states have similar adjusted incomes but very different rent shares, the one with the lower share is likely to be easier for a renter to save in.
+
+## A worked example: comparing two job offers
+
+Suppose you have two offers: $95,000 in Raleigh, North Carolina and $120,000 in Boston.
+
+- Raleigh's metro price level is 98.2. $95,000 ÷ 0.982 = **$96,741** in national-average dollars.
+- Boston's metro price level is 108.3. $120,000 ÷ 1.083 = **$110,803** in national-average dollars.
+
+On prices alone, the Boston offer is still worth about $14,000 more. Now look at rent separately, because the overall price level understates rent differences. Boston's rent level is 148.4 and Raleigh's is 103.5. If you would pay $1,600 a month in Raleigh, a comparable home in Boston would cost roughly $1,600 × (148.4 ÷ 103.5) = $2,294 a month, or $8,329 a year more. For a renter, that one line item eats more than half of the Boston offer's $14,062 advantage.
+
+Then add taxes. North Carolina and Massachusetts both tax income, at different rates, and neither is included in price levels. Use each state revenue department's published rates, not a rule of thumb, before you decide.
+
+## Why your number will differ
+
+Price-adjusted median income is a description of a typical household, not a forecast for yours.
+
+- **Your income is not the median.** If you work in a field that pays a national rate, like many remote jobs, your income does not rise or fall with the local median, and a cheap state helps you more than this table suggests.
+- **Household size varies.** Utah's households are among the largest in the country, so the same household income there stretches across more people than in a state with smaller households.
+- **Prices are averages.** RPPs price a national basket of goods and services. If you spend more than average on rent, the rent level matters more than the overall level.
+- **The ACS covers 2020 to 2024.** Incomes and rents in fast-growing metros have kept moving since.
+
+## How to use the numbers
+
+- If you can work from anywhere at a fixed salary, look for places with **low price levels**, regardless of local incomes. The adjusted-income table is less relevant to you.
+- If you will take a local job, look for places with **high adjusted incomes**, because local pay is what you will earn.
+- If you are deciding whether to leave an expensive state, compare its adjusted income with the destination's. Moving from Massachusetts to Florida lowers prices by about 2.3%, but the typical household's adjusted income falls by about $26,000.
+
+Every state and city page on RentX shows the same adjusted-income figure, along with rent as a share of income. Start from the [states ranking](/states) or read how the figures are built on the [methodology page](/methodology).

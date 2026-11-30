@@ -15,6 +15,7 @@ const columns = [
   {
     title: "Learn",
     links: [
+      { href: "/insights", label: "Insights" },
       { href: "/guides", label: "Moving guides" },
       { href: "/methodology", label: "Methodology and sources" },
       { href: "/editorial-policy", label: "Editorial policy" },

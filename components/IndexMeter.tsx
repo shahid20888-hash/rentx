@@ -29,7 +29,7 @@ export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
   return (
     <div
       role="img"
-      aria-label={`${label ? `${label}: ` : ""}index ${value.toFixed(1)}, ${indexSentence(value).toLowerCase()}`}
+      aria-label={`${label ? `${label}: ` : ""}index ${value.toFixed(1)}, ${indexPhrase(value)}`}
       className="w-full"
     >
       <div className={`relative w-full overflow-hidden rounded-full bg-ink/[0.07] ${height}`}>
@@ -44,4 +44,10 @@ export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
       </div>
     </div>
   );
+}
+
+/** indexSentence for use mid-sentence: "5.8% above US average", "about the US average". */
+export function indexPhrase(value: number) {
+  const s = indexSentence(value);
+  return s.charAt(0).toLowerCase() + s.slice(1);
 }

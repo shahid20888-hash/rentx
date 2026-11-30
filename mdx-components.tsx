@@ -1,7 +1,44 @@
-﻿import type { MDXComponents } from "mdx/types";
+import type { MDXComponents } from "mdx/types";
+import type { AnchorHTMLAttributes, HTMLAttributes, ReactNode } from "react";
+import { Children, isValidElement } from "react";
+import { MetroBars, MetroTable, StateBars, StateTable } from "@/components/mdx/DataTables";
+import { LicenseLookupTable } from "@/components/mdx/LicenseLookupTable";
+import { normalizeSlug } from "@/lib/slug";
+
+/** External links in articles open in a new tab; internal links stay in place. */
+function A(props: AnchorHTMLAttributes<HTMLAnchorElement>) {
+  const external = props.href?.startsWith("http");
+  return <a {...props} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})} />;
+}
+
+function textOf(node: ReactNode): string {
+  return Children.toArray(node)
+    .map((child) => {
+      if (typeof child === "string" || typeof child === "number") return String(child);
+      if (isValidElement<{ children?: ReactNode }>(child)) return textOf(child.props.children);
+      return "";
+    })
+    .join("");
+}
+
+/** Headings get stable ids so "On this page" links and shared anchors work. */
+function H2(props: HTMLAttributes<HTMLHeadingElement>) {
+  return <h2 id={normalizeSlug(textOf(props.children))} {...props} />;
+}
+function H3(props: HTMLAttributes<HTMLHeadingElement>) {
+  return <h3 id={normalizeSlug(textOf(props.children))} {...props} />;
+}
 
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
+    a: A,
+    h2: H2,
+    h3: H3,
+    StateTable,
+    MetroTable,
+    StateBars,
+    MetroBars,
+    LicenseLookupTable,
     ...components
   };
 }

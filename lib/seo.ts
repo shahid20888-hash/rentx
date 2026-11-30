@@ -60,10 +60,8 @@ export function buildMetadata({
   const resolvedImage = imagePath ?? "/og-default.png";
 
   return {
-    title: {
-      default: fullTitle,
-      template: `%s | ${SITE_NAME}`
-    },
+    // Absolute so the root layout's title template does not append the site name twice.
+    title: { absolute: fullTitle },
     description: metaDescription,
     metadataBase: new URL(SITE_URL),
     icons: {

@@ -16,16 +16,16 @@ export default function DisclaimerPage() {
   return (
     <div className="space-y-10">
       <header className="space-y-4 border-b border-line pb-10">
-        <h1 className="text-xl font-semibold tracking-tight text-brand-primary sm:text-2xl">Disclaimer</h1>
-        <p className="max-w-3xl text-sm text-brand-text/85">
+        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Disclaimer</h1>
+        <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
           RentX publishes informational content for research and education. The material on this website is not legal, tax, investment, or financial advice.
         </p>
         <p className="text-sm text-muted">Last updated: {lastUpdated}</p>
       </header>
 
-      <BubbleCard as="section" className="space-y-5 p-6 text-sm text-brand-text/85">
+      <BubbleCard as="section" className="max-w-prose space-y-10 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
         <section className="space-y-3">
-          <h2 className="text-base font-semibold text-brand-text">General Information Only</h2>
+          <h2 className="font-display text-xl font-bold">General Information Only</h2>
           <p>
             Price levels on RentX are the U.S. Bureau of Economic Analysis&apos;s Regional Price Parities; rents, home values
             and incomes are Census Bureau American Community Survey 5-year estimates (2020–2024). Rankings, ratios and
@@ -37,19 +37,19 @@ export default function DisclaimerPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-base font-semibold text-brand-text">No Professional Advice</h2>
-          <h3 className="text-sm font-semibold text-brand-text/80">Financial and legal decisions</h3>
+          <h2 className="font-display text-xl font-bold">No Professional Advice</h2>
+          <h3 className="pt-2 font-display text-base font-bold text-ink">Financial and legal decisions</h3>
           <p>
             Do not treat this site as a substitute for licensed professional advice. Consult qualified experts before making contractual or financial commitments.
           </p>
-          <h3 className="text-sm font-semibold text-brand-text/80">External resources</h3>
+          <h3 className="pt-2 font-display text-base font-bold text-ink">External resources</h3>
           <p>
             We may link to third-party websites for convenience. We do not control third-party content and are not responsible for their claims or practices.
           </p>
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-base font-semibold text-brand-text">Limitation of Responsibility</h2>
+          <h2 className="font-display text-xl font-bold">Limitation of Responsibility</h2>
           <p>
             By using RentX, you agree that decisions made using this information are your responsibility. We make reasonable efforts to maintain quality but cannot guarantee uninterrupted service or error-free content.
           </p>

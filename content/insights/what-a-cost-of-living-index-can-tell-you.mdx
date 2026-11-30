@@ -1,0 +1,108 @@
+A cost-of-living index compresses a whole economy into one number, and that is both its strength and its trap. Read correctly, it is the fastest honest way to compare prices across places. Read carelessly, it leads to confident conclusions the number cannot support. This article takes the index RentX uses, the Bureau of Economic Analysis's Regional Price Parities, and works through five things it can tell you and seven things it cannot, each with an example from the data.
+
+## What the index is
+
+BEA's [Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) (RPPs) measure the price level of a state or metro area relative to the national average, which is set to 100 every year. BEA builds them from the detailed price quotes the Bureau of Labor Statistics collects for the Consumer Price Index, combined with rents from the Census Bureau's American Community Survey. The result is one overall index plus four components: goods, housing (rents), utilities, and other services.
+
+The most important property of an RPP is that it is *spatial*, not *temporal*. It compares places with each other in a single year. The [Consumer Price Index](https://www.bls.gov/cpi/), by contrast, compares one period with another. Mixing them up is the most common misuse of both.
+
+## Five things the index can tell you
+
+### 1. Whether a place is cheaper or pricier than average, and by how much
+
+This is the headline use. The Wichita metro's overall level is 88.9, so the same basket costs about 11% less there than nationally. San Francisco's is 115.6, about 16% more. The ratio between them, 115.6 ÷ 88.9 = 1.30, means the basket costs 30% more in San Francisco than in Wichita.
+
+### 2. Which category drives the difference
+
+Two places with the same overall number can get there in very different ways.
+
+<StateTable caption="Two states with an identical overall price level" columns={["all", "housing", "goods", "utilities", "other"]} only={["NV", "IL"]} />
+
+Nevada and Illinois both sit at exactly 100.0 in 2024. But Nevada's rent level is 114.1 and Illinois's 93.9, while Illinois's goods cost 103.8 against Nevada's 96.3. A renter would find Nevada more expensive; a household that owns its home outright and spends mostly on goods would find Illinois more expensive. The component breakdown answers questions the headline cannot.
+
+### 3. How a place has moved relative to the country
+
+Because each year's RPPs are relative to that year's national average, comparing the same place across years shows whether it got more or less expensive *relative to everywhere else*. Tampa's rent level rose from 106.7 in 2019 to 125.8 in 2024, a 19.1-point jump, which tells you Tampa's rents grew much faster than the nation's.
+
+### 4. A fair starting point for a pay adjustment
+
+The ratio of two RPPs is public, neutral and reproducible, which makes it a reasonable basis for discussing a relocation adjustment with an employer. It is not the final answer (see below), but it is one both sides can check.
+
+### 5. Where the largest gaps are
+
+The spread between categories is itself informative. Across states, the rent level ranges from 54.2 in West Virginia to 155.0 in DC, almost three to one, while goods range only from 93.6 to 111.6. That tells you, before you look at any particular move, that rent is where the big differences will be.
+
+## Seven things the index cannot tell you
+
+### 1. How much prices rose
+
+An RPP rising from 104.4 to 105.8, as Denver's did between 2019 and 2024, does not mean Denver's prices rose 1.4%. It means they rose about 1.4 points more than the national average did over the same years. For inflation, use the CPI.
+
+### 2. What *your* basket costs
+
+RPPs price a national average basket, weighted the way an average household spends. If rent is 35% of your budget rather than the national average share, or you spend heavily on childcare, which falls in other services, your personal index differs from BEA's. The fix is to weight the components yourself, which is what RentX's budget translator does for rent.
+
+### 3. Anything about taxes
+
+Income, sales and property taxes are not prices of goods and services, and they are excluded. Two states with the same RPP can leave a household with very different take-home pay.
+
+### 4. Prices inside a metro
+
+RPPs exist for metro areas, not for cities or neighborhoods. Boston and Cambridge share one metro price level, 108.3, yet Census figures put median gross rent at $2,147 inside Boston and $2,787 inside Cambridge.
+
+<MetroTable caption="Same metro, different cities: rents inside city limits" columns={["rent", "income", "all"]} only={["boston-ma", "cambridge-ma", "bridgeport-ct", "detroit-mi", "baltimore-md"]} cityFigures />
+
+In the Bridgeport metro the rent level is 150.5, one of the highest in the country, yet median rent inside the city of Bridgeport is $1,450 against $1,875 across the metro. The expensive part of that metro is elsewhere, in towns like Stamford and Greenwich. The index alone would mislead someone looking specifically in Bridgeport.
+
+### 5. What rent you will be quoted today
+
+BEA's housing level, like Census median rent, reflects rents that people are paying, including long-standing leases. Asking rents for vacant units are often higher, particularly in metros where rents rose quickly after 2020.
+
+### 6. Quality, amenities and opportunity
+
+A lower price level can come with fewer jobs in your field, longer drives, or fewer services. An index treats a dollar of rent the same wherever it is paid, but a home near your work and a home an hour away are not the same purchase.
+
+### 7. Whether you will be better off
+
+An index measures costs, not income. The Miami metro's price level, 114.2, is above New York's, 112.6, yet a household keeping a New York salary might still be better off in Miami after taxes, while a household taking a typical Miami salary might be worse off. To answer "better off," you need income data, which is why every RentX page shows median household income next to the price level.
+
+## A worked example: using the index well
+
+A renter in the Raleigh metro (overall 98.2, rent level 103.5) is offered a job in the Minneapolis metro (overall 104.8, rent level 111.8). They pay $1,550 a month in rent and spend $3,000 a month on everything else.
+
+Careless use: "Minneapolis is 6.7% more expensive" (104.8 ÷ 98.2 = 1.067). So $4,550 a month becomes $4,856.
+
+Careful use, by component:
+- Rent: $1,550 × (111.8 ÷ 103.5) = $1,674
+- Other spending: $3,000 × (104.8 ÷ 98.2) = $3,202
+- Total: **$4,876** a month
+
+Here the two answers are close, because the two metros' rent levels are not far apart. Try the same household moving to Denver (overall 105.8, rent level 146.9) instead, and the careful answer, $5,432, is $530 a month higher than the careless one, $4,902. The method matters most exactly when the rent gap is large.
+
+Then the careful user adds what the index leaves out: the state income tax rules in North Carolina and Minnesota, the salary offered, and a look at actual listings in the neighborhoods they would consider.
+
+## Place indexes versus inflation indexes, side by side
+
+The two kinds of index answer different questions, and it helps to see them next to each other.
+
+- **A place index (BEA's RPP)** answers: *in one year, how do prices here compare with prices there?* Every year is rebased so that the national average equals 100.
+- **An inflation index (BLS's CPI)** answers: *in one place, how do prices now compare with prices then?* It is set to 100 in a reference period and rises with inflation.
+
+So to estimate what a basket that cost $1,000 in Denver in 2019 would cost in Denver today, use the CPI for the Denver area. To estimate what the same basket would cost in Raleigh this year, use the ratio of the two metros' RPPs for this year. To do both at once, apply the CPI change first and the RPP ratio second.
+
+## Questions to ask of any cost-of-living number
+
+Whether the figure comes from RentX, an employer, a news story or a commercial calculator, a handful of questions reveal how much weight it can bear:
+
+1. **Who produced it, and from what data?** Is the source named, and can you see the underlying figures?
+2. **What year is it for?** A number from before 2021 misses the largest rent changes in decades.
+3. **Is it for a metro, a city or a neighborhood?** Most published indexes are metro-wide.
+4. **Is it a place comparison or an inflation measure?**
+5. **Does it include taxes?** Most do not; a few calculators add them using assumptions you should check.
+6. **Whose spending pattern does it assume?** A national average basket, or one you can adjust?
+
+An index that cannot answer the first question should not be used for a decision of any size.
+
+## How RentX uses the index
+
+Every price level on RentX is BEA's figure, unmodified, for the latest year, and every page shows the components as well as the overall number. Where we show dollars, they come from the Census Bureau, not from applying an index to an assumed budget. Our [methodology page](/methodology) lists the formulas, and the [states ranking](/states) is a good place to see the full spread of the index for yourself.

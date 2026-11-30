@@ -1,0 +1,92 @@
+Whether to rent or buy depends on dozens of personal factors, but one public number does a surprising amount of the sorting for you: the price-to-rent ratio. It asks how many years of rent the typical home costs. When the number is low, owning tends to look good; when it is high, renting does. This article calculates the ratio for the 100 largest US metro areas from Census data, explains what drives the extremes, and shows where it misleads.
+
+## How the ratio is built
+
+For each metro we use two figures from the Census Bureau's American Community Survey 5-year estimates for 2020–2024:
+
+- [Median value of owner-occupied homes](https://data.census.gov/table/ACSDT5Y2024.B25077) (table B25077), which is what owners say their home would sell for.
+- [Median gross rent](https://data.census.gov/table/ACSDT5Y2024.B25064) (table B25064), which is the rent tenants pay plus any utilities they pay separately.
+
+Price-to-rent ratio = median home value ÷ (median gross rent × 12).
+
+Nationally, the median home value is $332,700 and the median gross rent is $1,413 a month, which gives a US ratio of about 19.6.
+
+A widely used rule of thumb reads the ratio in three bands: 15 or below leans toward buying, 16 to 20 is a toss-up, and above 20 leans toward renting. It is a heuristic, not a law, and later sections explain why. But it gives the numbers a frame.
+
+## Where buying looks cheapest relative to renting
+
+<MetroTable caption="Large metros with the lowest price-to-rent ratios" columns={["homeValue", "rent", "ptr"]} sortBy="ptr" order="asc" limit={12} rank />
+
+McAllen, Texas has the lowest ratio of any large metro at 12.3: the median home is valued at $140,900 against a median rent of $957. El Paso (13.9) is the second Texas border metro in the top two. Then the list turns north: Syracuse (14.5) and Rochester (14.9) in upstate New York, Jackson, Mississippi (15.6), Toledo (15.6) and Dayton (16.1) in Ohio.
+
+What these metros share is not low rent alone. Toledo has the lowest median rent of any large metro, $939, yet its ratio is higher than Syracuse's. The low ratios come from home values that are low *relative to* rents, which usually reflects slower population growth, older housing stock and less competition from buyers. A buyer in these markets gets a home cheaply, but should also expect slower price growth, which matters if you plan to sell in a few years.
+
+## Where renting looks cheapest relative to buying
+
+<MetroTable caption="Large metros with the highest price-to-rent ratios" columns={["homeValue", "rent", "ptr"]} sortBy="ptr" order="desc" limit={12} rank />
+
+San Jose's ratio of 42.5 means the median home costs more than four decades of median rent: $1,447,800 against $2,840 a month. San Francisco (38.4), Honolulu (35.9) and Los Angeles (35.2) follow. Boulder (32.1), San Diego (31.7), Seattle (29.9) and Oxnard (29.6) complete a list dominated by the West Coast.
+
+These are markets where land is expensive, building is restricted and buyers have historically paid for expected appreciation. Rents are high too, but they cannot rise as far as prices, because rent has to be paid from current income each month, while a purchase is financed over 30 years and partly paid from expected future gains.
+
+## The middle of the country
+
+Many large metros fall between 16 and 22, including the biggest Texas metros (Houston 17.4, Dallas 18.6, San Antonio 17.0), Midwestern hubs (Chicago 18.8, Columbus 19.7, Indianapolis 18.6) and much of the Southeast (Atlanta 18.3, Charlotte 20.2, Jacksonville 18.9).
+
+In these places, the rule of thumb gives no clear answer, and the decision comes down to three personal questions:
+
+1. **How long will you stay?** Buying has large one-time costs: closing costs when you buy, and agent commissions and transfer taxes when you sell. The longer you stay, the more years those costs are spread over.
+2. **What mortgage rate can you get?** The ratio uses home values and rents, not monthly mortgage payments. At a higher interest rate, the same home costs more per month.
+3. **What else would you do with the down payment?** Money tied up in a house is money not invested elsewhere.
+
+## A worked example: two metros, one budget
+
+Take a household that pays the median rent in each metro and is deciding whether to buy the median home.
+
+**Cleveland metro.** Median rent $1,050; median home value $215,400; ratio 17.1.
+A 10% down payment is $21,540. The remaining $193,860 is borrowed.
+
+**Austin metro.** Median rent $1,726; median home value $465,000; ratio 22.5.
+A 10% down payment is $46,500. The remaining $418,500 is borrowed.
+
+Rent in Austin is 64% higher than in Cleveland, but the home value is 116% higher. The Austin buyer needs more than twice the down payment and more than twice the loan, while the rent they would otherwise pay is only about 1.6 times as much. That is the price-to-rent ratio at work: the higher it is, the more you pay to own for each dollar of rent you avoid.
+
+The example stops short of a monthly mortgage payment on purpose. That figure depends on the interest rate, property tax rate and insurance cost you are quoted, all of which vary by lender and county. Use a lender's Loan Estimate, a standard disclosure form the [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/owning-a-home/loan-estimate/) explains line by line, for your real numbers.
+
+## Costs the ratio leaves out
+
+The ratio compares a purchase price with rent, but owning a home brings recurring costs a renter does not pay directly. They do not show up in either Census figure, and they can tilt a borderline decision.
+
+- **Property tax.** Rates are set by counties, cities and school districts, and they differ several-fold between places with similar home values. Your county assessor publishes the rate; ask for it before comparing.
+- **Homeowners insurance.** Premiums depend heavily on local risk. In parts of the country exposed to hurricanes, wildfire or hail, insurance has become a large monthly line item and can change sharply at renewal.
+- **Maintenance and repairs.** Roofs, water heaters and air conditioning systems wear out on their own schedule. A renter calls the landlord; an owner writes the check.
+- **Association fees.** Condominiums and many newer subdivisions charge monthly fees that rise over time and can include special assessments for major repairs.
+
+Renters pay some of these costs too, but indirectly, folded into rent. The difference is predictability: a renter's costs change once a year at renewal, while an owner's can arrive at any time. If you would struggle to absorb an unplanned repair bill, weigh that in a metro where the ratio sits near the middle band.
+
+## When the city tells a different story from the metro
+
+RentX's city pages show ratios for the city itself as well as for its metro, and the two can differ sharply.
+
+<MetroTable caption="Cities where the city ratio is far from the metro ratio" columns={["homeValue", "rent", "ptr"]} only={["detroit-mi", "cleveland-oh", "dayton-oh", "boulder-co", "seattle-wa", "new-york-ny"]} cityFigures />
+
+Detroit's city ratio is 6.5, by far the lowest of any city on RentX, because the median home inside the city is valued at $83,900 while rent is $1,074. Cleveland (9.0) and Dayton (9.1) are similar. These very low ratios usually signal that homes in parts of the city are cheap for reasons that also make them risky to buy: vacancy, older buildings that need repair, or slow resale. A low ratio is a reason to look closer, not a guarantee of a good deal.
+
+At the other end, Boulder's city ratio is 42.9, Seattle's 38.5 and New York City's 35.6, all well above their metros, because the most desirable housing within reach of jobs is priced higher than the suburbs around it.
+
+## Why the ratio misleads
+
+The price-to-rent ratio is a starting point. Before relying on it, adjust for these known biases.
+
+- **ACS home values are owner estimates.** Owners tend to know roughly what their home is worth, but estimates lag the market in both directions.
+- **ACS rents include old leases.** Someone who has rented the same apartment for ten years is in the data. Asking rents for vacant units today are usually higher, which means the real ratio for a new renter is lower than the table shows.
+- **Rent and value describe different homes.** Rented homes are, on average, smaller than owned homes. The ratio compares the typical rented unit with the typical owned home, not the same home rented or bought.
+- **Five-year pooling.** The 2020–2024 estimates blend years from before, during and after the 2021–2022 run-up in home prices and interest rates.
+
+## How to use the ratio
+
+- Use the metro ratio to set your expectations before you start looking. In a metro above 25, plan on renting being cheaper month to month for years, and decide whether ownership is worth that premium to you.
+- In a metro below 16, run the numbers seriously, but check how fast homes sell and at what discount to list price, because cheap to buy can also mean slow to sell.
+- Recalculate with real listings. Take a home you would buy and a similar home you would rent in the same neighborhood, and divide one by twelve times the other.
+
+Each RentX city page shows its own price-to-rent ratio next to the metro, state and US figures. Start with a [city](/cities) you are considering, or see how we compute every figure on the [methodology page](/methodology).

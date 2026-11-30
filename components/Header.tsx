@@ -10,6 +10,7 @@ const navItems = [
   { href: "/cities", label: "Cities" },
   { href: "/states", label: "States" },
   { href: "/compare", label: "Compare" },
+  { href: "/insights", label: "Insights" },
   { href: "/guides", label: "Guides" }
 ] as const;
 

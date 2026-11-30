@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadForm } from "@/components/LeadForm";
 import { GUIDES } from "@/lib/guides";
 import { InternalLinks } from "@/components/InternalLinks";
-import { indexSentence } from "@/components/IndexMeter";
+import { indexPhrase, indexSentence } from "@/components/IndexMeter";
 import { CostBreakdownTable } from "@/components/CostBreakdownTable";
 import { DollarTable } from "@/components/DollarTable";
 import { CompareBars, TrendChart } from "@/components/PriceCharts";
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
   const { rank } = stateRank(state);
   return buildMetadata({
     title: `${state.name} cost of living`,
-    description: `${state.name} prices are ${indexSentence(state.rpp.all).toLowerCase()} (BEA ${LATEST_RPP_YEAR}), ${ordinal(
+    description: `${state.name} prices are ${indexPhrase(state.rpp.all)} (BEA ${LATEST_RPP_YEAR}), ${ordinal(
       rank
     )} lowest of 51. Median rent ${usd.format(state.acs.medianRent)}/month and median household income ${usd.format(state.acs.medianIncome)}.`,
     path: `/state/${state.slug}/`
@@ -77,7 +77,7 @@ export default async function StatePage({ params }: StatePageProps) {
           Cost of living in {state.name}
         </h1>
         <p className="max-w-2xl text-lg leading-relaxed text-white/90">
-          Prices in {state.name} are {indexSentence(state.rpp.all).toLowerCase()}, the {ordinal(rank)} lowest of {of}{" "}
+          Prices in {state.name} are {indexPhrase(state.rpp.all)}, the {ordinal(rank)} lowest of {of}{" "}
           states and DC in BEA&apos;s {LATEST_RPP_YEAR} figures.
         </p>
         <StatPills
