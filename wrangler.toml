@@ -15,8 +15,9 @@ directory = "./out"
 binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
-# Only the contact API runs Worker code; every other request is served straight from ./out.
-run_worker_first = ["/api/*"]
+# Run the Worker before static assets so it can redirect http:// and www. to https://rentx.us
+# and handle /api/contact. Everything else is passed straight to ./out via env.ASSETS.
+run_worker_first = true
 
 [observability]
 enabled = true
