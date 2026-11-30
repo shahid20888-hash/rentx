@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import type { Route } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { BubbleCard } from "@/components/BubbleCard";
 
@@ -10,7 +11,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function DisclaimerPage() {
-  const lastUpdated = "April 27, 2026";
+  const lastUpdated = "November 30, 2026";
 
   return (
     <div className="space-y-10">
@@ -26,7 +27,12 @@ export default function DisclaimerPage() {
         <section className="space-y-3">
           <h2 className="text-base font-semibold text-brand-text">General Information Only</h2>
           <p>
-            Cost-of-living values, rankings, and budgeting examples are estimates based on available data and methodology assumptions. Actual costs can vary by neighborhood, household size, timing, and market conditions.
+            Price levels on RentX are the U.S. Bureau of Economic Analysis&apos;s Regional Price Parities; rents, home values
+            and incomes are Census Bureau American Community Survey 5-year estimates (2020–2024). Rankings, ratios and
+            budget estimates are calculated from those figures as described on our{" "}
+            <Link className="text-link" href={"/methodology" as Route}>methodology page</Link>. They describe averages and
+            medians for whole metro areas, cities and states, and do not include taxes. Your own costs will depend on the
+            neighborhood, your household and current market prices, which can differ from survey figures.
           </p>
         </section>
 

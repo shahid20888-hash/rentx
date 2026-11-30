@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getStateBySlug, getCitiesByStateSlug, getStates } from "@/lib/data";
+import { LATEST_RPP_YEAR, US_ACS, getCitiesByStateSlug, getStateBySlug, getStates } from "@/lib/data";
 import { CityCard } from "@/components/CityCard";
-import { Callout } from "@/components/Callout";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadForm } from "@/components/LeadForm";
 import { GUIDES } from "@/lib/guides";
 import { InternalLinks } from "@/components/InternalLinks";
-import { SeoLongform } from "@/components/SeoLongform";
-import { buildStateSeoLongform } from "@/lib/seoLongformContent";
 import { indexSentence } from "@/components/IndexMeter";
-import { COST_ROWS } from "@/components/CostBreakdownTable";
+import { CostBreakdownTable } from "@/components/CostBreakdownTable";
+import { DollarTable } from "@/components/DollarTable";
+import { CompareBars, TrendChart } from "@/components/PriceCharts";
+import { SourceNote } from "@/components/SourceNote";
+import { PlaceAnalysis } from "@/components/PlaceAnalysis";
+import { StatPills } from "@/components/StatPills";
+import { buildStateNarrative, ordinal } from "@/lib/placeNarrative";
+import { stateRank, usd } from "@/lib/metrics";
 import { HUD_COUNSELOR_URL, getStateResource } from "@/lib/stateResources";
 
 type StatePageProps = {
@@ -32,10 +36,12 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
   if (!state) {
     return { title: "State not found" };
   }
-
+  const { rank } = stateRank(state);
   return buildMetadata({
     title: `${state.name} cost of living`,
-    description: `Compare the cost of living across ${state.name} cities: rent, home prices, groceries, utilities, transport and healthcare against the US average.`,
+    description: `${state.name} prices are ${indexSentence(state.rpp.all).toLowerCase()} (BEA ${LATEST_RPP_YEAR}), ${ordinal(
+      rank
+    )} lowest of 51. Median rent ${usd.format(state.acs.medianRent)}/month and median household income ${usd.format(state.acs.medianIncome)}.`,
     path: `/state/${state.slug}/`
   });
 }
@@ -49,19 +55,12 @@ export default async function StatePage({ params }: StatePageProps) {
   }
 
   const cities = getCitiesByStateSlug(state.slug);
-  const topCities = cities.slice(0, 6).map((city) => ({
-    label: `${city.cityName}, ${city.stateCode}`,
-    slug: city.slug
-  }));
-  const guides = GUIDES.slice(0, 3).map((guide) => ({
-    title: guide.meta.title,
-    slug: guide.slug
-  }));
-  const seoLongform = buildStateSeoLongform(state, cities);
+  const sorted = [...cities].sort((a, b) => a.metro.rpp.all - b.metro.rpp.all);
+  const topCities = sorted.slice(0, 6).map((city) => ({ label: `${city.cityName}, ${city.stateCode}`, slug: city.slug }));
+  const guides = GUIDES.slice(0, 3).map((guide) => ({ title: guide.meta.title, slug: guide.slug }));
   const resource = getStateResource(state.code);
-  const sorted = [...cities].sort((a, b) => a.indices.overall - b.indices.overall);
-  const avg = (key: (typeof COST_ROWS)[number]["key"]) =>
-    cities.length ? Math.round(cities.reduce((sum, c) => sum + c.indices[key], 0) / cities.length) : 100;
+  const { rank, of } = stateRank(state);
+  const narrative = buildStateNarrative(state);
 
   return (
     <div className="space-y-14">
@@ -77,53 +76,83 @@ export default async function StatePage({ params }: StatePageProps) {
         <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
           Cost of living in {state.name}
         </h1>
-        {cities.length > 0 && (
-          <p className="max-w-2xl text-lg leading-relaxed text-white/85">
-            Across the {cities.length} {state.name} {cities.length === 1 ? "city" : "cities"} we track, the average
-            cost index is {avg("overall")}, {indexSentence(avg("overall")).toLowerCase()}.{" "}
-            {sorted.length > 1 &&
-              `${sorted[0].cityName} is the most affordable at ${sorted[0].indices.overall}; ${
-                sorted[sorted.length - 1].cityName
-              } is the priciest at ${sorted[sorted.length - 1].indices.overall}.`}
-          </p>
-        )}
+        <p className="max-w-2xl text-lg leading-relaxed text-white/90">
+          Prices in {state.name} are {indexSentence(state.rpp.all).toLowerCase()}, the {ordinal(rank)} lowest of {of}{" "}
+          states and DC in BEA&apos;s {LATEST_RPP_YEAR} figures.
+        </p>
+        <StatPills
+          items={[
+            { label: "Overall prices", value: state.rpp.all.toFixed(1), note: indexSentence(state.rpp.all), warn: state.rpp.all >= 101 },
+            { label: "Rent level", value: state.rpp.housing.toFixed(1), note: indexSentence(state.rpp.housing), warn: state.rpp.housing >= 101 },
+            { label: "Median rent", value: usd.format(state.acs.medianRent), note: "per month" },
+            { label: "Median income", value: usd.format(state.acs.medianIncome), note: "per household, per year" }
+          ]}
+        />
       </header>
 
-      <section aria-label="Cities in this state" className="space-y-5">
-        <h2 className="section-title">Cities in {state.name}, most affordable first</h2>
-        {cities.length === 0 ? (
-          <p className="text-ink/75">We are adding city-level data for this state.</p>
-        ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {sorted.map((city) => (
-              <CityCard
-                key={city.slug}
-                name={city.cityName}
-                stateCode={city.stateCode}
-                slug={city.slug}
-                costIndex={city.indices.overall}
-              />
-            ))}
+      <section className="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:items-start">
+        <CostBreakdownTable rpp={state.rpp} placeLabel={state.name} />
+        <div className="rounded-xl border border-line bg-white p-6 sm:p-8">
+          <h2 className="section-title">{state.name} since 2008</h2>
+          <p className="mt-2 text-[15px] text-ink/75">Overall price level relative to the US average.</p>
+          <div className="mt-4">
+            <TrendChart title={`${state.name} overall price level, 2008–${LATEST_RPP_YEAR}`} series={[{ label: state.name, history: state.rppHistory, tone: "sign" }]} />
           </div>
+          <SourceNote sources={["bea"]} className="mt-4" />
+        </div>
+      </section>
+
+      <section aria-label="Cities in this state" className="space-y-5">
+        <h2 className="section-title">
+          {cities.length > 0 ? `Large metros in ${state.name}, least expensive first` : `Large metros in ${state.name}`}
+        </h2>
+        {cities.length === 0 ? (
+          <p className="max-w-2xl text-ink/80">
+            None of {state.name}&apos;s metro areas is among the 100 largest in the US, so RentX shows statewide figures
+            for {state.name}. The analysis below covers the state as a whole.
+          </p>
+        ) : (
+          <>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {sorted.map((city) => (
+                <CityCard key={city.slug} name={city.cityName} stateCode={city.stateCode} slug={city.slug} costIndex={city.metro.rpp.all} />
+              ))}
+            </div>
+            {cities.length > 1 && (
+              <div className="rounded-xl border border-line bg-white p-6 sm:p-8">
+                <CompareBars
+                  title={`Rent levels in ${state.name}'s large metros, ${LATEST_RPP_YEAR}`}
+                  groups={[
+                    {
+                      heading: "Rent level by metro (US = 100)",
+                      bars: [
+                        ...sorted.map((c) => ({ label: c.cityName, value: c.metro.rpp.housing, tone: (c.metro.rpp.housing >= 100 ? "amber" : "sign") as "amber" | "sign" })),
+                        { label: `${state.name} overall`, value: state.rpp.housing, tone: "ink" as const }
+                      ]
+                    }
+                  ]}
+                />
+                <SourceNote sources={["bea"]} className="mt-4" />
+              </div>
+            )}
+          </>
         )}
       </section>
 
-      {cities.length > 0 && (
-        <section aria-labelledby="state-avg" className="rounded-xl border border-line bg-white p-6 sm:p-8">
-          <h2 id="state-avg" className="section-title">
-            {state.name} averages by category
-          </h2>
-          <dl className="mt-6 grid gap-4 sm:grid-cols-3 lg:grid-cols-7">
-            {COST_ROWS.map((row) => (
-              <div key={row.key} className="rounded-lg bg-paper p-4">
-                <dt className="text-sm text-muted">{row.label}</dt>
-                <dd className="font-display text-2xl font-extrabold">{avg(row.key)}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="mt-4 text-sm text-muted">Simple average of the cities above. US average = 100.</p>
-        </section>
-      )}
+      <DollarTable
+        title={`Rent, home values and income in ${state.name}`}
+        rows={[
+          { label: state.name, acs: state.acs, highlight: true },
+          ...sorted.map((c) => ({ label: `${c.cityName} metro`, acs: c.metro.acs })),
+          { label: "United States", acs: US_ACS }
+        ]}
+      />
+
+      <PlaceAnalysis
+        title={`What the numbers say about ${state.name}`}
+        intro={`Everything below is calculated from BEA's ${LATEST_RPP_YEAR} regional price parities and the Census Bureau's 2020–2024 American Community Survey for ${state.name}.`}
+        sections={narrative}
+      />
 
       <section aria-labelledby="state-help" className="grid gap-4 md:grid-cols-2">
         <h2 id="state-help" className="sr-only">
@@ -151,16 +180,11 @@ export default async function StatePage({ params }: StatePageProps) {
         </div>
       </section>
 
-      <InternalLinks kind="state" stateName={state.name} topCities={topCities} guideLinks={guides} />
+      {topCities.length > 0 && <InternalLinks kind="state" stateName={state.name} topCities={topCities} guideLinks={guides} />}
 
-      <section className="grid gap-6 md:grid-cols-2 md:items-start">
-        <Callout title="Need local context?" tone="success">
-          A local expert can help you compare neighborhood-level rent, taxes, commute costs, and schools before you decide.
-        </Callout>
+      <section className="max-w-xl">
         <LeadForm city={state.slug} state={state.code} compact />
       </section>
-
-      <SeoLongform {...seoLongform} />
     </div>
   );
 }

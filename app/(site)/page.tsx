@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getCities, getStates, getCitiesByStateSlug } from "@/lib/data";
+import { LATEST_RPP_YEAR, getCities, getStates, getCitiesByStateSlug } from "@/lib/data";
+import { SourceNote } from "@/components/SourceNote";
 import { getLatestGuides } from "@/lib/guides";
 import { CityCard } from "@/components/CityCard";
 import { StateCard } from "@/components/StateCard";
@@ -13,14 +14,14 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Compare the cost of living in US cities",
   description:
-    "Compare rent, home prices, groceries, utilities, transport and healthcare across US cities and states, measured against a national average of 100.",
+    "Compare price levels, rents, home values and incomes in the 100 largest US metros and all 50 states, using BEA and Census data.",
   path: "/"
 });
 
 export default function HomePage() {
   const cities = getCities();
   const states = getStates();
-  const ranked = [...cities].sort((a, b) => a.indices.overall - b.indices.overall);
+  const ranked = [...cities].sort((a, b) => a.metro.rpp.all - b.metro.rpp.all);
   const furthest = ranked.slice(0, 3);
   const popularCities = cities.slice(0, 6);
   const latestGuides = getLatestGuides(3);
@@ -34,8 +35,8 @@ export default function HomePage() {
             What will life cost in your next city?
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
-            RentX scores rent, groceries, utilities, transport and healthcare in {cities.length} US cities against a
-            national average of 100, so you can see the real difference before you move.
+            RentX compares prices, rents and incomes in {cities.length} US cities and all 50 states using official BEA and
+            Census data, measured against a national average of 100.
           </p>
           <div className="mt-8 max-w-xl">
             <SearchBar variant="dark" />
@@ -49,7 +50,7 @@ export default function HomePage() {
           <h2 id="furthest-heading" className="font-display text-xl font-bold text-white">
             Where your dollar goes furthest
           </h2>
-          <p className="mt-1 text-sm text-white/65">Lowest overall cost index among the cities we track</p>
+          <p className="mt-1 text-sm text-white/75">Lowest overall price level among the cities we track (BEA {LATEST_RPP_YEAR})</p>
           <ol className="mt-6 flex-1 divide-y divide-white/10">
             {furthest.map((city) => (
               <li key={city.slug}>
@@ -59,9 +60,9 @@ export default function HomePage() {
                 >
                   <span>
                     <span className="block font-display text-lg font-bold">{city.cityName}</span>
-                    <span className="text-sm text-white/60">{indexSentence(city.indices.overall)}</span>
+                    <span className="text-sm text-white/75">{indexSentence(city.metro.rpp.all)}</span>
                   </span>
-                  <span className="font-display text-3xl font-extrabold">{city.indices.overall}</span>
+                  <span className="font-display text-3xl font-extrabold">{city.metro.rpp.all.toFixed(1)}</span>
                 </Link>
               </li>
             ))}
@@ -79,8 +80,8 @@ export default function HomePage() {
             How to read a cost index
           </h2>
           <p className="mt-3 max-w-md text-[16px] leading-relaxed text-ink/80">
-            Every number on RentX compares a place with the US average, which is set to 100. A city scoring 125 costs
-            about a quarter more than average; one scoring 90 costs about a tenth less.
+            Price levels on RentX are the Bureau of Economic Analysis&apos;s regional price parities, where the US average
+            is 100. A metro at 125 is about a quarter more expensive than average; one at 90 is about a tenth cheaper.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
@@ -102,7 +103,7 @@ export default function HomePage() {
       <section aria-labelledby="popular-heading" className="space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 id="popular-heading" className="section-title">
-            Popular cities
+            The largest metros
           </h2>
           <Link href="/cities" className="text-link text-[15px]">
             All {cities.length} cities
@@ -115,13 +116,13 @@ export default function HomePage() {
               name={city.cityName}
               stateCode={city.stateCode}
               slug={city.slug}
-              costIndex={city.indices.overall}
+              costIndex={city.metro.rpp.all}
             />
           ))}
         </div>
       </section>
 
-      <CompareWidget cities={cities} />
+      <CompareWidget cities={cities.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
 
       {/* Full ranking: the densest, most useful view of the data */}
       <section aria-labelledby="ranking-heading" className="space-y-6">
@@ -130,8 +131,10 @@ export default function HomePage() {
             Every city, from most to least affordable
           </h2>
           <p className="mt-2 max-w-2xl text-[16px] text-ink/75">
-            Overall cost index for each city we cover. Open a city for its full category breakdown.
+            Overall price level of each city&apos;s metro area in {LATEST_RPP_YEAR}. Open a city for rents, incomes and the
+            full category breakdown.
           </p>
+          <SourceNote sources={["bea"]} className="mt-2" />
         </div>
         <div className="overflow-hidden rounded-xl border border-line bg-white">
           <table className="w-full text-left text-[15px]">
@@ -146,8 +149,8 @@ export default function HomePage() {
                 <th scope="col" className="hidden w-1/3 px-4 py-3 font-semibold md:table-cell">
                   Compared with US average
                 </th>
-                <th scope="col" className="w-20 px-4 py-3 text-right font-semibold">
-                  Index
+                <th scope="col" className="w-24 px-4 py-3 text-right font-semibold">
+                  Price level
                 </th>
               </tr>
             </thead>
@@ -161,9 +164,9 @@ export default function HomePage() {
                     </Link>
                   </td>
                   <td className="hidden px-4 py-3 md:table-cell">
-                    <IndexMeter value={city.indices.overall} size="sm" label={city.cityName} />
+                    <IndexMeter value={city.metro.rpp.all} size="sm" label={city.cityName} />
                   </td>
-                  <td className="px-4 py-3 text-right font-display text-lg font-extrabold">{city.indices.overall}</td>
+                  <td className="px-4 py-3 text-right font-display text-lg font-extrabold">{city.metro.rpp.all.toFixed(1)}</td>
                 </tr>
               ))}
             </tbody>

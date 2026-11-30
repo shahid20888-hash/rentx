@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getCities } from "@/lib/data";
-import { getFeaturedPairs } from "@/lib/comparePairs";
+import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
+import { getFeaturedPairs, isFeaturedPair } from "@/lib/comparePairs";
 import type { City } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -10,7 +10,9 @@ import { COST_ROWS } from "@/components/CostBreakdownTable";
 import { IndexMeter } from "@/components/IndexMeter";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
+import { SourceNote } from "@/components/SourceNote";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/Button";
+import { milesBetween, priceToRent, rentShareOfIncome, usd } from "@/lib/metrics";
 
 type ComparePairPageProps = {
   params: Promise<{ pair: string }>;
@@ -28,28 +30,31 @@ function resolvePair(pair: string): [City, City] | null {
   return from && to && from.slug !== to.slug ? [from, to] : null;
 }
 
-/** How much more (+) or less (-) living in `to` costs than in `from`, in percent. */
+/** How much more (+) or less (-) `to` costs than `from`, in percent, from price parities. */
 function pctChange(fromValue: number, toValue: number) {
-  return Math.round(((toValue - fromValue) / fromValue) * 100);
+  return Math.round(((toValue - fromValue) / fromValue) * 1000) / 10;
 }
 
 function describeChange(pct: number) {
-  if (pct === 0) return "about the same";
-  return `${Math.abs(pct)}% ${pct > 0 ? "more" : "less"}`;
+  if (Math.abs(pct) < 0.5) return "about the same";
+  return `${Math.abs(pct).toFixed(1)}% ${pct > 0 ? "more" : "less"}`;
 }
+
+const acsOf = (c: City) => c.cityAcs ?? c.metro.acs;
 
 export async function generateMetadata({ params }: ComparePairPageProps): Promise<Metadata> {
   const { pair } = await params;
   const resolved = resolvePair(pair);
   if (!resolved) return { title: "Comparison not found" };
   const [from, to] = resolved;
-  const pct = pctChange(from.indices.overall, to.indices.overall);
+  const pct = pctChange(from.metro.rpp.all, to.metro.rpp.all);
   return buildMetadata({
     title: `${from.cityName} vs ${to.cityName} cost of living`,
-    description: `Moving from ${from.cityName}, ${from.stateCode} to ${to.cityName}, ${to.stateCode}? Overall costs are ${describeChange(
+    description: `Moving from ${from.cityName}, ${from.stateCode} to ${to.cityName}, ${to.stateCode}? Prices are ${describeChange(
       pct
-    )}. Compare rent, home prices, groceries, utilities, transport and healthcare side by side.`,
-    path: `/compare/${pair}/`
+    )} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(acsOf(from).medianRent)} vs ${usd.format(acsOf(to).medianRent)}.`,
+    path: `/compare/${pair}/`,
+    noindex: !isFeaturedPair(pair)
   });
 }
 
@@ -60,38 +65,47 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
     notFound();
   }
   const [from, to] = resolved;
-  const overallPct = pctChange(from.indices.overall, to.indices.overall);
+  const a = acsOf(from);
+  const b = acsOf(to);
+  const overallPct = pctChange(from.metro.rpp.all, to.metro.rpp.all);
+  const miles = Math.round(milesBetween(from, to));
 
   const rows = COST_ROWS.map((row) => {
-    const a = from.indices[row.key];
-    const b = to.indices[row.key];
-    return { ...row, a, b, pct: pctChange(a, b) };
+    const va = from.metro.rpp[row.key];
+    const vb = to.metro.rpp[row.key];
+    return { ...row, a: va, b: vb, pct: pctChange(va, vb) };
   });
-  const categoryRows = rows.filter((row) => row.key !== "overall");
+  const categoryRows = rows.filter((row) => row.key !== "all");
   const biggestJump = [...categoryRows].sort((x, y) => y.pct - x.pct)[0];
   const biggestDrop = [...categoryRows].sort((x, y) => x.pct - y.pct)[0];
 
-  // Salary needed in the destination to keep the same lifestyle, for a few example incomes.
+  // Salary needed in the destination to keep the same purchasing power, from the all-items parity ratio.
   const salaries = [50000, 75000, 100000];
-  const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
-  const equivalent = (amount: number) =>
-    Math.round((amount * (to.indices.overall / from.indices.overall)) / 500) * 500;
+  const equivalent = (amount: number) => Math.round((amount * (to.metro.rpp.all / from.metro.rpp.all)) / 500) * 500;
+  const sameMetro = from.metro.code === to.metro.code;
+
+  const dollarRows = [
+    { label: "Median gross rent / month", a: usd.format(a.medianRent), b: usd.format(b.medianRent) },
+    { label: "Median home value", a: a.medianHomeValue ? usd.format(a.medianHomeValue) : "n/a", b: b.medianHomeValue ? usd.format(b.medianHomeValue) : "n/a" },
+    { label: "Median household income", a: usd.format(a.medianIncome), b: usd.format(b.medianIncome) },
+    { label: "Rent as share of income", a: `${Math.round(rentShareOfIncome(a) * 100)}%`, b: `${Math.round(rentShareOfIncome(b) * 100)}%` },
+    { label: "Price-to-rent ratio", a: priceToRent(a)?.toFixed(1) ?? "n/a", b: priceToRent(b)?.toFixed(1) ?? "n/a" }
+  ];
 
   const faqs = [
     {
       question: `Is ${to.cityName} cheaper than ${from.cityName}?`,
-      answer:
-        overallPct === 0
-          ? `Overall, the two cities cost about the same (index ${from.indices.overall} vs ${to.indices.overall}).`
-          : `${overallPct < 0 ? "Yes" : "No"}. Living in ${to.cityName} costs ${describeChange(overallPct)} than ${from.cityName} overall (index ${to.indices.overall} vs ${from.indices.overall}).`
+      answer: sameMetro
+        ? `Both cities are in the ${from.metro.name} metro area, so BEA gives them the same price level (${from.metro.rpp.all.toFixed(1)}). The difference is in rents and incomes: ${usd.format(a.medianRent)} vs ${usd.format(b.medianRent)} median rent.`
+        : `${overallPct < 0 ? "Yes" : "No"}. Overall prices in the ${to.cityName} metro are ${describeChange(overallPct)} than in the ${from.cityName} metro (BEA price levels ${to.metro.rpp.all.toFixed(1)} vs ${from.metro.rpp.all.toFixed(1)}, US = 100).`
     },
     {
       question: `What salary do I need in ${to.cityName} to match $75,000 in ${from.cityName}?`,
-      answer: `About ${usd.format(equivalent(75000))} a year, based on the overall cost index. Taxes and your own spending pattern will change the exact figure.`
+      answer: `About ${usd.format(equivalent(75000))} a year to buy the same basket of goods and services, based on the ratio of BEA's ${LATEST_RPP_YEAR} price levels. State and local taxes are not included and can change the answer.`
     },
     {
-      question: `Which costs change the most between ${from.cityName} and ${to.cityName}?`,
-      answer: `${biggestJump.label} changes the most upward (${describeChange(biggestJump.pct)} in ${to.cityName}), while ${biggestDrop.label.toLowerCase()} changes the most downward (${describeChange(biggestDrop.pct)}).`
+      question: `How far apart are ${from.cityName} and ${to.cityName}?`,
+      answer: `About ${miles} miles in a straight line between city centers. Driving distance is longer.`
     }
   ];
 
@@ -112,12 +126,12 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <div className="grid gap-4 md:grid-cols-[1fr_auto_1fr] md:items-stretch">
           {[from, to].map((city, i) => (
             <div key={city.slug} className={`${i === 1 ? "md:order-3" : ""} sign-panel px-6 py-6 sm:px-8`}>
-              <p className="text-sm text-white/70">{i === 0 ? "Moving from" : "Moving to"}</p>
+              <p className="text-sm text-white/80">{i === 0 ? "Moving from" : "Moving to"}</p>
               <p className="mt-1 font-display text-2xl font-bold">
                 {city.cityName}, {city.stateCode}
               </p>
-              <p className="mt-4 font-display text-5xl font-extrabold leading-none">{city.indices.overall}</p>
-              <p className="mt-1 text-sm text-white/70">overall cost index</p>
+              <p className="mt-4 font-display text-5xl font-extrabold leading-none">{city.metro.rpp.all.toFixed(1)}</p>
+              <p className="mt-1 text-sm text-white/80">overall price level, US = 100</p>
             </div>
           ))}
           <div className="flex items-center justify-center md:order-2">
@@ -126,89 +140,108 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
                 overallPct > 0 ? "bg-amber-soft text-amber-ink" : "bg-sign-soft text-sign"
               }`}
             >
-              {overallPct === 0 ? "Same cost" : `${Math.abs(overallPct)}% ${overallPct > 0 ? "pricier" : "cheaper"}`}
+              {Math.abs(overallPct) < 0.5 ? "Same prices" : `${Math.abs(overallPct).toFixed(1)}% ${overallPct > 0 ? "pricier" : "cheaper"}`}
             </p>
           </div>
         </div>
 
         <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
-          Moving from {from.cityName} to {to.cityName}, everyday costs are {describeChange(overallPct)} overall. The
-          biggest increase is in {biggestJump.label.toLowerCase()} ({describeChange(biggestJump.pct)}), and the biggest
-          saving is in {biggestDrop.label.toLowerCase()} ({describeChange(biggestDrop.pct)}).
+          {sameMetro
+            ? `${from.cityName} and ${to.cityName} share a metro area, so BEA's price levels are identical. Rent and income differences between the two cities are in the table below.`
+            : `Moving from ${from.cityName} to ${to.cityName}, overall prices are ${describeChange(overallPct)}. The biggest increase is in ${biggestJump.label.toLowerCase()} (${describeChange(
+                biggestJump.pct
+              )}) and the biggest saving in ${biggestDrop.label.toLowerCase()} (${describeChange(biggestDrop.pct)}). Median rent goes from ${usd.format(a.medianRent)} to ${usd.format(b.medianRent)} a month.`}
         </p>
       </header>
 
       <section aria-labelledby="side-by-side" className="rounded-xl border border-line bg-white p-6 sm:p-8">
         <h2 id="side-by-side" className="section-title">
-          Category by category
+          Price levels, category by category
         </h2>
         <div className="mt-6 overflow-x-auto">
           <table className="w-full min-w-[620px] text-left text-[15px]">
             <thead className="border-b-2 border-ink text-sm">
               <tr>
-                <th scope="col" className="py-3 pr-4 font-semibold">
-                  Category
-                </th>
-                <th scope="col" className="px-4 py-3 font-semibold">
-                  {from.cityName}
-                </th>
-                <th scope="col" className="px-4 py-3 font-semibold">
-                  {to.cityName}
-                </th>
-                <th scope="col" className="py-3 pl-4 text-right font-semibold">
-                  Change
-                </th>
+                <th scope="col" className="py-3 pr-4 font-semibold">Category</th>
+                <th scope="col" className="px-4 py-3 font-semibold">{from.cityName} metro</th>
+                <th scope="col" className="px-4 py-3 font-semibold">{to.cityName} metro</th>
+                <th scope="col" className="py-3 pl-4 text-right font-semibold">Change</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-line">
               {rows.map((row) => (
                 <tr key={row.key}>
-                  <th scope="row" className="py-4 pr-4 font-semibold">
-                    {row.label}
-                  </th>
+                  <th scope="row" className="py-4 pr-4 font-semibold">{row.label}</th>
                   {[row.a, row.b].map((value, i) => (
                     <td key={i} className="px-4 py-4">
                       <div className="flex items-center gap-3">
-                        <span className="w-10 font-display text-lg font-extrabold">{value}</span>
+                        <span className="w-12 font-display text-lg font-extrabold">{value.toFixed(1)}</span>
                         <div className="flex-1 pt-1">
                           <IndexMeter value={value} size="sm" label={`${row.label}, ${i === 0 ? from.cityName : to.cityName}`} />
                         </div>
                       </div>
                     </td>
                   ))}
-                  <td
-                    className={`py-4 pl-4 text-right font-semibold ${
-                      row.pct > 0 ? "text-amber-ink" : row.pct < 0 ? "text-sign" : "text-muted"
-                    }`}
-                  >
-                    {row.pct === 0 ? "Same" : `${row.pct > 0 ? "+" : "−"}${Math.abs(row.pct)}%`}
+                  <td className={`py-4 pl-4 text-right font-semibold ${row.pct > 0 ? "text-amber-ink" : row.pct < 0 ? "text-sign" : "text-muted"}`}>
+                    {Math.abs(row.pct) < 0.5 ? "Same" : `${row.pct > 0 ? "+" : "−"}${Math.abs(row.pct).toFixed(1)}%`}
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
+        <SourceNote sources={["bea"]} className="mt-4" />
       </section>
 
-      <section aria-labelledby="salary-heading" className="space-y-5">
-        <h2 id="salary-heading" className="section-title">
-          Salary to keep the same lifestyle
+      <section aria-labelledby="dollars-heading" className="rounded-xl border border-line bg-white p-6 sm:p-8">
+        <h2 id="dollars-heading" className="section-title">
+          Rent, home values and income
         </h2>
-        <p className="max-w-2xl text-[16px] text-ink/75">
-          Based on the overall index, this is roughly what you would need to earn in {to.cityName} to live as you do in{" "}
-          {from.cityName}. Taxes are not included.
-        </p>
-        <div className="grid gap-4 sm:grid-cols-3">
-          {salaries.map((amount) => (
-            <div key={amount} className="rounded-xl border border-line bg-white p-5">
-              <p className="text-sm text-muted">In {from.cityName}</p>
-              <p className="font-display text-xl font-bold">{usd.format(amount)}</p>
-              <p className="mt-3 text-sm text-muted">In {to.cityName}</p>
-              <p className="font-display text-2xl font-extrabold text-sign">{usd.format(equivalent(amount))}</p>
-            </div>
-          ))}
+        <div className="mt-6 overflow-x-auto">
+          <table className="w-full min-w-[520px] text-left text-[15px]">
+            <thead className="border-b-2 border-ink text-sm">
+              <tr>
+                <th scope="col" className="py-3 pr-4 font-semibold">Measure</th>
+                <th scope="col" className="px-4 py-3 text-right font-semibold">{from.cityName}</th>
+                <th scope="col" className="py-3 pl-4 text-right font-semibold">{to.cityName}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {dollarRows.map((r) => (
+                <tr key={r.label}>
+                  <th scope="row" className="py-3 pr-4 font-semibold">{r.label}</th>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.a}</td>
+                  <td className="py-3 pl-4 text-right tabular-nums">{r.b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
+        <SourceNote sources={["acs"]} className="mt-4" note="City figures, not metro-wide." />
       </section>
+
+      {!sameMetro && (
+        <section aria-labelledby="salary-heading" className="space-y-5">
+          <h2 id="salary-heading" className="section-title">
+            Salary to keep the same buying power
+          </h2>
+          <p className="max-w-2xl text-[16px] text-ink/80">
+            Each figure is the {from.cityName} salary multiplied by the ratio of the two metros&apos; overall price levels
+            ({to.metro.rpp.all.toFixed(1)} ÷ {from.metro.rpp.all.toFixed(1)}). Taxes are not included.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {salaries.map((amount) => (
+              <div key={amount} className="rounded-xl border border-line bg-white p-5">
+                <p className="text-sm text-muted">In {from.cityName}</p>
+                <p className="font-display text-xl font-bold">{usd.format(amount)}</p>
+                <p className="mt-3 text-sm text-muted">In {to.cityName}</p>
+                <p className="font-display text-2xl font-extrabold text-sign">{usd.format(equivalent(amount))}</p>
+              </div>
+            ))}
+          </div>
+          <SourceNote sources={["bea"]} />
+        </section>
+      )}
 
       <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
 

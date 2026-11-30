@@ -22,8 +22,8 @@ export function CityCard({ name, stateCode, slug, costIndex }: CityCardProps) {
         </div>
         {typeof costIndex === "number" && (
           <p className="text-right">
-            <span className="block font-display text-2xl font-extrabold leading-none text-ink">{costIndex}</span>
-            <span className="text-xs text-muted">cost index</span>
+            <span className="block font-display text-2xl font-extrabold leading-none text-ink">{costIndex.toFixed(1)}</span>
+            <span className="text-xs text-muted">price level</span>
           </p>
         )}
       </div>

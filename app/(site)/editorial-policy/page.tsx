@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import type { Route } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { BubbleCard } from "@/components/BubbleCard";
 
@@ -10,7 +11,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function EditorialPolicyPage() {
-  const lastUpdated = "April 27, 2026";
+  const lastUpdated = "November 30, 2026";
 
   return (
     <div className="space-y-10">
@@ -36,12 +37,30 @@ export default function EditorialPolicyPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Content Sources and Review</h2>
+          <h2 className="font-display text-xl font-bold">Data sources</h2>
           <p>
-            We rely on reputable data sources such as public records, official reports, and established market datasets. Content is reviewed for clarity, consistency, and compliance before publication.
+            Place data comes from two federal sources: the U.S. Bureau of Economic Analysis&apos;s Regional Price Parities
+            (price levels, US = 100) and the Census Bureau&apos;s American Community Survey 5-year estimates (rents, home
+            values and household incomes). Every table and chart names its source and year, and the{" "}
+            <Link className="text-link" href={"/methodology" as Route}>methodology page</Link> explains each formula.
           </p>
           <p>
-            When sponsored content exists, it is clearly identified to avoid confusion between paid placements and independent editorial material.
+            We never fill gaps with guesses. If a figure is not published by a named public source, or cannot be
+            calculated from one, it does not appear on RentX.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">How articles are written</h2>
+          <p>
+            Articles are researched and written by Shahid Saleem and carry his name and the real publication date. Each
+            article cites primary sources (federal and state agencies) with links, uses RentX&apos;s own data for its tables,
+            and is written for one specific question rather than adapted from another article. Before publishing, we run
+            a duplicate check that compares every pair of articles and guides sentence by sentence.
+          </p>
+          <p>
+            RentX does not publish reviews, testimonials or listings of professionals. Where we point to help, we link to
+            official sources such as state license lookups and HUD&apos;s housing counselor list.
           </p>
         </section>
 

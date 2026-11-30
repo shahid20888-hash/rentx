@@ -19,6 +19,10 @@ type BuildMetadataArgs = {
   description?: string;
   path?: string;
   imagePath?: string;
+  /** Keep the page out of search results (still followable). */
+  noindex?: boolean;
+  /** Open Graph type; articles also get their publish date. */
+  article?: { publishedTime: string; modifiedTime?: string; author?: string };
 };
 
 function clampTitle(rawTitle?: string) {
@@ -40,7 +44,9 @@ export function buildMetadata({
   title,
   description,
   path,
-  imagePath
+  imagePath,
+  noindex,
+  article
 }: BuildMetadataArgs = {}): Metadata {
   const normalizedPath = path ?? "/";
   const url = new URL(normalizedPath, SITE_URL);
@@ -51,7 +57,7 @@ export function buildMetadata({
   const fullTitle = title
     ? `${safeTitle} | ${SITE_NAME}`
     : `${SITE_NAME} - Cost of Living in US Cities & States`;
-  const resolvedImage = imagePath ?? "/logo-rentx.png";
+  const resolvedImage = imagePath ?? "/og-default.png";
 
   return {
     title: {
@@ -67,6 +73,7 @@ export function buildMetadata({
     alternates: {
       canonical
     },
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: fullTitle,
       description: metaDescription,
@@ -77,10 +84,17 @@ export function buildMetadata({
           url: resolvedImage,
           width: 1200,
           height: 630,
-          alt: `${SITE_NAME} - Cost of Living`
+          alt: title ? `${title} | ${SITE_NAME}` : `${SITE_NAME}: cost of living in US cities and states`
         }
       ],
-      type: "website"
+      ...(article
+        ? {
+            type: "article" as const,
+            publishedTime: article.publishedTime,
+            modifiedTime: article.modifiedTime ?? article.publishedTime,
+            authors: article.author ? [article.author] : undefined
+          }
+        : { type: "website" as const })
     },
     twitter: {
       card: "summary_large_image",

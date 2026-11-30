@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "RentX Cost of Living Explorer",
   description:
-    "Browse states and cities across the US to understand housing, transportation, groceries, and overall cost of living.",
+    "Compare price levels, rents, home values and incomes across US states and the 100 largest metros, using BEA and Census data.",
   path: "/"
 });
 

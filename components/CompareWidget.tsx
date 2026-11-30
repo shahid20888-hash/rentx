@@ -2,11 +2,10 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import type { City } from "@/lib/data";
 import { Button } from "./ui/Button";
 
 type CompareWidgetProps = {
-  cities: City[];
+  cities: { slug: string; cityName: string; stateCode: string }[];
 };
 
 export function CompareWidget({ cities }: CompareWidgetProps) {
@@ -43,7 +42,7 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
             Compare two cities
           </h2>
           <p className="max-w-md text-[15px] leading-relaxed text-white/80">
-            See rent, groceries, utilities and more side by side before you pack a single box.
+            See price levels, rents and incomes side by side before you pack a single box.
           </p>
         </div>
 

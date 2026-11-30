@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_URL } from "./seo";
 import type { City } from "./data";
+import { LATEST_RPP_YEAR } from "./data";
 
 export function organizationSchema() {
   return {
@@ -79,39 +80,20 @@ export function cityPageSchema(city: City) {
     additionalProperty: [
       {
         "@type": "PropertyValue",
-        name: "Overall cost of living index",
-        value: city.indices.overall
+        name: `Regional price parity, all items (${city.metro.name}, ${LATEST_RPP_YEAR}, US = 100)`,
+        value: city.metro.rpp.all
       },
       {
         "@type": "PropertyValue",
-        name: "Rent index",
-        value: city.indices.rent
+        name: `Regional price parity, housing rents (${city.metro.name}, ${LATEST_RPP_YEAR}, US = 100)`,
+        value: city.metro.rpp.housing
       },
-      {
-        "@type": "PropertyValue",
-        name: "Home price index",
-        value: city.indices.homePrice
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Utilities index",
-        value: city.indices.utilities
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Groceries index",
-        value: city.indices.groceries
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Transportation index",
-        value: city.indices.transport
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Healthcare index",
-        value: city.indices.healthcare
-      }
+      ...(city.cityAcs
+        ? [
+            { "@type": "PropertyValue", name: "Median gross rent (ACS 2020-2024)", value: city.cityAcs.medianRent, unitCode: "USD" },
+            { "@type": "PropertyValue", name: "Median household income (ACS 2020-2024)", value: city.cityAcs.medianIncome, unitCode: "USD" }
+          ]
+        : [])
     ]
   };
 }

@@ -16,7 +16,8 @@ const columns = [
     title: "Learn",
     links: [
       { href: "/guides", label: "Moving guides" },
-      { href: "/editorial-policy", label: "How we research" },
+      { href: "/methodology", label: "Methodology and sources" },
+      { href: "/editorial-policy", label: "Editorial policy" },
       { href: "/about", label: "About RentX" },
       { href: "/contact", label: "Contact us" }
     ]

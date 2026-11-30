@@ -8,15 +8,16 @@ type IndexMeterProps = {
 const SCALE_MAX = 200;
 
 export function indexTone(value: number) {
-  if (value > 102) return "amber" as const;
-  if (value < 98) return "sign" as const;
+  if (value >= 101) return "amber" as const;
+  if (value <= 99) return "sign" as const;
   return "neutral" as const;
 }
 
+/** "12.4% above US average", using the same one-decimal precision BEA publishes. */
 export function indexSentence(value: number) {
-  const diff = Math.abs(value - 100);
-  if (diff < 2) return "About the US average";
-  return `${diff}% ${value > 100 ? "above" : "below"} US average`;
+  const diff = Math.round(Math.abs(value - 100) * 10) / 10;
+  if (diff < 1) return "About the US average";
+  return `${diff.toFixed(1)}% ${value > 100 ? "above" : "below"} US average`;
 }
 
 export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
@@ -28,7 +29,7 @@ export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
   return (
     <div
       role="img"
-      aria-label={`${label ? `${label}: ` : ""}index ${value}, ${indexSentence(value).toLowerCase()}`}
+      aria-label={`${label ? `${label}: ` : ""}index ${value.toFixed(1)}, ${indexSentence(value).toLowerCase()}`}
       className="w-full"
     >
       <div className={`relative w-full overflow-hidden rounded-full bg-ink/[0.07] ${height}`}>

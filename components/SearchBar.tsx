@@ -2,7 +2,12 @@
 
 import { FormEvent, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { getCities, getStates } from "@/lib/data";
+import searchIndex from "@/lib/generated/search-index.json";
+
+type Entry = { kind: "city" | "state"; label: string; slug: string; code?: string };
+const ENTRIES = searchIndex as Entry[];
+const CITY_ENTRIES = ENTRIES.filter((e) => e.kind === "city");
+const STATE_ENTRIES = ENTRIES.filter((e) => e.kind === "state");
 
 type SearchBarProps = {
   variant?: "inline" | "overlay" | "dark";
@@ -15,32 +20,24 @@ function normalize(value: string) {
 export function SearchBar({ variant = "inline" }: SearchBarProps) {
   const router = useRouter();
   const [query, setQuery] = useState("");
-  const cities = useMemo(() => getCities(), []);
-  const states = useMemo(() => getStates(), []);
-  const suggestions = useMemo(
-    () => [
-      ...cities.map((city) => `${city.cityName}, ${city.stateCode}`),
-      ...states.map((state) => state.name)
-    ],
-    [cities, states]
-  );
+  const suggestions = useMemo(() => ENTRIES.map((e) => e.label), []);
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
     const term = normalize(query);
     if (!term) return;
 
-    const matchedCity = cities.find((city) => {
-      const full = normalize(`${city.cityName}, ${city.stateCode}`);
-      return full === term || normalize(city.cityName) === term || city.slug === term.replace(",", "");
+    const matchedCity = CITY_ENTRIES.find((city) => {
+      const full = normalize(city.label);
+      return full === term || normalize(city.label.split(",")[0]) === term || city.slug === term.replace(",", "");
     });
     if (matchedCity) {
       router.push(`/city/${matchedCity.slug}`);
       return;
     }
 
-    const matchedState = states.find(
-      (state) => normalize(state.name) === term || normalize(state.code) === term
+    const matchedState = STATE_ENTRIES.find(
+      (state) => normalize(state.label) === term || normalize(state.code ?? "") === term
     );
     if (matchedState) {
       router.push(`/state/${matchedState.slug}`);
