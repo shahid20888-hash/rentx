@@ -19,8 +19,12 @@ const serif = Source_Serif_4({
   display: "swap"
 });
 
+const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-3635656048122177";
+const GOOGLE_SITE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+
 export const metadata: Metadata = {
   ...defaultMetadata,
+  ...(GOOGLE_SITE_VERIFICATION ? { verification: { google: GOOGLE_SITE_VERIFICATION } } : {}),
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png"
@@ -52,7 +56,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
         />
         <script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3635656048122177"
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
         />
       </head>

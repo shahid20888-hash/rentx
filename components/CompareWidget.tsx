@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import type { Route } from "next";
 import { Button } from "./ui/Button";
 
 type CompareWidgetProps = {
@@ -25,7 +26,8 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
       return;
     }
     setError("");
-    router.push(`/compare/${fromSlug}-vs-${toSlug}`);
+    // Static site: the /compare/ page shows any pair in the browser and links to a full page when one exists.
+    router.push(`/compare/?from=${fromSlug}&to=${toSlug}#quick-compare` as Route);
   };
 
   const options = cities.map((city) => (

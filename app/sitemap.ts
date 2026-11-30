@@ -4,6 +4,9 @@ import { GUIDES } from "@/lib/guides";
 import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
 import { getFeaturedPairs } from "@/lib/comparePairs";
 
+// Generated at build time for the static export.
+export const dynamic = "force-static";
+
 const BASE_URL = "https://rentx.us";
 const NOW = new Date();
 

@@ -299,6 +299,13 @@ const searchIndex = [
 ];
 fs.writeFileSync(path.join(ROOT, "lib", "generated", "search-index.json"), JSON.stringify(searchIndex) + "\n");
 
+// Compact figures for the in-browser comparison on /compare/ (any pair, no page needed).
+const compareIndex = outCities.map((c) => {
+  const a = c.cityAcs ?? c.metro.acs;
+  return [c.slug, c.cityName, c.stateCode, c.metro.rpp.all, c.metro.rpp.housing, c.metro.rpp.goods, c.metro.rpp.utilities, c.metro.rpp.otherServices, a.medianRent, a.medianIncome, a.medianHomeValue];
+});
+fs.writeFileSync(path.join(ROOT, "lib", "generated", "compare-index.json"), JSON.stringify(compareIndex) + "\n");
+
 const slugs = new Set();
 for (const c of outCities) {
   if (slugs.has(c.slug)) throw new Error(`Duplicate city slug ${c.slug}`);

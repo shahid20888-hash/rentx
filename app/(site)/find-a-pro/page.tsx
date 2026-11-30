@@ -1,15 +1,9 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { LeadForm } from "@/components/LeadForm";
 import { buildMetadata } from "@/lib/seo";
 import { getStates } from "@/lib/data";
 import { HUD_COUNSELOR_URL, getStateResource } from "@/lib/stateResources";
-
-type FindAProPageProps = {
-  searchParams?: Promise<{
-    city?: string;
-    intent?: string;
-  }>;
-};
 
 export const metadata: Metadata = buildMetadata({
   title: "Get local help with your move",
@@ -33,9 +27,7 @@ const steps = [
   }
 ];
 
-export default async function FindAProPage({ searchParams }: FindAProPageProps) {
-  const resolvedSearchParams = await searchParams;
-  const cityQuery = (resolvedSearchParams?.city ?? "").trim();
+export default function FindAProPage() {
   const states = getStates();
 
   return (
@@ -78,7 +70,10 @@ export default async function FindAProPage({ searchParams }: FindAProPageProps) 
         </p>
       </div>
 
-      <LeadForm city={cityQuery} />
+      {/* Static page: the form reads ?city= in the browser. */}
+      <Suspense fallback={<LeadForm />}>
+        <LeadForm cityFromQuery />
+      </Suspense>
     </div>
 
       <section aria-labelledby="self-serve" className="space-y-5">

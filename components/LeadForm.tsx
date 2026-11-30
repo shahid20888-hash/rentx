@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { BubbleCard } from "./BubbleCard";
 import { Button } from "./ui/Button";
 
@@ -11,9 +11,20 @@ type LeadFormProps = {
   state?: string;
   compact?: boolean;
   className?: string;
+  /** Fill the city from ?city= (find-a-pro page). Must be rendered inside <Suspense>. */
+  cityFromQuery?: boolean;
 };
 
-export function LeadForm({ city = "", state = "", compact = false, className = "" }: LeadFormProps) {
+export function LeadForm({ cityFromQuery, ...props }: LeadFormProps) {
+  return cityFromQuery ? <LeadFormWithQuery {...props} /> : <LeadFormInner {...props} />;
+}
+
+function LeadFormWithQuery(props: LeadFormProps) {
+  const params = useSearchParams();
+  return <LeadFormInner {...props} city={(params.get("city") ?? "").trim()} />;
+}
+
+function LeadFormInner({ city = "", state = "", compact = false, className = "" }: LeadFormProps) {
   const router = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
@@ -23,25 +34,31 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
     setIsSubmitting(true);
     setSubmitError("");
 
-    const formData = new FormData(event.currentTarget);
-    const body = new URLSearchParams();
-
-    formData.forEach((value, key) => {
-      if (typeof value === "string") {
-        body.append(key, value);
-      }
-    });
+    const form = new FormData(event.currentTarget);
+    const get = (key: string) => String(form.get(key) ?? "").trim();
+    if (get("bot-field")) {
+      setIsSubmitting(false);
+      return;
+    }
+    const where = [get("city"), get("state")].filter(Boolean).join(", ");
 
     try {
-      const response = await fetch("/__forms.html", {
+      // Same Cloudflare Pages Function as the contact form (functions/api/contact.ts).
+      const response = await fetch("/api/contact", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded"
-        },
-        body: body.toString()
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: get("name"),
+          email: get("email"),
+          subject: `Local help request: ${get("need") || "general"}${where ? ` (${where})` : ""}`,
+          message: [get("message"), get("phone") ? `Phone: ${get("phone")}` : "", where ? `Location: ${where}` : ""]
+            .filter(Boolean)
+            .join("\n\n")
+        })
       });
+      const result = (await response.json().catch(() => null)) as { success?: boolean } | null;
 
-      if (!response.ok) {
+      if (!response.ok || !result?.success) {
         throw new Error("Form submission failed");
       }
 

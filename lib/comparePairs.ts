@@ -1,4 +1,6 @@
-import { getCityBySlug } from "./data";
+import { CITIES, STATES, getCityBySlug } from "./data";
+import { milesBetween } from "./metrics";
+import { buildCityNarrative, buildStateNarrative } from "./placeNarrative";
 
 /**
  * Hand-picked moves people commonly research: big-metro to lower-cost metro, regional neighbours,
@@ -56,4 +58,31 @@ export function getFeaturedPairs(): string[] {
 
 export function isFeaturedPair(pair: string): boolean {
   return getFeaturedPairs().includes(pair);
+}
+
+/**
+ * Every pair page the site links to, so a static export can pre-build all of them:
+ * featured pairs, each city's three nearest neighbours, the cheaper/pricier pairs named in
+ * city and state analyses, plus the reverse of each (every pair page links to its reverse).
+ * Pairs outside the featured list are built with noindex.
+ */
+export function getAllLinkedPairs(): string[] {
+  const pairs = new Set(getFeaturedPairs());
+  const fromLinks = (sections: { links?: { href: string }[] }[]) => {
+    for (const s of sections) for (const l of s.links ?? []) if (l.href.startsWith("/compare/")) pairs.add(l.href.replace("/compare/", "").replace(/\/$/, ""));
+  };
+  for (const city of CITIES) {
+    CITIES.filter((c) => c.slug !== city.slug)
+      .map((c) => ({ c, miles: milesBetween(city, c) }))
+      .sort((a, b) => a.miles - b.miles)
+      .slice(0, 3)
+      .forEach(({ c }) => pairs.add(`${city.slug}-vs-${c.slug}`));
+    fromLinks(buildCityNarrative(city));
+  }
+  for (const state of STATES) fromLinks(buildStateNarrative(state));
+  for (const p of [...pairs]) {
+    const [a, b] = p.split("-vs-");
+    pairs.add(`${b}-vs-${a}`);
+  }
+  return [...pairs].sort();
 }

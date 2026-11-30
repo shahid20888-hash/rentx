@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getCities } from "@/lib/data";
-import { getFeaturedPairs } from "@/lib/comparePairs";
+import { Suspense } from "react";
+import { getAllLinkedPairs, getFeaturedPairs } from "@/lib/comparePairs";
+import { QuickCompare } from "@/components/QuickCompare";
 import { buildMetadata } from "@/lib/seo";
 import { CompareWidget } from "@/components/CompareWidget";
 
@@ -49,6 +51,10 @@ export default function ComparePage() {
       </header>
 
       <CompareWidget cities={cities.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
+
+      <Suspense fallback={null}>
+        <QuickCompare prebuilt={getAllLinkedPairs()} />
+      </Suspense>
 
       {groups.map((group) => (
         <section key={group.title} className="space-y-5">

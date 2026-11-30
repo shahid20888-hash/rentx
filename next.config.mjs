@@ -2,9 +2,13 @@ import createMDX from "@next/mdx";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Static HTML export for Cloudflare Pages (wrangler.toml: pages_build_output_dir = "./out").
+  output: "export",
   trailingSlash: true,
   typedRoutes: true,
   images: {
+    // A static export has no image optimizer; images are already pre-sized PNG/WebP files.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
-import { getFeaturedPairs, isFeaturedPair } from "@/lib/comparePairs";
+import { getAllLinkedPairs, isFeaturedPair } from "@/lib/comparePairs";
 import type { City } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -18,8 +18,11 @@ type ComparePairPageProps = {
   params: Promise<{ pair: string }>;
 };
 
+// Static export: every linked pair is pre-built; any other pair is shown on /compare/ in the browser.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
-  return getFeaturedPairs().map((pair) => ({ pair }));
+  return getAllLinkedPairs().map((pair) => ({ pair }));
 }
 
 function resolvePair(pair: string): [City, City] | null {

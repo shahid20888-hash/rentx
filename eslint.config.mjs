@@ -6,7 +6,19 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const compat = new FlatCompat({ baseDirectory: __dirname });
 
 const eslintConfig = [
-  { ignores: [".next/**", "node_modules/**", "out/**", "next-env.d.ts"] },
+  {
+    ignores: [
+      ".next/**",
+      "node_modules/**",
+      "out/**",
+      "next-env.d.ts",
+      // Standalone audit tools run with tsx, not part of the site bundle.
+      "scripts/seo-audit.ts",
+      "scripts/verify-metadata.ts",
+      "scripts/verify-sitemap.ts",
+      "scripts/optimize-images.ts"
+    ]
+  },
   ...compat.extends("next/core-web-vitals", "next/typescript")
 ];
 

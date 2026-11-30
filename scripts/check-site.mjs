@@ -1,7 +1,8 @@
 /**
  * Crawls a running build of the site and checks links and SEO tags.
  *
- *   npm run build && npx next start -p 3123
+ *   npm run build                                   (static export into out/)
+ *   python -m http.server 3123 --directory out     (or any static file server)
  *   node scripts/check-site.mjs http://localhost:3123
  *
  * Internal: every page reachable from / and sitemap.xml must return 200 (or a deliberate 404 for
