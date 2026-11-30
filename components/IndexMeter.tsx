@@ -1,0 +1,46 @@
+type IndexMeterProps = {
+  value: number;
+  label?: string;
+  size?: "sm" | "md";
+};
+
+// Scale runs 0–200 so the US average (100) always sits in the middle.
+const SCALE_MAX = 200;
+
+export function indexTone(value: number) {
+  if (value > 102) return "amber" as const;
+  if (value < 98) return "sign" as const;
+  return "neutral" as const;
+}
+
+export function indexSentence(value: number) {
+  const diff = Math.abs(value - 100);
+  if (diff < 2) return "About the US average";
+  return `${diff}% ${value > 100 ? "above" : "below"} US average`;
+}
+
+export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
+  const pct = Math.max(2, Math.min(100, (value / SCALE_MAX) * 100));
+  const tone = indexTone(value);
+  const fill = tone === "amber" ? "bg-amber" : tone === "sign" ? "bg-sign" : "bg-ink/50";
+  const height = size === "sm" ? "h-1.5" : "h-2.5";
+
+  return (
+    <div
+      role="img"
+      aria-label={`${label ? `${label}: ` : ""}index ${value}, ${indexSentence(value).toLowerCase()}`}
+      className="w-full"
+    >
+      <div className={`relative w-full overflow-hidden rounded-full bg-ink/[0.07] ${height}`}>
+        <div className={`absolute inset-y-0 left-0 rounded-full ${fill}`} style={{ width: `${pct}%` }} />
+      </div>
+      <div className="relative h-0">
+        {/* US average marker */}
+        <span
+          aria-hidden="true"
+          className={`absolute left-1/2 w-px -translate-x-1/2 bg-ink ${size === "sm" ? "-top-[9px] h-3" : "-top-[13px] h-4"}`}
+        />
+      </div>
+    </div>
+  );
+}

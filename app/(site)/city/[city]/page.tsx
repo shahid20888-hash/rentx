@@ -1,22 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getCities, getCitiesByStateSlug, getCityBySlug, getProsByCitySlug, getStateBySlug } from "@/lib/data";
+import { getCities, getCitiesByStateSlug, getCityBySlug, getStateBySlug } from "@/lib/data";
 import { Callout } from "@/components/Callout";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { cityPageSchema } from "@/lib/schema";
 import { StatPills } from "@/components/StatPills";
-import { CostBreakdownTable } from "@/components/CostBreakdownTable";
+import { CostBreakdownTable, COST_ROWS } from "@/components/CostBreakdownTable";
 import { BudgetEstimator } from "@/components/BudgetEstimator";
 import { InternalLinks } from "@/components/InternalLinks";
 import { LeadForm } from "@/components/LeadForm";
 import { GUIDES } from "@/lib/guides";
-import { BubbleCard } from "@/components/BubbleCard";
-import { Badge } from "@/components/ui/Badge";
-import { primaryButtonClass } from "@/components/ui/Button";
 import { SeoLongform } from "@/components/SeoLongform";
+import { AdSlot } from "@/components/AdSlot";
+import { LocalHelp } from "@/components/LocalHelp";
+import { indexSentence } from "@/components/IndexMeter";
 import { buildCitySeoLongform } from "@/lib/seoLongformContent";
 
 type CityPageProps = {
@@ -38,9 +38,12 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
     return { title: "City not found" };
   }
 
+  const { overall, rent } = city.indices;
   return buildMetadata({
-    title: `${city.cityName}, ${city.stateCode} cost of living`,
-    description: `Cost of living breakdown for ${city.cityName}, ${city.stateCode}.`,
+    title: `Cost of living in ${city.cityName}, ${city.stateCode}`,
+    description: `${city.cityName} has an overall cost index of ${overall} (${indexSentence(
+      overall
+    ).toLowerCase()}) and a rent index of ${rent}. See the full breakdown and estimate your monthly budget.`,
     path: `/city/${city.slug}/`
   });
 }
@@ -56,7 +59,16 @@ export default async function CityPage({ params }: CityPageProps) {
   const citySchema = cityPageSchema(city);
   const state = getStateBySlug(city.stateSlug);
   const nearby = getCitiesByStateSlug(city.stateSlug).filter((item) => item.slug !== city.slug);
-  const cityPros = getProsByCitySlug(city.slug).slice(0, 8);
+  const allCities = getCities();
+  const rank = [...allCities].sort((a, b) => a.indices.overall - b.indices.overall).findIndex((c) => c.slug === city.slug) + 1;
+
+  // City-specific facts derived from its own numbers, so each page says something different.
+  const categories = COST_ROWS.filter((row) => row.key !== "overall").map((row) => ({
+    label: row.label,
+    value: indices[row.key]
+  }));
+  const priciest = [...categories].sort((a, b) => b.value - a.value)[0];
+  const cheapest = [...categories].sort((a, b) => a.value - b.value)[0];
 
   const nearbyCities = nearby.slice(0, 4).map((item) => ({
     label: `${item.cityName}, ${item.stateCode}`,
@@ -76,98 +88,86 @@ export default async function CityPage({ params }: CityPageProps) {
 
   const faqs = [
     {
-      question: `What does the overall cost-of-living index for ${city.cityName} mean?`,
-      answer: `An index of ${indices.overall} means costs in ${city.cityName} are approximately ${Math.abs(
-        indices.overall - 100
-      )}% ${indices.overall >= 100 ? "higher" : "lower"} than the US average baseline of 100.`
+      question: `Is ${city.cityName} expensive to live in?`,
+      answer: `${city.cityName} has an overall cost index of ${indices.overall}, which is ${indexSentence(
+        indices.overall
+      ).toLowerCase()}. It ranks ${rank} of ${allCities.length} cities on RentX, where 1 is the most affordable.`
     },
     {
-      question: `How should I use rent and home price indices in ${city.cityName}?`,
-      answer: "Use these numbers as directional planning inputs, then verify with live listings and local professionals."
+      question: `What is the biggest cost in ${city.cityName}?`,
+      answer: `Compared with the national average, ${priciest.label.toLowerCase()} stands out most in ${city.cityName} with an index of ${priciest.value}. ${cheapest.label} is the most affordable category at ${cheapest.value}.`
+    },
+    {
+      question: `How should I use the rent and home price numbers for ${city.cityName}?`,
+      answer:
+        "Treat them as a starting point for comparing places. Before you sign a lease or make an offer, check current listings and local taxes for the neighborhoods you are considering."
     },
     {
       question: "Are these numbers a quote or financial advice?",
-      answer: "No. These are educational estimates and should be paired with current market research."
+      answer: "No. They are planning estimates meant for comparison. Read our disclaimer and editorial policy for how they are produced."
     }
   ];
 
   return (
-    <div className="space-y-6">
-      <Breadcrumbs
-        items={[
-          { label: "Home", href: "/" },
-          { label: "Cities", href: "/cities" },
-          { label: `${city.cityName}, ${city.stateCode}` }
-        ]}
-      />
-
-      <BubbleCard as="header" className="space-y-3 p-6">
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-          Cost of living in {city.cityName}, {city.stateCode}
-        </h1>
-        <p className="max-w-2xl text-sm">
-          Cost of living breakdown for {city.cityName}, {city.stateCode}.
-        </p>
+    <div className="space-y-14">
+      {/* Hero */}
+      <header className="sign-panel space-y-8 px-6 py-8 sm:px-10 sm:py-10">
+        <Breadcrumbs
+          tone="dark"
+          items={[
+            { label: "Home", href: "/" },
+            ...(state ? [{ label: state.name, href: `/state/${state.slug}` }] : []),
+            { label: city.cityName }
+          ]}
+        />
+        <div className="space-y-3">
+          <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+            Cost of living in {city.cityName}, {city.stateCode}
+          </h1>
+          <p className="max-w-2xl text-lg leading-relaxed text-white/85">
+            Living in {city.cityName} costs {indexSentence(indices.overall).toLowerCase()}. It ranks {rank} of{" "}
+            {allCities.length} on RentX for affordability, with {priciest.label.toLowerCase()} the category that
+            pushes budgets the most.
+          </p>
+        </div>
         <StatPills
           overall={indices.overall}
           rent={indices.rent}
           homePrice={indices.homePrice}
           utilities={indices.utilities}
         />
-      </BubbleCard>
+      </header>
 
-      <section className="grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1.7fr)]">
-        <div className="space-y-3">
-          <BubbleCard as="section" className="flex h-48 flex-col justify-between border-brand-border bg-brand-surface p-4 text-xs sm:h-56">
-            <div className="space-y-1">
-              <h2 className="text-sm font-semibold text-brand-primary">Map preview</h2>
+      <section className="grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
+        <CostBreakdownTable indices={indices} />
+        <div className="space-y-6 lg:sticky lg:top-24">
+          <BudgetEstimator cityName={city.cityName} stateCode={city.stateCode} overallIndex={indices.overall} />
+          {compareLinks.length > 0 && (
+            <div className="rounded-xl border border-line bg-white p-6">
+              <h2 className="font-display text-lg font-bold">Compare {city.cityName} with</h2>
+              <ul className="mt-3 space-y-2">
+                {compareLinks.map((link) => (
+                  <li key={link.pair}>
+                    <Link href={`/compare/${link.pair}`} className="text-link">
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <div className="space-y-1 rounded-2xl border border-brand-border bg-brand-bg p-3 text-xs text-brand-text/85">
-              <p className="font-medium text-brand-primary">
-                {city.cityName}, {city.stateCode}
-              </p>
-              <p>Latitude: <span className="font-mono">{city.lat}</span></p>
-              <p>Longitude: <span className="font-mono">{city.lng}</span></p>
-            </div>
-          </BubbleCard>
-          <CostBreakdownTable indices={indices} />
-        </div>
-        <BudgetEstimator cityName={city.cityName} stateCode={city.stateCode} overallIndex={indices.overall} />
-      </section>
-
-      <section aria-label="Local real estate pros" className="space-y-3">
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="text-base font-semibold text-brand-primary">
-            Local real estate pros in {city.cityName}
-          </h2>
-          <Link
-            href={`/find-a-pro?city=${encodeURIComponent(city.slug)}`}
-            className={primaryButtonClass}
-          >
-            Request local help
-          </Link>
-        </div>
-        <div className="grid gap-3 md:grid-cols-2">
-          {cityPros.length === 0 ? (
-            <p className="text-sm text-brand-text/80">We are adding local professionals for this city.</p>
-          ) : (
-            cityPros.map((pro) => (
-              <BubbleCard key={pro.id} as="article" className="p-4">
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-sm font-semibold">{pro.name}</h3>
-                  <Badge>{pro.type}</Badge>
-                </div>
-                <p className="mt-2 text-xs">{pro.address}</p>
-                <div className="mt-3 flex flex-wrap gap-2 text-xs">
-                  <a href={`tel:${pro.phone}`}><Badge>{pro.phone}</Badge></a>
-                  <a href={`mailto:${pro.email}`}><Badge>Email</Badge></a>
-                  <a href={pro.website} target="_blank" rel="noreferrer"><Badge>Website</Badge></a>
-                </div>
-              </BubbleCard>
-            ))
           )}
         </div>
       </section>
+
+      <LocalHelp
+        cityName={city.cityName}
+        stateCode={city.stateCode}
+        stateName={state?.name}
+        lat={city.lat}
+        lng={city.lng}
+      />
+
+      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
 
       {state && (
         <InternalLinks
@@ -181,20 +181,21 @@ export default async function CityPage({ params }: CityPageProps) {
         />
       )}
 
-      <section className="grid gap-4 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
-        <Callout title="Use this as a planning baseline" tone="warning">
-          Local pricing can shift fast. Verify current listings, tax rates, and neighborhood conditions before final decisions.
-        </Callout>
+      <section className="grid gap-6 md:grid-cols-2 md:items-start">
+        <div className="space-y-6">
+          <Callout title="Use this as a planning baseline" tone="warning">
+            Local prices can shift quickly. Check current listings, tax rates and neighborhood conditions in{" "}
+            {city.cityName} before making a final decision.
+          </Callout>
+          <FAQ items={faqs} />
+        </div>
         <LeadForm city={city.slug} state={city.stateCode} compact />
       </section>
-
-      <FAQ items={faqs} />
 
       <SeoLongform {...seoLongform} />
 
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(citySchema) }}
       />
     </div>

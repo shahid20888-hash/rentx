@@ -1,4 +1,4 @@
-import { Badge } from "./ui/Badge";
+import { indexSentence } from "./IndexMeter";
 
 type StatPillsProps = {
   overall: number;
@@ -9,24 +9,23 @@ type StatPillsProps = {
 
 export function StatPills({ overall, rent, homePrice, utilities }: StatPillsProps) {
   const items = [
-    { label: "Overall index", value: overall },
+    { label: "Overall", value: overall },
     { label: "Rent", value: rent },
-    { label: "Home price", value: homePrice },
+    { label: "Home prices", value: homePrice },
     { label: "Utilities", value: utilities }
   ];
 
   return (
-    <dl className="flex flex-wrap gap-2">
+    <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/20 bg-white/20 sm:grid-cols-4">
       {items.map((item) => (
-        <div
-          key={item.label}
-          className="inline-flex items-center gap-2 rounded-full border border-brand-primary/15 bg-brand-bg px-3 py-1.5 text-xs"
-        >
-          <dt className="font-medium text-brand-primary">{item.label}</dt>
-          <dd><Badge>{item.value}</Badge></dd>
+        <div key={item.label} className="bg-sign-deep/60 px-4 py-4">
+          <dt className="text-sm text-white/75">{item.label}</dt>
+          <dd className="mt-1 font-display text-3xl font-extrabold leading-none text-white">{item.value}</dd>
+          <dd className={`mt-2 text-xs font-semibold ${item.value > 102 ? "text-amber" : "text-white/80"}`}>
+            {indexSentence(item.value)}
+          </dd>
         </div>
       ))}
     </dl>
   );
 }
-

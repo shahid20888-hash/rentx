@@ -1,68 +1,111 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
-import { getCities, getStates } from "@/lib/data";
+import { getCities, getStates, getCitiesByStateSlug } from "@/lib/data";
 import { getLatestGuides } from "@/lib/guides";
 import { CityCard } from "@/components/CityCard";
 import { StateCard } from "@/components/StateCard";
 import { SearchBar } from "@/components/SearchBar";
 import { CompareWidget } from "@/components/CompareWidget";
+import { IndexMeter, indexSentence } from "@/components/IndexMeter";
+import { AdSlot } from "@/components/AdSlot";
 import { buildMetadata } from "@/lib/seo";
-import { BubbleCard } from "@/components/BubbleCard";
-import { primaryButtonClass } from "@/components/ui/Button";
-import { SeoLongform } from "@/components/SeoLongform";
-import { getStaticSeoLongformContent } from "@/lib/seoLongformContent";
 
 export const metadata: Metadata = buildMetadata({
-  title: "US cost of living made simple",
-  description: "Compare US city and state living costs with clear, practical breakdowns.",
+  title: "Compare the cost of living in US cities",
+  description:
+    "Compare rent, home prices, groceries, utilities, transport and healthcare across US cities and states, measured against a national average of 100.",
   path: "/"
 });
 
 export default function HomePage() {
   const cities = getCities();
   const states = getStates();
-  const popularCities = cities.slice(0, 12);
-  const popularStates = states.slice(0, 12);
+  const ranked = [...cities].sort((a, b) => a.indices.overall - b.indices.overall);
+  const furthest = ranked.slice(0, 3);
+  const popularCities = cities.slice(0, 6);
   const latestGuides = getLatestGuides(3);
-  const seoLongform = getStaticSeoLongformContent("home");
-  const lastUpdated = "April 27, 2026";
 
   return (
-    <div className="space-y-10">
-      <Script
-        id="adsense-homepage-loader"
-        async
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3635656048122177"
-        crossOrigin="anonymous"
-        strategy="afterInteractive"
-      />
-      <BubbleCard as="section" className="space-y-6 px-5 py-10 sm:px-8">
-        <div className="space-y-6">
-          <div className="space-y-3">
-            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-              Understand what it costs to live in your next city.
-            </h1>
-            <p className="max-w-2xl text-sm">
-              RentX provides clear cost-of-living comparisons for cities and states, so you can plan moves and budgets with confidence.
-            </p>
-            <p className="text-xs text-brand-muted">
-              Last updated: {lastUpdated}. Read our{" "}
-              <Link href="/editorial-policy" className="underline hover:text-brand-text">Editorial Policy</Link>{" "}
-              and <Link href="/disclaimer" className="underline hover:text-brand-text">Disclaimer</Link>.
-            </p>
+    <div className="space-y-20">
+      {/* Hero: the road sign */}
+      <section className="grid gap-5 lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
+        <div className="sign-panel animate-sign-in px-6 py-10 sm:px-12 sm:py-14">
+          <h1 className="max-w-[16ch] font-display text-[2.5rem] font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
+            What will life cost in your next city?
+          </h1>
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
+            RentX scores rent, groceries, utilities, transport and healthcare in {cities.length} US cities against a
+            national average of 100, so you can see the real difference before you move.
+          </p>
+          <div className="mt-8 max-w-xl">
+            <SearchBar variant="dark" />
           </div>
-          <div className="max-w-xl"><SearchBar /></div>
         </div>
-      </BubbleCard>
 
-      <section aria-label="Popular cities" className="space-y-4">
-        <div className="flex items-center justify-between gap-2">
-          <div>
-            <h2 className="text-sm font-semibold">Popular cities</h2>
-          </div>
-          <Link href="/cities" className="text-xs font-medium text-brand-text hover:text-brand-text hover:underline">
-            View all cities -&gt;
+        <aside
+          aria-labelledby="furthest-heading"
+          className="animate-sign-in-late flex flex-col rounded-sign bg-ink p-6 text-white sm:p-8"
+        >
+          <h2 id="furthest-heading" className="font-display text-xl font-bold text-white">
+            Where your dollar goes furthest
+          </h2>
+          <p className="mt-1 text-sm text-white/65">Lowest overall cost index among the cities we track</p>
+          <ol className="mt-6 flex-1 divide-y divide-white/10">
+            {furthest.map((city) => (
+              <li key={city.slug}>
+                <Link
+                  href={`/city/${city.slug}`}
+                  className="flex items-center justify-between gap-4 py-4 no-underline hover:text-amber"
+                >
+                  <span>
+                    <span className="block font-display text-lg font-bold">{city.cityName}</span>
+                    <span className="text-sm text-white/60">{indexSentence(city.indices.overall)}</span>
+                  </span>
+                  <span className="font-display text-3xl font-extrabold">{city.indices.overall}</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <Link href="/cities" className="mt-4 text-sm font-semibold text-amber underline-offset-4 hover:underline">
+            See every city ranked
+          </Link>
+        </aside>
+      </section>
+
+      {/* How to read the numbers */}
+      <section aria-labelledby="read-heading" className="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-center">
+        <div>
+          <h2 id="read-heading" className="section-title">
+            How to read a cost index
+          </h2>
+          <p className="mt-3 max-w-md text-[16px] leading-relaxed text-ink/80">
+            Every number on RentX compares a place with the US average, which is set to 100. A city scoring 125 costs
+            about a quarter more than average; one scoring 90 costs about a tenth less.
+          </p>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-3">
+          {[
+            { value: 88, title: "Below 100", text: "Cheaper than average. Shown in green." },
+            { value: 100, title: "Exactly 100", text: "Right on the US average." },
+            { value: 135, title: "Above 100", text: "Pricier than average. Shown in amber." }
+          ].map((item) => (
+            <div key={item.title} className="rounded-xl border border-line bg-white p-5">
+              <p className="font-display text-lg font-bold text-ink">{item.title}</p>
+              <p className="mb-5 mt-1 text-sm text-muted">{item.text}</p>
+              <IndexMeter value={item.value} size="sm" label={`Example ${item.value}`} />
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Popular cities */}
+      <section aria-labelledby="popular-heading" className="space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 id="popular-heading" className="section-title">
+            Popular cities
+          </h2>
+          <Link href="/cities" className="text-link text-[15px]">
+            All {cities.length} cities
           </Link>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -72,30 +115,7 @@ export default function HomePage() {
               name={city.cityName}
               stateCode={city.stateCode}
               slug={city.slug}
-              summary={`Cost of living breakdown for ${city.cityName}, ${city.stateCode}.`}
               costIndex={city.indices.overall}
-            />
-          ))}
-        </div>
-      </section>
-
-      <section aria-label="Popular states" className="space-y-4">
-        <div className="flex items-center justify-between gap-2">
-          <div>
-            <h2 className="text-sm font-semibold">Popular states</h2>
-          </div>
-          <Link href="/states" className="text-xs font-medium text-brand-text hover:text-brand-text hover:underline">
-            View all states -&gt;
-          </Link>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {popularStates.map((state) => (
-            <StateCard
-              key={state.slug}
-              name={state.name}
-              code={state.code}
-              slug={state.slug}
-              summary={`Cost of living overview for ${state.name} including major metro areas.`}
             />
           ))}
         </div>
@@ -103,51 +123,102 @@ export default function HomePage() {
 
       <CompareWidget cities={cities} />
 
-      <section aria-label="Sponsored content area" className="space-y-2">
-        <h2 className="text-sm font-semibold">Advertisement</h2>
-        <p className="text-xs text-brand-muted">
-          Ads help support independent research content. We keep ad placements limited for a better reading experience.
-        </p>
-        <ins
-          className="adsbygoogle block min-h-[120px] w-full overflow-hidden rounded-2xl border border-brand-border bg-brand-surface p-3"
-          style={{ display: "block" }}
-          data-ad-client="ca-pub-3635656048122177"
-          data-ad-slot="1234567890"
-          data-ad-format="auto"
-          data-full-width-responsive="true"
-        />
-        <Script id="adsense-homepage-init" strategy="afterInteractive">
-          {`(adsbygoogle = window.adsbygoogle || []).push({});`}
-        </Script>
+      {/* Full ranking: the densest, most useful view of the data */}
+      <section aria-labelledby="ranking-heading" className="space-y-6">
+        <div>
+          <h2 id="ranking-heading" className="section-title">
+            Every city, from most to least affordable
+          </h2>
+          <p className="mt-2 max-w-2xl text-[16px] text-ink/75">
+            Overall cost index for each city we cover. Open a city for its full category breakdown.
+          </p>
+        </div>
+        <div className="overflow-hidden rounded-xl border border-line bg-white">
+          <table className="w-full text-left text-[15px]">
+            <thead className="border-b border-line bg-paper text-sm text-muted">
+              <tr>
+                <th scope="col" className="w-14 px-4 py-3 font-semibold">
+                  Rank
+                </th>
+                <th scope="col" className="px-4 py-3 font-semibold">
+                  City
+                </th>
+                <th scope="col" className="hidden w-1/3 px-4 py-3 font-semibold md:table-cell">
+                  Compared with US average
+                </th>
+                <th scope="col" className="w-20 px-4 py-3 text-right font-semibold">
+                  Index
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {ranked.map((city, index) => (
+                <tr key={city.slug} className="hover:bg-paper/70">
+                  <td className="px-4 py-3 text-muted">{index + 1}</td>
+                  <td className="px-4 py-3">
+                    <Link href={`/city/${city.slug}`} className="font-semibold text-ink no-underline hover:text-sign">
+                      {city.cityName}, {city.stateCode}
+                    </Link>
+                  </td>
+                  <td className="hidden px-4 py-3 md:table-cell">
+                    <IndexMeter value={city.indices.overall} size="sm" label={city.cityName} />
+                  </td>
+                  <td className="px-4 py-3 text-right font-display text-lg font-extrabold">{city.indices.overall}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
-      <section aria-label="Latest guides" className="space-y-4">
-        <div className="flex items-center justify-between gap-2">
-          <div>
-            <h2 className="text-sm font-semibold">Latest guides</h2>
-          </div>
-          <Link href="/guides" className="text-xs font-medium text-brand-text hover:text-brand-text hover:underline">
-            View all guides -&gt;
+      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME} />
+
+      {/* States */}
+      <section aria-labelledby="states-heading" className="space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 id="states-heading" className="section-title">
+            Browse by state
+          </h2>
+          <Link href="/states" className="text-link text-[15px]">
+            All states
           </Link>
         </div>
-        <div className="grid gap-4 md:grid-cols-3">
-          {latestGuides.map((guide) => (
-            <BubbleCard key={guide.slug} as="article" className="flex flex-col justify-between p-5 text-sm">
-              <div className="space-y-2">
-                <h3 className="text-sm font-semibold">{guide.title}</h3>
-                <p className="text-xs">{guide.description}</p>
-              </div>
-              <div className="mt-3">
-                <Link href={`/guides/${guide.slug}`} className={primaryButtonClass}>
-                  Read guide -&gt;
-                </Link>
-              </div>
-            </BubbleCard>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {states.map((state) => (
+            <StateCard
+              key={state.slug}
+              name={state.name}
+              code={state.code}
+              slug={state.slug}
+              cityCount={getCitiesByStateSlug(state.slug).length}
+            />
           ))}
         </div>
       </section>
 
-      <SeoLongform {...seoLongform} />
+      {/* Guides */}
+      <section aria-labelledby="guides-heading" className="space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 id="guides-heading" className="section-title">
+            Plan the move
+          </h2>
+          <Link href="/guides" className="text-link text-[15px]">
+            All guides
+          </Link>
+        </div>
+        <div className="grid gap-x-8 gap-y-6 md:grid-cols-3">
+          {latestGuides.map((guide) => (
+            <article key={guide.slug} className="border-t-[3px] border-ink pt-5">
+              <h3 className="font-display text-xl font-bold leading-snug">
+                <Link href={`/guides/${guide.slug}`} className="text-ink no-underline hover:text-sign">
+                  {guide.title}
+                </Link>
+              </h3>
+              <p className="mt-2 font-serif text-[1.02rem] leading-relaxed text-ink/75">{guide.description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

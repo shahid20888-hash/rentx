@@ -1,12 +1,23 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import Script from "next/script";
+import { Overpass, Source_Serif_4 } from "next/font/google";
 import "../styles/globals.css";
 import { defaultMetadata } from "@/lib/seo";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 
-const inter = Inter({
+const overpass = Overpass({
   subsets: ["latin"],
-  variable: "--font-inter"
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-overpass",
+  display: "swap"
+});
+
+const serif = Source_Serif_4({
+  subsets: ["latin"],
+  weight: ["400", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap"
 });
 
 export const metadata: Metadata = {
@@ -26,35 +37,31 @@ export default function RootLayout({
   const siteJsonLd = websiteSchema();
 
   return (
-    <html lang="en" className={inter.variable} suppressHydrationWarning>
+    <html lang="en" className={`${overpass.variable} ${serif.variable}`} suppressHydrationWarning>
       <head>
         <script
           async
-          src="https://www.googletagmanager.com/gtag/js?id=G-J6HMYCTGCW"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-J6HMYCTGCW');
-            `
-          }}
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3635656048122177"
+          crossOrigin="anonymous"
         />
       </head>
-      <body className="font-sans bg-brand-bg text-brand-text" suppressHydrationWarning>
+      <body className="bg-paper font-sans text-ink" suppressHydrationWarning>
         <script
           type="application/ld+json"
-          // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
         <script
           type="application/ld+json"
-          // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
         />
         {children}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-J6HMYCTGCW" strategy="afterInteractive" />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-J6HMYCTGCW');`}
+        </Script>
       </body>
     </html>
   );

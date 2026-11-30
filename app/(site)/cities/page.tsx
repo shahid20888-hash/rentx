@@ -2,9 +2,6 @@ import type { Metadata } from "next";
 import { getCities } from "@/lib/data";
 import { CityCard } from "@/components/CityCard";
 import { buildMetadata } from "@/lib/seo";
-import { BubbleCard } from "@/components/BubbleCard";
-import { SeoLongform } from "@/components/SeoLongform";
-import { getStaticSeoLongformContent } from "@/lib/seoLongformContent";
 
 export const metadata: Metadata = buildMetadata({
   title: "Cities",
@@ -14,20 +11,19 @@ export const metadata: Metadata = buildMetadata({
 
 export default function CitiesPage() {
   const cities = getCities();
-  const seoLongform = getStaticSeoLongformContent("cities");
 
   return (
-    <div className="space-y-6">
-      <BubbleCard as="header" className="space-y-3 p-6">
-        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">
+    <div className="space-y-10">
+      <header className="space-y-4 border-b border-line pb-10">
+        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
           Explore cost of living by city
         </h1>
-        <p className="max-w-2xl text-sm">
+        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
           These city profiles use a simple index where 100 represents the estimated US average cost
           of living. Higher numbers mean relatively more expensive, and lower numbers mean relatively
           less expensive.
         </p>
-      </BubbleCard>
+      </header>
 
       <section aria-label="Cities" className="mt-2 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {cities.map((city) => (
@@ -41,8 +37,6 @@ export default function CitiesPage() {
           />
         ))}
       </section>
-
-      <SeoLongform {...seoLongform} />
     </div>
   );
 }

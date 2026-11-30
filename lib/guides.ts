@@ -17,7 +17,7 @@ export type GuideMeta = {
 export type GuideDefinition = {
   slug: string;
   meta: GuideMeta;
-  Component: (props: any) => JSX.Element;
+  Component: (props: Record<string, unknown>) => JSX.Element;
 };
 
 export const GUIDES: GuideDefinition[] = [

@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { BubbleCard } from "./BubbleCard";
-import { Badge } from "./ui/Badge";
+import { IndexMeter, indexSentence } from "./IndexMeter";
 
 type CityCardProps = {
   name: string;
@@ -10,25 +9,30 @@ type CityCardProps = {
   costIndex?: number;
 };
 
-export function CityCard({ name, stateCode, slug, summary, costIndex }: CityCardProps) {
+export function CityCard({ name, stateCode, slug, costIndex }: CityCardProps) {
   return (
     <Link
       href={`/city/${slug}`}
-      className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-focus focus-visible:ring-offset-2 focus-visible:ring-offset-brand-bg"
+      className="group flex flex-col gap-4 rounded-xl border border-line bg-white p-5 no-underline transition-colors hover:border-sign"
     >
-      <BubbleCard className="flex flex-col p-5 hover:-translate-y-0.5 hover:border-brand-border hover:bg-brand-hover">
-        <div className="flex items-baseline justify-between gap-2">
-          <div>
-            <h3 className="text-sm font-semibold text-brand-primary group-hover:text-brand-text">
-              {name}
-            </h3>
-            <p className="text-xs text-brand-text/75">{stateCode}</p>
-          </div>
-          {typeof costIndex === "number" && <Badge>Index {costIndex}</Badge>}
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h3 className="font-display text-lg font-bold leading-tight text-ink group-hover:text-sign">{name}</h3>
+          <p className="text-sm text-muted">{stateCode}</p>
         </div>
-        {summary && <p className="mt-2 line-clamp-2 text-xs text-brand-text/80">{summary}</p>}
-      </BubbleCard>
+        {typeof costIndex === "number" && (
+          <p className="text-right">
+            <span className="block font-display text-2xl font-extrabold leading-none text-ink">{costIndex}</span>
+            <span className="text-xs text-muted">cost index</span>
+          </p>
+        )}
+      </div>
+      {typeof costIndex === "number" && (
+        <div className="space-y-2">
+          <IndexMeter value={costIndex} label={name} size="sm" />
+          <p className="pt-1 text-sm text-ink/80">{indexSentence(costIndex)}</p>
+        </div>
+      )}
     </Link>
   );
 }
-

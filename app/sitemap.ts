@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { getCities, getStates } from "@/lib/data";
 import { GUIDES } from "@/lib/guides";
-import { INSIGHTS } from "@/lib/insights";
+import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
+import { getFeaturedPairs } from "@/lib/comparePairs";
 
 const BASE_URL = "https://rentx.us";
 const NOW = new Date();
@@ -37,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     buildEntry("/states/", { changeFrequency: "weekly", priority: 0.9 }),
     buildEntry("/cities/", { changeFrequency: "weekly", priority: 0.9 }),
     buildEntry("/guides/", { changeFrequency: "weekly", priority: 0.9 }),
-    buildEntry("/insights/", { changeFrequency: "weekly", priority: 0.9 }),
+    ...(INSIGHTS_PUBLISHED ? [buildEntry("/insights/", { changeFrequency: "weekly", priority: 0.9 })] : []),
     buildEntry("/compare/", { changeFrequency: "weekly", priority: 0.8 }),
     buildEntry("/find-a-pro/", { changeFrequency: "weekly", priority: 0.7 }),
     buildEntry("/about/", { changeFrequency: "monthly", priority: 0.5 }),
@@ -73,7 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  const insightEntries = INSIGHTS.map((insight) =>
+  const insightEntries = (INSIGHTS_PUBLISHED ? INSIGHTS : []).map((insight) =>
     buildEntry(`/insights/${insight.slug}/`, {
       lastModified: resolveArticleDate(insight.meta.updatedAt, insight.meta.publishedAt, insight.meta.date),
       changeFrequency: "monthly",
@@ -81,15 +82,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  const compareEntries = getCities().flatMap((city) =>
-    getCities()
-      .filter((other) => other.slug !== city.slug)
-      .map((other) =>
-        buildEntry(`/compare/${city.slug}-vs-${other.slug}/`, {
-          changeFrequency: "weekly",
-          priority: 0.6
-        })
-      )
+  // Only curated pairs go in the sitemap, so search engines are not flooded with near-duplicate URLs.
+  const compareEntries = getFeaturedPairs().map((pair) =>
+    buildEntry(`/compare/${pair}/`, {
+      changeFrequency: "monthly",
+      priority: 0.6
+    })
   );
 
   return [

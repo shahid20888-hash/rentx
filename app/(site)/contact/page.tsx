@@ -1,62 +1,95 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
-import { BubbleCard } from "@/components/BubbleCard";
 import { ContactForm } from "@/components/ContactForm";
-import { SeoLongform } from "@/components/SeoLongform";
-import { getStaticSeoLongformContent } from "@/lib/seoLongformContent";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact",
-  description: "Get in touch with RentX with questions, feedback, or partnership ideas.",
+  title: "Contact RentX",
+  description:
+    "Contact RentX for support, data corrections, privacy requests or partnerships. We reply to every genuine message within two to three business days.",
   path: "/contact/"
 });
 
+const EMAIL = "support@rentx.us";
+
+const reasons = [
+  {
+    title: "General questions",
+    text: "Help using the site, the cost index or the comparison tools.",
+    subject: "Question about RentX"
+  },
+  {
+    title: "Report a data error",
+    text: "Spotted a number that looks wrong? Tell us the page and what you expected to see.",
+    subject: "Data correction"
+  },
+  {
+    title: "Privacy requests",
+    text: "Ask to see, correct or delete personal information you have sent us.",
+    subject: "Privacy request"
+  },
+  {
+    title: "Partnerships and advertising",
+    text: "Real estate professionals, data providers and advertisers.",
+    subject: "Partnership enquiry"
+  }
+];
+
 export default function ContactPage() {
-  const seoLongform = getStaticSeoLongformContent("contact");
-  const lastUpdated = "April 27, 2026";
-
   return (
-    <div className="space-y-6">
-      <BubbleCard as="header" className="space-y-3 p-6">
-        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">
-          Contact RentX
-        </h1>
-        <p className="max-w-3xl text-sm">
-          Contact us for support, correction requests, advertising questions, business inquiries, or feedback about the quality of our content and tools.
+    <div className="space-y-14">
+      <header className="space-y-4 border-b border-line pb-10">
+        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Contact RentX</h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
+          A real person reads every message. We aim to reply within two to three business days.
         </p>
-        <p className="text-xs text-brand-muted">Last updated: {lastUpdated}</p>
-      </BubbleCard>
+        <p className="text-lg">
+          Email us at{" "}
+          <a className="text-link" href={`mailto:${EMAIL}`}>
+            {EMAIL}
+          </a>
+        </p>
+      </header>
 
-      <BubbleCard as="section" className="space-y-3 p-6 text-sm">
-        <h2 className="text-base font-semibold">Contact Information</h2>
-        <p>
-          Primary email:{" "}
-          <a className="underline hover:text-brand-text" href="mailto:support@rentx.us">support@rentx.us</a>
-        </p>
-        <p>
-          We aim to respond to legitimate inquiries within 2-3 business days.
-        </p>
-        <p>
-          Legal and policy requests can also be sent through this channel. Please include relevant page URLs and details for faster review.
-        </p>
-      </BubbleCard>
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-start">
+        <section aria-labelledby="reasons-heading" className="space-y-4">
+          <h2 id="reasons-heading" className="section-title">
+            What can we help with?
+          </h2>
+          <ul className="space-y-3">
+            {reasons.map((reason) => (
+              <li key={reason.title} className="rounded-xl border border-line bg-white p-5">
+                <h3 className="font-display text-lg font-bold">{reason.title}</h3>
+                <p className="mt-1 text-[15px] leading-relaxed text-ink/75">{reason.text}</p>
+                <a
+                  className="text-link mt-2 inline-block text-[15px]"
+                  href={`mailto:${EMAIL}?subject=${encodeURIComponent(reason.subject)}`}
+                >
+                  Email about this
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="text-[15px] text-ink/75">
+            Before sending a legal or privacy request, you may find the answer in our{" "}
+            <Link className="text-link" href="/privacy-policy">
+              privacy policy
+            </Link>{" "}
+            or{" "}
+            <Link className="text-link" href="/terms">
+              terms
+            </Link>
+            .
+          </p>
+        </section>
 
-      <section className="space-y-4" aria-label="Contact form">
-        <h2 className="text-base font-semibold">Send a Message</h2>
-        <ContactForm />
-      </section>
-
-      <BubbleCard as="section" className="space-y-2 p-6 text-sm">
-        <h3 className="text-sm font-semibold">Helpful Links</h3>
-        <p>
-          Review our <Link className="underline hover:text-brand-text" href="/about">About Us</Link>,{" "}
-          <Link className="underline hover:text-brand-text" href="/privacy-policy">Privacy Policy</Link>, and{" "}
-          <Link className="underline hover:text-brand-text" href="/terms">Terms &amp; Conditions</Link> before submitting legal or privacy-related requests.
-        </p>
-      </BubbleCard>
-
-      <SeoLongform {...seoLongform} />
+        <section aria-labelledby="form-heading" className="space-y-4">
+          <h2 id="form-heading" className="section-title">
+            Send a message
+          </h2>
+          <ContactForm />
+        </section>
+      </div>
     </div>
   );
 }

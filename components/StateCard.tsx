@@ -1,33 +1,33 @@
 import Link from "next/link";
-import { BubbleCard } from "./BubbleCard";
-import { Badge } from "./ui/Badge";
 
 type StateCardProps = {
   name: string;
   code: string;
   slug: string;
   summary?: string;
+  cityCount?: number;
 };
 
-export function StateCard({ name, code, slug, summary }: StateCardProps) {
+export function StateCard({ name, code, slug, cityCount }: StateCardProps) {
   return (
     <Link
       href={`/state/${slug}`}
-      className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-focus focus-visible:ring-offset-2 focus-visible:ring-offset-brand-bg"
+      className="group flex items-center gap-4 rounded-xl border border-line bg-white p-4 no-underline transition-colors hover:border-sign"
     >
-      <BubbleCard className="flex flex-col p-5 hover:-translate-y-0.5 hover:border-brand-border hover:bg-brand-hover">
-        <div className="flex items-baseline justify-between gap-2">
-          <div>
-            <h3 className="text-sm font-semibold text-brand-primary group-hover:text-brand-text">
-              {name}
-            </h3>
-            <p className="text-xs text-brand-text/75 uppercase">{code}</p>
-          </div>
-          <Badge>View details</Badge>
-        </div>
-        {summary && <p className="mt-2 line-clamp-2 text-xs text-brand-text/80">{summary}</p>}
-      </BubbleCard>
+      <span
+        aria-hidden="true"
+        className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-sign font-display text-sm font-extrabold text-white"
+      >
+        {code}
+      </span>
+      <span className="min-w-0">
+        <span className="block font-display text-lg font-bold leading-tight text-ink group-hover:text-sign">{name}</span>
+        {typeof cityCount === "number" && (
+          <span className="text-sm text-muted">
+            {cityCount} {cityCount === 1 ? "city" : "cities"} covered
+          </span>
+        )}
+      </span>
     </Link>
   );
 }
-

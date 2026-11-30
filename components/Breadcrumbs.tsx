@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SITE_URL } from "@/lib/seo";
 import { breadcrumbSchema } from "@/lib/schema";
 
@@ -9,9 +10,10 @@ type Crumb = {
 type BreadcrumbsProps = {
   items: Crumb[];
   showSchema?: boolean;
+  tone?: "light" | "dark";
 };
 
-export function Breadcrumbs({ items, showSchema = true }: BreadcrumbsProps) {
+export function Breadcrumbs({ items, showSchema = true, tone = "light" }: BreadcrumbsProps) {
   const lastIndex = items.length - 1;
 
   const schema =
@@ -24,30 +26,33 @@ export function Breadcrumbs({ items, showSchema = true }: BreadcrumbsProps) {
       }))
     );
 
+  const base = tone === "dark" ? "text-white/70" : "text-muted";
+  const link = tone === "dark" ? "text-white/85 hover:text-white" : "text-ink/75 hover:text-sign";
+  const current = tone === "dark" ? "text-white" : "text-ink";
+
   return (
     <>
-      <nav
-        aria-label="Breadcrumb"
-        className="text-xs text-brand-text/70"
-      >
-        <ol className="inline-flex flex-wrap items-center gap-1 rounded-full border border-brand-primary/15 bg-brand-surface px-2 py-1">
+      <nav aria-label="Breadcrumb" className={`text-sm ${base}`}>
+        <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
           {items.map((item, index) => {
             const isLast = index === lastIndex;
-            const content = item.href && !isLast ? (
-              <a
-                href={item.href}
-                className="rounded-full px-2 py-1 text-brand-text hover:bg-brand-hover hover:text-brand-text hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-focus"
-              >
-                {item.label}
-              </a>
-            ) : (
-              <span className="px-1.5 py-0.5 text-brand-primary">{item.label}</span>
-            );
-
             return (
-              <li key={`${item.label}-${index}`} className="flex items-center gap-1">
-                {index > 0 && <span aria-hidden="true" className="px-0.5 text-brand-text/60">/</span>}
-                {content}
+              <li key={`${item.label}-${index}`} className="flex items-center gap-2">
+                {index > 0 && (
+                  <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" className="opacity-60">
+                    <path d="m4.5 2.5 3.5 3.5-3.5 3.5" stroke="currentColor" strokeWidth="1.5" fill="none" />
+                  </svg>
+                )}
+                {item.href && !isLast ? (
+                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                  <Link href={item.href as any} className={`font-medium no-underline ${link}`}>
+                    {item.label}
+                  </Link>
+                ) : (
+                  <span aria-current={isLast ? "page" : undefined} className={`font-semibold ${current}`}>
+                    {item.label}
+                  </span>
+                )}
               </li>
             );
           })}
@@ -56,12 +61,9 @@ export function Breadcrumbs({ items, showSchema = true }: BreadcrumbsProps) {
       {showSchema && schema && (
         <script
           type="application/ld+json"
-          // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       )}
     </>
   );
 }
-
-

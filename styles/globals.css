@@ -2,92 +2,91 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --rx-bg-1: #0e2a23;
-  --rx-bg-2: #123c33;
-  --rx-bg-3: #0b1f1a;
-  --rx-copper: #c78b5e;
-  --rx-copper-hover: #b8734c;
-  --rx-copper-soft: #d29a6a;
+@layer base {
+  html {
+    @apply bg-paper text-ink antialiased;
+    font-feature-settings: "tnum" 1;
+  }
+
+  body {
+    @apply min-h-screen bg-paper font-sans text-[16px] leading-7 text-ink;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    text-wrap: balance;
+  }
+
+  a {
+    @apply transition-colors;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-sign ring-offset-2 ring-offset-paper;
+  }
+
+  ::selection {
+    @apply bg-sign text-white;
+  }
+
+  select {
+    @apply appearance-none bg-white pr-9;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath fill='%2314212B' d='M5.5 7.5 10 12l4.5-4.5 1.5 1.5-6 6-6-6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply text-ink placeholder:text-muted;
+  }
 }
 
-html,
-body {
-  @apply bg-brand-bg text-brand-text antialiased text-base leading-7;
-  background-image: linear-gradient(165deg, var(--rx-bg-1) 0%, var(--rx-bg-2) 48%, var(--rx-bg-3) 100%);
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
+@layer components {
+  /* The highway-sign panel: green field, inset reflective white border. */
+  .sign-panel {
+    @apply relative rounded-sign bg-sign text-white;
+    box-shadow: inset 0 0 0 6px theme("colors.sign.DEFAULT"), inset 0 0 0 8px rgba(255, 255, 255, 0.9);
+  }
 
-body {
-  @apply min-h-screen;
-}
+  .sign-panel h1,
+  .sign-panel h2,
+  .sign-panel h3 {
+    @apply text-white;
+  }
 
-div.min-h-screen.bg-brand-bg {
-  background-image: linear-gradient(165deg, var(--rx-bg-1) 0%, var(--rx-bg-2) 48%, var(--rx-bg-3) 100%);
-}
+  .field {
+    @apply w-full rounded-lg border border-line bg-white px-3 py-2.5 text-[15px] text-ink shadow-sm transition focus:border-sign focus:outline-none focus:ring-2 focus:ring-sign/25;
+  }
 
-header.sticky {
-  background-color: #0b1f1a !important;
-}
+  .text-link {
+    @apply font-semibold text-sign underline decoration-sign/30 underline-offset-4 hover:decoration-sign;
+  }
 
-header.sticky nav[aria-label="Primary"] a {
-  color: #f5f5f5;
-}
-
-header.sticky nav[aria-label="Primary"] a:hover {
-  color: var(--rx-copper);
-}
-
-header.sticky nav[aria-label="Primary"] a.bg-brand-hover {
-  color: var(--rx-copper-soft);
-}
-
-footer {
-  background-color: #0b1f1a !important;
-  color: rgba(255, 255, 255, 0.75);
-}
-
-footer a:hover {
-  color: var(--rx-copper-soft) !important;
-}
-
-form[aria-label="Search by city or state"] {
-  background: rgba(255, 255, 255, 0.08) !important;
-  border-color: rgba(255, 255, 255, 0.15) !important;
-}
-
-form[aria-label="Search by city or state"] button {
-  background: var(--rx-copper) !important;
-  color: #0e2a23 !important;
-}
-
-form[aria-label="Search by city or state"] button:hover {
-  background: var(--rx-copper-hover) !important;
-}
-
-.bubble-card {
-  background: rgba(255, 255, 255, 0.06) !important;
-  border-color: rgba(255, 255, 255, 0.08) !important;
-}
-
-a {
-  @apply text-brand-text transition-colors hover:text-brand-accent hover:underline underline-offset-4;
+  .section-title {
+    @apply font-display text-2xl font-bold tracking-tight text-ink sm:text-[1.75rem];
+  }
 }
 
 main {
   @apply flex-1;
 }
 
+/* Long-form article body (guides, insights) */
 .mdx-prose {
-  @apply max-w-3xl text-[1rem] leading-8 text-brand-text/90;
+  @apply max-w-prose font-serif text-[1.075rem] leading-[1.8] text-ink/90;
 }
 
 .mdx-prose h1,
 .mdx-prose h2,
 .mdx-prose h3,
 .mdx-prose h4 {
-  @apply scroll-mt-24 font-semibold tracking-tight text-brand-text;
+  @apply scroll-mt-28 font-display font-bold tracking-tight text-ink;
 }
 
 .mdx-prose h1 {
@@ -95,36 +94,56 @@ main {
 }
 
 .mdx-prose h2 {
-  @apply mt-10 text-2xl leading-tight;
+  @apply mt-12 text-[1.65rem] leading-tight;
 }
 
 .mdx-prose h3 {
-  @apply mt-8 text-xl leading-tight;
+  @apply mt-8 text-xl leading-snug;
 }
 
 .mdx-prose p {
-  @apply my-4 text-brand-text/90;
+  @apply my-5;
 }
 
 .mdx-prose ul,
 .mdx-prose ol {
-  @apply my-4 pl-6;
+  @apply my-5 pl-6;
+}
+
+.mdx-prose ul {
+  @apply list-disc marker:text-sign;
+}
+
+.mdx-prose ol {
+  @apply list-decimal marker:font-sans marker:font-semibold marker:text-sign;
 }
 
 .mdx-prose li {
-  @apply my-1.5;
+  @apply my-2 pl-1;
 }
 
 .mdx-prose strong {
-  @apply font-semibold text-brand-text;
+  @apply font-semibold text-ink;
 }
 
 .mdx-prose a {
-  @apply font-medium text-brand-text underline decoration-brand-muted underline-offset-4 hover:text-brand-text;
+  @apply font-medium text-sign underline decoration-sign/30 underline-offset-4 hover:decoration-sign;
 }
 
 .mdx-prose blockquote {
-  @apply my-6 border-l-4 border-brand-border bg-brand-hover py-3 pl-4 pr-4 italic text-brand-text/90;
+  @apply my-8 border-l-4 border-amber bg-amber-soft/60 px-5 py-4 italic text-ink;
+}
+
+.mdx-prose table {
+  @apply my-6 w-full border-collapse font-sans text-sm;
+}
+
+.mdx-prose th {
+  @apply border-b-2 border-ink px-3 py-2 text-left font-semibold;
+}
+
+.mdx-prose td {
+  @apply border-b border-line px-3 py-2;
 }
 
 input:-webkit-autofill,
@@ -132,55 +151,37 @@ input:-webkit-autofill:hover,
 input:-webkit-autofill:focus,
 textarea:-webkit-autofill,
 select:-webkit-autofill {
-  -webkit-box-shadow: 0 0 0 1000px rgba(255, 255, 255, 0.08) inset !important;
-  -webkit-text-fill-color: #f5f5f5 !important;
-  caret-color: #f5f5f5 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #14212b !important;
 }
 
-/* Global dropdown/select theming for dark emerald UI */
-select {
-  background: rgba(255, 255, 255, 0.08) !important;
-  color: #f5f7f6 !important;
-  border-color: rgba(255, 255, 255, 0.15) !important;
-  color-scheme: dark;
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath fill='%23F5F7F6' d='M5.5 7.5 10 12l4.5-4.5 1.5 1.5-6 6-6-6z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 0.75rem center;
-  background-size: 1rem;
-  padding-right: 2.25rem;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
-select:focus {
-  border-color: rgba(199, 139, 94, 0.7) !important;
-  box-shadow: 0 0 0 2px rgba(199, 139, 94, 0.35) !important;
+/* One orchestrated moment: the hero sign "lights up" on load. */
+@keyframes sign-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
-select option {
-  background: #0f2e25 !important;
-  color: #f5f7f6 !important;
+.animate-sign-in {
+  animation: sign-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
-select option:hover,
-select option:focus {
-  background: rgba(199, 139, 94, 0.15) !important;
-}
-
-select option:checked {
-  background: rgba(199, 139, 94, 0.25) !important;
-  color: #ffffff !important;
-}
-
-/* Common custom dropdown containers for future components */
-.dropdown-content,
-.popover-content,
-.menu,
-.listbox-options,
-[data-radix-select-content],
-[role="listbox"] {
-  background: linear-gradient(145deg, #0f2e25, #123a30) !important;
-  color: #f5f7f6 !important;
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+.animate-sign-in-late {
+  animation: sign-in 0.6s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }

@@ -17,9 +17,9 @@ export default function SiteLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-screen flex-col bg-brand-bg text-brand-text">
+    <div className="flex min-h-screen flex-col bg-paper text-ink">
       <Header />
-      <main className="flex-1 py-8 sm:py-10">
+      <main className="flex-1 py-10 sm:py-14">
         <Container>{children}</Container>
       </main>
       <Footer />

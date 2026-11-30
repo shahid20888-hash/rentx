@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { faqSchema } from "@/lib/schema";
-import { BubbleCard } from "./BubbleCard";
 
 export type FAQItem = {
   question: string;
@@ -21,32 +20,29 @@ export function FAQ({ items, heading = "Frequently asked questions" }: FAQProps)
   );
 
   return (
-    <section aria-label={heading} className="space-y-4">
-      <div className="space-y-1">
-        <h2 className="text-base font-semibold">{heading}</h2>
-      </div>
-      <BubbleCard className="space-y-3 p-4">
+    <section aria-label={heading} className="space-y-5">
+      <h2 className="section-title">{heading}</h2>
+      <div className="divide-y divide-line border-y border-line">
         {items.map((item) => (
-          <details
-            key={item.question}
-            className="group rounded-xl border border-brand-border bg-brand-bg p-3 [&_summary::-webkit-details-marker]:hidden"
-          >
-            <summary className="flex cursor-pointer items-center justify-between gap-2 text-sm font-medium text-brand-primary">
+          <details key={item.question} className="group py-1 [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex cursor-pointer items-center justify-between gap-4 py-4 text-lg font-semibold text-ink">
               <span>{item.question}</span>
-              <span
+              <svg
                 aria-hidden="true"
-                className="ml-2 inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#C78B5E] text-xs text-[#0E2A23] group-open:rotate-180"
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                className="shrink-0 text-sign transition-transform group-open:rotate-45"
               >
-                v
-              </span>
+                <path d="M10 4v12M4 10h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+              </svg>
             </summary>
-            <div className="mt-2 text-xs text-brand-text/85 sm:text-sm">{item.answer}</div>
+            <div className="max-w-prose pb-5 text-[16px] leading-relaxed text-ink/80">{item.answer}</div>
           </details>
         ))}
-      </BubbleCard>
+      </div>
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
     </section>

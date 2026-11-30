@@ -46,11 +46,11 @@ export function ContactForm() {
   }
 
   return (
-    <BubbleCard as="form" name="contact" method="POST" onSubmit={handleSubmit} className="space-y-4 p-4 text-sm sm:p-5">
+    <BubbleCard as="form" name="contact" method="POST" onSubmit={handleSubmit} className="space-y-5 p-6 sm:p-8">
       <input type="hidden" name="form-name" value="contact" />
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-name">
+          <label className="block text-sm font-semibold text-ink" htmlFor="contact-name">
             Name
           </label>
           <input
@@ -58,12 +58,12 @@ export function ContactForm() {
             name="name"
             type="text"
             autoComplete="name"
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
             required
           />
         </div>
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-email">
+          <label className="block text-sm font-semibold text-ink" htmlFor="contact-email">
             Email
           </label>
           <input
@@ -71,20 +71,20 @@ export function ContactForm() {
             name="email"
             type="email"
             autoComplete="email"
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
             required
           />
         </div>
       </div>
       <div className="space-y-1.5">
-        <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-message">
+        <label className="block text-sm font-semibold text-ink" htmlFor="contact-message">
           How can we help?
         </label>
         <textarea
           id="contact-message"
           name="message"
           rows={4}
-          className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text placeholder:text-brand-text/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+          className="field"
           placeholder="Share a bit about your question, idea, or feedback."
         />
       </div>
@@ -92,11 +92,11 @@ export function ContactForm() {
         {isSubmitting ? "Sending..." : "Send message"}
       </Button>
       {submitError ? (
-        <p className="text-xs text-red-200" role="alert">
+        <p className="text-xs text-red-700" role="alert">
           {submitError}
         </p>
       ) : null}
-      <p className="text-[11px] text-brand-text/75">
+      <p className="text-xs text-muted">
         Information is for general guidance. We don&apos;t provide legal or financial advice.
       </p>
     </BubbleCard>

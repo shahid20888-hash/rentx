@@ -23,26 +23,17 @@ type BuildMetadataArgs = {
 
 function clampTitle(rawTitle?: string) {
   if (!rawTitle) return undefined;
-  const maxTitleLength = 50;
+  const maxTitleLength = 60;
   return rawTitle.length <= maxTitleLength ? rawTitle : `${rawTitle.slice(0, maxTitleLength - 1).trim()}…`;
 }
 
-function normalizeDescription(description: string, path: string) {
-  const pathHint = path === "/" ? "homepage" : path.replace(/\//g, " ").trim();
-  const base = `${description} RentX provides practical U.S. cost-of-living research, comparisons, and transparent planning context for ${pathHint}.`;
-  const cleaned = base.replace(/\s+/g, " ").trim();
-  if (cleaned.length > 160) {
-    const trimmed = cleaned.slice(0, 160);
-    const lastSpace = trimmed.lastIndexOf(" ");
-    return `${trimmed.slice(0, Math.max(lastSpace, 140)).trim()}.`;
-  }
-  if (cleaned.length < 150) {
-    const pad = " Verify local details before major housing decisions.";
-    const combined = `${cleaned}${pad}`;
-    if (combined.length <= 160) return combined;
-    return `${combined.slice(0, 159).trim()}.`;
-  }
-  return cleaned;
+function normalizeDescription(description: string) {
+  // Use each page's own description. No shared boilerplate is appended:
+  // identical text on every page reads as templated, low-value content.
+  const cleaned = description.replace(/\s+/g, " ").trim();
+  if (cleaned.length <= 160) return cleaned;
+  const trimmed = cleaned.slice(0, 157);
+  return `${trimmed.slice(0, trimmed.lastIndexOf(" ")).trim()}...`;
 }
 
 export function buildMetadata({
@@ -53,7 +44,7 @@ export function buildMetadata({
 }: BuildMetadataArgs = {}): Metadata {
   const normalizedPath = path ?? "/";
   const url = new URL(normalizedPath, SITE_URL);
-  const metaDescription = normalizeDescription(description ?? DEFAULT_DESCRIPTION, normalizedPath);
+  const metaDescription = normalizeDescription(description ?? DEFAULT_DESCRIPTION);
   const canonical = url.pathname.endsWith("/") ? url.toString() : `${url.toString()}/`;
   const safeTitle = clampTitle(title);
 

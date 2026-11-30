@@ -20,14 +20,14 @@ export const metadata: Metadata = {
 export default function ThanksPage() {
   return (
     <div className="space-y-5">
-      <BubbleCard as="header" className="space-y-3 p-6">
-        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">Thanks for getting in touch</h1>
-        <p className="max-w-2xl text-sm">
+      <header className="space-y-4 border-b border-line pb-10">
+        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Thanks for getting in touch</h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
           We received your message. If you shared contact details, we will follow up as soon as we can.
         </p>
-      </BubbleCard>
+      </header>
       <BubbleCard as="section" className="space-y-4 p-6 text-sm">
-        <h2 className="text-base font-semibold">What Happens Next</h2>
+        <h2 className="font-display text-xl font-bold">What Happens Next</h2>
         <p>
           In the meantime, you can continue exploring cost-of-living information across US cities and states, or read our short guides on budgeting and planning a move.
         </p>

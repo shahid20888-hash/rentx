@@ -59,7 +59,7 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
       name="local-help-request"
       method="POST"
       onSubmit={handleSubmit}
-      className={`space-y-3 p-5 ${compact ? "sm:p-5" : "sm:p-6"} ${className}`}
+      className={`space-y-5 p-6 ${compact ? "sm:p-7" : "sm:p-8"} ${className}`}
       aria-label="Request local real estate help"
     >
       <input type="hidden" name="form-name" value="local-help-request" />
@@ -68,15 +68,15 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
       <input type="hidden" name="bot-field" />
 
       <div className="space-y-1">
-        <h2 className="text-base font-semibold text-brand-primary">Request local help</h2>
-        <p className="text-xs text-brand-text/80">
+        <h2 className="font-display text-xl font-bold">Request local help</h2>
+        <p className="text-[15px] text-ink/75">
           Tell us what you need and we will share your request with a local professional.
         </p>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="lead-name">
+          <label className="block text-sm font-semibold text-ink" htmlFor="lead-name">
             Name
           </label>
           <input
@@ -85,11 +85,11 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
             type="text"
             autoComplete="name"
             required
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
           />
         </div>
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="lead-email">
+          <label className="block text-sm font-semibold text-ink" htmlFor="lead-email">
             Email
           </label>
           <input
@@ -98,14 +98,14 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
             type="email"
             autoComplete="email"
             required
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
           />
         </div>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="lead-phone">
+          <label className="block text-sm font-semibold text-ink" htmlFor="lead-phone">
             Phone (optional)
           </label>
           <input
@@ -113,18 +113,18 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
             name="phone"
             type="tel"
             autoComplete="tel"
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
           />
         </div>
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="lead-need">
+          <label className="block text-sm font-semibold text-ink" htmlFor="lead-need">
             Need
           </label>
           <select
             id="lead-need"
             name="need"
             required
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm [color-scheme:dark] focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
             defaultValue=""
           >
             <option value="" disabled>
@@ -139,7 +139,7 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
       </div>
 
       <div className="space-y-1.5">
-        <label className="block text-xs font-medium text-brand-primary" htmlFor="lead-message">
+        <label className="block text-sm font-semibold text-ink" htmlFor="lead-message">
           Message
         </label>
         <textarea
@@ -148,7 +148,7 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
           rows={compact ? 3 : 4}
           required
           placeholder="Share your timeline, budget, and what help you need."
-          className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text placeholder:text-brand-text/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+          className="field"
         />
       </div>
 
@@ -157,12 +157,12 @@ export function LeadForm({ city = "", state = "", compact = false, className = "
       </Button>
 
       {submitError ? (
-        <p className="text-xs text-red-200" role="alert">
+        <p className="text-xs text-red-700" role="alert">
           {submitError}
         </p>
       ) : null}
 
-      <p className="text-[11px] text-brand-text/75">
+      <p className="text-xs text-muted">
         By submitting, you agree to our{" "}
         <Link href="/privacy-policy" className="font-medium text-brand-text hover:text-brand-text hover:underline">
           Privacy Policy

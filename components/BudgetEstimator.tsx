@@ -40,18 +40,18 @@ export function BudgetEstimator({ cityName, stateCode, overallIndex }: BudgetEst
     <BubbleCard
       as="section"
       aria-label="Budget estimator"
-      className="space-y-4 p-5 sm:p-6"
+      className="space-y-5 p-6 sm:p-7"
     >
       <header className="space-y-1">
-        <h2 className="text-base font-semibold text-brand-primary">Budget estimator</h2>
-        <p className="text-xs text-brand-text/80">
+        <h2 className="font-display text-xl font-bold">Budget estimator</h2>
+        <p className="text-[15px] text-ink/75">
           Estimate monthly costs in {cityName}, {stateCode} using the overall index of {overallIndex}.
         </p>
       </header>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="income-input">
+          <label className="block text-sm font-semibold text-ink" htmlFor="income-input">
             Monthly income
           </label>
           <input
@@ -61,19 +61,19 @@ export function BudgetEstimator({ cityName, stateCode, overallIndex }: BudgetEst
             step="100"
             value={monthlyIncome}
             onChange={(event) => setMonthlyIncome(event.target.value)}
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm placeholder:text-brand-text/60 focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
           />
         </div>
 
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="household-input">
+          <label className="block text-sm font-semibold text-ink" htmlFor="household-input">
             Household size
           </label>
           <select
             id="household-input"
             value={householdSize}
             onChange={(event) => setHouseholdSize(Number(event.target.value) as 1 | 2 | 4)}
-            className="w-full rounded-xl border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm [color-scheme:dark] focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
           >
             <option value={1}>1 person</option>
             <option value={2}>2 people</option>
@@ -82,14 +82,14 @@ export function BudgetEstimator({ cityName, stateCode, overallIndex }: BudgetEst
         </div>
       </div>
 
-      <div className="space-y-2 rounded-2xl border border-brand-border bg-brand-bg p-4">
+      <div className="space-y-2 rounded-xl bg-paper p-5">
         <div className="flex items-center justify-between">
-          <p className="text-xs font-medium text-brand-primary">Estimated monthly cost</p>
-          <p className="text-sm font-semibold text-brand-primary">{usd.format(estimatedCost)}</p>
+          <p className="text-[15px] font-semibold text-ink/80">Estimated monthly cost</p>
+          <p className="font-display text-2xl font-extrabold text-ink">{usd.format(estimatedCost)}</p>
         </div>
         <div className="flex items-center justify-between">
-          <p className="text-xs font-medium text-brand-primary">Remaining amount</p>
-          <p className={`text-sm font-semibold ${remaining >= 0 ? "text-brand-primary" : "text-brand-text/75"}`}>
+          <p className="text-[15px] font-semibold text-ink/80">Remaining amount</p>
+          <p className={`font-display text-2xl font-extrabold ${remaining >= 0 ? "text-sign" : "text-amber-ink"}`}>
             {usd.format(remaining)}
           </p>
         </div>

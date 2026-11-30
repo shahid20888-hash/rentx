@@ -70,18 +70,15 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
       <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-6">
-          <BubbleCard as="header" className="p-6 sm:p-8">
-            <p className="text-xs uppercase tracking-wide text-brand-text/70">
-              Guide
-            </p>
-            <h1 className="mt-2 text-3xl font-semibold tracking-tight text-brand-primary sm:text-4xl">
+          <header className="space-y-4 border-b border-line pb-10">
+            <h1 className="mt-2 font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               {guide.meta.title}
             </h1>
-            <p className="mt-2 text-xs text-brand-text/75">By {author} {"\u2022"} {formattedDate}</p>
-            <p className="mt-3 max-w-3xl text-sm text-brand-text/85">{guide.meta.description}</p>
-          </BubbleCard>
+            <p className="text-sm text-muted">By {author}, updated {formattedDate}</p>
+            <p className="max-w-2xl text-lg leading-relaxed text-ink/80">{guide.meta.description}</p>
+          </header>
 
-          <BubbleCard as="article" className="p-6 sm:p-8">
+          <BubbleCard as="article" className="p-6 sm:p-12">
             <div className="mdx-prose">
               <Article />
             </div>
@@ -91,7 +88,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <div className="space-y-4">
           {guide.meta.toc && guide.meta.toc.length > 0 && (
             <BubbleCard as="aside" className="sticky top-24 p-5">
-              <h2 className="text-sm font-semibold text-brand-primary">On this page</h2>
+              <h2 className="font-display text-lg font-bold">On this page</h2>
               <ul className="mt-3 space-y-2 text-sm text-brand-text/85">
                 {guide.meta.toc.map((item) => (
                   <li key={item.id}>
@@ -106,38 +103,38 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </div>
       </div>
 
-      <BubbleCard className="p-5">
-        <h2 className="text-sm font-semibold text-brand-primary">Helpful links</h2>
-        <div className="mt-3 grid gap-4 sm:grid-cols-3 text-xs">
+      <BubbleCard className="p-6 sm:p-8">
+        <h2 className="section-title">Helpful links</h2>
+        <div className="mt-4 grid gap-6 text-[15px] sm:grid-cols-3">
           <div>
-            <p className="mb-1 font-medium text-brand-primary">States</p>
+            <p className="mb-2 font-display font-bold text-ink">States</p>
             {states.map((state) => (
               <div key={state.slug}>
-                <Link href={`/state/${state.slug}`} className="text-brand-text hover:text-brand-text hover:underline">
+                <Link href={`/state/${state.slug}`} className="text-link font-medium">
                   {state.name}
                 </Link>
               </div>
             ))}
           </div>
           <div>
-            <p className="mb-1 font-medium text-brand-primary">Cities</p>
+            <p className="mb-2 font-display font-bold text-ink">Cities</p>
             {cities.map((city) => (
               <div key={city.slug}>
-                <Link href={`/city/${city.slug}`} className="text-brand-text hover:text-brand-text hover:underline">
+                <Link href={`/city/${city.slug}`} className="text-link font-medium">
                   {city.cityName}, {city.stateCode}
                 </Link>
               </div>
             ))}
           </div>
           <div>
-            <p className="mb-1 font-medium text-brand-primary">More</p>
-            <Link href="/states" className="block text-brand-text hover:text-brand-text hover:underline">
+            <p className="mb-2 font-display font-bold text-ink">More</p>
+            <Link href="/states" className="text-link block font-medium">
               Browse states
             </Link>
-            <Link href="/cities" className="block text-brand-text hover:text-brand-text hover:underline">
+            <Link href="/cities" className="text-link block font-medium">
               Browse cities
             </Link>
-            <Link href="/find-a-pro" className="block text-brand-text hover:text-brand-text hover:underline">
+            <Link href="/find-a-pro" className="text-link block font-medium">
               Find a Pro
             </Link>
           </div>
@@ -146,7 +143,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
     </div>

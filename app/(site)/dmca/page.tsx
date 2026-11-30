@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BubbleCard } from "@/components/BubbleCard";
 import { buildMetadata } from "@/lib/seo";
-import { SeoLongform } from "@/components/SeoLongform";
-import { getStaticSeoLongformContent } from "@/lib/seoLongformContent";
 
 export const metadata: Metadata = buildMetadata({
   title: "DMCA Policy",
@@ -12,22 +10,21 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function DmcaPage() {
-  const seoLongform = getStaticSeoLongformContent("dmca");
   const lastUpdated = "April 27, 2026";
 
   return (
-    <div className="space-y-6">
-      <BubbleCard as="header" className="space-y-3 p-6">
-        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">DMCA Policy</h1>
-        <p className="max-w-3xl text-sm">
+    <div className="space-y-10">
+      <header className="space-y-4 border-b border-line pb-10">
+        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">DMCA Policy</h1>
+        <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
           RentX respects intellectual property rights and responds to valid copyright notices in accordance with the Digital Millennium Copyright Act (DMCA).
         </p>
-        <p className="text-xs text-brand-muted">Last updated: {lastUpdated}</p>
-      </BubbleCard>
+        <p className="text-sm text-muted">Last updated: {lastUpdated}</p>
+      </header>
 
-      <BubbleCard as="section" className="space-y-5 p-6 text-sm">
-        <section className="space-y-2">
-          <h2 className="text-base font-semibold">Submitting a DMCA Notice</h2>
+      <BubbleCard as="section" className="max-w-prose space-y-10 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Submitting a DMCA Notice</h2>
           <p>
             If you believe your copyrighted work appears on RentX without authorization, send a written notice containing:
           </p>
@@ -40,27 +37,26 @@ export default function DmcaPage() {
           </ul>
         </section>
 
-        <section className="space-y-2">
-          <h2 className="text-base font-semibold">Where to Send Notices</h2>
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Where to Send Notices</h2>
           <p>
             Email all DMCA notifications to{" "}
-            <a className="underline hover:text-brand-text" href="mailto:support@rentx.us">support@rentx.us</a>.
+            <a className="text-link" href="mailto:support@rentx.us">support@rentx.us</a>.
           </p>
         </section>
 
-        <section className="space-y-2">
-          <h2 className="text-base font-semibold">Counter-Notice and Review</h2>
-          <h3 className="text-sm font-semibold text-brand-muted">Notice processing</h3>
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Counter-Notice and Review</h2>
+          <h3 className="pt-2 font-display text-base font-bold text-ink">Notice processing</h3>
           <p>
             After receiving a compliant notice, we may remove or limit access to the disputed material while we review the claim. We may also request additional information from either party.
           </p>
           <p>
             For broader policy context, refer to our{" "}
-            <Link className="underline hover:text-brand-text" href="/terms">Terms &amp; Conditions</Link>.
+            <Link className="text-link" href="/terms">Terms &amp; Conditions</Link>.
           </p>
         </section>
       </BubbleCard>
-      <SeoLongform {...seoLongform} />
     </div>
   );
 }

@@ -3,12 +3,19 @@ import type { ReactNode } from "react";
 type BadgeProps = {
   children: ReactNode;
   className?: string;
+  tone?: "neutral" | "sign" | "amber";
 };
 
-export function Badge({ children, className = "" }: BadgeProps) {
+const tones = {
+  neutral: "border-line bg-paper text-ink",
+  sign: "border-transparent bg-sign-soft text-sign",
+  amber: "border-transparent bg-amber-soft text-amber-ink"
+} as const;
+
+export function Badge({ children, className = "", tone = "neutral" }: BadgeProps) {
   return (
     <span
-      className={`inline-flex items-center rounded-full border border-transparent bg-[#C78B5E] px-3 py-1.5 text-xs font-semibold text-[#0E2A23] transition hover:bg-[#B8734C] ${className}`.trim()}
+      className={`inline-flex items-center whitespace-nowrap rounded-md border px-2.5 py-1 text-[13px] font-semibold leading-none ${tones[tone]} ${className}`.trim()}
     >
       {children}
     </span>

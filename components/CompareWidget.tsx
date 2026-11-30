@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import type { City } from "@/lib/data";
-import { BubbleCard } from "./BubbleCard";
 import { Button } from "./ui/Button";
 
 type CompareWidgetProps = {
@@ -14,72 +13,69 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
   const router = useRouter();
   const [fromSlug, setFromSlug] = useState<string>("");
   const [toSlug, setToSlug] = useState<string>("");
+  const [error, setError] = useState<string>("");
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
-    if (!fromSlug || !toSlug || fromSlug === toSlug) return;
+    if (!fromSlug || !toSlug) {
+      setError("Choose a city in both fields.");
+      return;
+    }
+    if (fromSlug === toSlug) {
+      setError("Pick two different cities to compare.");
+      return;
+    }
+    setError("");
     router.push(`/compare/${fromSlug}-vs-${toSlug}`);
   };
 
+  const options = cities.map((city) => (
+    <option key={city.slug} value={city.slug}>
+      {city.cityName}, {city.stateCode}
+    </option>
+  ));
+
   return (
-    <BubbleCard
-      as="section"
-      aria-label="Compare two cities"
-      className="space-y-3 p-5 sm:p-6"
-    >
-      <header className="space-y-1">
-        <h2 className="text-sm font-semibold text-brand-primary">Compare two cities</h2>
-        <p className="text-xs text-brand-text/80">
-          Choose two cities to quickly compare their overall cost-of-living indices.
-        </p>
-      </header>
-
-      <form onSubmit={handleSubmit} className="grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
-        <div className="space-y-1.5">
-          <label htmlFor="from-city" className="block text-xs font-medium text-brand-primary">
-            From
-          </label>
-          <select
-            id="from-city"
-            value={fromSlug}
-            onChange={(event) => setFromSlug(event.target.value)}
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm [color-scheme:dark] focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
-          >
-            <option value="">Select a city</option>
-            {cities.map((city) => (
-              <option key={city.slug} value={city.slug}>
-                {city.cityName}, {city.stateCode}
-              </option>
-            ))}
-          </select>
+    <section aria-labelledby="compare-heading" className="sign-panel px-6 py-8 sm:px-10 sm:py-10">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] lg:items-end">
+        <div className="space-y-2">
+          <h2 id="compare-heading" className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+            Compare two cities
+          </h2>
+          <p className="max-w-md text-[15px] leading-relaxed text-white/80">
+            See rent, groceries, utilities and more side by side before you pack a single box.
+          </p>
         </div>
 
-        <div className="space-y-1.5">
-          <label htmlFor="to-city" className="block text-xs font-medium text-brand-primary">
-            To
-          </label>
-          <select
-            id="to-city"
-            value={toSlug}
-            onChange={(event) => setToSlug(event.target.value)}
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm [color-scheme:dark] focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
-          >
-            <option value="">Select a city</option>
-            {cities.map((city) => (
-              <option key={city.slug} value={city.slug}>
-                {city.cityName}, {city.stateCode}
-              </option>
-            ))}
-          </select>
-        </div>
-
-        <div className="flex items-end">
-          <Button type="submit" className="w-full">
+        <form onSubmit={handleSubmit} className="grid gap-3 sm:grid-cols-[1fr_1fr_auto] sm:items-end" noValidate>
+          <div className="space-y-1.5">
+            <label htmlFor="from-city" className="block text-sm font-semibold text-white">
+              Moving from
+            </label>
+            <select id="from-city" value={fromSlug} onChange={(event) => setFromSlug(event.target.value)} className="field">
+              <option value="">Select a city</option>
+              {options}
+            </select>
+          </div>
+          <div className="space-y-1.5">
+            <label htmlFor="to-city" className="block text-sm font-semibold text-white">
+              Moving to
+            </label>
+            <select id="to-city" value={toSlug} onChange={(event) => setToSlug(event.target.value)} className="field">
+              <option value="">Select a city</option>
+              {options}
+            </select>
+          </div>
+          <Button type="submit" className="bg-amber text-ink hover:bg-white hover:text-ink">
             Compare
           </Button>
-        </div>
-      </form>
-    </BubbleCard>
+          {error && (
+            <p role="alert" className="text-sm font-semibold text-amber sm:col-span-3">
+              {error}
+            </p>
+          )}
+        </form>
+      </div>
+    </section>
   );
 }
-

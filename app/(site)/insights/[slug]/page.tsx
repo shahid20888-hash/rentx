@@ -6,7 +6,7 @@ import { BubbleCard } from "@/components/BubbleCard";
 import { FAQ } from "@/components/FAQ";
 import { buildMetadata } from "@/lib/seo";
 import { articleSchema } from "@/lib/schema";
-import { getInsightBySlug, INSIGHTS } from "@/lib/insights";
+import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
 import { resolveArticleDateLabel } from "@/lib/date";
 
 type InsightPageProps = {
@@ -16,7 +16,7 @@ type InsightPageProps = {
 };
 
 export function generateStaticParams() {
-  return INSIGHTS.map((insight) => ({ slug: insight.slug }));
+  return (INSIGHTS_PUBLISHED ? INSIGHTS : []).map((insight) => ({ slug: insight.slug }));
 }
 
 export async function generateMetadata({ params }: InsightPageProps): Promise<Metadata> {
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: InsightPageProps): Promise<Me
 export default async function InsightDetailPage({ params }: InsightPageProps) {
   const { slug } = await params;
   const insight = getInsightBySlug(slug);
-  if (!insight) {
+  if (!insight || !INSIGHTS_PUBLISHED) {
     notFound();
   }
 
@@ -86,12 +86,12 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
 
       <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_280px]">
         <div className="space-y-6">
-          <BubbleCard as="header" className="space-y-3 p-6">
-            <p className="text-xs uppercase tracking-wide text-brand-text/70">Insight</p>
-            <h1 className="text-3xl font-semibold tracking-tight text-brand-primary sm:text-4xl">{insight.meta.title}</h1>
+          <header className="space-y-4 border-b border-line pb-10">
+            <p className="text-xs text-brand-text/70">Insight</p>
+            <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">{insight.meta.title}</h1>
             <p className="text-xs text-brand-text/75">By {author} {"\u2022"} {formattedDate}</p>
             <p className="text-sm text-brand-text/85">{insight.meta.description}</p>
-          </BubbleCard>
+          </header>
 
           <BubbleCard className="overflow-hidden p-2">
             <Image
@@ -103,12 +103,12 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
               priority={false}
               loading="lazy"
             />
-            <p className="mt-2 px-1 text-xs text-brand-muted">
+            <p className="mt-2 px-1 text-sm text-muted">
               {insight.meta.coverCaption}
             </p>
           </BubbleCard>
 
-          <BubbleCard as="article" className="p-6 sm:p-8">
+          <BubbleCard as="article" className="p-6 sm:p-12">
             <div className="mdx-prose">
               <Article />
             </div>
@@ -116,7 +116,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         </div>
 
         <BubbleCard as="aside" className="h-fit space-y-2 p-5 xl:sticky xl:top-24">
-          <h2 className="text-sm font-semibold">On this page</h2>
+          <h2 className="font-display text-lg font-bold">On this page</h2>
           <ul className="space-y-1 text-sm">
             <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
             <li><a href="#sources-and-methodology">Sources and methodology</a></li>
@@ -128,7 +128,6 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
 
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
     </div>
