@@ -128,7 +128,11 @@ export function ContactForm() {
       console.error("Contact Form Submission Error:", err);
       // 6. On failed API response:
       setSuccess(false);
-      setError(err instanceof Error && err.message ? err.message : "We could not send your message right now. Please try again.");
+      const msg = err instanceof Error ? err.message : "";
+      // Server-side configuration problems are not something the visitor can fix; keep the message plain.
+      setError(
+        msg && !/configuration|resend|server|HTTP Error/i.test(msg) ? msg : "We could not send your message right now."
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -137,16 +141,16 @@ export function ContactForm() {
   // 8. If success is true, show only the success message
   if (success) {
     return (
-      <BubbleCard className="p-4 text-sm sm:p-5">
-        <div className="p-3.5 rounded-lg border border-emerald-500/20 bg-emerald-500/10 text-emerald-200 text-xs" role="alert">
-          Thank you! Your message has been sent successfully.
+      <BubbleCard className="p-6 sm:p-8">
+        <div className="rounded-lg border border-sign bg-sign-soft p-4 text-[15px] text-ink" role="status">
+          Thank you. Your message has been sent, and we will reply by email.
         </div>
       </BubbleCard>
     );
   }
 
   return (
-    <BubbleCard as="form" name="contact" method="POST" onSubmit={handleSubmit} className="space-y-4 p-4 text-sm sm:p-5">
+    <BubbleCard as="form" name="contact" method="POST" onSubmit={handleSubmit} className="space-y-4 p-6 text-[15px] sm:p-8">
       {/* Honeypot field - hidden from users but bots will fill it */}
       <div style={{ display: "none" }} aria-hidden="true">
         <label htmlFor="contact-website">Website</label>
@@ -163,7 +167,7 @@ export function ContactForm() {
 
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-name">
+          <label className="block text-sm font-semibold text-ink" htmlFor="contact-name">
             Name
           </label>
           <input
@@ -173,13 +177,13 @@ export function ContactForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             autoComplete="name"
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
             required
             maxLength={100}
           />
         </div>
         <div className="space-y-1.5">
-          <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-email">
+          <label className="block text-sm font-semibold text-ink" htmlFor="contact-email">
             Email
           </label>
           <input
@@ -189,14 +193,14 @@ export function ContactForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
-            className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+            className="field"
             required
           />
         </div>
       </div>
 
       <div className="space-y-1.5">
-        <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-subject">
+        <label className="block text-sm font-semibold text-ink" htmlFor="contact-subject">
           Subject
         </label>
         <input
@@ -205,14 +209,14 @@ export function ContactForm() {
           type="text"
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
-          className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+          className="field"
           required
           maxLength={200}
         />
       </div>
 
       <div className="space-y-1.5">
-        <label className="block text-xs font-medium text-brand-primary" htmlFor="contact-message">
+        <label className="block text-sm font-semibold text-ink" htmlFor="contact-message">
           How can we help?
         </label>
         <textarea
@@ -221,7 +225,7 @@ export function ContactForm() {
           rows={4}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          className="w-full rounded-lg border border-white/15 bg-white/10 px-3 py-2 text-sm text-brand-text placeholder:text-brand-text/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C78B5E]/40"
+          className="field"
           placeholder="Share a bit about your question, idea, or feedback."
           required
           maxLength={3000}
@@ -234,12 +238,19 @@ export function ContactForm() {
 
       {/* 9. If error is null, do not render the red error box */}
       {error !== null ? (
-        <div className="p-3.5 rounded-lg border border-red-500/20 bg-red-500/10 text-red-200 text-xs" role="alert">
-          {error}
+        <div className="rounded-lg border border-amber bg-amber-soft p-4 text-[15px] text-ink" role="alert">
+          <p>{error}</p>
+          <p className="mt-2">
+            You can also email us directly at{" "}
+            <a className="text-link" href="mailto:support@rentx.us">
+              support@rentx.us
+            </a>
+            .
+          </p>
         </div>
       ) : null}
 
-      <p className="text-[11px] text-brand-text/75">
+      <p className="text-sm text-muted">
         Information is for general guidance. We don&apos;t provide legal or financial advice.
       </p>
     </BubbleCard>

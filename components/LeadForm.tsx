@@ -64,7 +64,7 @@ function LeadFormInner({ city = "", state = "", compact = false, className = "" 
 
       router.push("/thanks");
     } catch {
-      setSubmitError("We could not send your request right now. Please try again.");
+      setSubmitError("We could not send your request right now.");
     } finally {
       setIsSubmitting(false);
     }
@@ -174,8 +174,12 @@ function LeadFormInner({ city = "", state = "", compact = false, className = "" 
       </Button>
 
       {submitError ? (
-        <p className="text-xs text-red-700" role="alert">
-          {submitError}
+        <p className="rounded-lg border border-amber bg-amber-soft p-3 text-sm text-ink" role="alert">
+          {submitError} You can also email{" "}
+          <a className="text-link" href="mailto:support@rentx.us">
+            support@rentx.us
+          </a>
+          .
         </p>
       ) : null}
 
