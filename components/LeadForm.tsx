@@ -43,7 +43,7 @@ function LeadFormInner({ city = "", state = "", compact = false, className = "" 
     const where = [get("city"), get("state")].filter(Boolean).join(", ");
 
     try {
-      // Same Cloudflare Pages Function as the contact form (functions/api/contact.ts).
+      // Same Worker endpoint as the contact form (worker/contact.ts).
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 /**
  * Used only by `next dev`. The site is a static export, so on Cloudflare Pages the same endpoint
- * (/api/contact) is served by functions/api/contact.ts.
+ * (/api/contact) is served by the Worker in worker/contact.ts.
  */
 export async function POST(request: Request) {
 

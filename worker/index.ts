@@ -1,9 +1,9 @@
 /**
  * Cloudflare Worker entry for rentx.us.
  * Static pages come from the Next.js export in ./out (see wrangler.toml [assets]).
- * The only dynamic route is POST /api/contact, which reuses the handler in functions/api/contact.ts.
+ * The only dynamic route is POST /api/contact, handled in worker/contact.ts.
  */
-import { onRequestPost } from "../functions/api/contact";
+import { onRequestPost } from "./contact";
 
 interface Env {
   ASSETS: { fetch(request: Request): Promise<Response> };

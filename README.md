@@ -1,6 +1,6 @@
 # RentX
 
-RentX is a `Next.js 15` app for exploring U.S. cost-of-living data across cities and states.
+RentX is a `Next.js 15` site comparing U.S. cost-of-living data for states and the 100 largest metros, built from BEA Regional Price Parities and Census ACS data (see `data/README.md` and `/methodology`).
 
 ## Stack
 
@@ -13,8 +13,11 @@ RentX is a `Next.js 15` app for exploring U.S. cost-of-living data across cities
 
 - Install: `npm install`
 - Dev: `npm run dev`
-- Build: `npm run build`
-- Start: `npm run start`
+- Build: `npm run build` (static export to `out/`)
+- Rebuild data from `data/raw/`: `npm run data`
+- Article covers and OG image: `npm run covers`
+- Duplicate-content check: `npm run check:duplicates`
+- Link and SEO crawl: `npm run check:site -- https://rentx.us` (or a local static server serving `out/`)
 
 ## Environment variables
 
@@ -48,22 +51,25 @@ Open `http://localhost:3000`.
 ## Production build
 
 ```bash
-npm run build
-npm run start
+npm run build          # writes the static site to out/
 ```
 
-## Netlify
+## Hosting: Cloudflare Worker (rentx.us)
 
-This repo already includes `netlify.toml` with the Next.js Netlify plugin enabled.
+The `rentx` project in Cloudflare is a **Worker with static assets**, connected to GitHub through Workers Builds. It is not a Pages project.
 
-- Build command: `npm run build`
-- Publish directory: `.next`
+- `wrangler.toml` serves `./out` through `[assets]`; only `/api/*` runs Worker code (`run_worker_first`).
+- `worker/index.ts` is the entry point; `POST /api/contact` is handled in `worker/contact.ts` and sends email through Resend.
+- Cloudflare build settings (Workers & Pages > rentx > Settings > Build): build command `npm run build`, deploy command `npx wrangler deploy`, root directory `/`.
+- Build variables (baked in at build time): `NEXT_PUBLIC_ADSENSE_SLOT_HOME`, `NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE`, optional `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`.
+- Runtime secrets (never in git): `npx wrangler secret put RESEND_API_KEY` and `npx wrangler secret put CONTACT_TO_EMAIL`.
+- Manual deploy from a local machine: `npm run build && npx wrangler deploy`.
 
 ## Pre-Launch SEO Audit
 
 RentX includes an automated pre-launch SEO audit script to validate sitemaps, titles, meta descriptions, canonical URLs, headers, robots directives, internal links, structured data (JSON-LD schemas), ads.txt, and AdSense script tags.
 
-The script runs locally and crawls the statically generated pages in the production build directory (`.next/server/app`).
+The script runs locally against the production build output.
 
 ### How to Run the Audit
 
