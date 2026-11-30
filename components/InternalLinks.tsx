@@ -26,30 +26,36 @@ type StateInternalLinksProps = {
 
 type InternalLinksProps = CityInternalLinksProps | StateInternalLinksProps;
 
+const linkCls = "text-link inline-block py-1.5 text-[15px]";
+
 export function InternalLinks(props: InternalLinksProps) {
   if (props.kind === "city") {
     return (
       <section aria-label="Related links" className="space-y-4">
         <h2 className="section-title">Related places and guides</h2>
         <div className="grid gap-4 md:grid-cols-3">
-          <BubbleCard className="space-y-2 p-4">
-            <h3 className="font-display text-base font-bold">State page</h3>
-            <Link href={`/state/${props.stateSlug}`} className="text-xs font-medium">
-              Explore {props.stateName}
-            </Link>
-            <p className="pt-2 text-[11px]">
-              <Link href={`/find-a-pro?city=${encodeURIComponent(props.citySlug)}`} className="font-medium">
-                Request local help
-              </Link>
-            </p>
+          <BubbleCard className="space-y-2 p-5">
+            <h3 className="font-display text-base font-bold">State and local help</h3>
+            <ul>
+              <li>
+                <Link href={`/state/${props.stateSlug}`} className={linkCls}>
+                  Explore {props.stateName}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/find-a-pro?city=${encodeURIComponent(props.citySlug)}`} className={linkCls}>
+                  Request local help
+                </Link>
+              </li>
+            </ul>
           </BubbleCard>
 
-          <BubbleCard className="space-y-2 p-4">
-            <h3 className="font-display text-base font-bold">Nearby cities</h3>
-            <ul className="space-y-1 text-xs">
+          <BubbleCard className="space-y-2 p-5">
+            <h3 className="font-display text-base font-bold">Nearest cities</h3>
+            <ul>
               {props.nearbyCities.slice(0, 4).map((item) => (
                 <li key={item.slug}>
-                  <Link href={`/city/${item.slug}`}>
+                  <Link href={`/city/${item.slug}`} className={linkCls}>
                     {item.label}
                   </Link>
                 </li>
@@ -57,12 +63,12 @@ export function InternalLinks(props: InternalLinksProps) {
             </ul>
           </BubbleCard>
 
-          <BubbleCard className="space-y-3 p-4">
-            <h3 className="font-display text-base font-bold">Guides and compare</h3>
-            <ul className="space-y-1 text-xs">
+          <BubbleCard className="space-y-3 p-5">
+            <h3 className="font-display text-base font-bold">Guides and comparisons</h3>
+            <ul>
               {props.guideLinks.slice(0, 3).map((guide) => (
                 <li key={guide.slug}>
-                  <Link href={`/guides/${guide.slug}`}>
+                  <Link href={`/guides/${guide.slug}`} className={linkCls}>
                     {guide.title}
                   </Link>
                 </li>
@@ -70,7 +76,7 @@ export function InternalLinks(props: InternalLinksProps) {
             </ul>
             <div className="flex flex-wrap gap-2">
               {props.compareLinks.slice(0, 3).map((link) => (
-                <Link key={link.pair} href={`/compare/${link.pair}`}>
+                <Link key={link.pair} href={`/compare/${link.pair}`} className="inline-block py-1 no-underline">
                   <Badge>{link.label}</Badge>
                 </Link>
               ))}
@@ -85,12 +91,12 @@ export function InternalLinks(props: InternalLinksProps) {
     <section aria-label="Related links" className="space-y-4">
       <h2 className="section-title">Continue exploring {props.stateName}</h2>
       <div className="grid gap-4 md:grid-cols-3">
-        <BubbleCard className="space-y-2 p-4">
-          <h3 className="font-display text-base font-bold">Top cities</h3>
-          <ul className="space-y-1 text-xs">
+        <BubbleCard className="space-y-2 p-5">
+          <h3 className="font-display text-base font-bold">Large metros</h3>
+          <ul>
             {props.topCities.slice(0, 6).map((city) => (
               <li key={city.slug}>
-                <Link href={`/city/${city.slug}`}>
+                <Link href={`/city/${city.slug}`} className={linkCls}>
                   {city.label}
                 </Link>
               </li>
@@ -98,19 +104,19 @@ export function InternalLinks(props: InternalLinksProps) {
           </ul>
         </BubbleCard>
 
-        <BubbleCard className="space-y-2 p-4 md:col-span-2">
+        <BubbleCard className="space-y-2 p-5 md:col-span-2">
           <h3 className="font-display text-base font-bold">Guides and help</h3>
-          <ul className="mb-3 grid gap-2 sm:grid-cols-3 text-xs">
+          <ul className="mb-3 grid gap-x-4 sm:grid-cols-3">
             {props.guideLinks.slice(0, 3).map((guide) => (
               <li key={guide.slug}>
-                <Link href={`/guides/${guide.slug}`}>
+                <Link href={`/guides/${guide.slug}`} className={linkCls}>
                   {guide.title}
                 </Link>
               </li>
             ))}
           </ul>
           <Link href="/find-a-pro" className={primaryButtonClass}>
-            Find a local pro
+            Get local help
           </Link>
         </BubbleCard>
       </div>

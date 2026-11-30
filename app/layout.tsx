@@ -1,20 +1,19 @@
 import type { Metadata } from "next";
-import Script from "next/script";
+import { DeferredAnalytics } from "@/components/DeferredAnalytics";
 import { Overpass, Source_Serif_4 } from "next/font/google";
 import "../styles/globals.css";
 import { defaultMetadata } from "@/lib/seo";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 
+// Variable fonts: one file per family instead of one per weight.
 const overpass = Overpass({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-overpass",
   display: "swap"
 });
 
 const serif = Source_Serif_4({
   subsets: ["latin"],
-  weight: ["400", "600"],
   style: ["normal", "italic"],
   variable: "--font-serif",
   display: "swap"
@@ -39,6 +38,18 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${overpass.variable} ${serif.variable}`} suppressHydrationWarning>
       <head>
+        {/*
+          Google Consent Mode v2 defaults: ads and analytics storage start denied for visitors in the
+          EEA, UK and Switzerland until the Google-certified consent message (AdSense Privacy & messaging)
+          records a choice. Elsewhere the defaults are granted. Must run before any Google tag.
+        */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});`
+          }}
+        />
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3635656048122177"
@@ -55,13 +66,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
         />
         {children}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-J6HMYCTGCW" strategy="afterInteractive" />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-J6HMYCTGCW');`}
-        </Script>
+        <DeferredAnalytics />
       </body>
     </html>
   );

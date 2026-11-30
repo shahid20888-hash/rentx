@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { LATEST_RPP_YEAR, getCities, getStates, getCitiesByStateSlug } from "@/lib/data";
 import { SourceNote } from "@/components/SourceNote";
 import { getLatestGuides } from "@/lib/guides";
+import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
 import { CityCard } from "@/components/CityCard";
 import { StateCard } from "@/components/StateCard";
 import { SearchBar } from "@/components/SearchBar";
@@ -25,6 +26,7 @@ export default function HomePage() {
   const furthest = ranked.slice(0, 3);
   const popularCities = cities.slice(0, 6);
   const latestGuides = getLatestGuides(3);
+  const featuredInsights = INSIGHTS_PUBLISHED ? INSIGHTS.slice(0, 6) : [];
 
   return (
     <div className="space-y-20">
@@ -198,6 +200,31 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {featuredInsights.length > 0 && (
+        <section aria-labelledby="insights-heading" className="space-y-6">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <h2 id="insights-heading" className="section-title">
+              What the data shows
+            </h2>
+            <Link href="/insights" className="text-link text-[15px]">
+              All insights
+            </Link>
+          </div>
+          <ul className="grid gap-x-8 gap-y-6 md:grid-cols-3">
+            {featuredInsights.map((item) => (
+              <li key={item.slug} className="border-t-[3px] border-sign pt-5">
+                <h3 className="font-display text-xl font-bold leading-snug">
+                  <Link href={`/insights/${item.slug}`} className="text-ink no-underline hover:text-sign">
+                    {item.meta.title}
+                  </Link>
+                </h3>
+                <p className="mt-2 font-serif text-[1.02rem] leading-relaxed text-ink/75">{item.meta.description}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Guides */}
       <section aria-labelledby="guides-heading" className="space-y-6">

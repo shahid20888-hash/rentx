@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "data": "node scripts/build-data.mjs",
+    "covers": "node scripts/make-covers.mjs",
+    "check:duplicates": "node scripts/check-duplicates.ts",
+    "check:site": "node scripts/check-site.mjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.0.1",

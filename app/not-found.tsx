@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { SearchBar } from "@/components/SearchBar";
 import { BubbleCard } from "@/components/BubbleCard";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/Button";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page not found | RentX" },
+  robots: { index: false, follow: true }
+};
 
 export default function NotFound() {
   return (

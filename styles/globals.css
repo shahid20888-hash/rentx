@@ -172,13 +172,12 @@ select:-webkit-autofill {
 }
 
 /* One orchestrated moment: the hero sign "lights up" on load. */
+/* Movement only, no fade: an element that starts invisible delays Largest Contentful Paint. */
 @keyframes sign-in {
   from {
-    opacity: 0;
     transform: translateY(10px);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
