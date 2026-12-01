@@ -29,7 +29,7 @@ export default function MethodologyPage() {
             <Breadcrumbs tone="dark" items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
           </div>
         }
-        eyebrow="Data last rebuilt from source files: November 30, 2026"
+        eyebrow="Data last rebuilt from source files: December 1, 2026"
         title="Methodology"
         lead="Every number on RentX is either published by a US federal statistical agency or calculated from those published figures with a formula shown on this page. We do not survey prices ourselves and we do not estimate missing values."
       />
@@ -106,7 +106,7 @@ export default function MethodologyPage() {
 
         <section className={sectionCls} aria-labelledby="m-acs">
           <h2 id="m-acs" className={h2Cls}>
-            Rent, home values and income: Census ACS
+            Rent, home values, income and more: Census ACS
           </h2>
           <p className={pCls}>
             Dollar figures come from the American Community Survey 5-year estimates for {ACS_PERIOD}, expressed in 2024
@@ -132,6 +132,39 @@ export default function MethodologyPage() {
                 Median household income (B19013)
               </a>
               : income before taxes. US median: {usd.format(US_ACS.medianIncome)} a year.
+            </li>
+            <li>
+              <a href={ACS_TABLE_URLS.taxes} target="_blank" rel="noopener noreferrer" className="text-link">
+                Median real estate taxes paid (B25103)
+              </a>
+              : what owners report paying in property taxes a year. US median: {usd.format(US_ACS.medianRealEstateTaxes ?? 0)}.
+              Where RentX shows a tax &ldquo;ratio&rdquo;, it is this median divided by the median home value; it is not a
+              legal tax rate.
+            </li>
+            <li>
+              Mean commute: aggregate travel time to work (
+              <a href={ACS_TABLE_URLS.commute} target="_blank" rel="noopener noreferrer" className="text-link">
+                B08013
+              </a>
+              ) divided by the number of workers who do not work from home (
+              <a href={ACS_TABLE_URLS.commuteWorkers} target="_blank" rel="noopener noreferrer" className="text-link">
+                B08303
+              </a>
+              ). US: {(US_ACS.meanCommuteMinutes ?? 0).toFixed(1)} minutes one way.
+            </li>
+            <li>
+              <a href={ACS_TABLE_URLS.burden} target="_blank" rel="noopener noreferrer" className="text-link">
+                Gross rent as a share of income (B25070)
+              </a>
+              : the share of renter households paying 30% or more, and 50% or more, of income on rent, out of households for
+              which the share can be computed. US: {(US_ACS.rentBurdenedShare ?? 0).toFixed(1)}% and{" "}
+              {(US_ACS.severelyRentBurdenedShare ?? 0).toFixed(1)}%.
+            </li>
+            <li>
+              <a href={ACS_TABLE_URLS.householdSize} target="_blank" rel="noopener noreferrer" className="text-link">
+                Average household size (B25010)
+              </a>
+              . US: {(US_ACS.avgHouseholdSize ?? 0).toFixed(2)} people.
             </li>
           </ul>
         </section>

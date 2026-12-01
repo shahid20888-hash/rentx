@@ -13,7 +13,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function AboutPage() {
-  const lastUpdated = "November 30, 2026";
+  const lastUpdated = "December 1, 2026";
 
   return (
     <div className="space-y-10">
@@ -29,9 +29,13 @@ export default function AboutPage() {
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Who runs RentX</h2>
           <p>
-            RentX is written and maintained by Shahid Saleem. He builds the site, rebuilds the data when new federal
-            figures are released, and writes and signs every article. There is no larger team behind the site, and no
-            article is published under a made-up name.
+            RentX was founded and is run by{" "}
+            <Link className="text-link" href="/author/shahid-saleem">
+              Shahid Saleem
+            </Link>
+            , its only writer and editor. That work covers building the site, rebuilding the data when BEA and the Census
+            Bureau release new figures, and researching, writing and signing every article and guide. There is no larger
+            team behind the site, and no article is published under a made-up name.
           </p>
         </section>
 
@@ -61,15 +65,44 @@ export default function AboutPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Advertising and contact</h2>
+          <h2 className="font-display text-xl font-bold">How RentX makes money</h2>
           <p>
-            RentX is supported by advertising. Advertisers do not see articles before publication and have no say in
-            rankings or conclusions. See the <Link className="text-link" href="/advertising-disclosure">advertising disclosure</Link>.
+            RentX is free to read and is paid for by Google AdSense ads only. Google chooses the ads; advertisers do not see
+            articles before publication and have no say in rankings or conclusions. RentX has no paid listings, referral
+            fees, sponsored articles or affiliate links. See the{" "}
+            <Link className="text-link" href="/advertising-disclosure">
+              advertising disclosure
+            </Link>
+            .
           </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">How &ldquo;Get local help&rdquo; works</h2>
+          <p>
+            RentX does not list or recommend professionals. The{" "}
+            <Link className="text-link" href="/find-a-pro">
+              Get local help
+            </Link>{" "}
+            page and the help panel on each city page point to three free, independent resources: a Google Maps search for
+            real estate agents in that city, the official license lookup run by each state, and HUD-approved housing
+            counselors. If you send the help form, your message comes to RentX only, and we reply with pointers to those
+            official resources. We never pass your details to agents.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">Contact</h2>
           <p>
             Questions, corrections or feedback: email{" "}
-            <a className="text-link" href="mailto:support@rentx.us">support@rentx.us</a> or use the{" "}
-            <Link className="text-link" href="/contact">contact form</Link>.
+            <a className="text-link" href="mailto:support@rentx.us">
+              support@rentx.us
+            </a>{" "}
+            or use the{" "}
+            <Link className="text-link" href="/contact">
+              contact form
+            </Link>
+            . We aim to reply within two to three business days.
           </p>
         </section>
       </BubbleCard>

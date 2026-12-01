@@ -81,7 +81,7 @@ export function ArticleLayout(props: ArticleLayoutProps) {
       >
         <p className="text-[15px] text-white/85">
           By{" "}
-          <Link href="/about" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+          <Link href="/author/shahid-saleem" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
             {author}
           </Link>
           {" · "}
@@ -143,10 +143,14 @@ export function ArticleLayout(props: ArticleLayoutProps) {
 
       <section aria-label="About the author" className="flex flex-col gap-5 rounded-card border border-line p-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="max-w-xl">
-          <p className="font-display text-xl font-semibold">{author}</p>
+          <p className="font-display text-xl font-semibold">
+            <Link href="/author/shahid-saleem" className="text-ink no-underline hover:text-brand">
+              {author}
+            </Link>
+          </p>
           <p className="mt-1 text-[15px] leading-relaxed text-ink/75">
             Shahid Saleem builds and maintains RentX, rebuilds its data when new federal figures are released, and writes and signs every
-            article. <Link href="/about" className="text-link">More about RentX</Link>
+            article. <Link href="/author/shahid-saleem" className="text-link">About the author</Link>
           </p>
         </div>
         <div>

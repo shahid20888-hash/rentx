@@ -43,6 +43,7 @@ export default function ContactPage() {
       <PageHero
         photo={getPhoto("page-contact")}
         size="compact"
+        eyebrow="Last updated: December 1, 2026"
         title="Contact RentX"
         lead={
           <>

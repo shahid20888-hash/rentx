@@ -10,22 +10,26 @@ import { HUD_COUNSELOR_URL, getStateResource } from "@/lib/stateResources";
 export const metadata: Metadata = buildMetadata({
   title: "Get local help with your move",
   description:
-    "Tell us where you are moving and what you need. We pass your request to a professional who knows that housing market.",
+    "Find agents near any US city on Google Maps, check their license with the official state lookup, and find free HUD-approved counselors. No paid listings.",
   path: "/find-a-pro/"
 });
 
 const steps = [
   {
-    title: "Tell us your plans",
-    text: "Share the city you are looking at, your timeline and whether you want to rent, buy or invest."
+    title: "Find agents near the city",
+    text: "Every city page has a button that opens a Google Maps search for real estate agents in that city. The results come from Google, not RentX: we do not list, rank or recommend anyone, and no one pays to appear."
   },
   {
-    title: "We review the request",
-    text: "A person at RentX reads every request. We never sell your details to list brokers."
+    title: "Check the license before you sign",
+    text: "Each state runs a free, official lookup of licensed agents and brokers. The links below go straight to the state agency, so you can confirm a license and see any disciplinary record."
   },
   {
-    title: "A local pro gets in touch",
-    text: "If we have a suitable professional for that area, they contact you directly. There is no cost to you."
+    title: "Get free, independent advice",
+    text: "HUD-approved housing counselors help with renting, buying and budgeting, usually at little or no cost. They do not sell homes or earn commissions."
+  },
+  {
+    title: "Still stuck? Ask us",
+    text: "The form sends your message to RentX only, at support@rentx.us. We read it and reply by email with pointers to the official resources that fit your situation. We do not pass your details to agents, sell them, or charge for this."
   }
 ];
 
@@ -39,7 +43,7 @@ export default function FindAProPage() {
         size="compact"
         eyebrow="Local help"
         title="Get local help with your move"
-        lead="Numbers get you to a shortlist. Someone who knows the neighborhoods gets you to the right street. Send us your plans and we will connect you with a local professional."
+        lead="Numbers get you to a shortlist. For the next step, here is how to find a licensed agent, check them with the state, and get free independent advice. RentX has no paid listings or referral partners."
       />
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
       <div className="space-y-8">
@@ -63,7 +67,7 @@ export default function FindAProPage() {
         </ol>
 
         <p className="text-sm text-muted">
-          RentX may receive a referral fee from professionals we connect you with. See our{" "}
+          RentX earns money only from Google AdSense ads, never from agents or referrals. See our{" "}
           <a href="/advertising-disclosure/" className="text-link">
             advertising disclosure
           </a>

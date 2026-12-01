@@ -22,6 +22,8 @@ export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; n
 
   useEffect(() => {
     if (params.get("view") === "table" && table) setView("table");
+    const fromUrl = params.get("q");
+    if (fromUrl) setQ(fromUrl);
   }, [params, table]);
 
   const shown = useMemo(() => {

@@ -8,7 +8,28 @@ export function organizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/logo-rentx.png`
+    logo: `${SITE_URL}/logo-rentx.png`,
+    email: "support@rentx.us",
+    founder: { "@id": AUTHOR_ID },
+    sameAs: ["https://www.facebook.com/profile.php?id=61586119617473", "https://www.linkedin.com/company/rentx-us/"],
+    contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "support@rentx.us", url: `${SITE_URL}/contact/` }
+  };
+}
+
+export const AUTHOR_NAME = "Shahid Saleem";
+export const AUTHOR_PATH = "/author/shahid-saleem/";
+const AUTHOR_ID = `${SITE_URL}${AUTHOR_PATH}#person`;
+
+/** The site's author. Only facts the owner has confirmed: name, role and the work published here. */
+export function personSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": AUTHOR_ID,
+    name: AUTHOR_NAME,
+    url: `${SITE_URL}${AUTHOR_PATH}`,
+    jobTitle: "Founder and editor",
+    worksFor: { "@type": "Organization", name: SITE_NAME, url: SITE_URL }
   };
 }
 
@@ -17,7 +38,12 @@ export function websiteSchema() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: SITE_NAME,
-    url: SITE_URL
+    url: SITE_URL,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/cities/?q={search_term_string}` },
+      "query-input": "required name=search_term_string"
+    }
   };
 }
 
@@ -126,8 +152,9 @@ export function articleSchema(guide: ArticleInput) {
     dateModified: guide.dateModified ?? guide.datePublished,
     author: {
       "@type": "Person",
-      name: guide.author ?? "Shahid Saleem",
-      url: `${SITE_URL}/about/`
+      "@id": AUTHOR_ID,
+      name: guide.author ?? AUTHOR_NAME,
+      url: `${SITE_URL}${AUTHOR_PATH}`
     },
     ...(guide.image ? { image: `${SITE_URL}${guide.image}` } : {}),
     publisher: {

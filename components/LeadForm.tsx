@@ -87,7 +87,7 @@ function LeadFormInner({ city = "", state = "", compact = false, className = "" 
       <div className="space-y-1">
         <h2 className="font-display text-xl font-bold">Request local help</h2>
         <p className="text-[15px] text-ink/75">
-          Tell us what you need and we will share your request with a local professional.
+          Your message goes to RentX only. We reply by email with official resources for your area; we never pass your details to agents.
         </p>
       </div>
 

@@ -1,8 +1,8 @@
 # Site audit: http://localhost:3150
 
-Run: 2026-12-01T17:31:26.321Z
+Run: 2026-12-01T18:08:34.809Z
 
-- Pages crawled: 722 (indexable: 231, sitemap URLs: 231)
+- Pages crawled: 724 (indexable: 233, sitemap URLs: 233)
 - Deliberately noindex compare pages (not in sitemap): 490
 - Files and images checked: 1209
 - External links: not checked (use --external)

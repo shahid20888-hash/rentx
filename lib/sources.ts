@@ -57,5 +57,10 @@ export type SourceKey = keyof typeof SOURCES;
 export const ACS_TABLE_URLS = {
   rent: "https://data.census.gov/table/ACSDT5Y2024.B25064",
   homeValue: "https://data.census.gov/table/ACSDT5Y2024.B25077",
-  income: "https://data.census.gov/table/ACSDT5Y2024.B19013"
+  income: "https://data.census.gov/table/ACSDT5Y2024.B19013",
+  taxes: "https://data.census.gov/table/ACSDT5Y2024.B25103",
+  commute: "https://data.census.gov/table/ACSDT5Y2024.B08013",
+  commuteWorkers: "https://data.census.gov/table/ACSDT5Y2024.B08303",
+  burden: "https://data.census.gov/table/ACSDT5Y2024.B25070",
+  householdSize: "https://data.census.gov/table/ACSDT5Y2024.B25010"
 } as const;
