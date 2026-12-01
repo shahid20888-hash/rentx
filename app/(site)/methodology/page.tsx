@@ -10,7 +10,7 @@ import { usd } from "@/lib/metrics";
 
 export const metadata: Metadata = buildMetadata({
   title: "Methodology: where RentX numbers come from",
-  description: `Every RentX figure comes from BEA Regional Price Parities (${LATEST_RPP_YEAR}) or the Census American Community Survey (${ACS_PERIOD}). Sources, formulas and limits explained.`,
+  description: `Every RentX figure comes from BEA Regional Price Parities (${LATEST_RPP_YEAR}) or the Census ACS (${ACS_PERIOD}). Sources, formulas and limits explained.`,
   path: "/methodology/"
 });
 

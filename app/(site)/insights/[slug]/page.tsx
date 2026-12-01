@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: InsightPageProps): Promise<Me
     return { title: "Insight not found" };
   }
   return buildMetadata({
-    title: insight.meta.title,
+    title: insight.meta.seoTitle ?? insight.meta.title,
     description: insight.meta.description,
     path: `/insights/${insight.slug}/`,
     imagePath: `/images/og/insight-${insight.slug}.jpg`,

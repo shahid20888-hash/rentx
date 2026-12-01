@@ -40,8 +40,8 @@ function normalizeDescription(description: string) {
   // Use each page's own description. No shared boilerplate is appended:
   // identical text on every page reads as templated, low-value content.
   const cleaned = description.replace(/\s+/g, " ").trim();
-  if (cleaned.length <= 160) return cleaned;
-  const trimmed = cleaned.slice(0, 157);
+  if (cleaned.length <= 155) return cleaned;
+  const trimmed = cleaned.slice(0, 152);
   return `${trimmed.slice(0, trimmed.lastIndexOf(" ")).trim()}...`;
 }
 
@@ -60,8 +60,13 @@ export function buildMetadata({
   const canonical = url.pathname.endsWith("/") ? url.toString() : `${url.toString()}/`;
   const safeTitle = clampTitle(title);
 
+  // Keep the whole <title> within 60 characters: drop the site suffix before cutting the headline.
   const fullTitle = title
-    ? `${safeTitle} | ${SITE_NAME}`
+    ? `${title} | ${SITE_NAME}`.length <= 60
+      ? `${title} | ${SITE_NAME}`
+      : title.length <= 60
+        ? title
+        : safeTitle!
     : `${SITE_NAME} - Cost of Living in US Cities & States`;
   const resolvedImage = imagePath ?? "/og-default.png";
 

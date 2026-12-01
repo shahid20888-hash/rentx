@@ -23,6 +23,8 @@ export const INSIGHTS_PUBLISHED = true;
 export type InsightMeta = {
   slug: string;
   title: string;
+  /** Shorter <title> for search results when the headline is over 60 characters. */
+  seoTitle?: string;
   description: string;
   date: string;
   publishedAt?: string;
@@ -115,7 +117,7 @@ export const INSIGHTS: InsightDefinition[] = [
     meta: {
       slug: "moving-from-california-to-texas",
       title: "Moving From California to Texas: What Really Changes",
-      description: "BEA price levels and Census rents for California and Texas and four metro-to-metro moves, plus what the income tax and property tax trade means for renters and buyers.",
+      description: "BEA price levels and Census rents for California and Texas, four metro-to-metro moves, and the income tax versus property tax trade-off.",
       date: "2026-11-30",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-moving-from-california-to-texas.jpg",
@@ -131,7 +133,7 @@ export const INSIGHTS: InsightDefinition[] = [
     meta: {
       slug: "new-york-vs-florida-cost-of-living",
       title: "New York vs Florida: Miami Is Now Pricier Than New York",
-      description: "Florida is still cheaper than New York statewide, but in 2024 the Miami metro's price level passed New York's for the first time. Where the savings still hold.",
+      description: "Florida is still cheaper than New York statewide, but in 2024 Miami's price level passed New York's for the first time. Where the savings still hold.",
       date: "2026-11-30",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-new-york-vs-florida-cost-of-living.jpg",
@@ -211,6 +213,7 @@ export const INSIGHTS: InsightDefinition[] = [
     meta: {
       slug: "hud-approved-housing-counseling",
       title: "HUD-Approved Housing Counseling: What It Is and When It Is Free",
+      seoTitle: "HUD-Approved Housing Counseling: When It Is Free",
       description: "What HUD-approved counselors do, when counseling is free or required, how to find a legitimate agency, and where renters are most stretched.",
       date: "2026-11-30",
       author: "Shahid Saleem",
@@ -275,6 +278,7 @@ export const INSIGHTS: InsightDefinition[] = [
     meta: {
       slug: "first-time-buyer-programs-state-housing-finance-agencies",
       title: "First-Time Buyer Programs: Finding Your State Housing Finance Agency",
+      seoTitle: "First-Time Buyer Programs by State Housing Agency",
       description: "What state housing finance agencies offer first-time buyers, who qualifies, the conditions attached, and where home values are highest relative to income.",
       date: "2026-11-30",
       author: "Shahid Saleem",

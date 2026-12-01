@@ -10,7 +10,7 @@ import { Magazine } from "@/components/interactive/Magazine";
 export const metadata: Metadata = buildMetadata({
   title: "Insights: cost-of-living analysis from federal data",
   description:
-    "Original analysis of US prices, rents and incomes built on BEA and Census data: state rankings, rent vs buy, moving costs, and how to check agents and find free help.",
+    "Original analysis of US prices, rents and incomes from BEA and Census data: state rankings, rent vs buy, moving costs, and where to find free help.",
   path: "/insights/"
 });
 
