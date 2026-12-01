@@ -475,9 +475,9 @@
    1600
   ],
   "width": 1600,
-  "height": 1086,
-  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAsAA4BaJQBOj+ADCJGGSMgbsAD+6ydlLg95JX0ljWXGBWkK0v5/LOLMwrgcTBteU28UIfF7Q0/r1Fr1VKUFbaHuNzYHTvEBo/4pIzdsgAAA",
-  "alt": "The oceanfront, Virginia Beach, Virginia",
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACQAQCdASoQAAwAA4BaJQBOgBZK7ngA1n2GgAkA8eaDFqCdErKvHQP+GbMTAAAA",
+  "alt": "The oceanfront skyline, Virginia Beach, Virginia",
   "credit": "city-virginia-beach-va-hero"
  },
  "city-jacksonville-fl-hero": {
@@ -1464,7 +1464,7 @@
   ],
   "width": 1600,
   "height": 1067,
-  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJbACdH8AFXLt9wAAAM3xRyZTtveNZLlz1dtBQbEXdHd8zXT/XRrIqKTQYRwTPRaeUAMgklFSESIZjgtUs4paQAA=",
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJbACdAEfbm4wjq2gAP7f5sOJUn2CCVnSHp79fJ1i8VFHjKhV/xFvfIYpQwlFeJYN88B6nCPTrrzKJeaAAA==",
   "alt": "The Everglades, Florida",
   "credit": "state-florida-hero"
  },
@@ -2061,8 +2061,8 @@
    1600
   ],
   "width": 1600,
-  "height": 1160,
-  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJZgCdAEO5EojuEAA/kq39RiEJRQqnZ9gXx1V3rm9UW0cy+8oAWEplA2CG+XzYMHFEWorclKepttnBtJdXmdgYi2g054jpsd5DsLahWrC7B9KFe4AAA==",
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJYwCdAYv1NRZF4AA/o1nzOKjDCYUN3Q081owODhSvb3Rj0RDBlo8D2/j7ZOryS9FIAh+HuJ6ZSAmxc7whFsVlWTZQAAA",
   "alt": "Miami Beach",
   "credit": "cover-new-york-vs-florida-cost-of-living"
  },
@@ -2321,9 +2321,9 @@
    1600
   ],
   "width": 1600,
-  "height": 603,
-  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAYAA4BaJYwCdADNHMQhgAD5BZUxVlllPmLyb0seS9FQvKF1STnKkefHUL0T+kkkHzO208hcUoAA",
-  "alt": "A San Francisco cable car",
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJYgCdAC2pVxhUAD92gPo2t7mNM1y9/r54v32h3aCbl7ld6SHfty3N+RIY6+I78ClEA/Vf9d63OCz46G1HxalasI0GdygAAA=",
+  "alt": "Denver Union Station",
   "credit": "page-insights"
  },
  "page-about": {

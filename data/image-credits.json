@@ -433,11 +433,11 @@
  },
  "city-virginia-beach-va-hero": {
   "source": "Wikimedia Commons",
-  "title": "Virginia Beach from Fishing Pier.jpg",
-  "author": "SchuminWeb",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virginia_Beach_from_Fishing_Pier.jpg",
+  "title": "Virginia Beach from Back Bay National Wildlife Refuge 2019.jpg",
+  "author": "Antony-22",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virginia_Beach_from_Back_Bay_National_Wildlife_Refuge_2019.jpg",
   "changes": "Resized and converted to WebP",
   "usedOn": [
    "/city/virginia-beach-va/"
@@ -1345,11 +1345,11 @@
  },
  "state-florida-hero": {
   "source": "Wikimedia Commons",
-  "title": "Paddle through Everglades (53573059072).jpg",
+  "title": "Everglades Landscape (49833757502).jpg",
   "author": "evergladesnps",
   "license": "Public domain",
   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddle_through_Everglades_(53573059072).jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everglades_Landscape_(49833757502).jpg",
   "changes": "Resized and converted to WebP",
   "usedOn": [
    "/state/florida/"
@@ -1897,11 +1897,11 @@
  },
  "cover-new-york-vs-florida-cost-of-living": {
   "source": "Wikimedia Commons",
-  "title": "Scenically Yours, Skyline of Miami Beach Florida - DPLA - 295d2b70eb4340e0533ec7ab551a8cea.jpg",
-  "author": "U.S. Information Agency. Bureau of Policy and Programs. Exhibit Services. (1992 - 1994)",
-  "license": "Public domain",
-  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scenically_Yours,_Skyline_of_Miami_Beach_Florida_-_DPLA_-_295d2b70eb4340e0533ec7ab551a8cea.jpg",
+  "title": "Miami skyline across Biscayne Bay 01.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miami_skyline_across_Biscayne_Bay_01.jpg",
   "changes": "Resized and converted to WebP",
   "usedOn": [
    "/insights/new-york-vs-florida-cost-of-living/"
@@ -2137,11 +2137,11 @@
  },
  "page-insights": {
   "source": "Wikimedia Commons",
-  "title": "Strip photo of San Francisco Cable Car 10.jpg",
-  "author": "Dllu",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strip_photo_of_San_Francisco_Cable_Car_10.jpg",
+  "title": "Private cars at Union Station - Denver - June 2022 - Sarah Stierch.jpg",
+  "author": "Missvain",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Private_cars_at_Union_Station_-_Denver_-_June_2022_-_Sarah_Stierch.jpg",
   "changes": "Resized and converted to WebP",
   "usedOn": [
    "/insights/"

@@ -52,7 +52,7 @@ const overrides = readJson(OVERRIDES, {});
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- AdSense-safe filter ----------
-const BAD = /\b(protest|riot|rally|march(?:ers)?|demonstrat|police|swat|crime|shooting|gun|rifle|weapon|military|army|soldier|war|tank|fire|wildfire|burn|smoke|flood|hurricane|tornado|storm damage|damage|destroy|ruin|collapse|crash|accident|wreck|disaster|explosion|funeral|cemetery|grave|memorial|tomb|prison|jail|homeless|nude|naked|topless|beach party|bikini|logo|brand|advert|billboard|sign\b|map\b|diagram|chart|graph|flag|seal of|coat of arms|stamp|poster|screenshot|meme|text|banner|kid|child|children|baby|school bus|election|campaign|trump|biden|obama|church service|mosque|synagogue|temple|night club|bar\b|casino|strip club|drunk|tattoo|blood|dead|death|cows? slaughter|zoo animal|highway system|postcard|post card|illustration|drawing|painting|mural|u-haul|uhaul|ryder|penske|pub|tavern|brewery|liquor|lava|eruption|volcan|habs|haer|18\d\d|19[0-5]\d|oil on canvas|watercolor|lithograph|engraving|relief map|topographic|spider|fish|insect|bird|snake|frog|toad|lizard|butterfly|moth|beetle|bee|post office|antenna|radio tower|interior|office|lobby|room\b|bird's-eye|birds-eye|birdseye|traffic|parking|fitness|gym|bank of america|chase bank|walmart|target store|mcdonald|starbucks|ambulance|fire truck|fighter|jet\b|aircraft|airplane|f-\d\d|thunderbirds|blue angels|santa|speedo|marathon|parade|festival|crowd|people|portrait|woman|women|\bman\b|\bmen\b|girl|boy|student|wedding|concert|hallway|corridor|tunnel|cave|store front|storefront|shop\b|restaurant|hotel room|selfie|team)/i;
+const BAD = /\b(protest|riot|rally|march(?:ers)?|demonstrat|police|swat|crime|shooting|gun|rifle|weapon|military|army|soldier|war|tank|fire|wildfire|burn|smoke|flood|hurricane|tornado|storm damage|damage|destroy|ruin|collapse|crash|accident|wreck|disaster|explosion|funeral|cemetery|grave|memorial|tomb|prison|jail|homeless|nude|naked|topless|beach party|bikini|logo|brand|advert|billboard|sign\b|map\b|diagram|chart|graph|flag|seal of|coat of arms|stamp|poster|screenshot|meme|text|banner|kid|child|children|baby|school bus|election|campaign|trump|biden|obama|church service|mosque|synagogue|temple|night club|bar\b|casino|strip club|drunk|tattoo|blood|dead|death|cows? slaughter|zoo animal|highway system|postcard|post card|illustration|drawing|painting|mural|u-haul|uhaul|ryder|penske|pub|tavern|brewery|liquor|lava|eruption|volcan|habs|haer|18\d\d|19[0-5]\d|oil on canvas|watercolor|lithograph|engraving|relief map|topographic|spider|fish|insect|bird|snake|frog|toad|lizard|butterfly|moth|beetle|bee|post office|antenna|radio tower|interior|office|lobby|room\b|bird's-eye|birds-eye|birdseye|traffic|parking|fitness|gym|bank of america|chase bank|walmart|target store|mcdonald|starbucks|ambulance|fire truck|fighter|jet\b|aircraft|airplane|f-\d\d|thunderbirds|blue angels|santa|speedo|marathon|parade|festival|crowd|people|portrait|woman|women|\bman\b|\bmen\b|girl|boy|student|wedding|concert|hallway|corridor|tunnel|cave|store front|storefront|shop\b|restaurant|hotel room|selfie|team|paddl|kayak|canoe|swimmer|sunbath|dpla|scenically yours)/i;
 
 // ---------- Wikimedia Commons ----------
 // commons.wikimedia.org/w/api.php is unreachable from some networks, so search goes through the
@@ -247,7 +247,7 @@ const CITY_HERO_LANDMARKS = {
   "raleigh-nc": ["Raleigh North Carolina downtown skyline", "Raleigh", "Downtown"],
   "jackson-ms": ["Mississippi State Capitol Jackson", "Mississippi State Capitol", "The Mississippi State Capitol"],
   "syracuse-ny": ["Clinton Square Syracuse", "Clinton Square", "Clinton Square"],
-  "virginia-beach-va": ["Virginia Beach oceanfront boardwalk", "Virginia Beach", "The oceanfront"],
+  "virginia-beach-va": ["Virginia Beach oceanfront skyline", "Virginia Beach", "The oceanfront skyline"],
   "charleston-sc": ["Ravenel Bridge Charleston", "Ravenel", "The Ravenel Bridge"],
   "durham-nc": ["American Tobacco Campus Durham", "American Tobacco", "The American Tobacco Campus"],
   "oxnard-ca": ["Channel Islands Harbor Oxnard", "Channel Islands Harbor", "Channel Islands Harbor"],
@@ -288,7 +288,7 @@ const PAGE_HEROES = [
   ["cities", "Seattle skyline Mount Rainier", "Seattle", "Seattle with Mount Rainier"],
   ["states", "Monument Valley", "Monument Valley", "Monument Valley on the Arizona–Utah border"],
   ["compare", "Brooklyn Bridge Manhattan", "Brooklyn Bridge", "The Brooklyn Bridge and Manhattan"],
-  ["insights", "San Francisco cable car", "cable car", "A San Francisco cable car"],
+  ["insights", "Denver Union Station", "Union Station", "Denver Union Station"],
   ["guides", "Blue Ridge Mountains overlook", "Blue Ridge", "The Blue Ridge Mountains"],
   ["about", "Grand Canyon", "Grand Canyon", "The Grand Canyon"],
   ["contact", "Savannah Georgia historic district", "Savannah", "Savannah's historic district"],
