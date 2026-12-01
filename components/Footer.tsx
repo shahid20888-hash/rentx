@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Route } from "next";
 import { Container } from "./Container";
 
 const columns = [
@@ -31,7 +32,8 @@ const columns = [
       { href: "/disclaimer", label: "Disclaimer" },
       { href: "/cookie-policy", label: "Cookie policy" },
       { href: "/advertising-disclosure", label: "Advertising disclosure" },
-      { href: "/dmca", label: "DMCA" }
+      { href: "/dmca", label: "DMCA" },
+      { href: "/image-credits", label: "Image credits" }
     ]
   }
 ] as const;
@@ -43,24 +45,40 @@ function SocialIcon({ href, label, children }: { href: string; label: string; ch
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
-      className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-white/80 transition hover:border-white/40 hover:text-white"
+      className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white/80 transition hover:border-white/40 hover:text-white"
     >
       {children}
     </a>
   );
 }
 
-export function Footer() {
+type FooterProps = { strip?: { href: string; label: string; thumb: string | null }[] };
+
+export function Footer({ strip = [] }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="mt-20 bg-ink text-white/75">
-      <Container className="py-14">
+    <footer className="mt-24 bg-ink text-white/75">
+      {strip.length > 0 && (
+        <div className="grid grid-cols-3 sm:grid-cols-6" aria-label="Popular cities">
+          {strip.map((s) => (
+            <Link key={s.href} href={s.href as Route} className="group relative block aspect-[4/3] overflow-hidden no-underline">
+              {s.thumb && (
+                // eslint-disable-next-line @next/next/no-img-element -- pre-sized thumbnail
+                <img src={s.thumb} alt="" width={400} height={300} loading="lazy" className="h-full w-full object-cover opacity-80 transition duration-500 group-hover:scale-105 group-hover:opacity-100" />
+              )}
+              <span aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />
+              <span className="absolute bottom-2 left-3 text-sm font-semibold text-white">{s.label}</span>
+            </Link>
+          ))}
+        </div>
+      )}
+      <Container className="py-16">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="max-w-sm space-y-4">
             <Link href="/" className="flex items-center gap-2.5 no-underline">
-              <Image src="/logo-rentx.png" alt="" width={36} height={36} className="rounded-lg" />
-              <span className="font-display text-xl font-extrabold tracking-tight text-white">RentX</span>
+              <Image src="/logo-rentx.png" alt="" width={36} height={36} className="rounded-xl" />
+              <span className="font-display text-2xl font-semibold tracking-tight text-white">RentX</span>
             </Link>
             <p className="text-[15px] leading-relaxed">
               An independent guide to what it costs to live across the United States. Compare cities and
@@ -87,11 +105,11 @@ export function Footer() {
 
           {columns.map((column) => (
             <div key={column.title}>
-              <h2 className="mb-4 font-display text-base font-bold text-white">{column.title}</h2>
+              <h2 className="mb-4 text-[13px] font-bold uppercase tracking-[0.14em] text-white/60">{column.title}</h2>
               <ul className="space-y-2.5 text-[15px]">
                 {column.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="no-underline transition hover:text-white">
+                    <Link href={link.href} className="inline-block py-0.5 no-underline transition hover:text-white">
                       {link.label}
                     </Link>
                   </li>

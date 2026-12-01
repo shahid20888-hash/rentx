@@ -23,7 +23,7 @@ export function indexSentence(value: number) {
 export function IndexMeter({ value, label, size = "md" }: IndexMeterProps) {
   const pct = Math.max(2, Math.min(100, (value / SCALE_MAX) * 100));
   const tone = indexTone(value);
-  const fill = tone === "amber" ? "bg-amber" : tone === "sign" ? "bg-sign" : "bg-ink/50";
+  const fill = tone === "amber" ? "bg-pricier" : tone === "sign" ? "bg-cheaper" : "bg-ink/40";
   const height = size === "sm" ? "h-1.5" : "h-2.5";
 
   return (

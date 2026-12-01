@@ -3,6 +3,8 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Container } from "@/components/Container";
 import { buildMetadata } from "@/lib/seo";
+import { popularShortcuts } from "@/lib/searchItems";
+import { NavigationListener } from "@/components/interactive/MorphLink";
 
 export const metadata: Metadata = buildMetadata({
   title: "RentX Cost of Living Explorer",
@@ -17,12 +19,14 @@ export default function SiteLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-screen flex-col bg-paper text-ink">
-      <Header />
-      <main className="flex-1 py-10 sm:py-14">
+    <div className="flex min-h-screen flex-col bg-surface text-ink">
+      <Header shortcuts={popularShortcuts()} />
+      {/* Fixed header is 64/72px tall; photo heroes pull themselves up underneath it with -mt-*. */}
+      <main className="flex-1 pb-10 pt-24 sm:pt-28">
         <Container>{children}</Container>
       </main>
-      <Footer />
+      <Footer strip={popularShortcuts()} />
+      <NavigationListener />
     </div>
   );
 }
