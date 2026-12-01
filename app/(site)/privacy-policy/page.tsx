@@ -10,7 +10,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = "April 27, 2026";
+  const lastUpdated = "December 1, 2026";
 
   return (
     <div className="space-y-10">
@@ -49,6 +49,31 @@ export default function PrivacyPolicyPage() {
           <h2 className="font-display text-xl font-bold">Advertising, Cookies, and Consent</h2>
           <p>
             RentX may use advertising and analytics technologies, including cookies, to support free access to our content. You can manage cookies through browser settings at any time.
+          </p>
+          <p>
+            RentX shows ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads
+            based on your prior visits to this website or other websites. Google&apos;s use of advertising cookies enables
+            it and its partners to serve ads to you based on your visits to RentX and other sites on the Internet.
+          </p>
+          <p>
+            You can opt out of personalized advertising by visiting Google&apos;s{" "}
+            <a className="text-link" href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+              Ads Settings
+            </a>
+            , and you can opt out of some third-party vendors&apos; use of cookies for personalized advertising at{" "}
+            <a className="text-link" href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">
+              aboutads.info
+            </a>
+            . Google explains how it uses information from sites that use its services in{" "}
+            <a className="text-link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+              How Google uses information from sites or apps that use our services
+            </a>
+            .
+          </p>
+          <p>
+            Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent through a
+            Google-certified consent message before advertising or analytics cookies are used. You can change your choice
+            at any time through the privacy and cookie settings link that message provides.
           </p>
           <p>
             For cookie details, review our <Link className="text-link" href="/cookie-policy">Cookie Policy</Link>. For ad and content standards, see our{" "}
