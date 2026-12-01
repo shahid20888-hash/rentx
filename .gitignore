@@ -31,3 +31,6 @@ Thumbs.db
 *.tsbuildinfo
 out/
 .env*.local
+
+# Local prompt/notes files (kept outside the repo in ../rentx-notes)
+CLAUDE-CODE-*.md

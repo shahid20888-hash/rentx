@@ -7,13 +7,3 @@ export function normalizeSlug(value: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-export function buildStateSlug(stateName: string): string {
-  return normalizeSlug(stateName);
-}
-
-export function buildCitySlug(cityName: string, stateCode: string): string {
-  const cityPart = normalizeSlug(cityName);
-  const codePart = stateCode.trim().toLowerCase();
-  return `${cityPart}-${codePart}`;
-}
-

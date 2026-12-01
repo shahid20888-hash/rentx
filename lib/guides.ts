@@ -92,13 +92,6 @@ export const GUIDES: GuideDefinition[] = [
   }
 ];
 
-export function getLatestGuides(limit = 3): GuideMeta[] {
-  return [...GUIDES]
-    .sort((a, b) => (a.meta.date < b.meta.date ? 1 : -1))
-    .slice(0, limit)
-    .map((guide) => guide.meta);
-}
-
 export function getGuideBySlug(slug: string): GuideDefinition | undefined {
   return GUIDES.find((guide) => guide.slug === slug);
 }

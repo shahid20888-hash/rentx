@@ -41,36 +41,6 @@ export function breadcrumbSchema(items: BreadcrumbItem[]) {
   };
 }
 
-export function webPageSchema({
-  name,
-  description,
-  path,
-  type = "WebPage"
-}: {
-  name: string;
-  description: string;
-  path: string;
-  type?: string;
-}) {
-  const url = `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
-  return {
-    "@context": "https://schema.org",
-    "@type": type,
-    name,
-    description,
-    url,
-    publisher: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: SITE_URL,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE_URL}/logo-rentx.png`
-      }
-    }
-  };
-}
-
 type FaqItem = {
   question: string;
   answer: string;
@@ -169,26 +139,6 @@ export function articleSchema(guide: ArticleInput) {
         url: `${SITE_URL}/logo-rentx.png`
       }
     }
-  };
-}
-
-export function statePageSchema(state: { name: string; slug: string }, cities: { cityName: string; slug: string }[]) {
-  const url = `${SITE_URL}/state/${state.slug}/`;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "AdministrativeArea",
-    name: state.name,
-    address: {
-      "@type": "PostalAddress",
-      addressCountry: "US"
-    },
-    url,
-    containsPlace: cities.map((city) => ({
-      "@type": "City",
-      name: city.cityName,
-      url: `${SITE_URL}/city/${city.slug}/`
-    }))
   };
 }
 

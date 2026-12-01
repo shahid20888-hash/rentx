@@ -51,9 +51,3 @@ export function allCredits(): { id: string; credit: Credit }[] {
     .map(([id, credit]) => ({ id, credit }))
     .sort((a, b) => a.id.localeCompare(b.id));
 }
-
-/** One-line credit, e.g. "Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons". */
-export function creditLine(c: Credit): string {
-  const via = c.source === "Pexels" ? "on Pexels" : `via ${c.source}`;
-  return `Photo: ${c.author}, ${c.license} ${via}`;
-}

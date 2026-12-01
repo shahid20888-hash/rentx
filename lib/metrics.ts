@@ -1,5 +1,5 @@
 import type { AcsFigures, City, PriceParities, RppHistory, State } from "./data";
-import { CITIES, STATES, US_ACS } from "./data";
+import { CITIES, STATES } from "./data";
 
 /**
  * Figures calculated from the source data. Each function documents its formula; /methodology
@@ -24,19 +24,6 @@ export function priceToRent(acs: AcsFigures): number | null {
 /** Income adjusted for local prices: median income / (all-items RPP / 100). In "US-average dollars". */
 export function priceAdjustedIncome(acs: AcsFigures, rpp: PriceParities): number {
   return acs.medianIncome / (rpp.all / 100);
-}
-
-/** A dollar amount as an index against the US figure (US = 100). */
-export function dollarIndex(value: number, usValue: number): number {
-  return Math.round((value / usValue) * 1000) / 10;
-}
-
-export function rentIndex(acs: AcsFigures): number {
-  return dollarIndex(acs.medianRent, US_ACS.medianRent);
-}
-
-export function homeValueIndex(acs: AcsFigures): number | null {
-  return acs.medianHomeValue && US_ACS.medianHomeValue ? dollarIndex(acs.medianHomeValue, US_ACS.medianHomeValue) : null;
 }
 
 /** Percent difference of a vs b, rounded to whole percent: (a - b) / b x 100. */
@@ -83,8 +70,6 @@ export function milesBetween(a: { lat: number; lng: number }, b: { lat: number; 
 /** Format helpers shared by pages. */
 export const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 export const num = new Intl.NumberFormat("en-US");
-export const pct = (n: number, digits = 0) => `${(n * 100).toFixed(digits)}%`;
-export const idx = (n: number) => n.toFixed(1);
 
 /** Choices for the budget translator: every state and every city's metro, with their price parities. */
 export function budgetOrigins() {

@@ -7,7 +7,7 @@ type IndexMeterProps = {
 // Scale runs 0–200 so the US average (100) always sits in the middle.
 const SCALE_MAX = 200;
 
-export function indexTone(value: number) {
+function indexTone(value: number) {
   if (value >= 101) return "amber" as const;
   if (value <= 99) return "sign" as const;
   return "neutral" as const;

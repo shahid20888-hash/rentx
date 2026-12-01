@@ -114,8 +114,3 @@ export function getCitiesByStateSlug(stateSlug: string): City[] {
 export function getCityBySlug(slug: string): City | undefined {
   return CITIES.find((city) => city.slug === slug);
 }
-
-/** The overall price level used for rankings: the metro's BEA all-items parity. */
-export function cityIndex(city: City): number {
-  return city.metro.rpp.all;
-}
