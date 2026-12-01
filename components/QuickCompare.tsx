@@ -22,7 +22,7 @@ const LEVELS: [string, number][] = [
 function change(a: number, b: number) {
   const p = Math.round(((b - a) / a) * 1000) / 10;
   if (Math.abs(p) < 0.5) return { text: "Same", cls: "text-muted" };
-  return { text: `${p > 0 ? "+" : "−"}${Math.abs(p).toFixed(1)}%`, cls: p > 0 ? "text-amber-ink" : "text-sign" };
+  return { text: `${p > 0 ? "+" : "−"}${Math.abs(p).toFixed(1)}%`, cls: p > 0 ? "text-pricier-ink" : "text-cheaper-ink" };
 }
 
 /**

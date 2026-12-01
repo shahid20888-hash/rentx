@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Route } from "next";
 import { Button } from "./ui/Button";
@@ -14,6 +14,12 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
   const [fromSlug, setFromSlug] = useState<string>("");
   const [toSlug, setToSlug] = useState<string>("");
   const [error, setError] = useState<string>("");
+
+  // Prefill from ?from= (the "Compare" button in a city's quick view links here).
+  useEffect(() => {
+    const from = new URLSearchParams(window.location.search).get("from");
+    if (from && cities.some((c) => c.slug === from)) setFromSlug(from);
+  }, [cities]);
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();

@@ -1,255 +1,335 @@
 import Link from "next/link";
-import type { Metadata } from "next";
-import { LATEST_RPP_YEAR, getCities, getStates, getCitiesByStateSlug } from "@/lib/data";
-import { SourceNote } from "@/components/SourceNote";
-import { getLatestGuides } from "@/lib/guides";
+import type { Metadata, Route } from "next";
+import { CITIES, LATEST_RPP_YEAR, STATES, getCityBySlug } from "@/lib/data";
+import { buildMetadata } from "@/lib/seo";
 import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
-import { CityCard } from "@/components/CityCard";
-import { StateCard } from "@/components/StateCard";
-import { SearchBar } from "@/components/SearchBar";
+import { GUIDES } from "@/lib/guides";
+import { citySummary, stateSummary } from "@/lib/placeSummary";
+import { cityHero, getPhoto, lifestyle } from "@/lib/photos";
+import { TOPIC_LABEL, guideCover, insightCover, readingMinutes } from "@/lib/articleInfo";
+import usMap from "@/lib/generated/us-states-paths.json";
+import { PageHero } from "@/components/PageHero";
+import { Photo } from "@/components/Photo";
+import { HeroSearch } from "@/components/interactive/HeroSearch";
+import { CountUp } from "@/components/interactive/CountUp";
+import { PlaceCard } from "@/components/interactive/PlaceCard";
+import { USMap } from "@/components/interactive/USMap";
+import { RankToggle } from "@/components/interactive/RankToggle";
+import { MorphLink } from "@/components/interactive/MorphLink";
 import { CompareWidget } from "@/components/CompareWidget";
-import { IndexMeter, indexSentence } from "@/components/IndexMeter";
+import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOT_HOME } from "@/lib/ads";
-import { buildMetadata } from "@/lib/seo";
+import { secondaryButtonClass } from "@/components/ui/Button";
 
 export const metadata: Metadata = buildMetadata({
   title: "Compare the cost of living in US cities",
   description:
-    "Compare price levels, rents, home values and incomes in the 100 largest US metros and all 50 states, using BEA and Census data.",
+    "Compare price levels, rents, home values and incomes in the 100 largest US metros and all 50 states, using official BEA and Census data.",
   path: "/"
 });
 
+const FEATURED_CITIES = ["austin-tx", "miami-fl", "denver-co", "seattle-wa", "nashville-tn", "chicago-il", "phoenix-az", "boston-ma", "raleigh-nc", "san-diego-ca"];
+const QUICK = ["austin-tx", "miami-fl", "denver-co", "seattle-wa", "nashville-tn"];
+const PAIRS: [string, string][] = [
+  ["san-francisco-ca", "austin-tx"],
+  ["new-york-ny", "miami-fl"],
+  ["los-angeles-ca", "phoenix-az"]
+];
+
 export default function HomePage() {
-  const cities = getCities();
-  const states = getStates();
-  const ranked = [...cities].sort((a, b) => a.metro.rpp.all - b.metro.rpp.all);
-  const furthest = ranked.slice(0, 3);
-  const popularCities = cities.slice(0, 6);
-  const latestGuides = getLatestGuides(3);
-  const featuredInsights = INSIGHTS_PUBLISHED ? INSIGHTS.slice(0, 6) : [];
+  const quick = QUICK.map((s) => getCityBySlug(s)).filter((c): c is NonNullable<typeof c> => Boolean(c)).map((c) => ({ label: `${c.cityName}, ${c.stateCode}`, href: `/city/${c.slug}/` }));
+  const featured = FEATURED_CITIES.map((s) => getCityBySlug(s)).filter((c): c is NonNullable<typeof c> => Boolean(c)).map(citySummary);
+  const ranked = [...CITIES].filter((c) => c.slug !== "cambridge-ma").sort((a, b) => a.metro.rpp.all - b.metro.rpp.all);
+  const cheapest = ranked.slice(0, 8).map(citySummary);
+  const priciest = ranked.slice(-8).reverse().map(citySummary);
+
+  const stateByName = new Map(STATES.map((s) => [s.name, s]));
+  const mapStates = Object.entries(usMap.states)
+    .map(([, v]) => {
+      const s = stateByName.get(v.name);
+      return s ? { code: s.code, d: v.d, cx: v.cx, cy: v.cy, place: stateSummary(s) } : null;
+    })
+    .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+  const insights = INSIGHTS_PUBLISHED ? INSIGHTS : [];
+  const [lead, ...rest] = insights;
+  const heroPhoto = getPhoto("page-home") ?? cityHero("chicago-il");
+  const lifestylePhoto = lifestyle("moving-family") ?? getPhoto("cover-hidden-costs-of-moving-to-another-state");
+
+  const faqs = [
+    {
+      question: "Where do RentX numbers come from?",
+      answer: `Price levels are the Bureau of Economic Analysis's regional price parities for ${LATEST_RPP_YEAR}. Rents, home values and incomes are Census Bureau American Community Survey 5-year estimates for 2020–2024. Nothing is estimated or typed in by hand.`
+    },
+    {
+      question: "What does a price level of 100 mean?",
+      answer: "100 is the US average. A city at 110 is about 10% more expensive than average for the same goods and services; one at 90 is about 10% cheaper."
+    },
+    {
+      question: "Which cities does RentX cover?",
+      answer: `The main city of each of the 100 largest US metro areas, plus Cambridge, MA and Boulder, CO (${CITIES.length} in total), and all 50 states plus the District of Columbia.`
+    },
+    {
+      question: "Do the numbers include taxes?",
+      answer: "No. Price levels cover goods and services only. State income, sales and property taxes are separate, so check them for any move you are planning."
+    },
+    {
+      question: "Is RentX free?",
+      answer: "Yes. RentX is free to use and supported by advertising. Advertisers have no say in rankings or articles."
+    }
+  ];
 
   return (
-    <div className="space-y-20">
-      {/* Hero: the road sign */}
-      <section className="grid gap-5 lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)]">
-        <div className="sign-panel animate-sign-in px-6 py-10 sm:px-12 sm:py-14">
-          <h1 className="max-w-[16ch] font-display text-[2.5rem] font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
-            What will life cost in your next city?
-          </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
-            RentX compares prices, rents and incomes in {cities.length} US cities and all 50 states using official BEA and
-            Census data, measured against a national average of 100.
-          </p>
-          <div className="mt-8 max-w-xl">
-            <SearchBar variant="dark" />
+    <div className="space-y-16 sm:space-y-28">
+      {/* 1. Photo hero with search */}
+      <PageHero
+        photo={heroPhoto}
+        size="tall"
+        eyebrow="US cost of living, from official data"
+        title="Find a city you can afford to love."
+        lead={`Compare prices, rents and incomes across ${CITIES.length} US cities and every state, before you pack a single box.`}
+      >
+        <div className="max-w-2xl">
+          <HeroSearch quick={quick} />
+        </div>
+        <dl className="mt-8 grid max-w-xl grid-cols-3 gap-4 border-t border-white/20 pt-6">
+          <div>
+            <dt className="text-sm text-white/75">States + DC</dt>
+            <dd className="font-display text-3xl font-semibold sm:text-4xl">
+              <CountUp value={STATES.length} />
+            </dd>
           </div>
-        </div>
+          <div>
+            <dt className="text-sm text-white/75">Cities</dt>
+            <dd className="font-display text-3xl font-semibold sm:text-4xl">
+              <CountUp value={CITIES.length} />
+            </dd>
+          </div>
+          <div>
+            <dt className="text-sm text-white/75">Data</dt>
+            <dd className="pt-1.5 text-[15px] font-semibold leading-snug">Official BEA &amp; Census</dd>
+          </div>
+        </dl>
+      </PageHero>
 
-        <aside
-          aria-labelledby="furthest-heading"
-          className="animate-sign-in-late flex flex-col rounded-sign bg-ink p-6 text-white sm:p-8"
-        >
-          <h2 id="furthest-heading" className="font-display text-xl font-bold text-white">
-            Where your dollar goes furthest
-          </h2>
-          <p className="mt-1 text-sm text-white/75">Lowest overall price level among the cities we track (BEA {LATEST_RPP_YEAR})</p>
-          <ol className="mt-6 flex-1 divide-y divide-white/10">
-            {furthest.map((city) => (
-              <li key={city.slug}>
-                <Link
-                  href={`/city/${city.slug}`}
-                  className="flex items-center justify-between gap-4 py-4 no-underline hover:text-amber"
-                >
-                  <span>
-                    <span className="block font-display text-lg font-bold">{city.cityName}</span>
-                    <span className="text-sm text-white/75">{indexSentence(city.metro.rpp.all)}</span>
-                  </span>
-                  <span className="font-display text-3xl font-extrabold">{city.metro.rpp.all.toFixed(1)}</span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-          <Link href="/cities" className="mt-4 text-sm font-semibold text-amber underline-offset-4 hover:underline">
-            See every city ranked
-          </Link>
-        </aside>
-      </section>
-
-      {/* How to read the numbers */}
-      <section aria-labelledby="read-heading" className="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-center">
-        <div>
-          <h2 id="read-heading" className="section-title">
-            How to read a cost index
-          </h2>
-          <p className="mt-3 max-w-md text-[16px] leading-relaxed text-ink/80">
-            Price levels on RentX are the Bureau of Economic Analysis&apos;s regional price parities, where the US average
-            is 100. A metro at 125 is about a quarter more expensive than average; one at 90 is about a tenth cheaper.
-          </p>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-3">
-          {[
-            { value: 88, title: "Below 100", text: "Cheaper than average. Shown in green." },
-            { value: 100, title: "Exactly 100", text: "Right on the US average." },
-            { value: 135, title: "Above 100", text: "Pricier than average. Shown in amber." }
-          ].map((item) => (
-            <div key={item.title} className="rounded-xl border border-line bg-white p-5">
-              <p className="font-display text-lg font-bold text-ink">{item.title}</p>
-              <p className="mb-5 mt-1 text-sm text-muted">{item.text}</p>
-              <IndexMeter value={item.value} size="sm" label={`Example ${item.value}`} />
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Popular cities */}
-      <section aria-labelledby="popular-heading" className="space-y-6">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="popular-heading" className="section-title">
-            The largest metros
-          </h2>
-          <Link href="/cities" className="text-link text-[15px]">
-            All {cities.length} cities
+      {/* 2. Explore cities */}
+      <section aria-labelledby="explore-heading">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Explore</p>
+            <h2 id="explore-heading" className="section-title mt-2">
+              Cities people are moving to
+            </h2>
+          </div>
+          <Link href="/cities" className={secondaryButtonClass}>
+            See all {CITIES.length} cities
           </Link>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {popularCities.map((city) => (
-            <CityCard
-              key={city.slug}
-              name={city.cityName}
-              stateCode={city.stateCode}
-              slug={city.slug}
-              costIndex={city.metro.rpp.all}
-            />
+        <ul className="no-scrollbar full-bleed mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-4 sm:scroll-px-[max(1.5rem,calc((100vw_-_1240px)/2_+_2rem))] sm:px-[max(1.5rem,calc((100vw_-_1240px)/2_+_2rem))]">
+          {featured.map((p, i) => (
+            <li key={p.slug} className="w-[72vw] max-w-[300px] shrink-0 snap-start sm:w-[280px]">
+              <PlaceCard place={p} variant="tall" priority={i < 2} />
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
-      <CompareWidget cities={cities.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
-
-      {/* Full ranking: the densest, most useful view of the data */}
-      <section aria-labelledby="ranking-heading" className="space-y-6">
-        <div>
-          <h2 id="ranking-heading" className="section-title">
-            Every city, from most to least affordable
-          </h2>
-          <p className="mt-2 max-w-2xl text-[16px] text-ink/75">
-            Overall price level of each city&apos;s metro area in {LATEST_RPP_YEAR}. Open a city for rents, incomes and the
-            full category breakdown.
-          </p>
-          <SourceNote sources={["bea"]} className="mt-2" />
+      {/* 3. Interactive map */}
+      <section aria-labelledby="map-heading">
+        <p className="eyebrow">Map</p>
+        <h2 id="map-heading" className="section-title mt-2">
+          Prices across the country
+        </h2>
+        <p className="mt-3 max-w-2xl text-[17px] text-ink/75">
+          Each state is coloured by BEA&apos;s {LATEST_RPP_YEAR} overall price level. Green is cheaper than the US average, orange is
+          pricier.
+        </p>
+        <div className="mt-8">
+          <USMap states={mapStates} viewBox={usMap.viewBox} />
         </div>
-        <div className="overflow-hidden rounded-xl border border-line bg-white">
-          <table className="w-full text-left text-[15px]">
-            <thead className="border-b border-line bg-paper text-sm text-muted">
-              <tr>
-                <th scope="col" className="w-14 px-4 py-3 font-semibold">
-                  Rank
-                </th>
-                <th scope="col" className="px-4 py-3 font-semibold">
-                  City
-                </th>
-                <th scope="col" className="hidden w-1/3 px-4 py-3 font-semibold md:table-cell">
-                  Compared with US average
-                </th>
-                <th scope="col" className="w-24 px-4 py-3 text-right font-semibold">
-                  Price level
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-line">
-              {ranked.map((city, index) => (
-                <tr key={city.slug} className="hover:bg-paper/70">
-                  <td className="px-4 py-3 text-muted">{index + 1}</td>
-                  <td className="px-4 py-3">
-                    <Link href={`/city/${city.slug}`} className="font-semibold text-ink no-underline hover:text-sign">
-                      {city.cityName}, {city.stateCode}
-                    </Link>
-                  </td>
-                  <td className="hidden px-4 py-3 md:table-cell">
-                    <IndexMeter value={city.metro.rpp.all} size="sm" label={city.cityName} />
-                  </td>
-                  <td className="px-4 py-3 text-right font-display text-lg font-extrabold">{city.metro.rpp.all.toFixed(1)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <p className="mt-4 text-sm text-muted">
+          Boundaries: U.S. Census Bureau cartographic boundary files (public domain). Prices:{" "}
+          <Link href="/methodology" className="text-muted underline underline-offset-2 hover:text-brand">
+            BEA Regional Price Parities {LATEST_RPP_YEAR}
+          </Link>
+          .
+        </p>
       </section>
 
       <AdSlot slot={AD_SLOT_HOME} />
 
-      {/* States */}
-      <section aria-labelledby="states-heading" className="space-y-6">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="states-heading" className="section-title">
-            Browse by state
-          </h2>
-          <Link href="/states" className="text-link text-[15px]">
-            All states
-          </Link>
-        </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {states.map((state) => (
-            <StateCard
-              key={state.slug}
-              name={state.name}
-              code={state.code}
-              slug={state.slug}
-              cityCount={getCitiesByStateSlug(state.slug).length}
-            />
-          ))}
+      {/* 4. Cheapest vs priciest */}
+      <section aria-labelledby="rank-heading" className="full-bleed bg-mist py-20">
+        <div className="mx-auto max-w-site px-5 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Rankings</p>
+              <h2 id="rank-heading" className="section-title mt-2">
+                Cheapest and priciest big metros
+              </h2>
+            </div>
+            <Link href={"/cities/?view=table" as Route} className={secondaryButtonClass}>
+              Full ranking table
+            </Link>
+          </div>
+          <div className="mt-8">
+            <RankToggle cheapest={cheapest} priciest={priciest} />
+          </div>
         </div>
       </section>
 
-      {featuredInsights.length > 0 && (
-        <section aria-labelledby="insights-heading" className="space-y-6">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <h2 id="insights-heading" className="section-title">
-              What the data shows
-            </h2>
-            <Link href="/insights" className="text-link text-[15px]">
+      {/* 5. Lifestyle band */}
+      <section aria-labelledby="plan-heading" className="grid items-center gap-8 overflow-hidden rounded-[28px] bg-ink text-white lg:grid-cols-2">
+        <div className="relative aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[420px]">
+          <Photo photo={lifestylePhoto} sizes="(min-width: 1024px) 620px, 100vw" fill credit="overlay" />
+        </div>
+        <div className="px-6 pb-10 lg:px-4 lg:py-14 lg:pr-12">
+          <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-white/70">Planning a move?</p>
+          <h2 id="plan-heading" className="mt-3 font-display text-4xl font-semibold leading-tight text-white sm:text-5xl">
+            Know what your budget looks like there.
+          </h2>
+          <p className="mt-4 max-w-md text-lg leading-relaxed text-white/85">
+            Enter what you spend now and RentX scales it with the destination&apos;s rent and price levels. Then compare any two cities
+            side by side.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link href={"/city/austin-tx/#budget-heading" as Route} className="press inline-flex min-h-11 items-center rounded-full bg-white px-6 text-[15px] font-semibold text-ink no-underline hover:bg-white/90 hover:text-ink">
+              Estimate your budget
+            </Link>
+            <Link href="/compare" className="press inline-flex min-h-11 items-center rounded-full px-6 text-[15px] font-semibold text-white no-underline ring-1 ring-white/40 hover:bg-white/10 hover:text-white">
+              Compare two cities
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Compare */}
+      <section aria-labelledby="compare-heading-home">
+        <p className="eyebrow">Compare</p>
+        <h2 id="compare-heading-home" className="section-title mt-2">
+          Popular moves, side by side
+        </h2>
+        <ul className="no-scrollbar -mx-5 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 md:mx-0 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:px-0">
+          {PAIRS.map(([a, b]) => {
+            const A = getCityBySlug(a)!;
+            const B = getCityBySlug(b)!;
+            const pct = Math.round(((B.metro.rpp.all - A.metro.rpp.all) / A.metro.rpp.all) * 1000) / 10;
+            return (
+              <li key={`${a}-${b}`} className="w-[80vw] max-w-[340px] shrink-0 snap-start md:w-auto md:max-w-none">
+                <MorphLink href={`/compare/${a}-vs-${b}/`} className="photo-card group border border-line">
+                  <div className="relative grid aspect-[16/10] grid-cols-2 gap-0.5">
+                    <Photo photo={cityHero(a)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" />
+                    <Photo photo={cityHero(b)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" />
+                    <span className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white font-display text-lg font-semibold text-ink shadow-lift">
+                      vs
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between gap-3 p-4">
+                    <p className="font-semibold text-ink">
+                      {A.cityName} → {B.cityName}
+                    </p>
+                    <span className={`chip ${pct > 0 ? "bg-pricier-soft text-pricier-ink" : "bg-cheaper-soft text-cheaper-ink"}`}>
+                      {pct > 0 ? "+" : "−"}
+                      {Math.abs(pct).toFixed(1)}%
+                    </span>
+                  </div>
+                </MorphLink>
+              </li>
+            );
+          })}
+        </ul>
+        <div className="mt-8">
+          <CompareWidget cities={CITIES.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
+        </div>
+      </section>
+
+      {/* 7. Insights magazine */}
+      {lead && (
+        <section aria-labelledby="insights-heading">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="eyebrow">Insights</p>
+              <h2 id="insights-heading" className="section-title mt-2">
+                What the data shows
+              </h2>
+            </div>
+            <Link href="/insights" className={secondaryButtonClass}>
               All insights
             </Link>
           </div>
-          <ul className="grid gap-x-8 gap-y-6 md:grid-cols-3">
-            {featuredInsights.map((item) => (
-              <li key={item.slug} className="border-t-[3px] border-sign pt-5">
-                <h3 className="font-display text-xl font-bold leading-snug">
-                  <Link href={`/insights/${item.slug}`} className="text-ink no-underline hover:text-sign">
-                    {item.meta.title}
-                  </Link>
-                </h3>
-                <p className="mt-2 font-serif text-[1.02rem] leading-relaxed text-ink/75">{item.meta.description}</p>
+          <div className="mt-8 grid gap-6 lg:grid-cols-2">
+            <MorphLink href={`/insights/${lead.slug}/`} className="photo-card group border border-line">
+              <div className="relative aspect-[16/10]">
+                <Photo photo={insightCover(lead.slug)} sizes="(min-width: 1024px) 600px, 100vw" fill credit="none" />
+              </div>
+              <div className="p-6">
+                <span className="chip bg-brand-soft text-brand-dark">{TOPIC_LABEL[lead.meta.topic]}</span>
+                <h3 className="mt-3 font-display text-3xl font-semibold leading-tight text-ink">{lead.meta.title}</h3>
+                <p className="mt-2 text-[16px] leading-relaxed text-ink/75">{lead.meta.description}</p>
+                <p className="mt-3 text-sm text-muted">{readingMinutes("insights", lead.slug)} min read</p>
+              </div>
+            </MorphLink>
+            <ul className="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0">
+              {rest.slice(0, 4).map((i) => (
+                <li key={i.slug} className="w-[70vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none">
+                  <MorphLink href={`/insights/${i.slug}/`} className="photo-card group h-full border border-line">
+                    <div className="relative aspect-[16/10]">
+                      <Photo photo={insightCover(i.slug)} sizes="(min-width: 1024px) 300px, 50vw" fill credit="none" />
+                    </div>
+                    <div className="p-4">
+                      <span className="text-xs font-semibold uppercase tracking-wider text-brand">{TOPIC_LABEL[i.meta.topic]}</span>
+                      <h3 className="mt-1 font-display text-lg font-semibold leading-snug text-ink">{i.meta.title}</h3>
+                      <p className="mt-1 text-sm text-muted">{readingMinutes("insights", i.slug)} min read</p>
+                    </div>
+                  </MorphLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <h3 className="mt-14 font-display text-2xl font-semibold">Moving guides</h3>
+          <ul className="no-scrollbar -mx-5 mt-5 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0">
+            {GUIDES.map((g) => (
+              <li key={g.slug} className="w-[70vw] max-w-[300px] shrink-0 snap-start md:w-auto md:max-w-none">
+                <MorphLink href={`/guides/${g.slug}/`} className="photo-card group h-full border border-line">
+                  <div className="relative aspect-[16/9]">
+                    <Photo photo={guideCover(g.slug)} sizes="(min-width: 768px) 380px, 100vw" fill credit="none" />
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-display text-lg font-semibold leading-snug text-ink">{g.meta.title}</h4>
+                    <p className="mt-1 text-sm text-muted">{readingMinutes("guides", g.slug)} min read</p>
+                  </div>
+                </MorphLink>
               </li>
             ))}
           </ul>
         </section>
       )}
 
-      {/* Guides */}
-      <section aria-labelledby="guides-heading" className="space-y-6">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="guides-heading" className="section-title">
-            Plan the move
-          </h2>
-          <Link href="/guides" className="text-link text-[15px]">
-            All guides
-          </Link>
-        </div>
-        <div className="grid gap-x-8 gap-y-6 md:grid-cols-3">
-          {latestGuides.map((guide) => (
-            <article key={guide.slug} className="border-t-[3px] border-ink pt-5">
-              <h3 className="font-display text-xl font-bold leading-snug">
-                <Link href={`/guides/${guide.slug}`} className="text-ink no-underline hover:text-sign">
-                  {guide.title}
-                </Link>
-              </h3>
-              <p className="mt-2 font-serif text-[1.02rem] leading-relaxed text-ink/75">{guide.description}</p>
-            </article>
+      {/* 8. Trust strip */}
+      <section aria-label="Why trust RentX" className="full-bleed border-y border-line bg-mist">
+        <div className="mx-auto grid max-w-site gap-6 px-5 py-10 sm:grid-cols-3 sm:px-6 lg:px-8">
+          {[
+            ["Official federal data", "BEA price levels and Census rents and incomes, with the source under every table."],
+            ["Updated every year", "Rebuilt from the agency files each time BEA and Census publish new figures."],
+            ["Free and independent", "No paid rankings. Advertisers never see articles before they are published."]
+          ].map(([t, d]) => (
+            <div key={t}>
+              <p className="font-display text-xl font-semibold">{t}</p>
+              <p className="mt-1 text-[15px] text-ink/75">{d}</p>
+            </div>
           ))}
+          <p className="text-[15px] sm:col-span-3">
+            <Link href="/methodology" className="text-link">
+              How the numbers are built
+            </Link>
+          </p>
         </div>
       </section>
+
+      {/* 9. FAQ */}
+      <FAQ items={faqs} />
     </div>
   );
 }

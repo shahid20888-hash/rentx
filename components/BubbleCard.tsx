@@ -8,7 +8,7 @@ type BubbleCardProps<T extends ElementType = "div"> = {
 
 // Plain white panel with a hairline border. No lift, no shadow stack:
 // hierarchy comes from type and spacing, not from decoration.
-const baseClasses = "rounded-xl border border-line bg-white";
+const baseClasses = "rounded-card border border-line bg-white";
 
 export function BubbleCard<T extends ElementType = "div">({
   as,
