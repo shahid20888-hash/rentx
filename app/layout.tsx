@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { DeferredAnalytics } from "@/components/DeferredAnalytics";
-import { Overpass, Source_Serif_4 } from "next/font/google";
+import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import "../styles/globals.css";
 import { defaultMetadata } from "@/lib/seo";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 
-// Variable fonts: one file per family instead of one per weight.
-const overpass = Overpass({
+// Variable fonts: one file per family. Fraunces (display, optical size axis) + Plus Jakarta Sans (UI and body).
+const fraunces = Fraunces({
   subsets: ["latin"],
-  variable: "--font-overpass",
+  axes: ["opsz"],
+  variable: "--font-fraunces",
   display: "swap"
 });
 
-const serif = Source_Serif_4({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
+  variable: "--font-jakarta",
   display: "swap"
 });
 
@@ -40,7 +40,7 @@ export default function RootLayout({
   const siteJsonLd = websiteSchema();
 
   return (
-    <html lang="en" className={`${overpass.variable} ${serif.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${fraunces.variable} ${jakarta.variable}`} suppressHydrationWarning>
       <head>
         {/*
           Google Consent Mode v2 defaults: ads and analytics storage start denied for visitors in the

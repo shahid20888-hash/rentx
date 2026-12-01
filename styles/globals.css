@@ -4,12 +4,12 @@
 
 @layer base {
   html {
-    @apply bg-paper text-ink antialiased;
+    @apply bg-surface text-ink antialiased;
     font-feature-settings: "tnum" 1;
   }
 
   body {
-    @apply min-h-screen bg-paper font-sans text-[16px] leading-7 text-ink;
+    @apply min-h-screen bg-surface font-sans text-[16px] leading-7 text-ink;
   }
 
   h1,
@@ -18,6 +18,7 @@
   h4 {
     @apply font-display text-ink;
     text-wrap: balance;
+    font-optical-sizing: auto;
   }
 
   a {
@@ -25,18 +26,18 @@
   }
 
   :focus-visible {
-    @apply outline-none ring-2 ring-sign ring-offset-2 ring-offset-paper;
+    @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-white;
   }
 
   ::selection {
-    @apply bg-sign text-white;
+    @apply bg-brand text-white;
   }
 
   select {
     @apply appearance-none bg-white pr-9;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath fill='%2314212B' d='M5.5 7.5 10 12l4.5-4.5 1.5 1.5-6 6-6-6z'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath fill='%230B1220' d='M5.5 7.5 10 12l4.5-4.5 1.5 1.5-6 6-6-6z'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
-    background-position: right 0.75rem center;
+    background-position: right 0.85rem center;
     background-size: 1rem;
   }
 
@@ -45,13 +46,20 @@
   textarea {
     @apply text-ink placeholder:text-muted;
   }
+
+  /* Buttons and links that act like buttons press in slightly on tap. */
+  button:active:not(:disabled),
+  .press:active {
+    transform: scale(0.97);
+  }
 }
 
 @layer components {
-  /* The highway-sign panel: green field, inset reflective white border. */
+  /* Dark hero band used where a page has no photo. Replaces the old green "sign" panel. */
   .sign-panel {
-    @apply relative rounded-sign bg-sign text-white;
-    box-shadow: inset 0 0 0 6px theme("colors.sign.DEFAULT"), inset 0 0 0 8px rgba(255, 255, 255, 0.9);
+    @apply relative overflow-hidden rounded-card bg-ink text-white;
+    background-image: radial-gradient(120% 140% at 0% 0%, rgb(37 87 214 / 0.45), transparent 55%),
+      radial-gradient(120% 120% at 100% 100%, rgb(18 183 106 / 0.18), transparent 60%);
   }
 
   .sign-panel h1,
@@ -61,15 +69,53 @@
   }
 
   .field {
-    @apply w-full rounded-lg border border-line bg-white px-3 py-2.5 text-[15px] text-ink shadow-sm transition focus:border-sign focus:outline-none focus:ring-2 focus:ring-sign/25;
+    @apply min-h-11 w-full rounded-full border border-line bg-white px-4 py-2.5 text-[15px] text-ink transition focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/15;
+  }
+
+  textarea.field {
+    @apply rounded-2xl;
   }
 
   .text-link {
-    @apply font-semibold text-sign underline decoration-sign/30 underline-offset-4 hover:decoration-sign;
+    @apply font-semibold text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand;
   }
 
   .section-title {
-    @apply font-display text-2xl font-bold tracking-tight text-ink sm:text-[1.75rem];
+    @apply font-display text-[1.75rem] font-semibold leading-tight tracking-tight text-ink sm:text-4xl;
+  }
+
+  .eyebrow {
+    @apply text-[13px] font-bold uppercase tracking-[0.14em] text-brand;
+  }
+
+  /* Photo card: lifts and zooms its photo on hover or keyboard focus. */
+  .photo-card {
+    @apply relative block overflow-hidden rounded-card bg-white no-underline transition duration-300 ease-out;
+  }
+
+  .photo-card:hover,
+  .photo-card:focus-visible,
+  .photo-card:focus-within {
+    @apply -translate-y-1 shadow-lift;
+  }
+
+  .photo-card .photo-zoom {
+    @apply transition-transform duration-500 ease-out;
+  }
+
+  .photo-card:hover .photo-zoom,
+  .photo-card:focus-visible .photo-zoom,
+  .photo-card:focus-within .photo-zoom {
+    transform: scale(1.05);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-1 text-[13px] font-semibold leading-5;
+  }
+
+  .full-bleed {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
   }
 }
 
@@ -79,14 +125,14 @@ main {
 
 /* Long-form article body (guides, insights) */
 .mdx-prose {
-  @apply max-w-prose font-serif text-[1.075rem] leading-[1.8] text-ink/90;
+  @apply max-w-prose font-sans text-[18px] leading-[1.75] text-ink/90;
 }
 
 .mdx-prose h1,
 .mdx-prose h2,
 .mdx-prose h3,
 .mdx-prose h4 {
-  @apply scroll-mt-28 font-display font-bold tracking-tight text-ink;
+  @apply scroll-mt-28 font-display font-semibold tracking-tight text-ink;
 }
 
 .mdx-prose h1 {
@@ -94,7 +140,7 @@ main {
 }
 
 .mdx-prose h2 {
-  @apply mt-12 text-[1.65rem] leading-tight;
+  @apply mt-14 text-[1.85rem] leading-tight;
 }
 
 .mdx-prose h3 {
@@ -111,11 +157,11 @@ main {
 }
 
 .mdx-prose ul {
-  @apply list-disc marker:text-sign;
+  @apply list-disc marker:text-brand;
 }
 
 .mdx-prose ol {
-  @apply list-decimal marker:font-sans marker:font-semibold marker:text-sign;
+  @apply list-decimal marker:font-sans marker:font-semibold marker:text-brand;
 }
 
 .mdx-prose li {
@@ -127,16 +173,16 @@ main {
 }
 
 .mdx-prose a:not(.not-prose a) {
-  @apply font-medium text-sign underline decoration-sign/30 underline-offset-4 hover:decoration-sign;
+  @apply font-semibold text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand;
 }
 
 /* Data tables and charts inside articles keep their own component styling. */
 .mdx-prose .not-prose th a {
-  @apply text-ink no-underline hover:text-sign;
+  @apply text-ink no-underline hover:text-brand;
 }
 
 .mdx-prose blockquote {
-  @apply my-8 border-l-4 border-amber bg-amber-soft/60 px-5 py-4 italic text-ink;
+  @apply my-8 rounded-r-2xl border-l-4 border-brand bg-brand-soft px-6 py-5 font-display text-xl italic text-ink;
 }
 
 .mdx-prose table:not(.not-prose table) {
@@ -157,7 +203,7 @@ input:-webkit-autofill:focus,
 textarea:-webkit-autofill,
 select:-webkit-autofill {
   -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
-  -webkit-text-fill-color: #14212b !important;
+  -webkit-text-fill-color: #0b1220 !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -169,6 +215,54 @@ select:-webkit-autofill {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  .photo-card:hover,
+  .photo-card:focus-visible,
+  .photo-card:focus-within,
+  .photo-card:hover .photo-zoom,
+  button:active:not(:disabled),
+  .press:active {
+    transform: none !important;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* Page transitions (View Transitions API): a card photo grows into the next page's hero. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 220ms;
+}
+
+::view-transition-group(hero-photo) {
+  animation-duration: 380ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Ads: the "Advertisement" label and spacing appear only once AdSense has filled the slot. */
+.ad-slot .ad-label {
+  display: none;
+}
+.ad-slot:has(ins[data-ad-status="filled"]) {
+  padding-block: 0.5rem;
+}
+.ad-slot:has(ins[data-ad-status="filled"]) .ad-label {
+  display: block;
+}
+.ad-slot:has(ins[data-ad-status="unfilled"]) {
+  display: none;
+}
+
+/* Hide horizontal scrollbars on snap rows while keeping them scrollable. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* One orchestrated moment: the hero sign "lights up" on load. */
