@@ -10,6 +10,7 @@ import { SearchBar } from "@/components/SearchBar";
 import { CompareWidget } from "@/components/CompareWidget";
 import { IndexMeter, indexSentence } from "@/components/IndexMeter";
 import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOT_HOME } from "@/lib/ads";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -176,7 +177,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME} />
+      <AdSlot slot={AD_SLOT_HOME} />
 
       {/* States */}
       <section aria-labelledby="states-heading" className="space-y-6">

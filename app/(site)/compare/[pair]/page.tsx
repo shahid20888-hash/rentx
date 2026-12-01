@@ -10,6 +10,7 @@ import { COST_ROWS } from "@/components/CostBreakdownTable";
 import { IndexMeter } from "@/components/IndexMeter";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { SourceNote } from "@/components/SourceNote";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/Button";
 import { milesBetween, priceToRent, rentShareOfIncome, usd } from "@/lib/metrics";
@@ -246,7 +247,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         </section>
       )}
 
-      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
+      <AdSlot slot={AD_SLOT_ARTICLE} />
 
       <FAQ items={faqs} />
 

@@ -13,6 +13,7 @@ import { InternalLinks } from "@/components/InternalLinks";
 import { GUIDES } from "@/lib/guides";
 import { LeadForm } from "@/components/LeadForm";
 import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { LocalHelp } from "@/components/LocalHelp";
 import { indexPhrase, indexSentence } from "@/components/IndexMeter";
 import { DollarTable } from "@/components/DollarTable";
@@ -216,7 +217,7 @@ export default async function CityPage({ params }: CityPageProps) {
         <SourceNote sources={["bea"]} className="mt-6" />
       </section>
 
-      <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE} />
+      <AdSlot slot={AD_SLOT_ARTICLE} />
 
       <PlaceAnalysis
         title={`What the numbers say about ${city.cityName}`}

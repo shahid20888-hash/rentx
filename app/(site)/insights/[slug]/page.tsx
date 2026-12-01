@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BubbleCard } from "@/components/BubbleCard";
 import { CityCard } from "@/components/CityCard";
+import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { buildMetadata } from "@/lib/seo";
 import { articleSchema } from "@/lib/schema";
 import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
@@ -93,6 +95,8 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
           <Article />
         </div>
       </BubbleCard>
+
+      <AdSlot slot={AD_SLOT_ARTICLE} />
 
       {related.length > 0 && (
         <section aria-labelledby="related-cities" className="space-y-4">
