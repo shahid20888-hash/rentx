@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { getPhoto } from "@/lib/photos";
 import { Suspense } from "react";
 import { LeadForm } from "@/components/LeadForm";
 import { buildMetadata } from "@/lib/seo";
@@ -32,17 +34,16 @@ export default function FindAProPage() {
 
   return (
     <div className="space-y-16">
+      <PageHero
+        photo={getPhoto("page-find-a-pro")}
+        size="compact"
+        eyebrow="Local help"
+        title="Get local help with your move"
+        lead="Numbers get you to a shortlist. Someone who knows the neighborhoods gets you to the right street. Send us your plans and we will connect you with a local professional."
+      />
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
       <div className="space-y-8">
-        <header className="space-y-4">
-          <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-            Get local help with your move
-          </h1>
-          <p className="max-w-xl text-lg leading-relaxed text-ink/80">
-            Numbers get you to a shortlist. Someone who knows the neighborhoods gets you to the right street. Send us
-            your plans and we will connect you with a local professional.
-          </p>
-        </header>
+
 
         <ol className="space-y-6">
           {steps.map((step, index) => (

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { getPhoto } from "@/lib/photos";
 import Link from "next/link";
 import { ACS_PERIOD, CITIES, LATEST_RPP_YEAR, STATES, US_ACS } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
@@ -14,21 +16,23 @@ export const metadata: Metadata = buildMetadata({
 
 const sectionCls = "space-y-3";
 const h2Cls = "font-display text-2xl font-bold text-ink";
-const pCls = "font-serif text-[1.05rem] leading-[1.8] text-ink/85";
+const pCls = "text-[17px] leading-[1.75] text-ink/85";
 
 export default function MethodologyPage() {
   return (
     <div className="space-y-10">
-      <header className="space-y-4 border-b border-line pb-10">
-        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Methodology</h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
-          Every number on RentX is either published by a US federal statistical agency or calculated from those
-          published figures with a formula shown on this page. We do not survey prices ourselves and we do not
-          estimate missing values.
-        </p>
-        <p className="text-sm text-muted">Data last rebuilt from source files: November 30, 2026.</p>
-      </header>
+      <PageHero
+        photo={getPhoto("page-methodology")}
+        size="compact"
+        breadcrumbs={
+          <div className="mb-5">
+            <Breadcrumbs tone="dark" items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
+          </div>
+        }
+        eyebrow="Data last rebuilt from source files: November 30, 2026"
+        title="Methodology"
+        lead="Every number on RentX is either published by a US federal statistical agency or calculated from those published figures with a formula shown on this page. We do not survey prices ourselves and we do not estimate missing values."
+      />
 
       <div className="max-w-prose space-y-10">
         <section className={sectionCls} aria-labelledby="m-sources">
@@ -76,7 +80,7 @@ export default function MethodologyPage() {
             for the Consumer Price Index and from rents reported in the American Community Survey.
           </p>
           <p className={pCls}>BEA publishes five RPPs for every state and metro area, and RentX shows all five:</p>
-          <ul className="list-disc space-y-2 pl-6 font-serif text-[1.05rem] leading-[1.7] text-ink/85">
+          <ul className="list-disc space-y-2 pl-6 text-[17px] leading-[1.7] text-ink/85">
             <li>
               <strong>Overall (all items)</strong>: everything in the basket. This is the number used for rankings.
             </li>
@@ -109,7 +113,7 @@ export default function MethodologyPage() {
             dollars. Five-year estimates pool five years of responses, which makes them reliable for cities and metro
             areas of every size but means they lag the current market.
           </p>
-          <ul className="list-disc space-y-2 pl-6 font-serif text-[1.05rem] leading-[1.7] text-ink/85">
+          <ul className="list-disc space-y-2 pl-6 text-[17px] leading-[1.7] text-ink/85">
             <li>
               <a href={ACS_TABLE_URLS.rent} target="_blank" rel="noopener noreferrer" className="text-link">
                 Median gross rent (B25064)
@@ -136,7 +140,7 @@ export default function MethodologyPage() {
           <h2 id="m-calc" className={h2Cls}>
             How we calculate derived figures
           </h2>
-          <ul className="list-disc space-y-3 pl-6 font-serif text-[1.05rem] leading-[1.7] text-ink/85">
+          <ul className="list-disc space-y-3 pl-6 text-[17px] leading-[1.7] text-ink/85">
             <li>
               <strong>Rent as a share of income</strong> = median gross rent × 12 ÷ median household income. Compared with
               the 30% line HUD uses to define cost-burdened households.
@@ -188,7 +192,7 @@ export default function MethodologyPage() {
           <h2 id="m-limits" className={h2Cls}>
             Limits you should know about
           </h2>
-          <ul className="list-disc space-y-2 pl-6 font-serif text-[1.05rem] leading-[1.7] text-ink/85">
+          <ul className="list-disc space-y-2 pl-6 text-[17px] leading-[1.7] text-ink/85">
             <li>RPPs measure prices, not taxes. State and local income, sales and property taxes are not included.</li>
             <li>
               RPPs price the same national basket everywhere. Your own spending may lean more on rent, a car or childcare

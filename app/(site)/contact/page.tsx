@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { getPhoto } from "@/lib/photos";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 import { ContactForm } from "@/components/ContactForm";
@@ -38,18 +40,20 @@ const reasons = [
 export default function ContactPage() {
   return (
     <div className="space-y-14">
-      <header className="space-y-4 border-b border-line pb-10">
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Contact RentX</h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
-          A real person reads every message. We aim to reply within two to three business days.
-        </p>
-        <p className="text-lg">
-          Email us at{" "}
-          <a className="text-link" href={`mailto:${EMAIL}`}>
-            {EMAIL}
-          </a>
-        </p>
-      </header>
+      <PageHero
+        photo={getPhoto("page-contact")}
+        size="compact"
+        title="Contact RentX"
+        lead={
+          <>
+            A real person reads every message. We aim to reply within two to three business days. Email us at{" "}
+            <a className="font-semibold text-white underline decoration-white/50 underline-offset-4" href={`mailto:${EMAIL}`}>
+              {EMAIL}
+            </a>
+            .
+          </>
+        }
+      />
 
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-start">
         <section aria-labelledby="reasons-heading" className="space-y-4">

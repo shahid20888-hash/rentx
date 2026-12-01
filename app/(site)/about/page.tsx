@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { getPhoto } from "@/lib/photos";
 import Link from "next/link";
 import type { Route } from "next";
 import { buildMetadata } from "@/lib/seo";
@@ -15,13 +17,13 @@ export default function AboutPage() {
 
   return (
     <div className="space-y-10">
-      <header className="space-y-4 border-b border-line pb-10">
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">About RentX</h1>
-        <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
-          RentX is an independent site that compares the cost of living in US cities and states using official federal statistics.
-        </p>
-        <p className="text-sm text-muted">Last updated: {lastUpdated}</p>
-      </header>
+      <PageHero
+        photo={getPhoto("page-about")}
+        size="compact"
+        eyebrow={`Last updated: ${lastUpdated}`}
+        title="About RentX"
+        lead="RentX is an independent site that compares the cost of living in US cities and states using official federal statistics."
+      />
 
       <BubbleCard as="section" className="max-w-prose space-y-10 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
         <section className="space-y-3">
