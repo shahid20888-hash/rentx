@@ -3,7 +3,7 @@ import { milesBetween } from "./metrics";
 import { buildCityNarrative, buildStateNarrative } from "./placeNarrative";
 
 /**
- * Hand-picked moves people commonly research: big-metro to lower-cost metro, regional neighbours,
+ * Hand-picked moves people commonly research: big-metro to lower-cost metro, regional neighbors,
  * and coast-to-coast job moves. Only these are pre-built and listed in the sitemap; any other pair
  * still renders on demand but is marked noindex so we never publish thousands of near-identical pages.
  */
@@ -62,7 +62,7 @@ export function isFeaturedPair(pair: string): boolean {
 
 /**
  * Every pair page the site links to, so a static export can pre-build all of them:
- * featured pairs, each city's three nearest neighbours, the cheaper/pricier pairs named in
+ * featured pairs, each city's three nearest neighbors, the cheaper/pricier pairs named in
  * city and state analyses, plus the reverse of each (every pair page links to its reverse).
  * Pairs outside the featured list are built with noindex.
  */

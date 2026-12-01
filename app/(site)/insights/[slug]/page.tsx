@@ -9,6 +9,7 @@ import { TOPIC_LABEL, insightCover, readingMinutes } from "@/lib/articleInfo";
 import { tocFor } from "@/lib/toc";
 import { ArticleLayout } from "@/components/ArticleLayout";
 import { PlaceCard } from "@/components/interactive/PlaceCard";
+import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOT_ARTICLE } from "@/lib/ads";
 
@@ -93,6 +94,11 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         next={next}
         after={
           <>
+            {meta.faq && meta.faq.length > 0 && (
+              <div className="mt-14">
+                <FAQ items={meta.faq} />
+              </div>
+            )}
             <div className="mt-12">
               <AdSlot slot={AD_SLOT_ARTICLE} />
             </div>

@@ -20,7 +20,7 @@ export default function DisclaimerPage() {
       <LegalSection title="Estimates, not quotes">
         <p>
           Every number on RentX describes an average or median for a whole state, metro area or city. Your own costs
-          depend on the neighbourhood, the size and age of the home, your household, your habits and the prices on the
+          depend on the neighborhood, the size and age of the home, your household, your habits and the prices on the
           day you sign. Budget and salary translations are planning estimates: they do not include income, sales or
           property taxes unless a page says so.
         </p>

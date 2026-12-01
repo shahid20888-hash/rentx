@@ -17,7 +17,7 @@ const COOKIES: { name: string; set: string; purpose: string; kind: string }[] = 
   { name: "__cf_bm and similar", set: "Cloudflare", purpose: "Security: helps tell people from automated traffic. Only set when Cloudflare's protection needs it.", kind: "Necessary" },
   { name: "_ga, _ga_<ID>", set: "Google Analytics 4", purpose: "Counts visits and pages viewed and tells returning browsers apart.", kind: "Analytics" },
   { name: "__gads, __gpi, __eoi", set: "Google AdSense", purpose: "Ad delivery and measurement on rentx.us, frequency capping and fraud prevention.", kind: "Advertising" },
-  { name: "IDE, test_cookie, NID and others", set: "Google (doubleclick.net, google.com)", purpose: "Personalised advertising based on visits to this and other sites, and ad measurement.", kind: "Advertising" }
+  { name: "IDE, test_cookie, NID and others", set: "Google (doubleclick.net, google.com)", purpose: "Personalized advertising based on visits to this and other sites, and ad measurement.", kind: "Advertising" }
 ];
 
 export default function CookiePolicyPage() {
@@ -72,7 +72,7 @@ export default function CookiePolicyPage() {
         <p>
           In the European Economic Area, the United Kingdom and Switzerland, a Google-certified consent message asks for
           your choice before analytics or advertising cookies are used. Until you choose, Google Consent Mode keeps ad and
-          analytics storage switched off. If you refuse, Google may still show non-personalised ads, which use cookies
+          analytics storage switched off. If you refuse, Google may still show non-personalized ads, which use cookies
           only for frequency capping, aggregated reporting and fraud prevention where the law allows.
         </p>
       </LegalSection>
@@ -85,7 +85,7 @@ export default function CookiePolicyPage() {
               footer of every page.
             </li>
             <li>
-              Turn off personalised Google ads:{" "}
+              Turn off personalized Google ads:{" "}
               <a href="https://adssettings.google.com/" {...ext}>
                 Google Ads Settings
               </a>{" "}

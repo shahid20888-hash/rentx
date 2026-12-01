@@ -1,0 +1,6 @@
+{
+  "version": "0.2",
+  "language": "en-US",
+  "words": ["CFPB", "FEMA", "FMCSA's", "HECM", "Homebuyer", "homebuying", "huduser", "HVAC", "LIHEAP", "Moines", "NAIC", "NDCP", "ptax", "submetering", "USDOT", "RentX", "AdSense", "BEA", "ACS"],
+  "ignorePaths": ["node_modules", "out", ".next", "data/raw", "lib/generated", "public"]
+}

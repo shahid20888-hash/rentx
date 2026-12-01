@@ -34,3 +34,6 @@ out/
 
 # Local prompt/notes files (kept outside the repo in ../rentx-notes)
 CLAUDE-CODE-*.md
+
+# Large source PDFs: re-download from the URL in data/README.md, then run scripts/extract-sources.py
+data/raw/naic/*.pdf

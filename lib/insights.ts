@@ -14,6 +14,11 @@ import WhatACostOfLivingIndexCanTellYou from "@/content/insights/what-a-cost-of-
 import RemoteWorkLowerCostMetroNearAHub from "@/content/insights/remote-work-lower-cost-metro-near-a-hub.mdx";
 import FirstTimeBuyerProgramsStateHousingFinanceAgencies from "@/content/insights/first-time-buyer-programs-state-housing-finance-agencies.mdx";
 
+import PropertyTaxesByState from "@/content/insights/property-taxes-by-state.mdx";
+import CommuteTimesByMetro from "@/content/insights/commute-times-by-metro.mdx";
+import RentBurdenByStateAndMetro from "@/content/insights/rent-burden-by-state-and-metro.mdx";
+import ChildcareCostsByState from "@/content/insights/childcare-costs-by-state.mdx";
+import RentersInsuranceByState from "@/content/insights/renters-insurance-by-state.mdx";
 /**
  * Original articles, each built on RentX data and checked with scripts/check-duplicates.ts.
  * Set to false to hide the section if an article ever fails the duplicate check.
@@ -39,6 +44,8 @@ export type InsightMeta = {
   relatedCities?: string[];
   /** One or two figures taken from the article text, shown as callouts under the hero. */
   keyNumbers?: { value: string; label: string }[];
+  /** Short FAQ shown after the article, with FAQPage structured data. */
+  faq?: { question: string; answer: string }[];
 };
 
 export type InsightDefinition = {
@@ -48,6 +55,92 @@ export type InsightDefinition = {
 };
 
 export const INSIGHTS: InsightDefinition[] = [
+  {
+    slug: "property-taxes-by-state",
+    meta: {
+      slug: "property-taxes-by-state",
+      title: "Property Taxes by State: What Homeowners Actually Pay",
+      description: "Median property tax bills and tax as a share of home value for every state, from Census data, with a worked example of what the gap means monthly.",
+      date: "2026-12-01",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-property-taxes-by-state.jpg",
+      coverAlt: "Cover: Property Taxes by State: What Homeowners Actually Pay",
+      topic: "housing",
+      relatedCities: ["chicago-il", "austin-tx", "houston-tx", "denver-co", "new-york-ny", "los-angeles-ca"],
+      keyNumbers: [{"value": "$9,590", "label": "New Jersey's median property tax bill, the highest of any state"}, {"value": "$788", "label": "Alabama's median bill, the lowest"}],
+      faq: [{"question": "Which state has the highest property taxes?", "answer": "By the median bill, New Jersey: owners report paying a median $9,590 a year, about 2.11% of the median home value of $454,400 (Census ACS 2020–2024). Illinois has the second-highest ratio, 2.01%."}, {"question": "Which state has the lowest property taxes?", "answer": "Alabama has the smallest median bill, $788 a year. Hawaii has the lowest bill relative to home value, about 0.27%, but its median bill is $2,239 because homes there are expensive."}, {"question": "How do I estimate the property tax on a home I want to buy?", "answer": "Multiply the price by the local tax-to-value ratio for a first estimate, then ask the county assessor or treasurer for the current bill on that parcel and check whether a sale triggers reassessment. Apply for any homestead exemption you qualify for."}]
+    },
+    Component: PropertyTaxesByState
+  },
+  {
+    slug: "commute-times-by-metro",
+    meta: {
+      slug: "commute-times-by-metro",
+      title: "How Long Americans Commute, Metro by Metro, and What It Costs",
+      seoTitle: "Commute Times by Metro and What They Cost",
+      description: "Average one-way commute for the 101 largest metros from Census data, turned into hours and dollars with the 2026 IRS mileage rate.",
+      date: "2026-12-01",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-commute-times-by-metro.jpg",
+      coverAlt: "Cover: How Long Americans Commute, Metro by Metro, and What It Costs",
+      topic: "moving",
+      relatedCities: ["new-york-ny", "wichita-ks", "stockton-ca", "san-francisco-ca", "riverside-ca", "los-angeles-ca"],
+      keyNumbers: [{"value": "26.4 min", "label": "Average one-way commute in the US"}, {"value": "130 hours", "label": "Yearly gap between the longest and shortest metro commutes"}],
+      faq: [{"question": "Which metro has the longest commute?", "answer": "Among the 101 large metros RentX covers, New York has the longest average one-way commute, 35.6 minutes, followed by Stockton (34.1) and Riverside (33.2), according to Census ACS 2020–2024 data."}, {"question": "How much does a commute cost a year?", "answer": "At the IRS business rate of 76 cents a mile for July–December 2026, a 15-mile drive each way for 250 workdays costs about $5,700 a year. Each minute of one-way commuting adds about 8.3 hours a year."}, {"question": "Can I deduct my commute on my taxes?", "answer": "No. The IRS treats travel between home and a regular workplace as a personal expense, as Publication 463 explains. RentX uses the IRS mileage rate only as an estimate of what driving a mile really costs."}]
+    },
+    Component: CommuteTimesByMetro
+  },
+  {
+    slug: "rent-burden-by-state-and-metro",
+    meta: {
+      slug: "rent-burden-by-state-and-metro",
+      title: "Rent Burden: Where Renters Spend 30% or More of Income",
+      description: "51.1% of US renters pay 30% or more of income on rent. The share for every state and the largest metros, from Census ACS 2020\u20132024.",
+      date: "2026-12-01",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-rent-burden-by-state-and-metro.jpg",
+      coverAlt: "Cover: Rent Burden: Where Renters Spend 30% or More of Income",
+      topic: "housing",
+      relatedCities: ["miami-fl", "orlando-fl", "fayetteville-ar", "wichita-ks", "san-jose-ca", "san-francisco-ca"],
+      keyNumbers: [{"value": "51.1%", "label": "US renter households paying 30% or more of income on rent"}, {"value": "64.2%", "label": "The share in the Miami metro, the highest of any large metro"}],
+      faq: [{"question": "What does rent burdened mean?", "answer": "A household is considered cost-burdened when it spends more than 30% of its income on housing, and severely cost-burdened above 50%. For renters the Census measures gross rent, which includes utilities the tenant pays."}, {"question": "Which state has the highest share of rent-burdened renters?", "answer": "Florida: 60.1% of renter households pay 30% or more of their income on gross rent and 31.3% pay half or more (Census ACS 2020–2024). North Dakota has the lowest share, 38.9%."}, {"question": "How much income do I need for a given rent?", "answer": "Multiply the monthly rent by 40. That gives the yearly income at which the rent equals 30% of pay: about $60,000 for a $1,500 apartment and $100,000 for a $2,500 one."}]
+    },
+    Component: RentBurdenByStateAndMetro
+  },
+  {
+    slug: "childcare-costs-by-state",
+    meta: {
+      slug: "childcare-costs-by-state",
+      title: "Childcare Costs by State: What Families Should Budget",
+      description: "Median full-time childcare prices by state from the Department of Labor, measured against family income and rent, with a two-child worked example.",
+      date: "2026-12-01",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-childcare-costs-by-state.jpg",
+      coverAlt: "Cover: Childcare Costs by State: What Families Should Budget",
+      topic: "prices",
+      relatedCities: ["new-york-ny", "minneapolis-mn", "boston-ma", "jackson-ms", "houston-tx", "los-angeles-ca"],
+      keyNumbers: [{"value": "19.1%", "label": "Share of median family income for center infant care in New York"}, {"value": "46 of 47", "label": "States where infant center care is above the 7% affordability benchmark"}],
+      faq: [{"question": "Which state has the most expensive childcare?", "answer": "In Department of Labor estimates in 2023 dollars, Massachusetts has the highest median price for full-time infant care in a center, $23,191 a year. Relative to income, New York is highest at 19.1% of median family income."}, {"question": "What is considered affordable childcare?", "answer": "The federal benchmark is 7% of family income; the 2024 Child Care and Development Fund rule caps co-payments for families in the subsidy program at that level. Center-based infant care exceeds 7% of median family income in 46 of 47 states with data."}, {"question": "How current are these childcare prices?", "answer": "The National Database of Childcare Prices uses state market-rate surveys from 2016–2018, converted into 2023 dollars with the childcare consumer price index. Use them to compare states, and call local providers for current prices."}]
+    },
+    Component: ChildcareCostsByState
+  },
+  {
+    slug: "renters-insurance-by-state",
+    meta: {
+      slug: "renters-insurance-by-state",
+      title: "Renters Insurance: What It Covers and What It Costs by State",
+      description: "Average renters insurance premiums for every state from the NAIC's 2023 data, what an HO-4 policy covers and leaves out, and how to pick a coverage amount.",
+      date: "2026-12-01",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-renters-insurance-by-state.jpg",
+      coverAlt: "Cover: Renters Insurance: What It Covers and What It Costs by State",
+      topic: "moving",
+      relatedCities: ["new-orleans-la", "jackson-ms", "oklahoma-city-ok", "houston-tx", "miami-fl", "minneapolis-mn"],
+      keyNumbers: [{"value": "$173", "label": "Average US renters insurance premium for 2023"}, {"value": "$263", "label": "Mississippi's average, the highest of any state"}],
+      faq: [{"question": "How much does renters insurance cost?", "answer": "The average US renters (HO-4) premium was $173 for 2023, about $14 a month, according to the NAIC. State averages ranged from $125 in South Dakota to $263 in Mississippi."}, {"question": "Does renters insurance cover floods?", "answer": "No. Standard renters policies exclude flood damage. Renters can buy contents coverage through FEMA's National Flood Insurance Program or from private flood insurers."}, {"question": "How much renters insurance coverage do I need?", "answer": "Estimate what it would cost to replace everything you own at today's prices. The most common choice in 2023 was $20,000 to $24,999 of coverage, with an average premium of $156; about three in four policies were under $35,000."}]
+    },
+    Component: RentersInsuranceByState
+  },
   {
     slug: "most-and-least-expensive-states-2024",
     meta: {

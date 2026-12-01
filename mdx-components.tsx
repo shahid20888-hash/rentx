@@ -4,6 +4,7 @@ import { Children, isValidElement } from "react";
 import { MetroBars, MetroTable, StateBars, StateTable } from "@/components/mdx/DataTables";
 import { LicenseLookupTable } from "@/components/mdx/LicenseLookupTable";
 import { PlacePhoto } from "@/components/mdx/PlacePhoto";
+import { SourceTable } from "@/components/mdx/SourceTable";
 import { normalizeSlug } from "@/lib/slug";
 
 /** External links in articles open in a new tab; internal links stay in place. */
@@ -36,6 +37,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     h2: H2,
     h3: H3,
     StateTable,
+    SourceTable,
     MetroTable,
     StateBars,
     MetroBars,

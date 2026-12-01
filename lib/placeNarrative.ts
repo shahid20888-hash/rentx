@@ -1,5 +1,8 @@
 import type { City, State } from "./data";
 import { CITIES, LATEST_RPP_YEAR, STATES, US_ACS, getStateByCode } from "./data";
+import articleData from "./generated/article-data.json";
+
+const FACTS = (articleData as unknown as { facts: { childcare: { all: Record<string, { infant: number; share: number }> }; insurance: { us: number; all: Record<string, number> } } }).facts;
 import {
   housingChange,
   milesBetween,
@@ -199,6 +202,37 @@ export function buildCityNarrative(city: City): NarrativeSection[] {
     ]
   });
 
+  // Daily costs beyond prices: commute, rent burden and property taxes (metro, Census ACS 2020-2024).
+  {
+    const ma = m.acs;
+    const metroList = Array.from(new Map(CITIES.map((c) => [c.metro.code, c.metro])).values());
+    const daily: string[] = [];
+    if (ma.meanCommuteMinutes != null && US_ACS.meanCommuteMinutes != null) {
+      const r = 1 + metroList.filter((x) => (x.acs.meanCommuteMinutes ?? Infinity) < (ma.meanCommuteMinutes ?? 0)).length;
+      daily.push(
+        `For people living in and around ${city.cityName}, workers in the ${m.name} metro who travel to a job average ${ma.meanCommuteMinutes.toFixed(1)} minutes each way (US: ${US_ACS.meanCommuteMinutes.toFixed(1)}), the ${ordinal(r)} shortest of ${metroList.length} large metros and about ${Math.round((ma.meanCommuteMinutes * 2 * 250) / 60)} hours a year.`
+      );
+    }
+    if (ma.rentBurdenedShare != null && US_ACS.rentBurdenedShare != null) {
+      daily.push(
+        `${ma.rentBurdenedShare.toFixed(1)}% of the metro's renter households pay 30% or more of their income on rent, ${ma.rentBurdenedShare > US_ACS.rentBurdenedShare ? "above" : "below"} the national ${US_ACS.rentBurdenedShare.toFixed(1)}%.`
+      );
+    }
+    if (ma.medianRealEstateTaxes && ma.medianHomeValue) {
+      daily.push(
+        `Owners pay a median ${usd.format(ma.medianRealEstateTaxes)} a year in real estate taxes, about ${((ma.medianRealEstateTaxes / ma.medianHomeValue) * 100).toFixed(2)}% of the median home value of ${usd.format(ma.medianHomeValue)}.`
+      );
+    }
+    if (daily.length)
+      sections.push({
+        id: "daily",
+        heading: `Commuting, rent burden and property taxes around ${city.cityName}`,
+        paragraphs: [daily.join(" ")],
+        links: [{ href: "/insights/commute-times-by-metro/", label: "Commute times by metro" }]
+      });
+  }
+
+
   return sections;
 }
 
@@ -324,7 +358,22 @@ export function buildStateNarrative(state: State): NarrativeSection[] {
       `Workers who travel to a job average ${a.meanCommuteMinutes.toFixed(1)} minutes each way, the ${ordinal(cRank)} shortest commute of 51, or about ${Math.round((a.meanCommuteMinutes * 2 * 250) / 60)} hours over 250 workdays.`
     );
   }
-  if (extra.length) sections.push({ id: "daily", heading: "Rent burden, property taxes and commuting", paragraphs: extra });
+  const care = FACTS.childcare.all[state.slug];
+  const premium = FACTS.insurance.all[state.slug];
+  if (care) extra.push(`Full-time infant care in a childcare center has a median price of ${usd.format(care.infant)} a year in ${state.name} (Department of Labor estimate in 2023 dollars), ${care.share.toFixed(1)}% of the state's median family income.`);
+  if (premium) extra.push(`Renters insurance averaged ${usd.format(premium)} a year in 2023, against a US average of ${usd.format(FACTS.insurance.us)} (NAIC).`);
+  if (extra.length)
+    sections.push({
+      id: "daily",
+      heading: "Rent burden, property taxes, commuting and other fixed costs",
+      paragraphs: extra,
+      links: [
+        { href: "/insights/property-taxes-by-state/", label: "Property taxes by state" },
+        { href: "/insights/rent-burden-by-state-and-metro/", label: "Rent burden by state" },
+        ...(care ? [{ href: "/insights/childcare-costs-by-state/", label: "Childcare costs by state" }] : []),
+        { href: "/insights/renters-insurance-by-state/", label: "Renters insurance by state" }
+      ]
+    });
 
   return sections;
 }

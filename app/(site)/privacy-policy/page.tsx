@@ -66,7 +66,7 @@ export default function PrivacyPolicyPage() {
           <li>To answer your message or request (legitimate interest in replying, or steps you asked us to take).</li>
           <li>To run, secure and fix the site, using logs (legitimate interest in a working, safe website).</li>
           <li>To understand which pages are useful, using analytics (consent where the law requires it).</li>
-          <li>To show ads that pay for the site (consent for personalised ads where the law requires it).</li>
+          <li>To show ads that pay for the site (consent for personalized ads where the law requires it).</li>
         </ul>
         <p>We do not sell personal information, and we do not pass form submissions to agents, brokers or any other business.</p>
       </LegalSection>
@@ -79,11 +79,11 @@ export default function PrivacyPolicyPage() {
           Internet.
         </p>
         <p>
-          You may opt out of personalised advertising by visiting{" "}
+          You may opt out of personalized advertising by visiting{" "}
           <a href="https://adssettings.google.com/" {...ext}>
             Google Ads Settings
           </a>
-          . You can also opt out of some third-party vendors&apos; use of cookies for personalised advertising at{" "}
+          . You can also opt out of some third-party vendors&apos; use of cookies for personalized advertising at{" "}
           <a href="https://www.aboutads.info/choices/" {...ext}>
             www.aboutads.info
           </a>
@@ -154,7 +154,7 @@ export default function PrivacyPolicyPage() {
         <p>
           Residents of California (CCPA as amended by the CPRA) and other states with comprehensive privacy laws can ask
           to know what personal information we hold, to correct or delete it, and to opt out of the sale or sharing of
-          personal information for cross-context behavioural advertising. RentX does not sell personal information for
+          personal information for cross-context behavioral advertising. RentX does not sell personal information for
           money; ad cookies set by Google may count as &ldquo;sharing&rdquo; under California law, and you can opt out
           through the privacy settings above or Google Ads Settings. We will not treat you differently for using any of these rights.
         </p>
