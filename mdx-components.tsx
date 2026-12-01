@@ -3,6 +3,7 @@ import type { AnchorHTMLAttributes, HTMLAttributes, ReactNode } from "react";
 import { Children, isValidElement } from "react";
 import { MetroBars, MetroTable, StateBars, StateTable } from "@/components/mdx/DataTables";
 import { LicenseLookupTable } from "@/components/mdx/LicenseLookupTable";
+import { PlacePhoto } from "@/components/mdx/PlacePhoto";
 import { normalizeSlug } from "@/lib/slug";
 
 /** External links in articles open in a new tab; internal links stay in place. */
@@ -39,6 +40,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     StateBars,
     MetroBars,
     LicenseLookupTable,
+    PlacePhoto,
     ...components
   };
 }

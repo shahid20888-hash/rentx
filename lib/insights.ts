@@ -35,6 +35,8 @@ export type InsightMeta = {
   topic: "prices" | "housing" | "moving" | "help";
   /** City slugs discussed in the article; shown as cards below it. */
   relatedCities?: string[];
+  /** One or two figures taken from the article text, shown as callouts under the hero. */
+  keyNumbers?: { value: string; label: string }[];
 };
 
 export type InsightDefinition = {
@@ -52,10 +54,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "All 50 states and DC ranked by BEA's 2024 price levels, why rent drives most of the gap, and how to turn the index into a dollar budget.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/most-and-least-expensive-states-2024.png",
+      coverImage: "/images/og/insight-most-and-least-expensive-states-2024.jpg",
       coverAlt: "Cover graphic: The Most and Least Expensive States in 2024 (Arkansas 86.9 \u00b7 California 110.7)",
       topic: "prices",
-      relatedCities: ["little-rock-ar", "jackson-ms", "los-angeles-ca", "honolulu-hi", "washington-dc", "miami-fl"]
+      relatedCities: ["little-rock-ar", "jackson-ms", "los-angeles-ca", "honolulu-hi", "washington-dc", "miami-fl"],
+      keyNumbers: [{ value: "86.9", label: "Arkansas, the least expensive state (US = 100)" }, { value: "110.7", label: "California, the most expensive state" }],
     },
     Component: MostAndLeastExpensiveStates2024
   },
@@ -67,10 +70,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Median household income adjusted for local prices, for every state and the 100 largest metros. Some expensive places come out ahead; Florida does not.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/where-income-goes-furthest.png",
+      coverImage: "/images/og/insight-where-income-goes-furthest.jpg",
       coverAlt: "Cover graphic: Where a Typical Income Goes Furthest (DC $99,973 \u00b7 Mississippi $64,882)",
       topic: "prices",
-      relatedCities: ["san-jose-ca", "raleigh-nc", "provo-ut", "miami-fl", "mcallen-tx", "boston-ma"]
+      relatedCities: ["san-jose-ca", "raleigh-nc", "provo-ut", "miami-fl", "mcallen-tx", "boston-ma"],
+      keyNumbers: [{ value: "$99,973", label: "DC's median household income after adjusting for prices" }, { value: "$64,882", label: "Mississippi's, the lowest of any state" }],
     },
     Component: WhereIncomeGoesFurthest
   },
@@ -82,10 +86,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "How many years of rent the typical home costs in each large metro, from McAllen's 12.3 to San Jose's 42.5, and where the ratio misleads.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/price-to-rent-ratios-by-metro.png",
+      coverImage: "/images/og/insight-price-to-rent-ratios-by-metro.jpg",
       coverAlt: "Cover graphic: Rent or Buy? Price-to-Rent Ratios in 100 Metros (McAllen 12.3 \u00b7 San Jose 42.5)",
       topic: "housing",
-      relatedCities: ["mcallen-tx", "syracuse-ny", "cleveland-oh", "austin-tx", "san-jose-ca", "detroit-mi"]
+      relatedCities: ["mcallen-tx", "syracuse-ny", "cleveland-oh", "austin-tx", "san-jose-ca", "detroit-mi"],
+      keyNumbers: [{ value: "12.3", label: "McAllen's price-to-rent ratio, the lowest large metro" }, { value: "42.5", label: "San Jose's, the highest" }],
     },
     Component: PriceToRentRatiosByMetro
   },
@@ -97,10 +102,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "What HUD's Fair Market Rents measure, how vouchers use them, Small Area FMRs by ZIP code, and how renters without a voucher can benchmark a rent.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/hud-fair-market-rents-explained.png",
+      coverImage: "/images/og/insight-hud-fair-market-rents-explained.jpg",
       coverAlt: "Cover graphic: HUD Fair Market Rents: How They Are Set and How to Use Them (40th percentile \u00b7 recent movers)",
       topic: "housing",
-      relatedCities: ["new-york-ny", "los-angeles-ca", "chicago-il", "dallas-tx", "houston-tx", "atlanta-ga"]
+      relatedCities: ["new-york-ny", "los-angeles-ca", "chicago-il", "dallas-tx", "houston-tx", "atlanta-ga"],
+      keyNumbers: [{ value: "40th", label: "percentile of recent movers' gross rents: HUD's FMR standard" }, { value: "$1,413", label: "US median gross rent (Census ACS 2020\u20132024)" }],
     },
     Component: HudFairMarketRentsExplained
   },
@@ -112,10 +118,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "BEA price levels and Census rents for California and Texas and four metro-to-metro moves, plus what the income tax and property tax trade means for renters and buyers.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/moving-from-california-to-texas.png",
+      coverImage: "/images/og/insight-moving-from-california-to-texas.jpg",
       coverAlt: "Cover graphic: Moving From California to Texas: What Really Changes (110.7 \u2192 97.1)",
       topic: "moving",
-      relatedCities: ["san-francisco-ca", "san-jose-ca", "los-angeles-ca", "austin-tx", "dallas-tx", "san-antonio-tx"]
+      relatedCities: ["san-francisco-ca", "san-jose-ca", "los-angeles-ca", "austin-tx", "dallas-tx", "san-antonio-tx"],
+      keyNumbers: [{ value: "12.3%", label: "lower prices in Texas than California (BEA 2024)" }, { value: "$633", label: "a month lower median rent in Texas" }],
     },
     Component: MovingFromCaliforniaToTexas
   },
@@ -127,10 +134,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Florida is still cheaper than New York statewide, but in 2024 the Miami metro's price level passed New York's for the first time. Where the savings still hold.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/new-york-vs-florida-cost-of-living.png",
+      coverImage: "/images/og/insight-new-york-vs-florida-cost-of-living.jpg",
       coverAlt: "Cover graphic: New York vs Florida: Miami Is Now Pricier Than New York (Miami 114.2 \u00b7 New York 112.6)",
       topic: "moving",
-      relatedCities: ["new-york-ny", "miami-fl", "tampa-fl", "orlando-fl", "jacksonville-fl", "buffalo-ny"]
+      relatedCities: ["new-york-ny", "miami-fl", "tampa-fl", "orlando-fl", "jacksonville-fl", "buffalo-ny"],
+      keyNumbers: [{ value: "114.2", label: "Miami metro price level in 2024" }, { value: "112.6", label: "New York metro price level in 2024" }],
     },
     Component: NewYorkVsFloridaCostOfLiving
   },
@@ -142,10 +150,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Rent level, rent in dollars and rent against income each crown a different metro. Four metros make the top 12 on all three measures.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/cheapest-large-metros-for-renters.png",
+      coverImage: "/images/og/insight-cheapest-large-metros-for-renters.jpg",
       coverAlt: "Cover graphic: The Cheapest Large Metros for Renters, Measured Three Ways (Pittsburgh \u00b7 Wichita \u00b7 Toledo \u00b7 Dayton)",
       topic: "housing",
-      relatedCities: ["pittsburgh-pa", "wichita-ks", "toledo-oh", "dayton-oh", "des-moines-ia", "minneapolis-mn"]
+      relatedCities: ["pittsburgh-pa", "wichita-ks", "toledo-oh", "dayton-oh", "des-moines-ia", "minneapolis-mn"],
+      keyNumbers: [{ value: "16.1%", label: "Des Moines: lowest rent-to-income ratio of large metros" }, { value: "$939", label: "Toledo: lowest median rent of large metros" }],
     },
     Component: CheapestLargeMetrosForRenters
   },
@@ -157,10 +166,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "A five-step method that scales rent, other spending, savings and taxes separately, with three worked examples using BEA price levels.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/salary-needed-before-relocating.png",
+      coverImage: "/images/og/insight-salary-needed-before-relocating.jpg",
       coverAlt: "Cover graphic: How to Calculate the Salary You Need Before You Move (Columbus \u2192 Denver: $104,920)",
       topic: "moving",
-      relatedCities: ["columbus-oh", "denver-co", "san-francisco-ca", "sacramento-ca", "chicago-il", "indianapolis-in"]
+      relatedCities: ["columbus-oh", "denver-co", "san-francisco-ca", "sacramento-ca", "chicago-il", "indianapolis-in"],
+      keyNumbers: [{ value: "$104,920", label: "salary needed in Denver to match $85,000 in Columbus (worked example)" }, { value: "$10,750", label: "more than the one-line formula suggests" }],
     },
     Component: SalaryNeededBeforeRelocating
   },
@@ -172,10 +182,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "BEA's utility price levels for every state and the largest metros, what drives them, and why the price of power is not the size of your bill.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/utility-prices-by-state.png",
+      coverImage: "/images/og/insight-utility-prices-by-state.jpg",
       coverAlt: "Cover graphic: Utility Prices by State and Why They Differ So Much (Idaho 70.4 \u00b7 Hawaii 190.2)",
       topic: "prices",
-      relatedCities: ["honolulu-hi", "san-diego-ca", "boston-ma", "st-louis-mo", "boise-id", "houston-tx"]
+      relatedCities: ["honolulu-hi", "san-diego-ca", "boston-ma", "st-louis-mo", "boise-id", "houston-tx"],
+      keyNumbers: [{ value: "190.2", label: "Hawaii's utility price level, the highest" }, { value: "70.4", label: "Idaho's, the lowest" }],
     },
     Component: UtilityPricesByState
   },
@@ -187,10 +198,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "What a state license search shows, how to read the result, warning signs to stop at, and the official lookup for all 50 states and DC.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/how-to-verify-a-real-estate-agent-license.png",
+      coverImage: "/images/og/insight-how-to-verify-a-real-estate-agent-license.jpg",
       coverAlt: "Cover graphic: How to Check That a Real Estate Agent Is Licensed (51 official lookups)",
       topic: "help",
-      relatedCities: []
+      relatedCities: [],
+      keyNumbers: [{ value: "51", label: "official state and DC license lookups" }, { value: "$332,700", label: "US median home value (Census ACS 2020\u20132024)" }],
     },
     Component: HowToVerifyARealEstateAgentLicense
   },
@@ -202,10 +214,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "What HUD-approved counselors do, when counseling is free or required, how to find a legitimate agency, and where renters are most stretched.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/hud-approved-housing-counseling.png",
+      coverImage: "/images/og/insight-hud-approved-housing-counseling.jpg",
       coverAlt: "Cover graphic: HUD-Approved Housing Counseling: What It Is and When It Is Free (Florida: rent takes 26.9% of income)",
       topic: "help",
-      relatedCities: ["miami-fl", "cape-coral-fl", "orlando-fl", "los-angeles-ca", "las-vegas-nv", "phoenix-az"]
+      relatedCities: ["miami-fl", "cape-coral-fl", "orlando-fl", "los-angeles-ca", "las-vegas-nv", "phoenix-az"],
+      keyNumbers: [{ value: "26.9%", label: "of median income goes on median rent in Florida" }, { value: "29.3%", label: "in the Miami metro" }],
     },
     Component: HudApprovedHousingCounseling
   },
@@ -217,10 +230,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Deposits, rent overlap, license and registration, utility deposits and part-year taxes: the costs that land around moving day, with a timeline to spread them out.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/hidden-costs-of-moving-to-another-state.png",
+      coverImage: "/images/og/insight-hidden-costs-of-moving-to-another-state.jpg",
       coverAlt: "Cover graphic: The Hidden Costs of Moving to Another State ($4,650 before the truck is unloaded)",
       topic: "moving",
-      relatedCities: ["denver-co", "austin-tx", "phoenix-az", "nashville-tn", "charlotte-nc", "raleigh-nc"]
+      relatedCities: ["denver-co", "austin-tx", "phoenix-az", "nashville-tn", "charlotte-nc", "raleigh-nc"],
+      keyNumbers: [{ value: "$1,874", label: "median gross rent in the Denver metro" }, { value: "2 months", label: "of new rent to include in a moving budget, as a starting rule" }],
     },
     Component: HiddenCostsOfMovingToAnotherState
   },
@@ -232,10 +246,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Five things BEA's regional price parities answer well and seven they cannot, each with an example from the 2024 data.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/what-a-cost-of-living-index-can-tell-you.png",
+      coverImage: "/images/og/insight-what-a-cost-of-living-index-can-tell-you.jpg",
       coverAlt: "Cover graphic: What a Cost-of-Living Index Can and Cannot Tell You (Nevada 100.0 = Illinois 100.0)",
       topic: "prices",
-      relatedCities: ["boston-ma", "cambridge-ma", "bridgeport-ct", "tampa-fl", "raleigh-nc", "minneapolis-mn"]
+      relatedCities: ["boston-ma", "cambridge-ma", "bridgeport-ct", "tampa-fl", "raleigh-nc", "minneapolis-mn"],
+      keyNumbers: [{ value: "100.0", label: "Nevada and Illinois share the same price level" }, { value: "114.1 vs 93.9", label: "but very different rent levels" }],
     },
     Component: WhatACostOfLivingIndexCanTellYou
   },
@@ -247,10 +262,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "Ten high-cost hubs paired with nearby large metros, the rent savings on each move, and how to weigh them against the trips you still need to make.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/remote-work-lower-cost-metro-near-a-hub.png",
+      coverImage: "/images/og/insight-remote-work-lower-cost-metro-near-a-hub.jpg",
       coverAlt: "Cover graphic: Remote and Hybrid Workers: Cheaper Metros Near Major Hubs (13% to 47% lower rent levels)",
       topic: "moving",
-      relatedCities: ["philadelphia-pa", "providence-ri", "baltimore-md", "sacramento-ca", "stockton-ca", "milwaukee-wi"]
+      relatedCities: ["philadelphia-pa", "providence-ri", "baltimore-md", "sacramento-ca", "stockton-ca", "milwaukee-wi"],
+      keyNumbers: [{ value: "47%", label: "lower rent level from Los Angeles to Bakersfield" }, { value: "13%", label: "lower from Chicago to Milwaukee" }],
     },
     Component: RemoteWorkLowerCostMetroNearAHub
   },
@@ -262,10 +278,11 @@ export const INSIGHTS: InsightDefinition[] = [
       description: "What state housing finance agencies offer first-time buyers, who qualifies, the conditions attached, and where home values are highest relative to income.",
       date: "2026-11-30",
       author: "Shahid Saleem",
-      coverImage: "/images/insights/first-time-buyer-programs-state-housing-finance-agencies.png",
+      coverImage: "/images/og/insight-first-time-buyer-programs-state-housing-finance-agencies.jpg",
       coverAlt: "Cover graphic: First-Time Buyer Programs: Finding Your State Housing Finance Agency (Hawaii 8.4\u00d7 income \u00b7 West Virginia 2.7\u00d7)",
       topic: "help",
-      relatedCities: []
+      relatedCities: [],
+      keyNumbers: [{ value: "8.4\u00d7", label: "Hawaii's median home value relative to median income" }, { value: "2.7\u00d7", label: "West Virginia's" }],
     },
     Component: FirstTimeBuyerProgramsStateHousingFinanceAgencies
   }
