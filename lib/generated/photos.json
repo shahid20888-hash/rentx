@@ -4211,5 +4211,66 @@
   "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoQAAwAA4BaJbACdGuAt/8CVFc9qCAA/h2AxtnrS8Kod/d2XIq1yXcXCt5zX7kULE5JLQLmE6llNKVtFwL7WcdAS6de1Ow37mt4vfz3rGWAAAAA",
   "alt": "New Haven, Connecticut",
   "credit": "city-new-haven-ct-g2"
+ },
+ "cover-property-taxes-by-state": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 265,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsAA4BaJYwCdAC2oZRAAP7nc64Ln/PmmkfEYr6YoTNAP/9+nP53SomEf+sqIpp64svqkuVk8hwA",
+  "alt": "Houses on a residential street",
+  "credit": "cover-property-taxes-by-state"
+ },
+ "cover-commute-times-by-metro": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZgCsAEWyeQbqK7wAP14jdxNGnRY8Af+4+3bvdCaD/v1zMDQx+93AjE1TKsnZVsE2Zig6YXWKaV/bmIEFj4BE7oXjLJRjxWCABG1xQAAAA==",
+  "alt": "A Metro-North commuter train",
+  "credit": "cover-commute-times-by-metro"
+ },
+ "cover-rent-burden-by-state-and-metro": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJbACdAEJbf62EhYAAP7BaujHE7wBKKoGYRlKDSvkF5VOepbi4/KUbKbjvMl8kL7vod+YeA1lXpp3Js3CvDQa83rm/gk7263SaRxnRe/3NN8AAAA=",
+  "alt": "Apartment buildings",
+  "credit": "cover-rent-burden-by-state-and-metro"
+ },
+ "cover-childcare-costs-by-state": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJbACdAEfbQAMQ0YAAP60Lg7GuS4+0BNQ32e5tTQNW+VR49wVa7lK6/bPUWyTASY6s/KBdCxPaGOum6QNypKEGa19HMmEp8YpV2L9KH3/a9gAAAA=",
+  "alt": "Wooden toy blocks",
+  "credit": "cover-childcare-costs-by-state"
+ },
+ "cover-renters-insurance-by-state": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 708,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJZACdAEDlRFqgAD+4MfGUjbmH7kuefb3u9hUPGXHngD4wqArsF3OEfwUHUufvZx1W6i/Mit+kh0GmpynhYAA",
+  "alt": "The entrance of an apartment building",
+  "credit": "cover-renters-insurance-by-state"
  }
 }

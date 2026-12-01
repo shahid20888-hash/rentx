@@ -178,7 +178,8 @@ const EXTRA = {
   travelWorkers: readAcsCols("b08303"),
   burden: readAcsCols("b25070"),
   burdenMedian: readAcsCols("b25071"),
-  hhSize: readAcsCols("b25010")
+  hhSize: readAcsCols("b25010"),
+  familyIncome: readAcsCols("b19113")
 };
 
 function acsExtra(geoId) {
@@ -191,13 +192,15 @@ function acsExtra(geoId) {
   const severe = b?.B25070_E010 ?? 0;
   const median = EXTRA.burdenMedian.get(geoId)?.B25071_E001;
   const size = EXTRA.hhSize.get(geoId)?.B25010_E001;
+  const family = EXTRA.familyIncome.get(geoId)?.B19113_E001;
   return {
     medianRealEstateTaxes: tax > 0 ? tax : null,
     meanCommuteMinutes: agg > 0 && workers > 0 ? round1(agg / workers) : null,
     rentBurdenedShare: computed > 0 ? round1((burdened / computed) * 100) : null,
     severelyRentBurdenedShare: computed > 0 ? round1((severe / computed) * 100) : null,
     medianRentShareOfIncome: median > 0 ? median : null,
-    avgHouseholdSize: size > 0 ? size : null
+    avgHouseholdSize: size > 0 ? size : null,
+    medianFamilyIncome: family > 0 ? family : null
   };
 }
 

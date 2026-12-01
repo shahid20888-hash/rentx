@@ -1,0 +1,2368 @@
+{
+ "generatedFrom": "scripts/build-article-data.mjs",
+ "tables": {
+  "ptax-highest-ratio": {
+   "caption": "Highest property tax relative to home value",
+   "columns": [
+    "State",
+    "Median tax paid / year",
+    "Median home value",
+    "Tax as % of value"
+   ],
+   "rows": [
+    [
+     {
+      "text": "New Jersey",
+      "href": "/state/new-jersey/"
+     },
+     "$9,590",
+     "$454,400",
+     "2.11%"
+    ],
+    [
+     {
+      "text": "Illinois",
+      "href": "/state/illinois/"
+     },
+     "$5,298",
+     "$263,300",
+     "2.01%"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "$6,643",
+     "$366,900",
+     "1.81%"
+    ],
+    [
+     {
+      "text": "New Hampshire",
+      "href": "/state/new-hampshire/"
+     },
+     "$6,667",
+     "$402,500",
+     "1.66%"
+    ],
+    [
+     {
+      "text": "Vermont",
+      "href": "/state/vermont/"
+     },
+     "$5,039",
+     "$316,600",
+     "1.59%"
+    ],
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "$6,582",
+     "$423,800",
+     "1.55%"
+    ],
+    [
+     {
+      "text": "Texas",
+      "href": "/state/texas/"
+     },
+     "$4,232",
+     "$283,800",
+     "1.49%"
+    ],
+    [
+     {
+      "text": "Nebraska",
+      "href": "/state/nebraska/"
+     },
+     "$3,549",
+     "$238,600",
+     "1.49%"
+    ],
+    [
+     {
+      "text": "Wisconsin",
+      "href": "/state/wisconsin/"
+     },
+     "$3,792",
+     "$266,500",
+     "1.42%"
+    ],
+    [
+     {
+      "text": "Iowa",
+      "href": "/state/iowa/"
+     },
+     "$2,897",
+     "$208,000",
+     "1.39%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25103 and B25077. The percentage is RentX's ratio of the two medians, not a legal tax rate."
+  },
+  "ptax-lowest-ratio": {
+   "caption": "Lowest property tax relative to home value",
+   "columns": [
+    "State",
+    "Median tax paid / year",
+    "Median home value",
+    "Tax as % of value"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Hawaii",
+      "href": "/state/hawaii/"
+     },
+     "$2,239",
+     "$839,100",
+     "0.27%"
+    ],
+    [
+     {
+      "text": "Alabama",
+      "href": "/state/alabama/"
+     },
+     "$788",
+     "$209,900",
+     "0.38%"
+    ],
+    [
+     {
+      "text": "Nevada",
+      "href": "/state/nevada/"
+     },
+     "$2,027",
+     "$435,400",
+     "0.47%"
+    ],
+    [
+     {
+      "text": "Arizona",
+      "href": "/state/arizona/"
+     },
+     "$1,879",
+     "$394,500",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "Colorado",
+      "href": "/state/colorado/"
+     },
+     "$2,602",
+     "$539,400",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "South Carolina",
+      "href": "/state/south-carolina/"
+     },
+     "$1,251",
+     "$259,000",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "Idaho",
+      "href": "/state/idaho/"
+     },
+     "$2,038",
+     "$418,600",
+     "0.49%"
+    ],
+    [
+     {
+      "text": "Delaware",
+      "href": "/state/delaware/"
+     },
+     "$1,768",
+     "$352,000",
+     "0.50%"
+    ],
+    [
+     {
+      "text": "Tennessee",
+      "href": "/state/tennessee/"
+     },
+     "$1,442",
+     "$286,700",
+     "0.50%"
+    ],
+    [
+     {
+      "text": "Utah",
+      "href": "/state/utah/"
+     },
+     "$2,525",
+     "$489,400",
+     "0.52%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25103 and B25077. The percentage is RentX's ratio of the two medians, not a legal tax rate."
+  },
+  "ptax-highest-bill": {
+   "caption": "Largest median property tax bills",
+   "columns": [
+    "State",
+    "Median tax paid / year",
+    "Median home value",
+    "Tax as % of value"
+   ],
+   "rows": [
+    [
+     {
+      "text": "New Jersey",
+      "href": "/state/new-jersey/"
+     },
+     "$9,590",
+     "$454,400",
+     "2.11%"
+    ],
+    [
+     {
+      "text": "New Hampshire",
+      "href": "/state/new-hampshire/"
+     },
+     "$6,667",
+     "$402,500",
+     "1.66%"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "$6,643",
+     "$366,900",
+     "1.81%"
+    ],
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "$6,582",
+     "$423,800",
+     "1.55%"
+    ],
+    [
+     {
+      "text": "Massachusetts",
+      "href": "/state/massachusetts/"
+     },
+     "$5,992",
+     "$562,100",
+     "1.07%"
+    ],
+    [
+     {
+      "text": "Illinois",
+      "href": "/state/illinois/"
+     },
+     "$5,298",
+     "$263,300",
+     "2.01%"
+    ],
+    [
+     {
+      "text": "California",
+      "href": "/state/california/"
+     },
+     "$5,124",
+     "$734,700",
+     "0.70%"
+    ],
+    [
+     {
+      "text": "Vermont",
+      "href": "/state/vermont/"
+     },
+     "$5,039",
+     "$316,600",
+     "1.59%"
+    ],
+    [
+     {
+      "text": "Rhode Island",
+      "href": "/state/rhode-island/"
+     },
+     "$4,900",
+     "$404,200",
+     "1.21%"
+    ],
+    [
+     {
+      "text": "Washington",
+      "href": "/state/washington/"
+     },
+     "$4,556",
+     "$564,600",
+     "0.81%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25103 and B25077. The percentage is RentX's ratio of the two medians, not a legal tax rate."
+  },
+  "commute-longest": {
+   "caption": "Longest average commutes among the largest metros",
+   "columns": [
+    "City",
+    "Metro area",
+    "Average one-way commute",
+    "Hours a year (250 workdays)"
+   ],
+   "rows": [
+    [
+     {
+      "text": "New York, NY",
+      "href": "/city/new-york-ny/"
+     },
+     "New York-Newark-Jersey City, NY-NJ",
+     "35.6 min",
+     "297 hours"
+    ],
+    [
+     {
+      "text": "Stockton, CA",
+      "href": "/city/stockton-ca/"
+     },
+     "Stockton-Lodi, CA",
+     "34.1 min",
+     "284 hours"
+    ],
+    [
+     {
+      "text": "Riverside, CA",
+      "href": "/city/riverside-ca/"
+     },
+     "Riverside-San Bernardino-Ontario, CA",
+     "33.2 min",
+     "277 hours"
+    ],
+    [
+     {
+      "text": "Poughkeepsie, NY",
+      "href": "/city/poughkeepsie-ny/"
+     },
+     "Kiryas Joel-Poughkeepsie-Newburgh, NY",
+     "32.8 min",
+     "273 hours"
+    ],
+    [
+     {
+      "text": "Washington, DC",
+      "href": "/city/washington-dc/"
+     },
+     "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+     "32.4 min",
+     "270 hours"
+    ],
+    [
+     {
+      "text": "Atlanta, GA",
+      "href": "/city/atlanta-ga/"
+     },
+     "Atlanta-Sandy Springs-Roswell, GA",
+     "31.0 min",
+     "258 hours"
+    ],
+    [
+     {
+      "text": "San Francisco, CA",
+      "href": "/city/san-francisco-ca/"
+     },
+     "San Francisco-Oakland-Fremont, CA",
+     "31.0 min",
+     "258 hours"
+    ],
+    [
+     {
+      "text": "Bridgeport, CT",
+      "href": "/city/bridgeport-ct/"
+     },
+     "Bridgeport-Stamford-Danbury, CT",
+     "31.0 min",
+     "258 hours"
+    ],
+    [
+     {
+      "text": "Lakeland, FL",
+      "href": "/city/lakeland-fl/"
+     },
+     "Lakeland-Winter Haven, FL",
+     "30.5 min",
+     "254 hours"
+    ],
+    [
+     {
+      "text": "Chicago, IL",
+      "href": "/city/chicago-il/"
+     },
+     "Chicago-Naperville-Elgin, IL-IN",
+     "30.3 min",
+     "253 hours"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B08013 (aggregate travel time) and B08303 (workers who do not work from home); metro-area averages."
+  },
+  "commute-shortest": {
+   "caption": "Shortest average commutes among the largest metros",
+   "columns": [
+    "City",
+    "Metro area",
+    "Average one-way commute",
+    "Hours a year (250 workdays)"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Wichita, KS",
+      "href": "/city/wichita-ks/"
+     },
+     "Wichita, KS",
+     "20.0 min",
+     "167 hours"
+    ],
+    [
+     {
+      "text": "Toledo, OH",
+      "href": "/city/toledo-oh/"
+     },
+     "Toledo, OH",
+     "20.8 min",
+     "173 hours"
+    ],
+    [
+     {
+      "text": "Omaha, NE",
+      "href": "/city/omaha-ne/"
+     },
+     "Omaha, NE-IA",
+     "20.9 min",
+     "174 hours"
+    ],
+    [
+     {
+      "text": "Rochester, NY",
+      "href": "/city/rochester-ny/"
+     },
+     "Rochester, NY",
+     "21.0 min",
+     "175 hours"
+    ],
+    [
+     {
+      "text": "Des Moines, IA",
+      "href": "/city/des-moines-ia/"
+     },
+     "Des Moines-West Des Moines, IA",
+     "21.0 min",
+     "175 hours"
+    ],
+    [
+     {
+      "text": "Syracuse, NY",
+      "href": "/city/syracuse-ny/"
+     },
+     "Syracuse, NY",
+     "21.4 min",
+     "178 hours"
+    ],
+    [
+     {
+      "text": "Buffalo, NY",
+      "href": "/city/buffalo-ny/"
+     },
+     "Buffalo-Cheektowaga, NY",
+     "21.5 min",
+     "179 hours"
+    ],
+    [
+     {
+      "text": "Madison, WI",
+      "href": "/city/madison-wi/"
+     },
+     "Madison, WI",
+     "21.5 min",
+     "179 hours"
+    ],
+    [
+     {
+      "text": "Fayetteville, AR",
+      "href": "/city/fayetteville-ar/"
+     },
+     "Fayetteville-Springdale-Rogers, AR",
+     "21.6 min",
+     "180 hours"
+    ],
+    [
+     {
+      "text": "Grand Rapids, MI",
+      "href": "/city/grand-rapids-mi/"
+     },
+     "Grand Rapids-Wyoming-Kentwood, MI",
+     "22.0 min",
+     "183 hours"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B08013 (aggregate travel time) and B08303 (workers who do not work from home); metro-area averages."
+  },
+  "irs-mileage": {
+   "caption": "IRS standard mileage rate for business use",
+   "columns": [
+    "Period",
+    "Cents per mile",
+    "IRS notice"
+   ],
+   "rows": [
+    [
+     "2026 (July 1 - Dec. 31)",
+     "76",
+     "IR-2026-29"
+    ],
+    [
+     "2026 (Jan. 1 - June 30)",
+     "72.5",
+     "IR-2025-128"
+    ],
+    [
+     "2025",
+     "70",
+     "IR-2024-312"
+    ],
+    [
+     "2024",
+     "67",
+     "IR-2023-239"
+    ],
+    [
+     "2023",
+     "65.5",
+     "IR-2022-234"
+    ],
+    [
+     "2022",
+     "62.5",
+     "IR-2022-124"
+    ]
+   ],
+   "source": "Internal Revenue Service, Standard mileage rates (irs.gov), retrieved December 1, 2026."
+  },
+  "burden-states-highest": {
+   "caption": "States where the most renters are cost-burdened",
+   "columns": [
+    "State",
+    "Renters paying 30%+ of income",
+    "Paying 50%+",
+    "Median rent as % of income"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Florida",
+      "href": "/state/florida/"
+     },
+     "60.1%",
+     "31.3%",
+     "35.2%"
+    ],
+    [
+     {
+      "text": "Hawaii",
+      "href": "/state/hawaii/"
+     },
+     "56.7%",
+     "28.6%",
+     "33.2%"
+    ],
+    [
+     {
+      "text": "Nevada",
+      "href": "/state/nevada/"
+     },
+     "55.9%",
+     "28.3%",
+     "33.1%"
+    ],
+    [
+     {
+      "text": "California",
+      "href": "/state/california/"
+     },
+     "55.3%",
+     "28.8%",
+     "32.8%"
+    ],
+    [
+     {
+      "text": "Louisiana",
+      "href": "/state/louisiana/"
+     },
+     "54.8%",
+     "30.0%",
+     "32.8%"
+    ],
+    [
+     {
+      "text": "Colorado",
+      "href": "/state/colorado/"
+     },
+     "52.9%",
+     "25.8%",
+     "31.4%"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "52.6%",
+     "27.3%",
+     "31.4%"
+    ],
+    [
+     {
+      "text": "Oregon",
+      "href": "/state/oregon/"
+     },
+     "52.5%",
+     "26.8%",
+     "31.3%"
+    ],
+    [
+     {
+      "text": "Georgia",
+      "href": "/state/georgia/"
+     },
+     "52.4%",
+     "26.9%",
+     "31.3%"
+    ],
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "52.1%",
+     "28.5%",
+     "31.2%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25070 and B25071. Shares exclude households for which the ratio cannot be computed."
+  },
+  "burden-states-lowest": {
+   "caption": "States where the fewest renters are cost-burdened",
+   "columns": [
+    "State",
+    "Renters paying 30%+ of income",
+    "Paying 50%+",
+    "Median rent as % of income"
+   ],
+   "rows": [
+    [
+     {
+      "text": "North Dakota",
+      "href": "/state/north-dakota/"
+     },
+     "38.9%",
+     "18.3%",
+     "25.0%"
+    ],
+    [
+     {
+      "text": "South Dakota",
+      "href": "/state/south-dakota/"
+     },
+     "39.8%",
+     "17.7%",
+     "25.9%"
+    ],
+    [
+     {
+      "text": "Wyoming",
+      "href": "/state/wyoming/"
+     },
+     "43.1%",
+     "20.3%",
+     "27.0%"
+    ],
+    [
+     {
+      "text": "Kansas",
+      "href": "/state/kansas/"
+     },
+     "43.5%",
+     "20.5%",
+     "27.1%"
+    ],
+    [
+     {
+      "text": "Wisconsin",
+      "href": "/state/wisconsin/"
+     },
+     "43.7%",
+     "20.9%",
+     "27.2%"
+    ],
+    [
+     {
+      "text": "Iowa",
+      "href": "/state/iowa/"
+     },
+     "43.9%",
+     "21.8%",
+     "27.4%"
+    ],
+    [
+     {
+      "text": "Alaska",
+      "href": "/state/alaska/"
+     },
+     "44.6%",
+     "19.5%",
+     "27.7%"
+    ],
+    [
+     {
+      "text": "Arkansas",
+      "href": "/state/arkansas/"
+     },
+     "44.8%",
+     "21.4%",
+     "27.6%"
+    ],
+    [
+     {
+      "text": "Montana",
+      "href": "/state/montana/"
+     },
+     "44.8%",
+     "20.8%",
+     "27.8%"
+    ],
+    [
+     {
+      "text": "Nebraska",
+      "href": "/state/nebraska/"
+     },
+     "45.1%",
+     "21.4%",
+     "27.9%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25070 and B25071. Shares exclude households for which the ratio cannot be computed."
+  },
+  "burden-metros-highest": {
+   "caption": "Large metros with the highest share of cost-burdened renters",
+   "columns": [
+    "Metro (main city)",
+    "Renters paying 30%+",
+    "Paying 50%+",
+    "Median gross rent"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Miami, FL",
+      "href": "/city/miami-fl/"
+     },
+     "64.2%",
+     "35.0%",
+     "$1,869"
+    ],
+    [
+     {
+      "text": "Orlando, FL",
+      "href": "/city/orlando-fl/"
+     },
+     "60.1%",
+     "29.9%",
+     "$1,760"
+    ],
+    [
+     {
+      "text": "Cape Coral, FL",
+      "href": "/city/cape-coral-fl/"
+     },
+     "60.0%",
+     "32.2%",
+     "$1,712"
+    ],
+    [
+     {
+      "text": "North Port, FL",
+      "href": "/city/north-port-fl/"
+     },
+     "59.9%",
+     "30.8%",
+     "$1,747"
+    ],
+    [
+     {
+      "text": "Boulder, CO",
+      "href": "/city/boulder-co/"
+     },
+     "59.9%",
+     "33.9%",
+     "$1,966"
+    ],
+    [
+     {
+      "text": "Riverside, CA",
+      "href": "/city/riverside-ca/"
+     },
+     "59.0%",
+     "30.3%",
+     "$1,846"
+    ],
+    [
+     {
+      "text": "Oxnard, CA",
+      "href": "/city/oxnard-ca/"
+     },
+     "58.8%",
+     "29.4%",
+     "$2,317"
+    ],
+    [
+     {
+      "text": "Deltona, FL",
+      "href": "/city/deltona-fl/"
+     },
+     "58.3%",
+     "29.8%",
+     "$1,500"
+    ],
+    [
+     {
+      "text": "Tampa, FL",
+      "href": "/city/tampa-fl/"
+     },
+     "58.0%",
+     "29.3%",
+     "$1,628"
+    ],
+    [
+     {
+      "text": "San Diego, CA",
+      "href": "/city/san-diego-ca/"
+     },
+     "57.8%",
+     "29.6%",
+     "$2,246"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25070 and B25071. Shares exclude households for which the ratio cannot be computed. Metro-area figures."
+  },
+  "burden-metros-lowest": {
+   "caption": "Large metros with the lowest share of cost-burdened renters",
+   "columns": [
+    "Metro (main city)",
+    "Renters paying 30%+",
+    "Paying 50%+",
+    "Median gross rent"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Fayetteville, AR",
+      "href": "/city/fayetteville-ar/"
+     },
+     "39.1%",
+     "16.9%",
+     "$1,157"
+    ],
+    [
+     {
+      "text": "Wichita, KS",
+      "href": "/city/wichita-ks/"
+     },
+     "43.6%",
+     "20.9%",
+     "$987"
+    ],
+    [
+     {
+      "text": "Harrisburg, PA",
+      "href": "/city/harrisburg-pa/"
+     },
+     "43.9%",
+     "21.6%",
+     "$1,212"
+    ],
+    [
+     {
+      "text": "Toledo, OH",
+      "href": "/city/toledo-oh/"
+     },
+     "44.2%",
+     "23.3%",
+     "$939"
+    ],
+    [
+     {
+      "text": "Des Moines, IA",
+      "href": "/city/des-moines-ia/"
+     },
+     "44.5%",
+     "19.2%",
+     "$1,150"
+    ],
+    [
+     {
+      "text": "Pittsburgh, PA",
+      "href": "/city/pittsburgh-pa/"
+     },
+     "44.6%",
+     "22.3%",
+     "$1,053"
+    ],
+    [
+     {
+      "text": "Chattanooga, TN",
+      "href": "/city/chattanooga-tn/"
+     },
+     "45.0%",
+     "22.0%",
+     "$1,163"
+    ],
+    [
+     {
+      "text": "San Jose, CA",
+      "href": "/city/san-jose-ca/"
+     },
+     "45.1%",
+     "21.1%",
+     "$2,840"
+    ],
+    [
+     {
+      "text": "Provo, UT",
+      "href": "/city/provo-ut/"
+     },
+     "45.1%",
+     "20.7%",
+     "$1,534"
+    ],
+    [
+     {
+      "text": "Tulsa, OK",
+      "href": "/city/tulsa-ok/"
+     },
+     "45.3%",
+     "21.5%",
+     "$1,078"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25070 and B25071. Shares exclude households for which the ratio cannot be computed. Metro-area figures."
+  },
+  "rent-income-60k": {
+   "caption": "Median rent against a $60,000 household income",
+   "columns": [
+    "Metro (main city)",
+    "Median gross rent / month",
+    "Share of a $60,000 income",
+    "Income needed at 30%"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Wichita, KS",
+      "href": "/city/wichita-ks/"
+     },
+     "$987",
+     "19.7%",
+     "$39,480"
+    ],
+    [
+     {
+      "text": "Pittsburgh, PA",
+      "href": "/city/pittsburgh-pa/"
+     },
+     "$1,053",
+     "21.1%",
+     "$42,120"
+    ],
+    [
+     {
+      "text": "Houston, TX",
+      "href": "/city/houston-tx/"
+     },
+     "$1,430",
+     "28.6%",
+     "$57,200"
+    ],
+    [
+     {
+      "text": "Miami, FL",
+      "href": "/city/miami-fl/"
+     },
+     "$1,869",
+     "37.4%",
+     "$74,760"
+    ],
+    [
+     {
+      "text": "San Francisco, CA",
+      "href": "/city/san-francisco-ca/"
+     },
+     "$2,474",
+     "49.5%",
+     "$98,960"
+    ],
+    [
+     {
+      "text": "San Jose, CA",
+      "href": "/city/san-jose-ca/"
+     },
+     "$2,840",
+     "56.8%",
+     "$113,600"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, table B25064 (median gross rent, metro areas). Income needed = monthly rent x 12 / 0.30."
+  },
+  "childcare-highest": {
+   "caption": "Highest share of family income for full-time infant care in a center",
+   "columns": [
+    "State",
+    "Infant, center / year",
+    "Preschool, center / year",
+    "Median family income",
+    "Infant care as % of income"
+   ],
+   "rows": [
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "$20,459",
+     "$16,135",
+     "$106,873",
+     "19.1%"
+    ],
+    [
+     {
+      "text": "Hawaii",
+      "href": "/state/hawaii/"
+     },
+     "$21,187",
+     "$13,842",
+     "$118,909",
+     "17.8%"
+    ],
+    [
+     {
+      "text": "California",
+      "href": "/state/california/"
+     },
+     "$20,039",
+     "$14,225",
+     "$113,346",
+     "17.7%"
+    ],
+    [
+     {
+      "text": "Massachusetts",
+      "href": "/state/massachusetts/"
+     },
+     "$23,191",
+     "$16,572",
+     "$131,675",
+     "17.6%"
+    ],
+    [
+     {
+      "text": "Nevada",
+      "href": "/state/nevada/"
+     },
+     "$14,748",
+     "$12,505",
+     "$92,663",
+     "15.9%"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "$19,176",
+     "$15,468",
+     "$122,706",
+     "15.6%"
+    ],
+    [
+     {
+      "text": "Minnesota",
+      "href": "/state/minnesota/"
+     },
+     "$17,759",
+     "$14,036",
+     "$113,993",
+     "15.6%"
+    ],
+    [
+     {
+      "text": "Missouri",
+      "href": "/state/missouri/"
+     },
+     "$13,705",
+     "$10,617",
+     "$91,360",
+     "15.0%"
+    ],
+    [
+     {
+      "text": "Washington",
+      "href": "/state/washington/"
+     },
+     "$17,568",
+     "$13,531",
+     "$118,075",
+     "14.9%"
+    ],
+    [
+     {
+      "text": "Alaska",
+      "href": "/state/alaska/"
+     },
+     "$16,626",
+     "$12,470",
+     "$112,321",
+     "14.8%"
+    ]
+   ],
+   "source": "U.S. Department of Labor, Women's Bureau, National Database of Childcare Prices, 2018 and 2023 state-level estimates (median prices from the 2016–2018 market rate surveys, in 2023 dollars); median family income: Census ACS 2020–2024, table B19113. Colorado, the District of Columbia, Indiana and New Mexico are not reported."
+  },
+  "childcare-lowest": {
+   "caption": "Lowest share of family income for full-time infant care in a center",
+   "columns": [
+    "State",
+    "Infant, center / year",
+    "Preschool, center / year",
+    "Median family income",
+    "Infant care as % of income"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Mississippi",
+      "href": "/state/mississippi/"
+     },
+     "$4,862",
+     "$4,603",
+     "$73,163",
+     "6.6%"
+    ],
+    [
+     {
+      "text": "South Dakota",
+      "href": "/state/south-dakota/"
+     },
+     "$7,546",
+     "$6,910",
+     "$96,562",
+     "7.8%"
+    ],
+    [
+     {
+      "text": "Kansas",
+      "href": "/state/kansas/"
+     },
+     "$8,684",
+     "$6,988",
+     "$95,810",
+     "9.1%"
+    ],
+    [
+     {
+      "text": "Idaho",
+      "href": "/state/idaho/"
+     },
+     "$8,691",
+     "$7,377",
+     "$92,668",
+     "9.4%"
+    ],
+    [
+     {
+      "text": "Wyoming",
+      "href": "/state/wyoming/"
+     },
+     "$9,165",
+     "$7,564",
+     "$96,997",
+     "9.4%"
+    ],
+    [
+     {
+      "text": "Alabama",
+      "href": "/state/alabama/"
+     },
+     "$7,919",
+     "$7,182",
+     "$83,032",
+     "9.5%"
+    ],
+    [
+     {
+      "text": "Arkansas",
+      "href": "/state/arkansas/"
+     },
+     "$7,467",
+     "$6,475",
+     "$76,968",
+     "9.7%"
+    ],
+    [
+     {
+      "text": "Georgia",
+      "href": "/state/georgia/"
+     },
+     "$9,253",
+     "$8,351",
+     "$93,754",
+     "9.9%"
+    ],
+    [
+     {
+      "text": "Louisiana",
+      "href": "/state/louisiana/"
+     },
+     "$7,878",
+     "$7,291",
+     "$79,407",
+     "9.9%"
+    ],
+    [
+     {
+      "text": "Utah",
+      "href": "/state/utah/"
+     },
+     "$11,113",
+     "$8,673",
+     "$109,675",
+     "10.1%"
+    ]
+   ],
+   "source": "U.S. Department of Labor, Women's Bureau, National Database of Childcare Prices, 2018 and 2023 state-level estimates (median prices from the 2016–2018 market rate surveys, in 2023 dollars); median family income: Census ACS 2020–2024, table B19113. Colorado, the District of Columbia, Indiana and New Mexico are not reported."
+  },
+  "renters-insurance-highest": {
+   "caption": "Highest average renters insurance premiums, 2023",
+   "columns": [
+    "State",
+    "Average HO-4 premium / year",
+    "Per month",
+    "As % of a year's median rent"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Mississippi",
+      "href": "/state/mississippi/"
+     },
+     "$263",
+     "$21.92",
+     "2.30%"
+    ],
+    [
+     {
+      "text": "Louisiana",
+      "href": "/state/louisiana/"
+     },
+     "$250",
+     "$20.83",
+     "1.96%"
+    ],
+    [
+     {
+      "text": "Oklahoma",
+      "href": "/state/oklahoma/"
+     },
+     "$220",
+     "$18.33",
+     "1.81%"
+    ],
+    [
+     {
+      "text": "Alabama",
+      "href": "/state/alabama/"
+     },
+     "$219",
+     "$18.25",
+     "1.81%"
+    ],
+    [
+     {
+      "text": "Arkansas",
+      "href": "/state/arkansas/"
+     },
+     "$208",
+     "$17.33",
+     "1.83%"
+    ],
+    [
+     {
+      "text": "Georgia",
+      "href": "/state/georgia/"
+     },
+     "$206",
+     "$17.17",
+     "1.23%"
+    ],
+    [
+     {
+      "text": "Texas",
+      "href": "/state/texas/"
+     },
+     "$201",
+     "$16.75",
+     "1.19%"
+    ],
+    [
+     {
+      "text": "Alaska",
+      "href": "/state/alaska/"
+     },
+     "$193",
+     "$16.08",
+     "1.13%"
+    ],
+    [
+     {
+      "text": "Tennessee",
+      "href": "/state/tennessee/"
+     },
+     "$189",
+     "$15.75",
+     "1.32%"
+    ],
+    [
+     {
+      "text": "South Carolina",
+      "href": "/state/south-carolina/"
+     },
+     "$187",
+     "$15.58",
+     "1.32%"
+    ]
+   ],
+   "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5; median gross rent: Census ACS 2020–2024, B25064."
+  },
+  "renters-insurance-lowest": {
+   "caption": "Lowest average renters insurance premiums, 2023",
+   "columns": [
+    "State",
+    "Average HO-4 premium / year",
+    "Per month",
+    "As % of a year's median rent"
+   ],
+   "rows": [
+    [
+     {
+      "text": "South Dakota",
+      "href": "/state/south-dakota/"
+     },
+     "$125",
+     "$10.42",
+     "1.10%"
+    ],
+    [
+     {
+      "text": "North Dakota",
+      "href": "/state/north-dakota/"
+     },
+     "$127",
+     "$10.58",
+     "1.11%"
+    ],
+    [
+     {
+      "text": "Wisconsin",
+      "href": "/state/wisconsin/"
+     },
+     "$133",
+     "$11.08",
+     "1.02%"
+    ],
+    [
+     {
+      "text": "Minnesota",
+      "href": "/state/minnesota/"
+     },
+     "$137",
+     "$11.42",
+     "0.89%"
+    ],
+    [
+     {
+      "text": "Wyoming",
+      "href": "/state/wyoming/"
+     },
+     "$141",
+     "$11.75",
+     "1.18%"
+    ],
+    [
+     {
+      "text": "Iowa",
+      "href": "/state/iowa/"
+     },
+     "$142",
+     "$11.83",
+     "1.22%"
+    ],
+    [
+     {
+      "text": "Delaware",
+      "href": "/state/delaware/"
+     },
+     "$146",
+     "$12.17",
+     "0.87%"
+    ],
+    [
+     {
+      "text": "Maine",
+      "href": "/state/maine/"
+     },
+     "$146",
+     "$12.17",
+     "1.07%"
+    ],
+    [
+     {
+      "text": "Nebraska",
+      "href": "/state/nebraska/"
+     },
+     "$146",
+     "$12.17",
+     "1.13%"
+    ],
+    [
+     {
+      "text": "Utah",
+      "href": "/state/utah/"
+     },
+     "$148",
+     "$12.33",
+     "0.82%"
+    ]
+   ],
+   "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5; median gross rent: Census ACS 2020–2024, B25064."
+  },
+  "renters-insurance-by-coverage": {
+   "caption": "US renters insurance (HO-4) by amount of personal property coverage, 2023",
+   "columns": [
+    "Coverage amount",
+    "Average premium / year",
+    "Share of renters policies"
+   ],
+   "rows": [
+    [
+     "$9,999 and under",
+     "$115",
+     "5.3%"
+    ],
+    [
+     "$10,000 to $14,999",
+     "$140",
+     "14.9%"
+    ],
+    [
+     "$15,000 to $19,999",
+     "$148",
+     "17.3%"
+    ],
+    [
+     "$20,000 to $24,999",
+     "$156",
+     "20.4%"
+    ],
+    [
+     "$25,000 to $29,999",
+     "$164",
+     "10.1%"
+    ],
+    [
+     "$30,000 to $34,999",
+     "$185",
+     "8.5%"
+    ],
+    [
+     "$35,000 to $39,999",
+     "$181",
+     "3.2%"
+    ],
+    [
+     "$40,000 to $49,999",
+     "$204",
+     "4.3%"
+    ],
+    [
+     "$50,000 to $59,999",
+     "$205",
+     "8.5%"
+    ],
+    [
+     "$60,000 to $69,999",
+     "$230",
+     "2.0%"
+    ],
+    [
+     "$70,000 to $79,999",
+     "$262",
+     "1.1%"
+    ],
+    [
+     "$80,000 to $99,999",
+     "$288",
+     "1.1%"
+    ],
+    [
+     "$100,000 to $124,999",
+     "$328",
+     "1.9%"
+    ],
+    [
+     "$125,000 to $199,999",
+     "$403",
+     "0.8%"
+    ],
+    [
+     "$200,000 and over",
+     "$710",
+     "0.6%"
+    ]
+   ],
+   "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5, countrywide. Shares are of HO-4 policy-years (exposures)."
+  }
+ },
+ "facts": {
+  "ptax": {
+   "usTax": 3119,
+   "usValue": 332700,
+   "usRatio": 0.9374812143071837,
+   "all": {
+    "alabama": {
+     "tax": 788,
+     "value": 209900,
+     "ratio": 0.38
+    },
+    "alaska": {
+     "tax": 3901,
+     "value": 352900,
+     "ratio": 1.11
+    },
+    "arizona": {
+     "tax": 1879,
+     "value": 394500,
+     "ratio": 0.48
+    },
+    "arkansas": {
+     "tax": 1040,
+     "value": 188000,
+     "ratio": 0.55
+    },
+    "california": {
+     "tax": 5124,
+     "value": 734700,
+     "ratio": 0.7
+    },
+    "colorado": {
+     "tax": 2602,
+     "value": 539400,
+     "ratio": 0.48
+    },
+    "connecticut": {
+     "tax": 6643,
+     "value": 366900,
+     "ratio": 1.81
+    },
+    "delaware": {
+     "tax": 1768,
+     "value": 352000,
+     "ratio": 0.5
+    },
+    "district-of-columbia": {
+     "tax": 4312,
+     "value": 737100,
+     "ratio": 0.58
+    },
+    "florida": {
+     "tax": 2730,
+     "value": 359000,
+     "ratio": 0.76
+    },
+    "georgia": {
+     "tax": 2341,
+     "value": 303300,
+     "ratio": 0.77
+    },
+    "hawaii": {
+     "tax": 2239,
+     "value": 839100,
+     "ratio": 0.27
+    },
+    "idaho": {
+     "tax": 2038,
+     "value": 418600,
+     "ratio": 0.49
+    },
+    "illinois": {
+     "tax": 5298,
+     "value": 263300,
+     "ratio": 2.01
+    },
+    "indiana": {
+     "tax": 1614,
+     "value": 218200,
+     "ratio": 0.74
+    },
+    "iowa": {
+     "tax": 2897,
+     "value": 208000,
+     "ratio": 1.39
+    },
+    "kansas": {
+     "tax": 2798,
+     "value": 217200,
+     "ratio": 1.29
+    },
+    "kentucky": {
+     "tax": 1544,
+     "value": 205600,
+     "ratio": 0.75
+    },
+    "louisiana": {
+     "tax": 1180,
+     "value": 216500,
+     "ratio": 0.55
+    },
+    "maine": {
+     "tax": 3036,
+     "value": 296600,
+     "ratio": 1.02
+    },
+    "maryland": {
+     "tax": 4093,
+     "value": 419900,
+     "ratio": 0.97
+    },
+    "massachusetts": {
+     "tax": 5992,
+     "value": 562100,
+     "ratio": 1.07
+    },
+    "michigan": {
+     "tax": 2904,
+     "value": 231600,
+     "ratio": 1.25
+    },
+    "minnesota": {
+     "tax": 3357,
+     "value": 329300,
+     "ratio": 1.02
+    },
+    "mississippi": {
+     "tax": 1215,
+     "value": 169800,
+     "ratio": 0.72
+    },
+    "missouri": {
+     "tax": 1948,
+     "value": 230300,
+     "ratio": 0.85
+    },
+    "montana": {
+     "tax": 2693,
+     "value": 375800,
+     "ratio": 0.72
+    },
+    "nebraska": {
+     "tax": 3549,
+     "value": 238600,
+     "ratio": 1.49
+    },
+    "nevada": {
+     "tax": 2027,
+     "value": 435400,
+     "ratio": 0.47
+    },
+    "new-hampshire": {
+     "tax": 6667,
+     "value": 402500,
+     "ratio": 1.66
+    },
+    "new-jersey": {
+     "tax": 9590,
+     "value": 454400,
+     "ratio": 2.11
+    },
+    "new-mexico": {
+     "tax": 1731,
+     "value": 248100,
+     "ratio": 0.7
+    },
+    "new-york": {
+     "tax": 6582,
+     "value": 423800,
+     "ratio": 1.55
+    },
+    "north-carolina": {
+     "tax": 1896,
+     "value": 288900,
+     "ratio": 0.66
+    },
+    "north-dakota": {
+     "tax": 2468,
+     "value": 249900,
+     "ratio": 0.99
+    },
+    "ohio": {
+     "tax": 2822,
+     "value": 214800,
+     "ratio": 1.31
+    },
+    "oklahoma": {
+     "tax": 1599,
+     "value": 199800,
+     "ratio": 0.8
+    },
+    "oregon": {
+     "tax": 3876,
+     "value": 477600,
+     "ratio": 0.81
+    },
+    "pennsylvania": {
+     "tax": 3311,
+     "value": 254500,
+     "ratio": 1.3
+    },
+    "rhode-island": {
+     "tax": 4900,
+     "value": 404200,
+     "ratio": 1.21
+    },
+    "south-carolina": {
+     "tax": 1251,
+     "value": 259000,
+     "ratio": 0.48
+    },
+    "south-dakota": {
+     "tax": 2724,
+     "value": 257400,
+     "ratio": 1.06
+    },
+    "tennessee": {
+     "tax": 1442,
+     "value": 286700,
+     "ratio": 0.5
+    },
+    "texas": {
+     "tax": 4232,
+     "value": 283800,
+     "ratio": 1.49
+    },
+    "utah": {
+     "tax": 2525,
+     "value": 489400,
+     "ratio": 0.52
+    },
+    "vermont": {
+     "tax": 5039,
+     "value": 316600,
+     "ratio": 1.59
+    },
+    "virginia": {
+     "tax": 2790,
+     "value": 383700,
+     "ratio": 0.73
+    },
+    "washington": {
+     "tax": 4556,
+     "value": 564600,
+     "ratio": 0.81
+    },
+    "west-virginia": {
+     "tax": 865,
+     "value": 162600,
+     "ratio": 0.53
+    },
+    "wisconsin": {
+     "tax": 3792,
+     "value": 266500,
+     "ratio": 1.42
+    },
+    "wyoming": {
+     "tax": 1767,
+     "value": 309700,
+     "ratio": 0.57
+    }
+   }
+  },
+  "commute": {
+   "us": 26.4,
+   "metros": 101,
+   "irsLatest": {
+    "period": "2026 (July 1 - Dec. 31)",
+    "business_cents": "76",
+    "charity_cents": "14",
+    "medical_moving_cents": "23.5",
+    "source": "IR-2026-29"
+   },
+   "all": {
+    "new-york-ny": 35.6,
+    "los-angeles-ca": 29.5,
+    "chicago-il": 30.3,
+    "dallas-tx": 27.9,
+    "houston-tx": 29.9,
+    "miami-fl": 29.3,
+    "washington-dc": 32.4,
+    "atlanta-ga": 31,
+    "philadelphia-pa": 28.7,
+    "phoenix-az": 26.4,
+    "boston-ma": 30.3,
+    "riverside-ca": 33.2,
+    "san-francisco-ca": 31,
+    "detroit-mi": 26,
+    "seattle-wa": 29.2,
+    "minneapolis-mn": 23.9,
+    "tampa-fl": 28.3,
+    "san-diego-ca": 25.5,
+    "denver-co": 27,
+    "orlando-fl": 29.2,
+    "charlotte-nc": 26.6,
+    "baltimore-md": 29.4,
+    "st-louis-mo": 24.9,
+    "san-antonio-tx": 26.8,
+    "austin-tx": 27.3,
+    "portland-or": 25,
+    "sacramento-ca": 27.1,
+    "pittsburgh-pa": 25.8,
+    "las-vegas-nv": 25.1,
+    "cincinnati-oh": 24.7,
+    "kansas-city-mo": 23.2,
+    "columbus-oh": 23.6,
+    "indianapolis-in": 25.5,
+    "cleveland-oh": 24.2,
+    "nashville-tn": 27.8,
+    "san-jose-ca": 26.6,
+    "virginia-beach-va": 24.9,
+    "jacksonville-fl": 26,
+    "providence-ri": 26.6,
+    "milwaukee-wi": 22.7,
+    "raleigh-nc": 26.8,
+    "oklahoma-city-ok": 23.4,
+    "louisville-ky": 24.1,
+    "richmond-va": 25.4,
+    "memphis-tn": 24.3,
+    "salt-lake-city-ut": 22.8,
+    "birmingham-al": 27,
+    "fresno-ca": 24,
+    "grand-rapids-mi": 22,
+    "hartford-ct": 24,
+    "buffalo-ny": 21.5,
+    "tucson-az": 24.3,
+    "tulsa-ok": 22.1,
+    "rochester-ny": 21,
+    "omaha-ne": 20.9,
+    "honolulu-hi": 26.7,
+    "greenville-sc": 24.6,
+    "bridgeport-ct": 31,
+    "new-orleans-la": 24.4,
+    "knoxville-tn": 24.4,
+    "north-port-fl": 25.9,
+    "albuquerque-nm": 24.8,
+    "bakersfield-ca": 24.4,
+    "mcallen-tx": 22.5,
+    "albany-ny": 23.5,
+    "allentown-pa": 27.5,
+    "baton-rouge-la": 27.2,
+    "worcester-ma": 29.2,
+    "el-paso-tx": 24.1,
+    "columbia-sc": 25,
+    "charleston-sc": 27.7,
+    "cape-coral-fl": 29.4,
+    "lakeland-fl": 30.5,
+    "boise-id": 22.9,
+    "oxnard-ca": 25.6,
+    "dayton-oh": 22,
+    "stockton-ca": 34.1,
+    "greensboro-nc": 23.2,
+    "colorado-springs-co": 23.7,
+    "little-rock-ar": 23.4,
+    "provo-ut": 22.6,
+    "des-moines-ia": 21,
+    "deltona-fl": 27.5,
+    "poughkeepsie-ny": 32.8,
+    "madison-wi": 21.5,
+    "winston-salem-nc": 24.4,
+    "akron-oh": 23.5,
+    "ogden-ut": 23.1,
+    "wichita-ks": 20,
+    "palm-bay-fl": 25.4,
+    "syracuse-ny": 21.4,
+    "augusta-ga": 23.9,
+    "durham-nc": 24.1,
+    "harrisburg-pa": 22.5,
+    "jackson-ms": 25,
+    "fayetteville-ar": 21.6,
+    "spokane-wa": 22.9,
+    "toledo-oh": 20.8,
+    "chattanooga-tn": 24.1,
+    "new-haven-ct": 23.5,
+    "boulder-co": 22.3
+   }
+  },
+  "burden": {
+   "us30": 51.1,
+   "us50": 25.9,
+   "usMedian": 30.6,
+   "metros": 101
+  },
+  "childcare": {
+   "states": 47,
+   "all": {
+    "alabama": {
+     "infant": 7919,
+     "infantHome": 6335,
+     "preschool": 7182,
+     "school": 6546,
+     "income": 83032,
+     "share": 9.5
+    },
+    "alaska": {
+     "infant": 16626,
+     "infantHome": 10770,
+     "preschool": 12470,
+     "school": 11116,
+     "income": 112321,
+     "share": 14.8
+    },
+    "arizona": {
+     "infant": 12879,
+     "infantHome": 6611,
+     "preschool": 9920,
+     "school": 8650,
+     "income": 95980,
+     "share": 13.4
+    },
+    "arkansas": {
+     "infant": 7467,
+     "infantHome": 6143,
+     "preschool": 6475,
+     "school": 5712,
+     "income": 76968,
+     "share": 9.7
+    },
+    "california": {
+     "infant": 20039,
+     "infantHome": 13501,
+     "preschool": 14225,
+     "school": 11957,
+     "income": 113346,
+     "share": 17.7
+    },
+    "connecticut": {
+     "infant": 19176,
+     "infantHome": 13160,
+     "preschool": 15468,
+     "school": 6432,
+     "income": 122706,
+     "share": 15.6
+    },
+    "delaware": {
+     "infant": 13609,
+     "infantHome": 9336,
+     "preschool": 10805,
+     "school": 5588,
+     "income": 105121,
+     "share": 12.9
+    },
+    "florida": {
+     "infant": 10847,
+     "infantHome": 8974,
+     "preschool": 7968,
+     "school": 6818,
+     "income": 89891,
+     "share": 12.1
+    },
+    "georgia": {
+     "infant": 9253,
+     "infantHome": 7664,
+     "preschool": 8351,
+     "school": 7186,
+     "income": 93754,
+     "share": 9.9
+    },
+    "hawaii": {
+     "infant": 21187,
+     "infantHome": 10335,
+     "preschool": 13842,
+     "school": 2119,
+     "income": 118909,
+     "share": 17.8
+    },
+    "idaho": {
+     "infant": 8691,
+     "infantHome": 7346,
+     "preschool": 7377,
+     "school": 6587,
+     "income": 92668,
+     "share": 9.4
+    },
+    "illinois": {
+     "infant": 15632,
+     "infantHome": 10053,
+     "preschool": 11652,
+     "school": 7278,
+     "income": 106018,
+     "share": 14.7
+    },
+    "iowa": {
+     "infant": 10980,
+     "infantHome": 7178,
+     "preschool": 9371,
+     "school": 7521,
+     "income": 97491,
+     "share": 11.3
+    },
+    "kansas": {
+     "infant": 8684,
+     "infantHome": 6713,
+     "preschool": 6988,
+     "school": 4860,
+     "income": 95810,
+     "share": 9.1
+    },
+    "kentucky": {
+     "infant": 8336,
+     "infantHome": 6860,
+     "preschool": 7559,
+     "school": 6203,
+     "income": 81505,
+     "share": 10.2
+    },
+    "louisiana": {
+     "infant": 7878,
+     "infantHome": 6047,
+     "preschool": 7291,
+     "school": 7012,
+     "income": 79407,
+     "share": 9.9
+    },
+    "maine": {
+     "infant": 12737,
+     "infantHome": 9592,
+     "preschool": 10630,
+     "school": 6603,
+     "income": 96912,
+     "share": 13.1
+    },
+    "maryland": {
+     "infant": 16731,
+     "infantHome": 12075,
+     "preschool": 11718,
+     "school": 10621,
+     "income": 127817,
+     "share": 13.1
+    },
+    "massachusetts": {
+     "infant": 23191,
+     "infantHome": 15529,
+     "preschool": 16572,
+     "school": 12632,
+     "income": 131675,
+     "share": 17.6
+    },
+    "michigan": {
+     "infant": 11942,
+     "infantHome": 8140,
+     "preschool": 10450,
+     "school": 9454,
+     "income": 93357,
+     "share": 12.8
+    },
+    "minnesota": {
+     "infant": 17759,
+     "infantHome": 10003,
+     "preschool": 14036,
+     "school": 10538,
+     "income": 113993,
+     "share": 15.6
+    },
+    "mississippi": {
+     "infant": 4862,
+     "infantHome": 4234,
+     "preschool": 4603,
+     "school": 4474,
+     "income": 73163,
+     "share": 6.6
+    },
+    "missouri": {
+     "infant": 13705,
+     "infantHome": 8184,
+     "preschool": 10617,
+     "school": 8945,
+     "income": 91360,
+     "share": 15
+    },
+    "montana": {
+     "infant": 10431,
+     "infantHome": 7990,
+     "preschool": 9127,
+     "school": 9127,
+     "income": 92794,
+     "share": 11.2
+    },
+    "nebraska": {
+     "infant": 11910,
+     "infantHome": 8380,
+     "preschool": 10390,
+     "school": 10059,
+     "income": 99751,
+     "share": 11.9
+    },
+    "nevada": {
+     "infant": 14748,
+     "infantHome": 11338,
+     "preschool": 12505,
+     "school": 10480,
+     "income": 92663,
+     "share": 15.9
+    },
+    "new-hampshire": {
+     "infant": 14281,
+     "infantHome": 10500,
+     "preschool": 11791,
+     "school": 11401,
+     "income": 122715,
+     "share": 11.6
+    },
+    "new-jersey": {
+     "infant": 14963,
+     "infantHome": 10448,
+     "preschool": 11894,
+     "school": 12288,
+     "income": 127025,
+     "share": 11.8
+    },
+    "new-york": {
+     "infant": 20459,
+     "infantHome": 12771,
+     "preschool": 16135,
+     "school": 14406,
+     "income": 106873,
+     "share": 19.1
+    },
+    "north-carolina": {
+     "infant": 12076,
+     "infantHome": 9519,
+     "preschool": 8298,
+     "school": 6402,
+     "income": 90290,
+     "share": 13.4
+    },
+    "north-dakota": {
+     "infant": 11099,
+     "infantHome": 7967,
+     "preschool": 9480,
+     "school": 3941,
+     "income": 104993,
+     "share": 10.6
+    },
+    "ohio": {
+     "infant": 13482,
+     "infantHome": 9654,
+     "preschool": 10574,
+     "school": 6666,
+     "income": 92749,
+     "share": 14.5
+    },
+    "oklahoma": {
+     "infant": 10430,
+     "infantHome": 7853,
+     "preschool": 8768,
+     "school": 5905,
+     "income": 82385,
+     "share": 12.7
+    },
+    "oregon": {
+     "infant": 14194,
+     "infantHome": 8353,
+     "preschool": 13802,
+     "school": 9152,
+     "income": 102281,
+     "share": 13.9
+    },
+    "pennsylvania": {
+     "infant": 13183,
+     "infantHome": 10091,
+     "preschool": 11091,
+     "school": 10358,
+     "income": 100262,
+     "share": 13.1
+    },
+    "rhode-island": {
+     "infant": 14899,
+     "infantHome": 10946,
+     "preschool": 12771,
+     "school": 8210,
+     "income": 112375,
+     "share": 13.3
+    },
+    "south-carolina": {
+     "infant": 9127,
+     "infantHome": 7110,
+     "preschool": 8221,
+     "school": 4841,
+     "income": 86707,
+     "share": 10.5
+    },
+    "south-dakota": {
+     "infant": 7546,
+     "infantHome": 5689,
+     "preschool": 6910,
+     "school": 6458,
+     "income": 96562,
+     "share": 7.8
+    },
+    "tennessee": {
+     "infant": 10301,
+     "infantHome": 7602,
+     "preschool": 8372,
+     "school": 3453,
+     "income": 87314,
+     "share": 11.8
+    },
+    "texas": {
+     "infant": 10078,
+     "infantHome": 8785,
+     "preschool": 8540,
+     "school": 8042,
+     "income": 94599,
+     "share": 10.7
+    },
+    "utah": {
+     "infant": 11113,
+     "infantHome": 8988,
+     "preschool": 8673,
+     "school": 8118,
+     "income": 109675,
+     "share": 10.1
+    },
+    "vermont": {
+     "infant": 14254,
+     "infantHome": 10947,
+     "preschool": 13333,
+     "school": 10849,
+     "income": 105211,
+     "share": 13.5
+    },
+    "virginia": {
+     "infant": 15209,
+     "infantHome": 10641,
+     "preschool": 12208,
+     "school": 10770,
+     "income": 115213,
+     "share": 13.2
+    },
+    "washington": {
+     "infant": 17568,
+     "infantHome": 13595,
+     "preschool": 13531,
+     "school": 8421,
+     "income": 118075,
+     "share": 14.9
+    },
+    "west-virginia": {
+     "infant": 8960,
+     "infantHome": 7467,
+     "preschool": 7766,
+     "school": 7467,
+     "income": 77710,
+     "share": 11.5
+    },
+    "wisconsin": {
+     "infant": 14771,
+     "infantHome": 11282,
+     "preschool": 13189,
+     "school": 10811,
+     "income": 100141,
+     "share": 14.8
+    },
+    "wyoming": {
+     "infant": 9165,
+     "infantHome": 8845,
+     "preschool": 7564,
+     "school": 7773,
+     "income": 96997,
+     "share": 9.4
+    }
+   }
+  },
+  "insurance": {
+   "us": 173,
+   "usPolicyYears": 22301933.3,
+   "all": {
+    "alabama": 219,
+    "alaska": 193,
+    "arizona": 166,
+    "arkansas": 208,
+    "california": 171,
+    "colorado": 166,
+    "connecticut": 177,
+    "delaware": 146,
+    "district-of-columbia": 155,
+    "florida": 186,
+    "georgia": 206,
+    "hawaii": 178,
+    "idaho": 152,
+    "illinois": 155,
+    "indiana": 167,
+    "iowa": 142,
+    "kansas": 163,
+    "kentucky": 160,
+    "louisiana": 250,
+    "maine": 146,
+    "maryland": 162,
+    "massachusetts": 180,
+    "michigan": 178,
+    "minnesota": 137,
+    "mississippi": 263,
+    "missouri": 173,
+    "montana": 163,
+    "nebraska": 146,
+    "nevada": 174,
+    "new-hampshire": 153,
+    "new-jersey": 151,
+    "new-mexico": 177,
+    "new-york": 176,
+    "north-carolina": 174,
+    "north-dakota": 127,
+    "ohio": 163,
+    "oklahoma": 220,
+    "oregon": 160,
+    "pennsylvania": 153,
+    "rhode-island": 184,
+    "south-carolina": 187,
+    "south-dakota": 125,
+    "tennessee": 189,
+    "texas": 201,
+    "utah": 148,
+    "vermont": 155,
+    "virginia": 158,
+    "washington": 165,
+    "west-virginia": 172,
+    "wisconsin": 133,
+    "wyoming": 141
+   }
+  }
+ }
+}

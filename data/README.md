@@ -22,6 +22,7 @@ node scripts/build-data.mjs
 | `raw/acs/acsdt5y2024-b25070.psv` | ACS 5-year 2020–2024, B25070 gross rent as a percentage of household income | …/acsdt5y2024-b25070.dat |
 | `raw/acs/acsdt5y2024-b25071.psv` | ACS 5-year 2020–2024, B25071 median gross rent as a percentage of household income | …/acsdt5y2024-b25071.dat |
 | `raw/acs/acsdt5y2024-b25010.psv` | ACS 5-year 2020–2024, B25010 average household size | …/acsdt5y2024-b25010.dat |
+| `raw/acs/acsdt5y2024-b19113.psv` | ACS 5-year 2020–2024, B19113 median family income | …/acsdt5y2024-b19113.dat |
 | `raw/census/cbsa-est2024-metros.csv` | Census Vintage 2024 population estimates, metro areas only (columns CBSA, NAME, POPESTIMATE2024) | https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/metro/totals/cbsa-est2024-alldata.csv |
 | `raw/census/gaz2024-places.tsv` | Census 2024 Gazetteer, places (USPS, GEOID, NAME, INTPTLAT, INTPTLONG) | https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip |
 
@@ -40,3 +41,17 @@ has to be downloaded by hand before it can be added.
 
 Derived figures: mean commute = B08013_001 ÷ B08303_001; share of renters paying 30%+ of income =
 B25070_007…010 ÷ (B25070_001 − B25070_011, "not computed"); 50%+ = B25070_010 ÷ the same base.
+
+## Sources used only by articles
+
+Processed by `scripts/extract-sources.py` (Python, needs `pypdf` and `openpyxl`) into small CSVs, then by
+`scripts/build-article-data.mjs` into `lib/generated/article-data.json` (part of `npm run data`).
+
+| File | Source | Downloaded from |
+| --- | --- | --- |
+| `raw/naic/naic-homeowners-report-data-2023.pdf` (not committed, 7.5 MB) | NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026) | https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf |
+| `raw/naic/ho4-average-premium-2023.csv`, `ho4-by-coverage-2023-countrywide.csv` | Extracted from Table 5 of the report above | `scripts/extract-sources.py` |
+| `raw/dol/NDCP-State-Level-Estimates-2018-2023.xlsx` | U.S. Department of Labor, Women's Bureau, National Database of Childcare Prices, 2018 and 2023 state-level estimates | https://www.dol.gov/sites/dolgov/files/WB/media/NDCP-State-Level-Estimates-2018-2023.xlsx (dol.gov blocks scripts; download in a browser) |
+| `raw/dol/ndcp-state-2023.csv` | 2023-dollar columns of the file above | `scripts/extract-sources.py` |
+| `raw/irs/irs-standard-mileage-rates.html` | IRS, Standard mileage rates (saved December 1, 2026) | https://www.irs.gov/tax-professionals/standard-mileage-rates |
+| `raw/irs/standard-mileage-rates.csv` | Rates table from the page above | `scripts/extract-sources.py` |

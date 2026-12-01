@@ -4030,5 +4030,65 @@
   "usedOn": [
    "/city/new-haven-ct/"
   ]
+ },
+ "cover-property-taxes-by-state": {
+  "source": "Wikimedia Commons",
+  "title": "Typical suburban street in the United States.tif",
+  "author": "Michael E. Arth",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typical_suburban_street_in_the_United_States.tif",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/property-taxes-by-state/"
+  ]
+ },
+ "cover-commute-times-by-metro": {
+  "source": "Wikimedia Commons",
+  "title": "Metro-North Waterbury Branch train 1956 at Bridgeport June 2026.jpg",
+  "author": "4300streetcar",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metro-North_Waterbury_Branch_train_1956_at_Bridgeport_June_2026.jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/commute-times-by-metro/"
+  ]
+ },
+ "cover-rent-burden-by-state-and-metro": {
+  "source": "Wikimedia Commons",
+  "title": "AIMCO apartment exterior 2.jpg",
+  "author": "Architecturist",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIMCO_apartment_exterior_2.jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/rent-burden-by-state-and-metro/"
+  ]
+ },
+ "cover-childcare-costs-by-state": {
+  "source": "Wikimedia Commons",
+  "title": "Read' Spelled out in wooden learning blocks with stacked blocks in the background. - 51070730562.jpg",
+  "author": "perpetual.fostering",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Read%27_Spelled_out_in_wooden_learning_blocks_with_stacked_blocks_in_the_background._-_51070730562.jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/childcare-costs-by-state/"
+  ]
+ },
+ "cover-renters-insurance-by-state": {
+  "source": "Wikimedia Commons",
+  "title": "441-479 9th Street Park Slope.jpg",
+  "author": "Beyond My Ken",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:441-479_9th_Street_Park_Slope.jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/renters-insurance-by-state/"
+  ]
  }
 }

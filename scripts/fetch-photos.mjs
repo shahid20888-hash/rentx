@@ -297,6 +297,11 @@ const PAGE_HEROES = [
 ];
 
 const ARTICLE_COVERS = [
+  ["property-taxes-by-state", "suburban houses residential street New Jersey", "houses", "Houses on a residential street"],
+  ["commute-times-by-metro", "Metro-North Railroad train station", "Metro-North", "A Metro-North commuter train"],
+  ["rent-burden-by-state-and-metro", "apartment buildings exterior", "apartment", "Apartment buildings"],
+  ["childcare-costs-by-state", "wooden toy blocks", "blocks", "Wooden toy blocks"],
+  ["renters-insurance-by-state", "apartment building entrance door", "door", "The entrance of an apartment building"],
   ["most-and-least-expensive-states-2024", "Golden Gate Bridge San Francisco", "Golden Gate", "The Golden Gate Bridge in San Francisco"],
   ["where-income-goes-furthest", "Utah State Capitol Salt Lake City", "Utah State Capitol", "The Utah State Capitol in Salt Lake City"],
   ["price-to-rent-ratios-by-metro", "Painted Ladies San Francisco houses", "Painted Ladies", "Victorian houses known as the Painted Ladies in San Francisco"],

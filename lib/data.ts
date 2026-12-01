@@ -41,6 +41,8 @@ export type AcsFigures = {
   medianRentShareOfIncome?: number | null;
   /** Average household size (B25010). */
   avgHouseholdSize?: number | null;
+  /** Median family income per year (B19113). */
+  medianFamilyIncome?: number | null;
 };
 
 export type State = {

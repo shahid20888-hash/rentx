@@ -12,7 +12,8 @@
    "rentBurdenedShare": 51.1,
    "severelyRentBurdenedShare": 25.9,
    "medianRentShareOfIncome": 30.6,
-   "avgHouseholdSize": 2.53
+   "avgHouseholdSize": 2.53,
+   "medianFamilyIncome": 99999
   }
  },
  "states": [
@@ -106,7 +107,8 @@
     "rentBurdenedShare": 48.8,
     "severelyRentBurdenedShare": 25.1,
     "medianRentShareOfIncome": 29.5,
-    "avgHouseholdSize": 2.48
+    "avgHouseholdSize": 2.48,
+    "medianFamilyIncome": 83032
    }
   },
   {
@@ -199,7 +201,8 @@
     "rentBurdenedShare": 44.6,
     "severelyRentBurdenedShare": 19.5,
     "medianRentShareOfIncome": 27.7,
-    "avgHouseholdSize": 2.61
+    "avgHouseholdSize": 2.61,
+    "medianFamilyIncome": 112321
    }
   },
   {
@@ -292,7 +295,8 @@
     "rentBurdenedShare": 51.4,
     "severelyRentBurdenedShare": 24.7,
     "medianRentShareOfIncome": 30.8,
-    "avgHouseholdSize": 2.53
+    "avgHouseholdSize": 2.53,
+    "medianFamilyIncome": 95980
    }
   },
   {
@@ -385,7 +389,8 @@
     "rentBurdenedShare": 44.8,
     "severelyRentBurdenedShare": 21.4,
     "medianRentShareOfIncome": 27.6,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 76968
    }
   },
   {
@@ -478,7 +483,8 @@
     "rentBurdenedShare": 55.3,
     "severelyRentBurdenedShare": 28.8,
     "medianRentShareOfIncome": 32.8,
-    "avgHouseholdSize": 2.84
+    "avgHouseholdSize": 2.84,
+    "medianFamilyIncome": 113346
    }
   },
   {
@@ -571,7 +577,8 @@
     "rentBurdenedShare": 52.9,
     "severelyRentBurdenedShare": 25.8,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 119139
    }
   },
   {
@@ -664,7 +671,8 @@
     "rentBurdenedShare": 52.6,
     "severelyRentBurdenedShare": 27.3,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 122706
    }
   },
   {
@@ -757,7 +765,8 @@
     "rentBurdenedShare": 49.6,
     "severelyRentBurdenedShare": 23.8,
     "medianRentShareOfIncome": 29.9,
-    "avgHouseholdSize": 2.48
+    "avgHouseholdSize": 2.48,
+    "medianFamilyIncome": 105121
    }
   },
   {
@@ -850,7 +859,8 @@
     "rentBurdenedShare": 46.6,
     "severelyRentBurdenedShare": 23.6,
     "medianRentShareOfIncome": 28.6,
-    "avgHouseholdSize": 1.99
+    "avgHouseholdSize": 1.99,
+    "medianFamilyIncome": 155025
    }
   },
   {
@@ -943,7 +953,8 @@
     "rentBurdenedShare": 60.1,
     "severelyRentBurdenedShare": 31.3,
     "medianRentShareOfIncome": 35.2,
-    "avgHouseholdSize": 2.51
+    "avgHouseholdSize": 2.51,
+    "medianFamilyIncome": 89891
    }
   },
   {
@@ -1036,7 +1047,8 @@
     "rentBurdenedShare": 52.4,
     "severelyRentBurdenedShare": 26.9,
     "medianRentShareOfIncome": 31.3,
-    "avgHouseholdSize": 2.62
+    "avgHouseholdSize": 2.62,
+    "medianFamilyIncome": 93754
    }
   },
   {
@@ -1129,7 +1141,8 @@
     "rentBurdenedShare": 56.7,
     "severelyRentBurdenedShare": 28.6,
     "medianRentShareOfIncome": 33.2,
-    "avgHouseholdSize": 2.85
+    "avgHouseholdSize": 2.85,
+    "medianFamilyIncome": 118909
    }
   },
   {
@@ -1222,7 +1235,8 @@
     "rentBurdenedShare": 46.9,
     "severelyRentBurdenedShare": 20.5,
     "medianRentShareOfIncome": 28.7,
-    "avgHouseholdSize": 2.64
+    "avgHouseholdSize": 2.64,
+    "medianFamilyIncome": 92668
    }
   },
   {
@@ -1315,7 +1329,8 @@
     "rentBurdenedShare": 47.9,
     "severelyRentBurdenedShare": 24.7,
     "medianRentShareOfIncome": 29.1,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 106018
    }
   },
   {
@@ -1408,7 +1423,8 @@
     "rentBurdenedShare": 48.1,
     "severelyRentBurdenedShare": 24,
     "medianRentShareOfIncome": 29.1,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 90767
    }
   },
   {
@@ -1501,7 +1517,8 @@
     "rentBurdenedShare": 43.9,
     "severelyRentBurdenedShare": 21.8,
     "medianRentShareOfIncome": 27.4,
-    "avgHouseholdSize": 2.36
+    "avgHouseholdSize": 2.36,
+    "medianFamilyIncome": 97491
    }
   },
   {
@@ -1594,7 +1611,8 @@
     "rentBurdenedShare": 43.5,
     "severelyRentBurdenedShare": 20.5,
     "medianRentShareOfIncome": 27.1,
-    "avgHouseholdSize": 2.44
+    "avgHouseholdSize": 2.44,
+    "medianFamilyIncome": 95810
    }
   },
   {
@@ -1687,7 +1705,8 @@
     "rentBurdenedShare": 45.4,
     "severelyRentBurdenedShare": 22.7,
     "medianRentShareOfIncome": 28.1,
-    "avgHouseholdSize": 2.43
+    "avgHouseholdSize": 2.43,
+    "medianFamilyIncome": 81505
    }
   },
   {
@@ -1780,7 +1799,8 @@
     "rentBurdenedShare": 54.8,
     "severelyRentBurdenedShare": 30,
     "medianRentShareOfIncome": 32.8,
-    "avgHouseholdSize": 2.49
+    "avgHouseholdSize": 2.49,
+    "medianFamilyIncome": 79407
    }
   },
   {
@@ -1873,7 +1893,8 @@
     "rentBurdenedShare": 48.4,
     "severelyRentBurdenedShare": 21.8,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 96912
    }
   },
   {
@@ -1966,7 +1987,8 @@
     "rentBurdenedShare": 51.5,
     "severelyRentBurdenedShare": 25.9,
     "medianRentShareOfIncome": 30.8,
-    "avgHouseholdSize": 2.57
+    "avgHouseholdSize": 2.57,
+    "medianFamilyIncome": 127817
    }
   },
   {
@@ -2059,7 +2081,8 @@
     "rentBurdenedShare": 51.8,
     "severelyRentBurdenedShare": 26.1,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2.44
+    "avgHouseholdSize": 2.44,
+    "medianFamilyIncome": 131675
    }
   },
   {
@@ -2152,7 +2175,8 @@
     "rentBurdenedShare": 50.4,
     "severelyRentBurdenedShare": 26.4,
     "medianRentShareOfIncome": 30.2,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 93357
    }
   },
   {
@@ -2245,7 +2269,8 @@
     "rentBurdenedShare": 48.1,
     "severelyRentBurdenedShare": 23.6,
     "medianRentShareOfIncome": 29.2,
-    "avgHouseholdSize": 2.43
+    "avgHouseholdSize": 2.43,
+    "medianFamilyIncome": 113993
    }
   },
   {
@@ -2338,7 +2363,8 @@
     "rentBurdenedShare": 51.3,
     "severelyRentBurdenedShare": 26,
     "medianRentShareOfIncome": 30.7,
-    "avgHouseholdSize": 2.49
+    "avgHouseholdSize": 2.49,
+    "medianFamilyIncome": 73163
    }
   },
   {
@@ -2431,7 +2457,8 @@
     "rentBurdenedShare": 45.6,
     "severelyRentBurdenedShare": 22.2,
     "medianRentShareOfIncome": 28.1,
-    "avgHouseholdSize": 2.4
+    "avgHouseholdSize": 2.4,
+    "medianFamilyIncome": 91360
    }
   },
   {
@@ -2524,7 +2551,8 @@
     "rentBurdenedShare": 44.8,
     "severelyRentBurdenedShare": 20.8,
     "medianRentShareOfIncome": 27.8,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 92794
    }
   },
   {
@@ -2617,7 +2645,8 @@
     "rentBurdenedShare": 45.1,
     "severelyRentBurdenedShare": 21.4,
     "medianRentShareOfIncome": 27.9,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 99751
    }
   },
   {
@@ -2710,7 +2739,8 @@
     "rentBurdenedShare": 55.9,
     "severelyRentBurdenedShare": 28.3,
     "medianRentShareOfIncome": 33.1,
-    "avgHouseholdSize": 2.62
+    "avgHouseholdSize": 2.62,
+    "medianFamilyIncome": 92663
    }
   },
   {
@@ -2803,7 +2833,8 @@
     "rentBurdenedShare": 48.2,
     "severelyRentBurdenedShare": 22.2,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.44
+    "avgHouseholdSize": 2.44,
+    "medianFamilyIncome": 122715
    }
   },
   {
@@ -2896,7 +2927,8 @@
     "rentBurdenedShare": 51.6,
     "severelyRentBurdenedShare": 26.8,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2.62
+    "avgHouseholdSize": 2.62,
+    "medianFamilyIncome": 127025
    }
   },
   {
@@ -2989,7 +3021,8 @@
     "rentBurdenedShare": 50.2,
     "severelyRentBurdenedShare": 26.2,
     "medianRentShareOfIncome": 30.1,
-    "avgHouseholdSize": 2.48
+    "avgHouseholdSize": 2.48,
+    "medianFamilyIncome": 79556
    }
   },
   {
@@ -3082,7 +3115,8 @@
     "rentBurdenedShare": 52.1,
     "severelyRentBurdenedShare": 28.5,
     "medianRentShareOfIncome": 31.2,
-    "avgHouseholdSize": 2.49
+    "avgHouseholdSize": 2.49,
+    "medianFamilyIncome": 106873
    }
   },
   {
@@ -3175,7 +3209,8 @@
     "rentBurdenedShare": 48.9,
     "severelyRentBurdenedShare": 23.6,
     "medianRentShareOfIncome": 29.5,
-    "avgHouseholdSize": 2.44
+    "avgHouseholdSize": 2.44,
+    "medianFamilyIncome": 90290
    }
   },
   {
@@ -3268,7 +3303,8 @@
     "rentBurdenedShare": 38.9,
     "severelyRentBurdenedShare": 18.3,
     "medianRentShareOfIncome": 25,
-    "avgHouseholdSize": 2.28
+    "avgHouseholdSize": 2.28,
+    "medianFamilyIncome": 104993
    }
   },
   {
@@ -3361,7 +3397,8 @@
     "rentBurdenedShare": 45.9,
     "severelyRentBurdenedShare": 23.3,
     "medianRentShareOfIncome": 28.3,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 92749
    }
   },
   {
@@ -3454,7 +3491,8 @@
     "rentBurdenedShare": 46.3,
     "severelyRentBurdenedShare": 22.6,
     "medianRentShareOfIncome": 28.4,
-    "avgHouseholdSize": 2.5
+    "avgHouseholdSize": 2.5,
+    "medianFamilyIncome": 82385
    }
   },
   {
@@ -3547,7 +3585,8 @@
     "rentBurdenedShare": 52.5,
     "severelyRentBurdenedShare": 26.8,
     "medianRentShareOfIncome": 31.3,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 102281
    }
   },
   {
@@ -3640,7 +3679,8 @@
     "rentBurdenedShare": 48.2,
     "severelyRentBurdenedShare": 24.9,
     "medianRentShareOfIncome": 29.2,
-    "avgHouseholdSize": 2.39
+    "avgHouseholdSize": 2.39,
+    "medianFamilyIncome": 100262
    }
   },
   {
@@ -3733,7 +3773,8 @@
     "rentBurdenedShare": 48,
     "severelyRentBurdenedShare": 23.8,
     "medianRentShareOfIncome": 29.2,
-    "avgHouseholdSize": 2.39
+    "avgHouseholdSize": 2.39,
+    "medianFamilyIncome": 112375
    }
   },
   {
@@ -3826,7 +3867,8 @@
     "rentBurdenedShare": 52.1,
     "severelyRentBurdenedShare": 26.3,
     "medianRentShareOfIncome": 31.1,
-    "avgHouseholdSize": 2.44
+    "avgHouseholdSize": 2.44,
+    "medianFamilyIncome": 86707
    }
   },
   {
@@ -3919,7 +3961,8 @@
     "rentBurdenedShare": 39.8,
     "severelyRentBurdenedShare": 17.7,
     "medianRentShareOfIncome": 25.9,
-    "avgHouseholdSize": 2.39
+    "avgHouseholdSize": 2.39,
+    "medianFamilyIncome": 96562
    }
   },
   {
@@ -4012,7 +4055,8 @@
     "rentBurdenedShare": 48.8,
     "severelyRentBurdenedShare": 23.3,
     "medianRentShareOfIncome": 29.5,
-    "avgHouseholdSize": 2.45
+    "avgHouseholdSize": 2.45,
+    "medianFamilyIncome": 87314
    }
   },
   {
@@ -4105,7 +4149,8 @@
     "rentBurdenedShare": 51.7,
     "severelyRentBurdenedShare": 25.2,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2.69
+    "avgHouseholdSize": 2.69,
+    "medianFamilyIncome": 94599
    }
   },
   {
@@ -4198,7 +4243,8 @@
     "rentBurdenedShare": 47.2,
     "severelyRentBurdenedShare": 21.1,
     "medianRentShareOfIncome": 28.9,
-    "avgHouseholdSize": 2.97
+    "avgHouseholdSize": 2.97,
+    "medianFamilyIncome": 109675
    }
   },
   {
@@ -4291,7 +4337,8 @@
     "rentBurdenedShare": 48.4,
     "severelyRentBurdenedShare": 24.2,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.28
+    "avgHouseholdSize": 2.28,
+    "medianFamilyIncome": 105211
    }
   },
   {
@@ -4384,7 +4431,8 @@
     "rentBurdenedShare": 48.5,
     "severelyRentBurdenedShare": 24.1,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.52
+    "avgHouseholdSize": 2.52,
+    "medianFamilyIncome": 115213
    }
   },
   {
@@ -4477,7 +4525,8 @@
     "rentBurdenedShare": 49.9,
     "severelyRentBurdenedShare": 23.5,
     "medianRentShareOfIncome": 30,
-    "avgHouseholdSize": 2.5
+    "avgHouseholdSize": 2.5,
+    "medianFamilyIncome": 118075
    }
   },
   {
@@ -4570,7 +4619,8 @@
     "rentBurdenedShare": 48.9,
     "severelyRentBurdenedShare": 24.5,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 77710
    }
   },
   {
@@ -4663,7 +4713,8 @@
     "rentBurdenedShare": 43.7,
     "severelyRentBurdenedShare": 20.9,
     "medianRentShareOfIncome": 27.2,
-    "avgHouseholdSize": 2.33
+    "avgHouseholdSize": 2.33,
+    "medianFamilyIncome": 100141
    }
   },
   {
@@ -4756,7 +4807,8 @@
     "rentBurdenedShare": 43.1,
     "severelyRentBurdenedShare": 20.3,
     "medianRentShareOfIncome": 27,
-    "avgHouseholdSize": 2.34
+    "avgHouseholdSize": 2.34,
+    "medianFamilyIncome": 96997
    }
   }
  ],
@@ -4858,7 +4910,8 @@
      "rentBurdenedShare": 52.4,
      "severelyRentBurdenedShare": 28.4,
      "medianRentShareOfIncome": 31.4,
-     "avgHouseholdSize": 2.62
+     "avgHouseholdSize": 2.62,
+     "medianFamilyIncome": 120744
     }
    },
    "cityAcs": {
@@ -4870,7 +4923,8 @@
     "rentBurdenedShare": 52.4,
     "severelyRentBurdenedShare": 28.9,
     "medianRentShareOfIncome": 31.3,
-    "avgHouseholdSize": 2.48
+    "avgHouseholdSize": 2.48,
+    "medianFamilyIncome": 91707
    }
   },
   {
@@ -4970,7 +5024,8 @@
      "rentBurdenedShare": 57.5,
      "severelyRentBurdenedShare": 30.6,
      "medianRentShareOfIncome": 34,
-     "avgHouseholdSize": 2.83
+     "avgHouseholdSize": 2.83,
+     "medianFamilyIncome": 108949
     }
    },
    "cityAcs": {
@@ -4982,7 +5037,8 @@
     "rentBurdenedShare": 59.3,
     "severelyRentBurdenedShare": 32.6,
     "medianRentShareOfIncome": 35,
-    "avgHouseholdSize": 2.61
+    "avgHouseholdSize": 2.61,
+    "medianFamilyIncome": 94546
    }
   },
   {
@@ -5082,7 +5138,8 @@
      "rentBurdenedShare": 49,
      "severelyRentBurdenedShare": 25.3,
      "medianRentShareOfIncome": 29.6,
-     "avgHouseholdSize": 2.53
+     "avgHouseholdSize": 2.53,
+     "medianFamilyIncome": 113207
     }
    },
    "cityAcs": {
@@ -5094,7 +5151,8 @@
     "rentBurdenedShare": 48.3,
     "severelyRentBurdenedShare": 25.5,
     "medianRentShareOfIncome": 29.3,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 95774
    }
   },
   {
@@ -5194,7 +5252,8 @@
      "rentBurdenedShare": 52.4,
      "severelyRentBurdenedShare": 24.7,
      "medianRentShareOfIncome": 31.2,
-     "avgHouseholdSize": 2.73
+     "avgHouseholdSize": 2.73,
+     "medianFamilyIncome": 108711
     }
    },
    "cityAcs": {
@@ -5206,7 +5265,8 @@
     "rentBurdenedShare": 51.7,
     "severelyRentBurdenedShare": 24.7,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 80707
    }
   },
   {
@@ -5306,7 +5366,8 @@
      "rentBurdenedShare": 53.1,
      "severelyRentBurdenedShare": 26.6,
      "medianRentShareOfIncome": 31.7,
-     "avgHouseholdSize": 2.76
+     "avgHouseholdSize": 2.76,
+     "medianFamilyIncome": 98582
     }
    },
    "cityAcs": {
@@ -5318,7 +5379,8 @@
     "rentBurdenedShare": 54.1,
     "severelyRentBurdenedShare": 27.3,
     "medianRentShareOfIncome": 32.1,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 74357
    }
   },
   {
@@ -5418,7 +5480,8 @@
      "rentBurdenedShare": 64.2,
      "severelyRentBurdenedShare": 35,
      "medianRentShareOfIncome": 37.9,
-     "avgHouseholdSize": 2.64
+     "avgHouseholdSize": 2.64,
+     "medianFamilyIncome": 89212
     }
    },
    "cityAcs": {
@@ -5430,7 +5493,8 @@
     "rentBurdenedShare": 62.9,
     "severelyRentBurdenedShare": 34.1,
     "medianRentShareOfIncome": 37,
-    "avgHouseholdSize": 2.32
+    "avgHouseholdSize": 2.32,
+    "medianFamilyIncome": 70259
    }
   },
   {
@@ -5530,7 +5594,8 @@
      "rentBurdenedShare": 47.8,
      "severelyRentBurdenedShare": 23.4,
      "medianRentShareOfIncome": 29.1,
-     "avgHouseholdSize": 2.62
+     "avgHouseholdSize": 2.62,
+     "medianFamilyIncome": 154653
     }
    },
    "cityAcs": {
@@ -5542,7 +5607,8 @@
     "rentBurdenedShare": 46.6,
     "severelyRentBurdenedShare": 23.6,
     "medianRentShareOfIncome": 28.6,
-    "avgHouseholdSize": 1.99
+    "avgHouseholdSize": 1.99,
+    "medianFamilyIncome": 155025
    }
   },
   {
@@ -5642,7 +5708,8 @@
      "rentBurdenedShare": 54.4,
      "severelyRentBurdenedShare": 27.9,
      "medianRentShareOfIncome": 32.3,
-     "avgHouseholdSize": 2.67
+     "avgHouseholdSize": 2.67,
+     "medianFamilyIncome": 107388
     }
    },
    "cityAcs": {
@@ -5654,7 +5721,8 @@
     "rentBurdenedShare": 51.5,
     "severelyRentBurdenedShare": 28.1,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2
+    "avgHouseholdSize": 2,
+    "medianFamilyIncome": 118333
    }
   },
   {
@@ -5754,7 +5822,8 @@
      "rentBurdenedShare": 51.4,
      "severelyRentBurdenedShare": 27.4,
      "medianRentShareOfIncome": 30.8,
-     "avgHouseholdSize": 2.48
+     "avgHouseholdSize": 2.48,
+     "medianFamilyIncome": 116434
     }
    },
    "cityAcs": {
@@ -5766,7 +5835,8 @@
     "rentBurdenedShare": 52.3,
     "severelyRentBurdenedShare": 29.5,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 74005
    }
   },
   {
@@ -5866,7 +5936,8 @@
      "rentBurdenedShare": 52.3,
      "severelyRentBurdenedShare": 25,
      "medianRentShareOfIncome": 31.2,
-     "avgHouseholdSize": 2.61
+     "avgHouseholdSize": 2.61,
+     "medianFamilyIncome": 103615
     }
    },
    "cityAcs": {
@@ -5878,7 +5949,8 @@
     "rentBurdenedShare": 51.8,
     "severelyRentBurdenedShare": 24.8,
     "medianRentShareOfIncome": 31,
-    "avgHouseholdSize": 2.65
+    "avgHouseholdSize": 2.65,
+    "medianFamilyIncome": 94886
    }
   },
   {
@@ -5978,7 +6050,8 @@
      "rentBurdenedShare": 51.1,
      "severelyRentBurdenedShare": 25.8,
      "medianRentShareOfIncome": 30.6,
-     "avgHouseholdSize": 2.47
+     "avgHouseholdSize": 2.47,
+     "medianFamilyIncome": 145780
     }
    },
    "cityAcs": {
@@ -5990,7 +6063,8 @@
     "rentBurdenedShare": 51.2,
     "severelyRentBurdenedShare": 25.3,
     "medianRentShareOfIncome": 30.6,
-    "avgHouseholdSize": 2.19
+    "avgHouseholdSize": 2.19,
+    "medianFamilyIncome": 116436
    }
   },
   {
@@ -6090,7 +6164,8 @@
      "rentBurdenedShare": 59,
      "severelyRentBurdenedShare": 30.3,
      "medianRentShareOfIncome": 34.4,
-     "avgHouseholdSize": 3.17
+     "avgHouseholdSize": 3.17,
+     "medianFamilyIncome": 99149
     }
    },
    "cityAcs": {
@@ -6102,7 +6177,8 @@
     "rentBurdenedShare": 58.6,
     "severelyRentBurdenedShare": 29.4,
     "medianRentShareOfIncome": 34,
-    "avgHouseholdSize": 3.21
+    "avgHouseholdSize": 3.21,
+    "medianFamilyIncome": 101253
    }
   },
   {
@@ -6202,7 +6278,8 @@
      "rentBurdenedShare": 48.2,
      "severelyRentBurdenedShare": 24.7,
      "medianRentShareOfIncome": 29.2,
-     "avgHouseholdSize": 2.61
+     "avgHouseholdSize": 2.61,
+     "medianFamilyIncome": 164296
     }
    },
    "cityAcs": {
@@ -6214,7 +6291,8 @@
     "rentBurdenedShare": 39.6,
     "severelyRentBurdenedShare": 19.8,
     "medianRentShareOfIncome": 25.1,
-    "avgHouseholdSize": 2.21
+    "avgHouseholdSize": 2.21,
+    "medianFamilyIncome": 171141
    }
   },
   {
@@ -6314,7 +6392,8 @@
      "rentBurdenedShare": 50.8,
      "severelyRentBurdenedShare": 27.2,
      "medianRentShareOfIncome": 30.5,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 99913
     }
    },
    "cityAcs": {
@@ -6326,7 +6405,8 @@
     "rentBurdenedShare": 60.7,
     "severelyRentBurdenedShare": 35.9,
     "medianRentShareOfIncome": 35.9,
-    "avgHouseholdSize": 2.43
+    "avgHouseholdSize": 2.43,
+    "medianFamilyIncome": 49398
    }
   },
   {
@@ -6426,7 +6506,8 @@
      "rentBurdenedShare": 49,
      "severelyRentBurdenedShare": 23,
      "medianRentShareOfIncome": 29.6,
-     "avgHouseholdSize": 2.48
+     "avgHouseholdSize": 2.48,
+     "medianFamilyIncome": 140190
     }
    },
    "cityAcs": {
@@ -6438,7 +6519,8 @@
     "rentBurdenedShare": 43.9,
     "severelyRentBurdenedShare": 20.4,
     "medianRentShareOfIncome": 27.4,
-    "avgHouseholdSize": 2
+    "avgHouseholdSize": 2,
+    "medianFamilyIncome": 188938
    }
   },
   {
@@ -6538,7 +6620,8 @@
      "rentBurdenedShare": 48.4,
      "severelyRentBurdenedShare": 23.5,
      "medianRentShareOfIncome": 29.4,
-     "avgHouseholdSize": 2.47
+     "avgHouseholdSize": 2.47,
+     "medianFamilyIncome": 126705
     }
    },
    "cityAcs": {
@@ -6550,7 +6633,8 @@
     "rentBurdenedShare": 48.1,
     "severelyRentBurdenedShare": 23.2,
     "medianRentShareOfIncome": 29.3,
-    "avgHouseholdSize": 2.12
+    "avgHouseholdSize": 2.12,
+    "medianFamilyIncome": 118900
    }
   },
   {
@@ -6650,7 +6734,8 @@
      "rentBurdenedShare": 58,
      "severelyRentBurdenedShare": 29.3,
      "medianRentShareOfIncome": 33.9,
-     "avgHouseholdSize": 2.44
+     "avgHouseholdSize": 2.44,
+     "medianFamilyIncome": 93653
     }
    },
    "cityAcs": {
@@ -6662,7 +6747,8 @@
     "rentBurdenedShare": 57.4,
     "severelyRentBurdenedShare": 28,
     "medianRentShareOfIncome": 33.5,
-    "avgHouseholdSize": 2.31
+    "avgHouseholdSize": 2.31,
+    "medianFamilyIncome": 97508
    }
   },
   {
@@ -6762,7 +6848,8 @@
      "rentBurdenedShare": 57.8,
      "severelyRentBurdenedShare": 29.6,
      "medianRentShareOfIncome": 33.9,
-     "avgHouseholdSize": 2.72
+     "avgHouseholdSize": 2.72,
+     "medianFamilyIncome": 122377
     }
    },
    "cityAcs": {
@@ -6774,7 +6861,8 @@
     "rentBurdenedShare": 54.7,
     "severelyRentBurdenedShare": 27.2,
     "medianRentShareOfIncome": 32.4,
-    "avgHouseholdSize": 2.52
+    "avgHouseholdSize": 2.52,
+    "medianFamilyIncome": 128006
    }
   },
   {
@@ -6874,7 +6962,8 @@
      "rentBurdenedShare": 51.7,
      "severelyRentBurdenedShare": 24.6,
      "medianRentShareOfIncome": 30.8,
-     "avgHouseholdSize": 2.43
+     "avgHouseholdSize": 2.43,
+     "medianFamilyIncome": 132002
     }
    },
    "cityAcs": {
@@ -6886,7 +6975,8 @@
     "rentBurdenedShare": 47.6,
     "severelyRentBurdenedShare": 22.2,
     "medianRentShareOfIncome": 29.2,
-    "avgHouseholdSize": 2.1
+    "avgHouseholdSize": 2.1,
+    "medianFamilyIncome": 124743
    }
   },
   {
@@ -6986,7 +7076,8 @@
      "rentBurdenedShare": 60.1,
      "severelyRentBurdenedShare": 29.9,
      "medianRentShareOfIncome": 35,
-     "avgHouseholdSize": 2.68
+     "avgHouseholdSize": 2.68,
+     "medianFamilyIncome": 91538
     }
    },
    "cityAcs": {
@@ -6998,7 +7089,8 @@
     "rentBurdenedShare": 58.3,
     "severelyRentBurdenedShare": 30.3,
     "medianRentShareOfIncome": 34.1,
-    "avgHouseholdSize": 2.41
+    "avgHouseholdSize": 2.41,
+    "medianFamilyIncome": 81945
    }
   },
   {
@@ -7098,7 +7190,8 @@
      "rentBurdenedShare": 48.9,
      "severelyRentBurdenedShare": 23.6,
      "medianRentShareOfIncome": 29.5,
-     "avgHouseholdSize": 2.54
+     "avgHouseholdSize": 2.54,
+     "medianFamilyIncome": 102246
     }
    },
    "cityAcs": {
@@ -7110,7 +7203,8 @@
     "rentBurdenedShare": 49.8,
     "severelyRentBurdenedShare": 23.9,
     "medianRentShareOfIncome": 29.9,
-    "avgHouseholdSize": 2.41
+    "avgHouseholdSize": 2.41,
+    "medianFamilyIncome": 102019
    }
   },
   {
@@ -7210,7 +7304,8 @@
      "rentBurdenedShare": 51.9,
      "severelyRentBurdenedShare": 26.1,
      "medianRentShareOfIncome": 31,
-     "avgHouseholdSize": 2.49
+     "avgHouseholdSize": 2.49,
+     "medianFamilyIncome": 126229
     }
    },
    "cityAcs": {
@@ -7222,7 +7317,8 @@
     "rentBurdenedShare": 53.7,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 32,
-    "avgHouseholdSize": 2.16
+    "avgHouseholdSize": 2.16,
+    "medianFamilyIncome": 76243
    }
   },
   {
@@ -7322,7 +7418,8 @@
      "rentBurdenedShare": 45.8,
      "severelyRentBurdenedShare": 23.4,
      "medianRentShareOfIncome": 28.2,
-     "avgHouseholdSize": 2.37
+     "avgHouseholdSize": 2.37,
+     "medianFamilyIncome": 105167
     }
    },
    "cityAcs": {
@@ -7334,7 +7431,8 @@
     "rentBurdenedShare": 45.7,
     "severelyRentBurdenedShare": 25,
     "medianRentShareOfIncome": 28.2,
-    "avgHouseholdSize": 1.92
+    "avgHouseholdSize": 1.92,
+    "medianFamilyIncome": 77866
    }
   },
   {
@@ -7434,7 +7532,8 @@
      "rentBurdenedShare": 52.9,
      "severelyRentBurdenedShare": 26,
      "medianRentShareOfIncome": 31.5,
-     "avgHouseholdSize": 2.7
+     "avgHouseholdSize": 2.7,
+     "medianFamilyIncome": 92961
     }
    },
    "cityAcs": {
@@ -7446,7 +7545,8 @@
     "rentBurdenedShare": 53.7,
     "severelyRentBurdenedShare": 26.7,
     "medianRentShareOfIncome": 32,
-    "avgHouseholdSize": 2.62
+    "avgHouseholdSize": 2.62,
+    "medianFamilyIncome": 79136
    }
   },
   {
@@ -7546,7 +7646,8 @@
      "rentBurdenedShare": 49.1,
      "severelyRentBurdenedShare": 23,
      "medianRentShareOfIncome": 29.6,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 126591
     }
    },
    "cityAcs": {
@@ -7558,7 +7659,8 @@
     "rentBurdenedShare": 47.7,
     "severelyRentBurdenedShare": 22.4,
     "medianRentShareOfIncome": 29.1,
-    "avgHouseholdSize": 2.1
+    "avgHouseholdSize": 2.1,
+    "medianFamilyIncome": 128808
    }
   },
   {
@@ -7658,7 +7760,8 @@
      "rentBurdenedShare": 51.8,
      "severelyRentBurdenedShare": 25.3,
      "medianRentShareOfIncome": 31,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 119276
     }
    },
    "cityAcs": {
@@ -7670,7 +7773,8 @@
     "rentBurdenedShare": 52.5,
     "severelyRentBurdenedShare": 26.9,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.15
+    "avgHouseholdSize": 2.15,
+    "medianFamilyIncome": 124706
    }
   },
   {
@@ -7770,7 +7874,8 @@
      "rentBurdenedShare": 56.5,
      "severelyRentBurdenedShare": 29.3,
      "medianRentShareOfIncome": 33.4,
-     "avgHouseholdSize": 2.7
+     "avgHouseholdSize": 2.7,
+     "medianFamilyIncome": 116511
     }
    },
    "cityAcs": {
@@ -7782,7 +7887,8 @@
     "rentBurdenedShare": 55.9,
     "severelyRentBurdenedShare": 28.3,
     "medianRentShareOfIncome": 32.8,
-    "avgHouseholdSize": 2.59
+    "avgHouseholdSize": 2.59,
+    "medianFamilyIncome": 103129
    }
   },
   {
@@ -7882,7 +7988,8 @@
      "rentBurdenedShare": 44.6,
      "severelyRentBurdenedShare": 22.3,
      "medianRentShareOfIncome": 27.7,
-     "avgHouseholdSize": 2.24
+     "avgHouseholdSize": 2.24,
+     "medianFamilyIncome": 102107
     }
    },
    "cityAcs": {
@@ -7894,7 +8001,8 @@
     "rentBurdenedShare": 48.4,
     "severelyRentBurdenedShare": 25.2,
     "medianRentShareOfIncome": 29.3,
-    "avgHouseholdSize": 2.03
+    "avgHouseholdSize": 2.03,
+    "medianFamilyIncome": 91811
    }
   },
   {
@@ -7994,7 +8102,8 @@
      "rentBurdenedShare": 57.7,
      "severelyRentBurdenedShare": 29.8,
      "medianRentShareOfIncome": 34.1,
-     "avgHouseholdSize": 2.68
+     "avgHouseholdSize": 2.68,
+     "medianFamilyIncome": 89785
     }
    },
    "cityAcs": {
@@ -8006,7 +8115,8 @@
     "rentBurdenedShare": 58.6,
     "severelyRentBurdenedShare": 29.9,
     "medianRentShareOfIncome": 34.7,
-    "avgHouseholdSize": 2.64
+    "avgHouseholdSize": 2.64,
+    "medianFamilyIncome": 88532
    }
   },
   {
@@ -8106,7 +8216,8 @@
      "rentBurdenedShare": 46.4,
      "severelyRentBurdenedShare": 24.3,
      "medianRentShareOfIncome": 28.5,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 104379
     }
    },
    "cityAcs": {
@@ -8118,7 +8229,8 @@
     "rentBurdenedShare": 50.1,
     "severelyRentBurdenedShare": 28.5,
     "medianRentShareOfIncome": 30.1,
-    "avgHouseholdSize": 2.06
+    "avgHouseholdSize": 2.06,
+    "medianFamilyIncome": 76083
    }
   },
   {
@@ -8218,7 +8330,8 @@
      "rentBurdenedShare": 46.3,
      "severelyRentBurdenedShare": 21.8,
      "medianRentShareOfIncome": 28.5,
-     "avgHouseholdSize": 2.44
+     "avgHouseholdSize": 2.44,
+     "medianFamilyIncome": 106867
     }
    },
    "cityAcs": {
@@ -8230,7 +8343,8 @@
     "rentBurdenedShare": 50.1,
     "severelyRentBurdenedShare": 24.7,
     "medianRentShareOfIncome": 30,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 92934
    }
   },
   {
@@ -8330,7 +8444,8 @@
      "rentBurdenedShare": 45.6,
      "severelyRentBurdenedShare": 22.1,
      "medianRentShareOfIncome": 28.3,
-     "avgHouseholdSize": 2.46
+     "avgHouseholdSize": 2.46,
+     "medianFamilyIncome": 104588
     }
    },
    "cityAcs": {
@@ -8342,7 +8457,8 @@
     "rentBurdenedShare": 46.6,
     "severelyRentBurdenedShare": 23.3,
     "medianRentShareOfIncome": 28.8,
-    "avgHouseholdSize": 2.28
+    "avgHouseholdSize": 2.28,
+    "medianFamilyIncome": 81402
    }
   },
   {
@@ -8442,7 +8558,8 @@
      "rentBurdenedShare": 48.3,
      "severelyRentBurdenedShare": 23.9,
      "medianRentShareOfIncome": 29.3,
-     "avgHouseholdSize": 2.49
+     "avgHouseholdSize": 2.49,
+     "medianFamilyIncome": 102227
     }
    },
    "cityAcs": {
@@ -8454,7 +8571,8 @@
     "rentBurdenedShare": 50.6,
     "severelyRentBurdenedShare": 26.2,
     "medianRentShareOfIncome": 30.4,
-    "avgHouseholdSize": 2.4
+    "avgHouseholdSize": 2.4,
+    "medianFamilyIncome": 82766
    }
   },
   {
@@ -8554,7 +8672,8 @@
      "rentBurdenedShare": 47.7,
      "severelyRentBurdenedShare": 24.8,
      "medianRentShareOfIncome": 29.1,
-     "avgHouseholdSize": 2.28
+     "avgHouseholdSize": 2.28,
+     "medianFamilyIncome": 95803
     }
    },
    "cityAcs": {
@@ -8566,7 +8685,8 @@
     "rentBurdenedShare": 53.2,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 31.5,
-    "avgHouseholdSize": 2.09
+    "avgHouseholdSize": 2.09,
+    "medianFamilyIncome": 50461
    }
   },
   {
@@ -8666,7 +8786,8 @@
      "rentBurdenedShare": 51.4,
      "severelyRentBurdenedShare": 23.5,
      "medianRentShareOfIncome": 30.7,
-     "avgHouseholdSize": 2.46
+     "avgHouseholdSize": 2.46,
+     "medianFamilyIncome": 105115
     }
    },
    "cityAcs": {
@@ -8678,7 +8799,8 @@
     "rentBurdenedShare": 53.8,
     "severelyRentBurdenedShare": 25.5,
     "medianRentShareOfIncome": 31.8,
-    "avgHouseholdSize": 2.13
+    "avgHouseholdSize": 2.13,
+    "medianFamilyIncome": 98376
    }
   },
   {
@@ -8778,7 +8900,8 @@
      "rentBurdenedShare": 45.1,
      "severelyRentBurdenedShare": 21.1,
      "medianRentShareOfIncome": 27.7,
-     "avgHouseholdSize": 2.84
+     "avgHouseholdSize": 2.84,
+     "medianFamilyIncome": 184762
     }
    },
    "cityAcs": {
@@ -8790,7 +8913,8 @@
     "rentBurdenedShare": 50.3,
     "severelyRentBurdenedShare": 23.8,
     "medianRentShareOfIncome": 30.1,
-    "avgHouseholdSize": 2.97
+    "avgHouseholdSize": 2.97,
+    "medianFamilyIncome": 164259
    }
   },
   {
@@ -8890,7 +9014,8 @@
      "rentBurdenedShare": 54.5,
      "severelyRentBurdenedShare": 27.1,
      "medianRentShareOfIncome": 32.3,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 102262
     }
    },
    "cityAcs": {
@@ -8902,7 +9027,8 @@
     "rentBurdenedShare": 54.6,
     "severelyRentBurdenedShare": 26.1,
     "medianRentShareOfIncome": 32.2,
-    "avgHouseholdSize": 2.49
+    "avgHouseholdSize": 2.49,
+    "medianFamilyIncome": 110561
    }
   },
   {
@@ -9002,7 +9128,8 @@
      "rentBurdenedShare": 55.9,
      "severelyRentBurdenedShare": 27.9,
      "medianRentShareOfIncome": 32.6,
-     "avgHouseholdSize": 2.49
+     "avgHouseholdSize": 2.49,
+     "medianFamilyIncome": 98813
     }
    },
    "cityAcs": {
@@ -9014,7 +9141,8 @@
     "rentBurdenedShare": 56.6,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 32.8,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 85182
    }
   },
   {
@@ -9114,7 +9242,8 @@
      "rentBurdenedShare": 49.5,
      "severelyRentBurdenedShare": 24.9,
      "medianRentShareOfIncome": 29.8,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 111449
     }
    },
    "cityAcs": {
@@ -9126,7 +9255,8 @@
     "rentBurdenedShare": 48,
     "severelyRentBurdenedShare": 24.8,
     "medianRentShareOfIncome": 29.2,
-    "avgHouseholdSize": 2.47
+    "avgHouseholdSize": 2.47,
+    "medianFamilyIncome": 80994
    }
   },
   {
@@ -9226,7 +9356,8 @@
      "rentBurdenedShare": 47.6,
      "severelyRentBurdenedShare": 24.2,
      "medianRentShareOfIncome": 28.9,
-     "avgHouseholdSize": 2.35
+     "avgHouseholdSize": 2.35,
+     "medianFamilyIncome": 104346
     }
    },
    "cityAcs": {
@@ -9238,7 +9369,8 @@
     "rentBurdenedShare": 50.9,
     "severelyRentBurdenedShare": 26.9,
     "medianRentShareOfIncome": 30.5,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 64407
    }
   },
   {
@@ -9338,7 +9470,8 @@
      "rentBurdenedShare": 48.5,
      "severelyRentBurdenedShare": 22.4,
      "medianRentShareOfIncome": 29.3,
-     "avgHouseholdSize": 2.55
+     "avgHouseholdSize": 2.55,
+     "medianFamilyIncome": 123586
     }
    },
    "cityAcs": {
@@ -9350,7 +9483,8 @@
     "rentBurdenedShare": 52.1,
     "severelyRentBurdenedShare": 24.2,
     "medianRentShareOfIncome": 30.9,
-    "avgHouseholdSize": 2.27
+    "avgHouseholdSize": 2.27,
+    "medianFamilyIncome": 113079
    }
   },
   {
@@ -9450,7 +9584,8 @@
      "rentBurdenedShare": 48.5,
      "severelyRentBurdenedShare": 24.7,
      "medianRentShareOfIncome": 29.4,
-     "avgHouseholdSize": 2.5
+     "avgHouseholdSize": 2.5,
+     "medianFamilyIncome": 90681
     }
    },
    "cityAcs": {
@@ -9462,7 +9597,8 @@
     "rentBurdenedShare": 48.8,
     "severelyRentBurdenedShare": 25.7,
     "medianRentShareOfIncome": 29.5,
-    "avgHouseholdSize": 2.45
+    "avgHouseholdSize": 2.45,
+    "medianFamilyIncome": 86492
    }
   },
   {
@@ -9562,7 +9698,8 @@
      "rentBurdenedShare": 46.5,
      "severelyRentBurdenedShare": 22.7,
      "medianRentShareOfIncome": 28.6,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 93011
     }
    },
    "cityAcs": {
@@ -9574,7 +9711,8 @@
     "rentBurdenedShare": 47.8,
     "severelyRentBurdenedShare": 23.6,
     "medianRentShareOfIncome": 29.1,
-    "avgHouseholdSize": 2.34
+    "avgHouseholdSize": 2.34,
+    "medianFamilyIncome": 86031
    }
   },
   {
@@ -9674,7 +9812,8 @@
      "rentBurdenedShare": 51.2,
      "severelyRentBurdenedShare": 25.7,
      "medianRentShareOfIncome": 30.6,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 110863
     }
    },
    "cityAcs": {
@@ -9686,7 +9825,8 @@
     "rentBurdenedShare": 52,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 31.1,
-    "avgHouseholdSize": 2.1
+    "avgHouseholdSize": 2.1,
+    "medianFamilyIncome": 86871
    }
   },
   {
@@ -9786,7 +9926,8 @@
      "rentBurdenedShare": 53.3,
      "severelyRentBurdenedShare": 28,
      "medianRentShareOfIncome": 31.9,
-     "avgHouseholdSize": 2.53
+     "avgHouseholdSize": 2.53,
+     "medianFamilyIncome": 84517
     }
    },
    "cityAcs": {
@@ -9798,7 +9939,8 @@
     "rentBurdenedShare": 55.7,
     "severelyRentBurdenedShare": 29.6,
     "medianRentShareOfIncome": 33.2,
-    "avgHouseholdSize": 2.39
+    "avgHouseholdSize": 2.39,
+    "medianFamilyIncome": 63628
    }
   },
   {
@@ -9898,7 +10040,8 @@
      "rentBurdenedShare": 48.5,
      "severelyRentBurdenedShare": 22.1,
      "medianRentShareOfIncome": 29.4,
-     "avgHouseholdSize": 2.8
+     "avgHouseholdSize": 2.8,
+     "medianFamilyIncome": 116518
     }
    },
    "cityAcs": {
@@ -9910,7 +10053,8 @@
     "rentBurdenedShare": 51.1,
     "severelyRentBurdenedShare": 23.5,
     "medianRentShareOfIncome": 30.4,
-    "avgHouseholdSize": 2.14
+    "avgHouseholdSize": 2.14,
+    "medianFamilyIncome": 109291
    }
   },
   {
@@ -10010,7 +10154,8 @@
      "rentBurdenedShare": 51.1,
      "severelyRentBurdenedShare": 26.2,
      "medianRentShareOfIncome": 30.6,
-     "avgHouseholdSize": 2.48
+     "avgHouseholdSize": 2.48,
+     "medianFamilyIncome": 91396
     }
    },
    "cityAcs": {
@@ -10022,7 +10167,8 @@
     "rentBurdenedShare": 55.6,
     "severelyRentBurdenedShare": 29.9,
     "medianRentShareOfIncome": 32.9,
-    "avgHouseholdSize": 2.12
+    "avgHouseholdSize": 2.12,
+    "medianFamilyIncome": 58445
    }
   },
   {
@@ -10122,7 +10268,8 @@
      "rentBurdenedShare": 55.6,
      "severelyRentBurdenedShare": 30.1,
      "medianRentShareOfIncome": 33,
-     "avgHouseholdSize": 3.11
+     "avgHouseholdSize": 3.11,
+     "medianFamilyIncome": 84276
     }
    },
    "cityAcs": {
@@ -10134,7 +10281,8 @@
     "rentBurdenedShare": 58,
     "severelyRentBurdenedShare": 31.7,
     "medianRentShareOfIncome": 34.1,
-    "avgHouseholdSize": 2.97
+    "avgHouseholdSize": 2.97,
+    "medianFamilyIncome": 81658
    }
   },
   {
@@ -10234,7 +10382,8 @@
      "rentBurdenedShare": 48.8,
      "severelyRentBurdenedShare": 23.3,
      "medianRentShareOfIncome": 29.5,
-     "avgHouseholdSize": 2.57
+     "avgHouseholdSize": 2.57,
+     "medianFamilyIncome": 101026
     }
    },
    "cityAcs": {
@@ -10246,7 +10395,8 @@
     "rentBurdenedShare": 49.1,
     "severelyRentBurdenedShare": 25.1,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.38
+    "avgHouseholdSize": 2.38,
+    "medianFamilyIncome": 86374
    }
   },
   {
@@ -10346,7 +10496,8 @@
      "rentBurdenedShare": 51.6,
      "severelyRentBurdenedShare": 27,
      "medianRentShareOfIncome": 30.9,
-     "avgHouseholdSize": 2.39
+     "avgHouseholdSize": 2.39,
+     "medianFamilyIncome": 123705
     }
    },
    "cityAcs": {
@@ -10358,7 +10509,8 @@
     "rentBurdenedShare": 59.4,
     "severelyRentBurdenedShare": 32.9,
     "medianRentShareOfIncome": 35.7,
-    "avgHouseholdSize": 2.32
+    "avgHouseholdSize": 2.32,
+    "medianFamilyIncome": 55686
    }
   },
   {
@@ -10458,7 +10610,8 @@
      "rentBurdenedShare": 50.1,
      "severelyRentBurdenedShare": 27.2,
      "medianRentShareOfIncome": 30,
-     "avgHouseholdSize": 2.25
+     "avgHouseholdSize": 2.25,
+     "medianFamilyIncome": 96701
     }
    },
    "cityAcs": {
@@ -10470,7 +10623,8 @@
     "rentBurdenedShare": 52.3,
     "severelyRentBurdenedShare": 30.9,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.25
+    "avgHouseholdSize": 2.25,
+    "medianFamilyIncome": 61095
    }
   },
   {
@@ -10570,7 +10724,8 @@
      "rentBurdenedShare": 53.2,
      "severelyRentBurdenedShare": 26.8,
      "medianRentShareOfIncome": 31.8,
-     "avgHouseholdSize": 2.36
+     "avgHouseholdSize": 2.36,
+     "medianFamilyIncome": 90806
     }
    },
    "cityAcs": {
@@ -10582,7 +10737,8 @@
     "rentBurdenedShare": 55.4,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 32.8,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 74601
    }
   },
   {
@@ -10682,7 +10838,8 @@
      "rentBurdenedShare": 45.3,
      "severelyRentBurdenedShare": 21.5,
      "medianRentShareOfIncome": 28.1,
-     "avgHouseholdSize": 2.51
+     "avgHouseholdSize": 2.51,
+     "medianFamilyIncome": 88320
     }
    },
    "cityAcs": {
@@ -10694,7 +10851,8 @@
     "rentBurdenedShare": 47.8,
     "severelyRentBurdenedShare": 23.7,
     "medianRentShareOfIncome": 29,
-    "avgHouseholdSize": 2.34
+    "avgHouseholdSize": 2.34,
+    "medianFamilyIncome": 77374
    }
   },
   {
@@ -10794,7 +10952,8 @@
      "rentBurdenedShare": 50.5,
      "severelyRentBurdenedShare": 26.6,
      "medianRentShareOfIncome": 30.3,
-     "avgHouseholdSize": 2.28
+     "avgHouseholdSize": 2.28,
+     "medianFamilyIncome": 100638
     }
    },
    "cityAcs": {
@@ -10806,7 +10965,8 @@
     "rentBurdenedShare": 53.3,
     "severelyRentBurdenedShare": 30.7,
     "medianRentShareOfIncome": 32,
-    "avgHouseholdSize": 2.14
+    "avgHouseholdSize": 2.14,
+    "medianFamilyIncome": 57673
    }
   },
   {
@@ -10906,7 +11066,8 @@
      "rentBurdenedShare": 47.7,
      "severelyRentBurdenedShare": 22.9,
      "medianRentShareOfIncome": 29,
-     "avgHouseholdSize": 2.48
+     "avgHouseholdSize": 2.48,
+     "medianFamilyIncome": 109980
     }
    },
    "cityAcs": {
@@ -10918,7 +11079,8 @@
     "rentBurdenedShare": 50,
     "severelyRentBurdenedShare": 25,
     "medianRentShareOfIncome": 30,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 99432
    }
   },
   {
@@ -11018,7 +11180,8 @@
      "rentBurdenedShare": 57.7,
      "severelyRentBurdenedShare": 28.9,
      "medianRentShareOfIncome": 33.7,
-     "avgHouseholdSize": 2.85
+     "avgHouseholdSize": 2.85,
+     "medianFamilyIncome": 125683
     }
    },
    "cityAcs": {
@@ -11030,7 +11193,8 @@
     "rentBurdenedShare": 54.8,
     "severelyRentBurdenedShare": 28,
     "medianRentShareOfIncome": 32.4,
-    "avgHouseholdSize": 2.45
+    "avgHouseholdSize": 2.45,
+    "medianFamilyIncome": 113461
    }
   },
   {
@@ -11130,7 +11294,8 @@
      "rentBurdenedShare": 50.7,
      "severelyRentBurdenedShare": 24.8,
      "medianRentShareOfIncome": 30.4,
-     "avgHouseholdSize": 2.44
+     "avgHouseholdSize": 2.44,
+     "medianFamilyIncome": 88723
     }
    },
    "cityAcs": {
@@ -11142,7 +11307,8 @@
     "rentBurdenedShare": 50.2,
     "severelyRentBurdenedShare": 21.5,
     "medianRentShareOfIncome": 30.1,
-    "avgHouseholdSize": 1.95
+    "avgHouseholdSize": 1.95,
+    "medianFamilyIncome": 114230
    }
   },
   {
@@ -11242,7 +11408,8 @@
      "rentBurdenedShare": 54.8,
      "severelyRentBurdenedShare": 28.6,
      "medianRentShareOfIncome": 32.6,
-     "avgHouseholdSize": 2.65
+     "avgHouseholdSize": 2.65,
+     "medianFamilyIncome": 144135
     }
    },
    "cityAcs": {
@@ -11254,7 +11421,8 @@
     "rentBurdenedShare": 59.5,
     "severelyRentBurdenedShare": 32.6,
     "medianRentShareOfIncome": 35.7,
-    "avgHouseholdSize": 2.57
+    "avgHouseholdSize": 2.57,
+    "medianFamilyIncome": 71153
    }
   },
   {
@@ -11354,7 +11522,8 @@
      "rentBurdenedShare": 57.5,
      "severelyRentBurdenedShare": 33.2,
      "medianRentShareOfIncome": 34.3,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 83780
     }
    },
    "cityAcs": {
@@ -11366,7 +11535,8 @@
     "rentBurdenedShare": 59.8,
     "severelyRentBurdenedShare": 35.4,
     "medianRentShareOfIncome": 35.9,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 80929
    }
   },
   {
@@ -11466,7 +11636,8 @@
      "rentBurdenedShare": 47.3,
      "severelyRentBurdenedShare": 22.5,
      "medianRentShareOfIncome": 28.9,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 92008
     }
    },
    "cityAcs": {
@@ -11478,7 +11649,8 @@
     "rentBurdenedShare": 53.8,
     "severelyRentBurdenedShare": 26.5,
     "medianRentShareOfIncome": 31.9,
-    "avgHouseholdSize": 2.14
+    "avgHouseholdSize": 2.14,
+    "medianFamilyIncome": 75641
    }
   },
   {
@@ -11578,7 +11750,8 @@
      "rentBurdenedShare": 59.9,
      "severelyRentBurdenedShare": 30.8,
      "medianRentShareOfIncome": 35.3,
-     "avgHouseholdSize": 2.25
+     "avgHouseholdSize": 2.25,
+     "medianFamilyIncome": 101189
     }
    },
    "cityAcs": {
@@ -11590,7 +11763,8 @@
     "rentBurdenedShare": 59.4,
     "severelyRentBurdenedShare": 23.2,
     "medianRentShareOfIncome": 34.3,
-    "avgHouseholdSize": 2.45
+    "avgHouseholdSize": 2.45,
+    "medianFamilyIncome": 96081
    }
   },
   {
@@ -11690,7 +11864,8 @@
      "rentBurdenedShare": 51.9,
      "severelyRentBurdenedShare": 27.6,
      "medianRentShareOfIncome": 31.1,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 88526
     }
    },
    "cityAcs": {
@@ -11702,7 +11877,8 @@
     "rentBurdenedShare": 52.4,
     "severelyRentBurdenedShare": 28.4,
     "medianRentShareOfIncome": 31.4,
-    "avgHouseholdSize": 2.27
+    "avgHouseholdSize": 2.27,
+    "medianFamilyIncome": 88434
    }
   },
   {
@@ -11802,7 +11978,8 @@
      "rentBurdenedShare": 56.4,
      "severelyRentBurdenedShare": 29.8,
      "medianRentShareOfIncome": 33.9,
-     "avgHouseholdSize": 3.12
+     "avgHouseholdSize": 3.12,
+     "medianFamilyIncome": 77234
     }
    },
    "cityAcs": {
@@ -11814,7 +11991,8 @@
     "rentBurdenedShare": 56.8,
     "severelyRentBurdenedShare": 29.7,
     "medianRentShareOfIncome": 33.8,
-    "avgHouseholdSize": 3.14
+    "avgHouseholdSize": 3.14,
+    "medianFamilyIncome": 87975
    }
   },
   {
@@ -11914,7 +12092,8 @@
      "rentBurdenedShare": 48.7,
      "severelyRentBurdenedShare": 27.2,
      "medianRentShareOfIncome": 29.3,
-     "avgHouseholdSize": 3.27
+     "avgHouseholdSize": 3.27,
+     "medianFamilyIncome": 60128
     }
    },
    "cityAcs": {
@@ -11926,7 +12105,8 @@
     "rentBurdenedShare": 50.8,
     "severelyRentBurdenedShare": 28.5,
     "medianRentShareOfIncome": 30.5,
-    "avgHouseholdSize": 2.95
+    "avgHouseholdSize": 2.95,
+    "medianFamilyIncome": 69052
    }
   },
   {
@@ -12026,7 +12206,8 @@
      "rentBurdenedShare": 47,
      "severelyRentBurdenedShare": 25.2,
      "medianRentShareOfIncome": 28.7,
-     "avgHouseholdSize": 2.27
+     "avgHouseholdSize": 2.27,
+     "medianFamilyIncome": 117583
     }
    },
    "cityAcs": {
@@ -12038,7 +12219,8 @@
     "rentBurdenedShare": 51.4,
     "severelyRentBurdenedShare": 31.2,
     "medianRentShareOfIncome": 30.8,
-    "avgHouseholdSize": 2
+    "avgHouseholdSize": 2,
+    "medianFamilyIncome": 89005
    }
   },
   {
@@ -12138,7 +12320,8 @@
      "rentBurdenedShare": 51.8,
      "severelyRentBurdenedShare": 25.7,
      "medianRentShareOfIncome": 31,
-     "avgHouseholdSize": 2.5
+     "avgHouseholdSize": 2.5,
+     "medianFamilyIncome": 103840
     }
    },
    "cityAcs": {
@@ -12150,7 +12333,8 @@
     "rentBurdenedShare": 60.9,
     "severelyRentBurdenedShare": 32.8,
     "medianRentShareOfIncome": 35,
-    "avgHouseholdSize": 2.6
+    "avgHouseholdSize": 2.6,
+    "medianFamilyIncome": 61653
    }
   },
   {
@@ -12250,7 +12434,8 @@
      "rentBurdenedShare": 54.8,
      "severelyRentBurdenedShare": 29.3,
      "medianRentShareOfIncome": 32.7,
-     "avgHouseholdSize": 2.55
+     "avgHouseholdSize": 2.55,
+     "medianFamilyIncome": 89597
     }
    },
    "cityAcs": {
@@ -12262,7 +12447,8 @@
     "rentBurdenedShare": 58.7,
     "severelyRentBurdenedShare": 34.1,
     "medianRentShareOfIncome": 35.4,
-    "avgHouseholdSize": 2.37
+    "avgHouseholdSize": 2.37,
+    "medianFamilyIncome": 67303
    }
   },
   {
@@ -12362,7 +12548,8 @@
      "rentBurdenedShare": 50.6,
      "severelyRentBurdenedShare": 25,
      "medianRentShareOfIncome": 30.3,
-     "avgHouseholdSize": 2.5
+     "avgHouseholdSize": 2.5,
+     "medianFamilyIncome": 119408
     }
    },
    "cityAcs": {
@@ -12374,7 +12561,8 @@
     "rentBurdenedShare": 54.2,
     "severelyRentBurdenedShare": 27.1,
     "medianRentShareOfIncome": 32,
-    "avgHouseholdSize": 2.42
+    "avgHouseholdSize": 2.42,
+    "medianFamilyIncome": 84516
    }
   },
   {
@@ -12474,7 +12662,8 @@
      "rentBurdenedShare": 53.5,
      "severelyRentBurdenedShare": 25.5,
      "medianRentShareOfIncome": 31.9,
-     "avgHouseholdSize": 2.86
+     "avgHouseholdSize": 2.86,
+     "medianFamilyIncome": 67572
     }
    },
    "cityAcs": {
@@ -12486,7 +12675,8 @@
     "rentBurdenedShare": 53.4,
     "severelyRentBurdenedShare": 25.5,
     "medianRentShareOfIncome": 31.8,
-    "avgHouseholdSize": 2.74
+    "avgHouseholdSize": 2.74,
+    "medianFamilyIncome": 68679
    }
   },
   {
@@ -12586,7 +12776,8 @@
      "rentBurdenedShare": 55.4,
      "severelyRentBurdenedShare": 29.3,
      "medianRentShareOfIncome": 32.8,
-     "avgHouseholdSize": 2.41
+     "avgHouseholdSize": 2.41,
+     "medianFamilyIncome": 86522
     }
    },
    "cityAcs": {
@@ -12598,7 +12789,8 @@
     "rentBurdenedShare": 60,
     "severelyRentBurdenedShare": 33.4,
     "medianRentShareOfIncome": 36,
-    "avgHouseholdSize": 2.16
+    "avgHouseholdSize": 2.16,
+    "medianFamilyIncome": 83403
    }
   },
   {
@@ -12698,7 +12890,8 @@
      "rentBurdenedShare": 53.4,
      "severelyRentBurdenedShare": 26.9,
      "medianRentShareOfIncome": 31.9,
-     "avgHouseholdSize": 2.44
+     "avgHouseholdSize": 2.44,
+     "medianFamilyIncome": 105712
     }
    },
    "cityAcs": {
@@ -12710,7 +12903,8 @@
     "rentBurdenedShare": 54.5,
     "severelyRentBurdenedShare": 27.8,
     "medianRentShareOfIncome": 32.7,
-    "avgHouseholdSize": 2.18
+    "avgHouseholdSize": 2.18,
+    "medianFamilyIncome": 129903
    }
   },
   {
@@ -12810,7 +13004,8 @@
      "rentBurdenedShare": 60,
      "severelyRentBurdenedShare": 32.2,
      "medianRentShareOfIncome": 35.1,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 90028
     }
    },
    "cityAcs": {
@@ -12822,7 +13017,8 @@
     "rentBurdenedShare": 65.4,
     "severelyRentBurdenedShare": 33.2,
     "medianRentShareOfIncome": 37.2,
-    "avgHouseholdSize": 2.59
+    "avgHouseholdSize": 2.59,
+    "medianFamilyIncome": 88774
    }
   },
   {
@@ -12922,7 +13118,8 @@
      "rentBurdenedShare": 54.2,
      "severelyRentBurdenedShare": 26.9,
      "medianRentShareOfIncome": 32.3,
-     "avgHouseholdSize": 2.68
+     "avgHouseholdSize": 2.68,
+     "medianFamilyIncome": 76474
     }
    },
    "cityAcs": {
@@ -12934,7 +13131,8 @@
     "rentBurdenedShare": 50.7,
     "severelyRentBurdenedShare": 25.5,
     "medianRentShareOfIncome": 30.4,
-    "avgHouseholdSize": 2.33
+    "avgHouseholdSize": 2.33,
+    "medianFamilyIncome": 78753
    }
   },
   {
@@ -13034,7 +13232,8 @@
      "rentBurdenedShare": 48.6,
      "severelyRentBurdenedShare": 21.4,
      "medianRentShareOfIncome": 29.4,
-     "avgHouseholdSize": 2.61
+     "avgHouseholdSize": 2.61,
+     "medianFamilyIncome": 101292
     }
    },
    "cityAcs": {
@@ -13046,7 +13245,8 @@
     "rentBurdenedShare": 49,
     "severelyRentBurdenedShare": 24.3,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.28
+    "avgHouseholdSize": 2.28,
+    "medianFamilyIncome": 104832
    }
   },
   {
@@ -13146,7 +13346,8 @@
      "rentBurdenedShare": 58.8,
      "severelyRentBurdenedShare": 29.4,
      "medianRentShareOfIncome": 34.3,
-     "avgHouseholdSize": 2.94
+     "avgHouseholdSize": 2.94,
+     "medianFamilyIncome": 125818
     }
    },
    "cityAcs": {
@@ -13158,7 +13359,8 @@
     "rentBurdenedShare": 57.2,
     "severelyRentBurdenedShare": 27.3,
     "medianRentShareOfIncome": 34,
-    "avgHouseholdSize": 3.76
+    "avgHouseholdSize": 3.76,
+    "medianFamilyIncome": 96942
    }
   },
   {
@@ -13258,7 +13460,8 @@
      "rentBurdenedShare": 45.4,
      "severelyRentBurdenedShare": 22.4,
      "medianRentShareOfIncome": 28.1,
-     "avgHouseholdSize": 2.3
+     "avgHouseholdSize": 2.3,
+     "medianFamilyIncome": 94596
     }
    },
    "cityAcs": {
@@ -13270,7 +13473,8 @@
     "rentBurdenedShare": 53,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 31.7,
-    "avgHouseholdSize": 2.12
+    "avgHouseholdSize": 2.12,
+    "medianFamilyIncome": 61151
    }
   },
   {
@@ -13370,7 +13574,8 @@
      "rentBurdenedShare": 53.9,
      "severelyRentBurdenedShare": 25.7,
      "medianRentShareOfIncome": 31.9,
-     "avgHouseholdSize": 3.19
+     "avgHouseholdSize": 3.19,
+     "medianFamilyIncome": 103297
     }
    },
    "cityAcs": {
@@ -13382,7 +13587,8 @@
     "rentBurdenedShare": 55.6,
     "severelyRentBurdenedShare": 27.9,
     "medianRentShareOfIncome": 33.1,
-    "avgHouseholdSize": 3.2
+    "avgHouseholdSize": 3.2,
+    "medianFamilyIncome": 85859
    }
   },
   {
@@ -13482,7 +13688,8 @@
      "rentBurdenedShare": 50.7,
      "severelyRentBurdenedShare": 22.9,
      "medianRentShareOfIncome": 30.4,
-     "avgHouseholdSize": 2.39
+     "avgHouseholdSize": 2.39,
+     "medianFamilyIncome": 83641
     }
    },
    "cityAcs": {
@@ -13494,7 +13701,8 @@
     "rentBurdenedShare": 54.7,
     "severelyRentBurdenedShare": 24.9,
     "medianRentShareOfIncome": 32.4,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 80585
    }
   },
   {
@@ -13594,7 +13802,8 @@
      "rentBurdenedShare": 54.8,
      "severelyRentBurdenedShare": 25.9,
      "medianRentShareOfIncome": 32.3,
-     "avgHouseholdSize": 2.47
+     "avgHouseholdSize": 2.47,
+     "medianFamilyIncome": 108260
     }
    },
    "cityAcs": {
@@ -13606,7 +13815,8 @@
     "rentBurdenedShare": 54.3,
     "severelyRentBurdenedShare": 25.6,
     "medianRentShareOfIncome": 32,
-    "avgHouseholdSize": 2.36
+    "avgHouseholdSize": 2.36,
+    "medianFamilyIncome": 105315
    }
   },
   {
@@ -13706,7 +13916,8 @@
      "rentBurdenedShare": 46,
      "severelyRentBurdenedShare": 22.6,
      "medianRentShareOfIncome": 28.3,
-     "avgHouseholdSize": 2.38
+     "avgHouseholdSize": 2.38,
+     "medianFamilyIncome": 87649
     }
    },
    "cityAcs": {
@@ -13718,7 +13929,8 @@
     "rentBurdenedShare": 48.9,
     "severelyRentBurdenedShare": 24.2,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 86703
    }
   },
   {
@@ -13818,7 +14030,8 @@
      "rentBurdenedShare": 45.1,
      "severelyRentBurdenedShare": 20.7,
      "medianRentShareOfIncome": 28.2,
-     "avgHouseholdSize": 3.39
+     "avgHouseholdSize": 3.39,
+     "medianFamilyIncome": 110937
     }
    },
    "cityAcs": {
@@ -13830,7 +14043,8 @@
     "rentBurdenedShare": 49.7,
     "severelyRentBurdenedShare": 25,
     "medianRentShareOfIncome": 29.9,
-    "avgHouseholdSize": 3.02
+    "avgHouseholdSize": 3.02,
+    "medianFamilyIncome": 73450
    }
   },
   {
@@ -13930,7 +14144,8 @@
      "rentBurdenedShare": 44.5,
      "severelyRentBurdenedShare": 19.2,
      "medianRentShareOfIncome": 27.8,
-     "avgHouseholdSize": 2.44
+     "avgHouseholdSize": 2.44,
+     "medianFamilyIncome": 110255
     }
    },
    "cityAcs": {
@@ -13942,7 +14157,8 @@
     "rentBurdenedShare": 48.8,
     "severelyRentBurdenedShare": 22.1,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.3
+    "avgHouseholdSize": 2.3,
+    "medianFamilyIncome": 82321
    }
   },
   {
@@ -14042,7 +14258,8 @@
      "rentBurdenedShare": 58.3,
      "severelyRentBurdenedShare": 29.8,
      "medianRentShareOfIncome": 34.5,
-     "avgHouseholdSize": 2.34
+     "avgHouseholdSize": 2.34,
+     "medianFamilyIncome": 84794
     }
    },
    "cityAcs": {
@@ -14054,7 +14271,8 @@
     "rentBurdenedShare": 53.4,
     "severelyRentBurdenedShare": 25.6,
     "medianRentShareOfIncome": 31.6,
-    "avgHouseholdSize": 2.88
+    "avgHouseholdSize": 2.88,
+    "medianFamilyIncome": 79394
    }
   },
   {
@@ -14122,7 +14340,8 @@
      "rentBurdenedShare": 55,
      "severelyRentBurdenedShare": 29.8,
      "medianRentShareOfIncome": 32.8,
-     "avgHouseholdSize": 2.64
+     "avgHouseholdSize": 2.64,
+     "medianFamilyIncome": 119300
     }
    },
    "cityAcs": {
@@ -14134,7 +14353,8 @@
     "rentBurdenedShare": 60,
     "severelyRentBurdenedShare": 33.3,
     "medianRentShareOfIncome": 36.8,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 75651
    }
   },
   {
@@ -14234,7 +14454,8 @@
      "rentBurdenedShare": 46.6,
      "severelyRentBurdenedShare": 22.5,
      "medianRentShareOfIncome": 28.6,
-     "avgHouseholdSize": 2.23
+     "avgHouseholdSize": 2.23,
+     "medianFamilyIncome": 120280
     }
    },
    "cityAcs": {
@@ -14246,7 +14467,8 @@
     "rentBurdenedShare": 50.2,
     "severelyRentBurdenedShare": 26.1,
     "medianRentShareOfIncome": 30.1,
-    "avgHouseholdSize": 2.06
+    "avgHouseholdSize": 2.06,
+    "medianFamilyIncome": 116964
    }
   },
   {
@@ -14346,7 +14568,8 @@
      "rentBurdenedShare": 47.4,
      "severelyRentBurdenedShare": 23.1,
      "medianRentShareOfIncome": 28.8,
-     "avgHouseholdSize": 2.4
+     "avgHouseholdSize": 2.4,
+     "medianFamilyIncome": 83438
     }
    },
    "cityAcs": {
@@ -14358,7 +14581,8 @@
     "rentBurdenedShare": 50.7,
     "severelyRentBurdenedShare": 26,
     "medianRentShareOfIncome": 30.4,
-    "avgHouseholdSize": 2.35
+    "avgHouseholdSize": 2.35,
+    "medianFamilyIncome": 78951
    }
   },
   {
@@ -14458,7 +14682,8 @@
      "rentBurdenedShare": 49.6,
      "severelyRentBurdenedShare": 26.5,
      "medianRentShareOfIncome": 29.8,
-     "avgHouseholdSize": 2.31
+     "avgHouseholdSize": 2.31,
+     "medianFamilyIncome": 95658
     }
    },
    "cityAcs": {
@@ -14470,7 +14695,8 @@
     "rentBurdenedShare": 53.8,
     "severelyRentBurdenedShare": 28.7,
     "medianRentShareOfIncome": 31.7,
-    "avgHouseholdSize": 2.18
+    "avgHouseholdSize": 2.18,
+    "medianFamilyIncome": 61885
    }
   },
   {
@@ -14570,7 +14796,8 @@
      "rentBurdenedShare": 46.1,
      "severelyRentBurdenedShare": 18.6,
      "medianRentShareOfIncome": 28.6,
-     "avgHouseholdSize": 3.03
+     "avgHouseholdSize": 3.03,
+     "medianFamilyIncome": 114227
     }
    },
    "cityAcs": {
@@ -14582,7 +14809,8 @@
     "rentBurdenedShare": 46.4,
     "severelyRentBurdenedShare": 20.6,
     "medianRentShareOfIncome": 28.5,
-    "avgHouseholdSize": 2.53
+    "avgHouseholdSize": 2.53,
+    "medianFamilyIncome": 84403
    }
   },
   {
@@ -14682,7 +14910,8 @@
      "rentBurdenedShare": 43.6,
      "severelyRentBurdenedShare": 20.9,
      "medianRentShareOfIncome": 27.2,
-     "avgHouseholdSize": 2.51
+     "avgHouseholdSize": 2.51,
+     "medianFamilyIncome": 89461
     }
    },
    "cityAcs": {
@@ -14694,7 +14923,8 @@
     "rentBurdenedShare": 44.6,
     "severelyRentBurdenedShare": 22.4,
     "medianRentShareOfIncome": 27.5,
-    "avgHouseholdSize": 2.46
+    "avgHouseholdSize": 2.46,
+    "medianFamilyIncome": 85006
    }
   },
   {
@@ -14794,7 +15024,8 @@
      "rentBurdenedShare": 55.7,
      "severelyRentBurdenedShare": 30.4,
      "medianRentShareOfIncome": 33.3,
-     "avgHouseholdSize": 2.42
+     "avgHouseholdSize": 2.42,
+     "medianFamilyIncome": 95102
     }
    },
    "cityAcs": {
@@ -14806,7 +15037,8 @@
     "rentBurdenedShare": 59.5,
     "severelyRentBurdenedShare": 38.2,
     "medianRentShareOfIncome": 37.6,
-    "avgHouseholdSize": 2.82
+    "avgHouseholdSize": 2.82,
+    "medianFamilyIncome": 78947
    }
   },
   {
@@ -14906,7 +15138,8 @@
      "rentBurdenedShare": 50.1,
      "severelyRentBurdenedShare": 27.7,
      "medianRentShareOfIncome": 30.1,
-     "avgHouseholdSize": 2.29
+     "avgHouseholdSize": 2.29,
+     "medianFamilyIncome": 98393
     }
    },
    "cityAcs": {
@@ -14918,7 +15151,8 @@
     "rentBurdenedShare": 55.4,
     "severelyRentBurdenedShare": 34.1,
     "medianRentShareOfIncome": 32.9,
-    "avgHouseholdSize": 2.14
+    "avgHouseholdSize": 2.14,
+    "medianFamilyIncome": 59913
    }
   },
   {
@@ -15018,7 +15252,8 @@
      "rentBurdenedShare": 51.9,
      "severelyRentBurdenedShare": 27.5,
      "medianRentShareOfIncome": 31,
-     "avgHouseholdSize": 2.62
+     "avgHouseholdSize": 2.62,
+     "medianFamilyIncome": 84944
     }
    },
    "cityAcs": {
@@ -15030,7 +15265,8 @@
     "rentBurdenedShare": 55.9,
     "severelyRentBurdenedShare": 29.6,
     "medianRentShareOfIncome": 32.9,
-    "avgHouseholdSize": 2.56
+    "avgHouseholdSize": 2.56,
+    "medianFamilyIncome": 67013
    }
   },
   {
@@ -15130,7 +15366,8 @@
      "rentBurdenedShare": 51,
      "severelyRentBurdenedShare": 25.7,
      "medianRentShareOfIncome": 30.5,
-     "avgHouseholdSize": 2.32
+     "avgHouseholdSize": 2.32,
+     "medianFamilyIncome": 113114
     }
    },
    "cityAcs": {
@@ -15142,7 +15379,8 @@
     "rentBurdenedShare": 48.5,
     "severelyRentBurdenedShare": 22.9,
     "medianRentShareOfIncome": 29.4,
-    "avgHouseholdSize": 2.21
+    "avgHouseholdSize": 2.21,
+    "medianFamilyIncome": 110119
    }
   },
   {
@@ -15242,7 +15480,8 @@
      "rentBurdenedShare": 43.9,
      "severelyRentBurdenedShare": 21.6,
      "medianRentShareOfIncome": 27.5,
-     "avgHouseholdSize": 2.37
+     "avgHouseholdSize": 2.37,
+     "medianFamilyIncome": 102964
     }
    },
    "cityAcs": {
@@ -15254,7 +15493,8 @@
     "rentBurdenedShare": 49,
     "severelyRentBurdenedShare": 27.4,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.23
+    "avgHouseholdSize": 2.23,
+    "medianFamilyIncome": 54255
    }
   },
   {
@@ -15354,7 +15594,8 @@
      "rentBurdenedShare": 54.4,
      "severelyRentBurdenedShare": 28,
      "medianRentShareOfIncome": 32.3,
-     "avgHouseholdSize": 2.47
+     "avgHouseholdSize": 2.47,
+     "medianFamilyIncome": 79993
     }
    },
    "cityAcs": {
@@ -15366,7 +15607,8 @@
     "rentBurdenedShare": 60.3,
     "severelyRentBurdenedShare": 31.3,
     "medianRentShareOfIncome": 35.9,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 52810
    }
   },
   {
@@ -15466,7 +15708,8 @@
      "rentBurdenedShare": 39.1,
      "severelyRentBurdenedShare": 16.9,
      "medianRentShareOfIncome": 25.2,
-     "avgHouseholdSize": 2.63
+     "avgHouseholdSize": 2.63,
+     "medianFamilyIncome": 99115
     }
    },
    "cityAcs": {
@@ -15478,7 +15721,8 @@
     "rentBurdenedShare": 49.2,
     "severelyRentBurdenedShare": 25.3,
     "medianRentShareOfIncome": 29.6,
-    "avgHouseholdSize": 2.23
+    "avgHouseholdSize": 2.23,
+    "medianFamilyIncome": 95760
    }
   },
   {
@@ -15578,7 +15822,8 @@
      "rentBurdenedShare": 51.7,
      "severelyRentBurdenedShare": 24.6,
      "medianRentShareOfIncome": 30.9,
-     "avgHouseholdSize": 2.45
+     "avgHouseholdSize": 2.45,
+     "medianFamilyIncome": 98269
     }
    },
    "cityAcs": {
@@ -15590,7 +15835,8 @@
     "rentBurdenedShare": 52.9,
     "severelyRentBurdenedShare": 25.8,
     "medianRentShareOfIncome": 31.6,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 92514
    }
   },
   {
@@ -15690,7 +15936,8 @@
      "rentBurdenedShare": 44.2,
      "severelyRentBurdenedShare": 23.3,
      "medianRentShareOfIncome": 27.5,
-     "avgHouseholdSize": 2.31
+     "avgHouseholdSize": 2.31,
+     "medianFamilyIncome": 89262
     }
    },
    "cityAcs": {
@@ -15702,7 +15949,8 @@
     "rentBurdenedShare": 46.3,
     "severelyRentBurdenedShare": 24.9,
     "medianRentShareOfIncome": 28.4,
-    "avgHouseholdSize": 2.21
+    "avgHouseholdSize": 2.21,
+    "medianFamilyIncome": 63888
    }
   },
   {
@@ -15802,7 +16050,8 @@
      "rentBurdenedShare": 45,
      "severelyRentBurdenedShare": 22,
      "medianRentShareOfIncome": 28,
-     "avgHouseholdSize": 2.43
+     "avgHouseholdSize": 2.43,
+     "medianFamilyIncome": 91131
     }
    },
    "cityAcs": {
@@ -15814,7 +16063,8 @@
     "rentBurdenedShare": 46.4,
     "severelyRentBurdenedShare": 24.2,
     "medianRentShareOfIncome": 28.6,
-    "avgHouseholdSize": 2.26
+    "avgHouseholdSize": 2.26,
+    "medianFamilyIncome": 85907
    }
   },
   {
@@ -15914,7 +16164,8 @@
      "rentBurdenedShare": 53.5,
      "severelyRentBurdenedShare": 27.9,
      "medianRentShareOfIncome": 31.9,
-     "avgHouseholdSize": 2.38
+     "avgHouseholdSize": 2.38,
+     "medianFamilyIncome": 115384
     }
    },
    "cityAcs": {
@@ -15926,7 +16177,8 @@
     "rentBurdenedShare": 56.6,
     "severelyRentBurdenedShare": 29.5,
     "medianRentShareOfIncome": 33.5,
-    "avgHouseholdSize": 2.29
+    "avgHouseholdSize": 2.29,
+    "medianFamilyIncome": 68668
    }
   },
   {
@@ -16026,7 +16278,8 @@
      "rentBurdenedShare": 51.1,
      "severelyRentBurdenedShare": 25.8,
      "medianRentShareOfIncome": 30.6,
-     "avgHouseholdSize": 2.47
+     "avgHouseholdSize": 2.47,
+     "medianFamilyIncome": 145780
     }
    },
    "cityAcs": {
@@ -16038,7 +16291,8 @@
     "rentBurdenedShare": 45,
     "severelyRentBurdenedShare": 21.2,
     "medianRentShareOfIncome": 27.9,
-    "avgHouseholdSize": 2.05
+    "avgHouseholdSize": 2.05,
+    "medianFamilyIncome": 175457
    }
   },
   {
@@ -16138,7 +16392,8 @@
      "rentBurdenedShare": 59.9,
      "severelyRentBurdenedShare": 33.9,
      "medianRentShareOfIncome": 35,
-     "avgHouseholdSize": 2.3
+     "avgHouseholdSize": 2.3,
+     "medianFamilyIncome": 147203
     }
    },
    "cityAcs": {
@@ -16150,7 +16405,8 @@
     "rentBurdenedShare": 66.1,
     "severelyRentBurdenedShare": 45.2,
     "medianRentShareOfIncome": 44.1,
-    "avgHouseholdSize": 2.12
+    "avgHouseholdSize": 2.12,
+    "medianFamilyIncome": 170325
    }
   }
  ]
