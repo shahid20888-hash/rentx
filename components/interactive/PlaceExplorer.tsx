@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { useSearchParams } from "next/navigation";
 import type { PlaceSummary } from "@/lib/placeSummary";
 import { PlaceCard } from "./PlaceCard";
 
@@ -14,17 +13,18 @@ type Sort = "popular" | "az" | "cheapest" | "priciest";
  * shows the full ranking passed in as `table`.
  */
 export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; noun: string; table?: ReactNode }) {
-  const params = useSearchParams();
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<Sort>("popular");
   const [region, setRegion] = useState<string>("All");
   const [view, setView] = useState<"grid" | "table">("grid");
 
+  // Read ?view= and ?q= after hydration (not useSearchParams), so the full list is in the static HTML.
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
     if (params.get("view") === "table" && table) setView("table");
     const fromUrl = params.get("q");
     if (fromUrl) setQ(fromUrl);
-  }, [params, table]);
+  }, [table]);
 
   const shown = useMemo(() => {
     const term = q.trim().toLowerCase();
@@ -81,6 +81,8 @@ export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; n
       {view === "table" && table ? (
         <div className="mt-4">{table}</div>
       ) : (
+        <>
+        <h2 className="sr-only">{`All ${noun}`}</h2>
         <ul className="mt-4 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
           {shown.map((p, i) => (
             <li key={p.slug}>
@@ -88,6 +90,7 @@ export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; n
             </li>
           ))}
         </ul>
+        </>
       )}
     </div>
   );

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Suspense } from "react";
 import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 import { SourceNote } from "@/components/SourceNote";
@@ -65,9 +64,7 @@ export default function CitiesPage() {
         title="Explore cities"
         lead="The main city of each of the 100 largest US metro areas, plus Cambridge and Boulder. Tap a city for a quick look, or open its full guide."
       />
-      <Suspense fallback={null}>
-        <PlaceExplorer items={items} noun="cities" table={table} />
-      </Suspense>
+      <PlaceExplorer items={items} noun="cities" table={table} />
       <SourceNote sources={["bea", "acs", "popest"]} note={`Price levels are for each city's metro area in ${LATEST_RPP_YEAR}.`} />
     </div>
   );

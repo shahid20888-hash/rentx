@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LATEST_RPP_YEAR, getStates } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
-import { Suspense } from "react";
 import { PageHero } from "@/components/PageHero";
 import { PlaceExplorer, type ExplorerItem } from "@/components/interactive/PlaceExplorer";
 import { stateSummary } from "@/lib/placeSummary";
@@ -31,9 +30,7 @@ export default function StatesPage() {
         title="Explore states"
         lead={`Every state and the District of Columbia, coloured by BEA's ${LATEST_RPP_YEAR} price level. Tap a state for a quick look.`}
       />
-      <Suspense fallback={null}>
-        <PlaceExplorer items={items} noun="states" />
-      </Suspense>
+      <PlaceExplorer items={items} noun="states" />
       <h2 className="section-title pt-6">All states ranked</h2>
       <p className="-mt-6 max-w-2xl text-[16px] text-ink/75">
         From least to most expensive. The last column divides median household income by the price level, so you can see what a

@@ -35,9 +35,9 @@ export function PhotoCredit({ credit }: { credit: Credit }) {
           e.stopPropagation();
           setOpen((o) => !o);
         }}
-        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink/60 text-[13px] font-bold text-white backdrop-blur hover:bg-ink/80"
+        className="relative -m-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[13px] font-bold text-white before:absolute before:h-7 before:w-7 before:rounded-full before:bg-ink/60 before:backdrop-blur hover:before:bg-ink/80"
       >
-        i
+        <span className="relative">i</span>
       </button>
     </div>
   );

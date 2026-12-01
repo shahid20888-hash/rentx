@@ -45,7 +45,7 @@ export function Breadcrumbs({ items, showSchema = true, tone = "light" }: Breadc
                 )}
                 {item.href && !isLast ? (
                   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  <Link href={item.href as any} className={`font-medium no-underline ${link}`}>
+                  <Link href={item.href as any} className={`-my-3 inline-block py-3 font-medium no-underline ${link}`}>
                     {item.label}
                   </Link>
                 ) : (
