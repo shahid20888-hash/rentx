@@ -23,6 +23,7 @@ export default function InsightsPage() {
     chip: TOPIC_LABEL[i.meta.topic],
     minutes: readingMinutes("insights", i.slug),
     date: i.meta.date,
+    updated: i.meta.updatedAt,
     photo: insightCover(i.slug)
   }));
   const categories = Array.from(new Set(items.map((i) => i.chip)));

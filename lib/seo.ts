@@ -14,11 +14,16 @@ export const SITE_URL = resolveSiteUrl();
 const DEFAULT_DESCRIPTION =
   "Explore cost of living data across US states and cities. Compare housing, utilities, transportation, and more to plan your move or budget.";
 
+const DEFAULT_OG_ALT =
+  "Chicago skyline at dusk with the RentX logo and the headline \"Find a city you can afford to love.\"";
+
 type BuildMetadataArgs = {
   title?: string;
   description?: string;
   path?: string;
   imagePath?: string;
+  /** Describes the Open Graph image itself (not the page title). */
+  imageAlt?: string;
   /** Keep the page out of search results (still followable). */
   noindex?: boolean;
   /** Open Graph type; articles also get their publish date. */
@@ -45,6 +50,7 @@ export function buildMetadata({
   description,
   path,
   imagePath,
+  imageAlt,
   noindex,
   article
 }: BuildMetadataArgs = {}): Metadata {
@@ -82,7 +88,7 @@ export function buildMetadata({
           url: resolvedImage,
           width: 1200,
           height: 630,
-          alt: title ? `${title} | ${SITE_NAME}` : `${SITE_NAME}: cost of living in US cities and states`
+          alt: imagePath && imageAlt ? imageAlt : DEFAULT_OG_ALT
         }
       ],
       ...(article
@@ -98,11 +104,13 @@ export function buildMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description: metaDescription,
-      site: "@rentx_us",
-      creator: "@rentx_us",
       images: [resolvedImage]
     }
   };
 }
 
 export const defaultMetadata: Metadata = buildMetadata();
+/** Alt text for an article's social card: the cover photo's description plus the headline printed on it. */
+export function ogAlt(photoAlt: string | undefined, headline: string) {
+  return photoAlt ? `${photoAlt}, with the headline "${headline}"` : `RentX article card with the headline "${headline}"`;
+}

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { GUIDES, getGuideBySlug } from "@/lib/guides";
 import { INSIGHTS } from "@/lib/insights";
 import { articleSchema } from "@/lib/schema";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, ogAlt } from "@/lib/seo";
 import { TOPIC_LABEL, guideCover, insightCover, readingMinutes } from "@/lib/articleInfo";
 import { tocFor } from "@/lib/toc";
 import { ArticleLayout } from "@/components/ArticleLayout";
@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
     description: guide.meta.description,
     path: `/guides/${guide.slug}/`,
     imagePath: `/images/og/guide-${guide.slug}.jpg`,
+    imageAlt: ogAlt(guideCover(guide.slug)?.alt, guide.meta.title),
     article: { publishedTime: guide.meta.date, modifiedTime: guide.meta.updatedAt, author: guide.meta.author }
   });
 }

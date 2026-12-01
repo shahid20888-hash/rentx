@@ -219,8 +219,8 @@ export default function HomePage() {
               <li key={`${a}-${b}`} className="w-[80vw] max-w-[340px] shrink-0 snap-start md:w-auto md:max-w-none">
                 <MorphLink href={`/compare/${a}-vs-${b}/`} className="photo-card group border border-line">
                   <div className="relative grid aspect-[16/10] grid-cols-2 gap-0.5">
-                    <Photo photo={cityHero(a)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" />
-                    <Photo photo={cityHero(b)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" />
+                    <Photo photo={cityHero(a)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" alt="" />
+                    <Photo photo={cityHero(b)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" alt="" />
                     <span className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white font-display text-lg font-semibold text-ink shadow-lift">
                       vs
                     </span>
@@ -261,7 +261,7 @@ export default function HomePage() {
           <div className="mt-8 grid gap-6 lg:grid-cols-2">
             <MorphLink href={`/insights/${lead.slug}/`} className="photo-card group border border-line">
               <div className="relative aspect-[16/10]">
-                <Photo photo={insightCover(lead.slug)} sizes="(min-width: 1024px) 600px, 100vw" fill credit="none" />
+                <Photo photo={insightCover(lead.slug)} sizes="(min-width: 1024px) 600px, 100vw" fill credit="none" alt="" />
               </div>
               <div className="p-6">
                 <span className="chip bg-brand-soft text-brand-dark">{TOPIC_LABEL[lead.meta.topic]}</span>
@@ -275,7 +275,7 @@ export default function HomePage() {
                 <li key={i.slug} className="w-[70vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none">
                   <MorphLink href={`/insights/${i.slug}/`} className="photo-card group h-full border border-line">
                     <div className="relative aspect-[16/10]">
-                      <Photo photo={insightCover(i.slug)} sizes="(min-width: 1024px) 300px, 50vw" fill credit="none" />
+                      <Photo photo={insightCover(i.slug)} sizes="(min-width: 1024px) 300px, 50vw" fill credit="none" alt="" />
                     </div>
                     <div className="p-4">
                       <span className="text-xs font-semibold uppercase tracking-wider text-brand">{TOPIC_LABEL[i.meta.topic]}</span>
@@ -294,7 +294,7 @@ export default function HomePage() {
               <li key={g.slug} className="w-[70vw] max-w-[300px] shrink-0 snap-start md:w-auto md:max-w-none">
                 <MorphLink href={`/guides/${g.slug}/`} className="photo-card group h-full border border-line">
                   <div className="relative aspect-[16/9]">
-                    <Photo photo={guideCover(g.slug)} sizes="(min-width: 768px) 380px, 100vw" fill credit="none" />
+                    <Photo photo={guideCover(g.slug)} sizes="(min-width: 768px) 380px, 100vw" fill credit="none" alt="" />
                   </div>
                   <div className="p-4">
                     <h4 className="font-display text-lg font-semibold leading-snug text-ink">{g.meta.title}</h4>

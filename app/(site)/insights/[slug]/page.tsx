@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, ogAlt } from "@/lib/seo";
 import { articleSchema } from "@/lib/schema";
 import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
 import { getCityBySlug } from "@/lib/data";
@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: InsightPageProps): Promise<Me
     description: insight.meta.description,
     path: `/insights/${insight.slug}/`,
     imagePath: `/images/og/insight-${insight.slug}.jpg`,
+    imageAlt: ogAlt(insightCover(insight.slug)?.alt, insight.meta.title),
     article: { publishedTime: insight.meta.date, modifiedTime: insight.meta.updatedAt, author: insight.meta.author }
   });
 }

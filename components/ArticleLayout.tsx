@@ -165,7 +165,7 @@ export function ArticleLayout(props: ArticleLayoutProps) {
               <li key={r.href}>
                 <MorphLink href={r.href} className="photo-card group h-full border border-line">
                   <div className="relative aspect-[16/10]">
-                    <Photo photo={r.photo} sizes="(min-width: 768px) 380px, 100vw" fill credit="none" />
+                    <Photo photo={r.photo} sizes="(min-width: 768px) 380px, 100vw" fill credit="none" alt="" />
                   </div>
                   <div className="p-4">
                     {r.chip && <span className="text-xs font-semibold uppercase tracking-wider text-brand">{r.chip}</span>}
@@ -182,7 +182,7 @@ export function ArticleLayout(props: ArticleLayoutProps) {
       {next && (
         <MorphLink href={next.href} className="photo-card group relative block overflow-hidden rounded-[28px] text-white">
           <div className="relative aspect-[16/9] sm:aspect-[21/8]">
-            <Photo photo={next.photo} sizes="100vw" fill credit="none" />
+            <Photo photo={next.photo} sizes="100vw" fill credit="none" alt="" />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/50 to-transparent" />
             <div className="absolute inset-y-0 left-0 flex max-w-2xl flex-col justify-center p-6 sm:p-10">
               <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-white/75">Next article</p>

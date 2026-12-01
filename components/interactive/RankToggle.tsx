@@ -38,7 +38,7 @@ export function RankToggle({ cheapest, priciest }: { cheapest: PlaceSummary[]; p
             <MorphLink href={p.href} className="photo-card flex items-center gap-4 border border-line p-2.5 pr-4">
               <span className="w-7 shrink-0 text-center font-display text-xl font-semibold text-muted">{i + 1}</span>
               <span className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl">
-                <Photo photo={p.photo} sizes="96px" fill credit="none" />
+                <Photo photo={p.photo} sizes="96px" fill credit="none" alt="" />
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate font-semibold text-ink">

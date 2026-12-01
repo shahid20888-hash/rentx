@@ -74,7 +74,7 @@ export function PlaceCard({ place, variant = "standard", sizes, priority, compac
     >
       <div className={`photo-card group h-full border border-line ${tall ? "" : ""}`}>
         <div className={`relative ${tall ? "aspect-[4/5]" : "aspect-[4/3]"} overflow-hidden`}>
-          <Photo photo={place.photo} sizes={sizes ?? (tall ? "(min-width: 1024px) 300px, 70vw" : "(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw")} fill priority={priority} credit="none" />
+          <Photo photo={place.photo} sizes={sizes ?? (tall ? "(min-width: 1024px) 300px, 70vw" : "(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw")} fill priority={priority} credit="none" alt="" />
           {tall && <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />}
           {tall && (
             <div className="absolute inset-x-0 bottom-0 p-4 text-white">

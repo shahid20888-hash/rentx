@@ -39,8 +39,27 @@ const worker = {
       return onRequestPost({ request, env });
     }
 
-    return env.ASSETS.fetch(request);
+    return withHeaders(await env.ASSETS.fetch(request), pathname);
   }
 };
+
+/**
+ * Caching and basic security headers on every static response.
+ * HTML is always revalidated (so a new deploy is seen at once); hashed Next.js assets are immutable.
+ */
+function withHeaders(res: Response, pathname: string): Response {
+  const out = new Response(res.body, res);
+  const h = out.headers;
+  const type = h.get("Content-Type") ?? "";
+  if (pathname.startsWith("/_next/static/")) {
+    h.set("Cache-Control", "public, max-age=31536000, immutable");
+  } else if (type.includes("text/html")) {
+    h.set("Cache-Control", "public, max-age=0, must-revalidate");
+  }
+  h.set("X-Content-Type-Options", "nosniff");
+  h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()");
+  return out;
+}
 
 export default worker;

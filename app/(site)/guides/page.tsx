@@ -19,7 +19,8 @@ export default function GuidesPage() {
     description: g.meta.description,
     chip: "Moving guide",
     minutes: readingMinutes("guides", g.slug),
-    date: g.meta.updatedAt ?? g.meta.date,
+    date: g.meta.date,
+    updated: g.meta.updatedAt,
     photo: guideCover(g.slug)
   }));
 
