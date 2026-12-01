@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, US_ACS, getCitiesByStateSlug, getStateBySlug, getStates } from "@/lib/data";
-import { CityCard } from "@/components/CityCard";
+import { PageHero } from "@/components/PageHero";
+import { PlaceCard } from "@/components/interactive/PlaceCard";
+import { citySummary } from "@/lib/placeSummary";
+import { stateHero } from "@/lib/photos";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadForm } from "@/components/LeadForm";
@@ -63,36 +66,43 @@ export default async function StatePage({ params }: StatePageProps) {
   const narrative = buildStateNarrative(state);
 
   return (
-    <div className="space-y-14">
-      <header className="sign-panel space-y-6 px-6 py-8 sm:px-10 sm:py-10">
-        <Breadcrumbs
-          tone="dark"
-          items={[
-            { label: "Home", href: "/" },
-            { label: "States", href: "/states" },
-            { label: state.name }
-          ]}
-        />
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-          Cost of living in {state.name}
-        </h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-white/90">
-          Prices in {state.name} are {indexPhrase(state.rpp.all)}, the {ordinal(rank)} lowest of {of}{" "}
-          states and DC in BEA&apos;s {LATEST_RPP_YEAR} figures.
-        </p>
+    <div className="space-y-16 sm:space-y-20">
+      <PageHero
+        photo={stateHero(state.slug)}
+        morph
+        breadcrumbs={
+          <div className="mb-5">
+            <Breadcrumbs
+              tone="dark"
+              items={[
+                { label: "Home", href: "/" },
+                { label: "States", href: "/states" },
+                { label: state.name }
+              ]}
+            />
+          </div>
+        }
+        eyebrow={`${ordinal(rank)} lowest price level of ${of}`}
+        title={`Cost of living in ${state.name}`}
+        lead={
+          <>
+            Prices in {state.name} are {indexPhrase(state.rpp.all)} in BEA&apos;s {LATEST_RPP_YEAR} figures, and rents are {indexPhrase(state.rpp.housing)}.
+          </>
+        }
+      >
         <StatPills
           items={[
-            { label: "Overall prices", value: state.rpp.all.toFixed(1), note: indexSentence(state.rpp.all), warn: state.rpp.all >= 101 },
-            { label: "Rent level", value: state.rpp.housing.toFixed(1), note: indexSentence(state.rpp.housing), warn: state.rpp.housing >= 101 },
+            { label: "Overall prices", value: state.rpp.all.toFixed(1), note: indexSentence(state.rpp.all), warn: Math.abs(state.rpp.all - 100) < 1 ? undefined : state.rpp.all > 100 },
+            { label: "Rent level", value: state.rpp.housing.toFixed(1), note: indexSentence(state.rpp.housing), warn: Math.abs(state.rpp.housing - 100) < 1 ? undefined : state.rpp.housing > 100 },
             { label: "Median rent", value: usd.format(state.acs.medianRent), note: "per month" },
             { label: "Median income", value: usd.format(state.acs.medianIncome), note: "per household, per year" }
           ]}
         />
-      </header>
+      </PageHero>
 
       <section className="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:items-start">
         <CostBreakdownTable rpp={state.rpp} placeLabel={state.name} />
-        <div className="rounded-xl border border-line bg-white p-6 sm:p-8">
+        <div className="rounded-card border border-line bg-white p-6 sm:p-8">
           <h2 className="section-title">{state.name} since 2008</h2>
           <p className="mt-2 text-[15px] text-ink/75">Overall price level relative to the US average.</p>
           <div className="mt-4">
@@ -113,13 +123,15 @@ export default async function StatePage({ params }: StatePageProps) {
           </p>
         ) : (
           <>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {sorted.map((city) => (
-                <CityCard key={city.slug} name={city.cityName} stateCode={city.stateCode} slug={city.slug} costIndex={city.metro.rpp.all} />
+                <li key={city.slug}>
+                  <PlaceCard place={citySummary(city)} />
+                </li>
               ))}
-            </div>
+            </ul>
             {cities.length > 1 && (
-              <div className="rounded-xl border border-line bg-white p-6 sm:p-8">
+              <div className="rounded-card border border-line bg-white p-6 sm:p-8">
                 <CompareBars
                   title={`Rent levels in ${state.name}'s large metros, ${LATEST_RPP_YEAR}`}
                   groups={[
@@ -159,7 +171,7 @@ export default async function StatePage({ params }: StatePageProps) {
           Official help in {state.name}
         </h2>
         {resource && (
-          <div className="rounded-xl border border-line bg-white p-6">
+          <div className="rounded-card border border-line bg-white p-6">
             <h3 className="font-display text-lg font-bold">Verify a real estate license in {state.name}</h3>
             <p className="mt-1 text-[15px] leading-relaxed text-ink/75">
               Agents and brokers must be licensed by the {resource.agency}. Check any agent before you sign.
@@ -169,7 +181,7 @@ export default async function StatePage({ params }: StatePageProps) {
             </a>
           </div>
         )}
-        <div className="rounded-xl border border-line bg-white p-6">
+        <div className="rounded-card border border-line bg-white p-6">
           <h3 className="font-display text-lg font-bold">Free housing counseling</h3>
           <p className="mt-1 text-[15px] leading-relaxed text-ink/75">
             HUD-approved counselors in {state.name} give independent advice on renting, buying and budgeting.

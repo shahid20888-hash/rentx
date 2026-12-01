@@ -13,6 +13,9 @@ import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { SourceNote } from "@/components/SourceNote";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/Button";
+import { Photo } from "@/components/Photo";
+import { MorphLink } from "@/components/interactive/MorphLink";
+import { cityHero } from "@/lib/photos";
 import { milesBetween, priceToRent, rentShareOfIncome, usd } from "@/lib/metrics";
 
 type ComparePairPageProps = {
@@ -127,25 +130,28 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
           {from.cityName} vs {to.cityName}: cost of living compared
         </h1>
 
-        <div className="grid gap-4 md:grid-cols-[1fr_auto_1fr] md:items-stretch">
+        <div className="relative grid gap-1 overflow-hidden rounded-[28px] md:grid-cols-2">
           {[from, to].map((city, i) => (
-            <div key={city.slug} className={`${i === 1 ? "md:order-3" : ""} sign-panel px-6 py-6 sm:px-8`}>
-              <p className="text-sm text-white/80">{i === 0 ? "Moving from" : "Moving to"}</p>
-              <p className="mt-1 font-display text-2xl font-bold">
-                {city.cityName}, {city.stateCode}
-              </p>
-              <p className="mt-4 font-display text-5xl font-extrabold leading-none">{city.metro.rpp.all.toFixed(1)}</p>
-              <p className="mt-1 text-sm text-white/80">overall price level, US = 100</p>
-            </div>
+            <MorphLink key={city.slug} href={`/city/${city.slug}/`} className="photo-card group relative block min-h-[220px] rounded-none text-white sm:min-h-[300px]">
+              <Photo photo={cityHero(city.slug)} sizes="(min-width: 768px) 50vw, 100vw" fill credit="none" />
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                <p className="text-sm text-white/80">{i === 0 ? "Moving from" : "Moving to"}</p>
+                <p className="font-display text-3xl font-semibold text-white">
+                  {city.cityName}, {city.stateCode}
+                </p>
+                <p className="mt-2 font-display text-5xl font-semibold leading-none text-white">{city.metro.rpp.all.toFixed(1)}</p>
+                <p className="mt-1 text-sm text-white/80">overall price level, US = 100</p>
+              </div>
+            </MorphLink>
           ))}
-          <div className="flex items-center justify-center md:order-2">
-            <p
-              className={`rounded-xl px-5 py-4 text-center font-display text-lg font-bold ${
-                overallPct > 0 ? "bg-amber-soft text-amber-ink" : "bg-sign-soft text-sign"
-              }`}
-            >
-              {Math.abs(overallPct) < 0.5 ? "Same prices" : `${Math.abs(overallPct).toFixed(1)}% ${overallPct > 0 ? "pricier" : "cheaper"}`}
-            </p>
+          <div className="pointer-events-none absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 md:block">
+            <span className="flex h-20 w-20 flex-col items-center justify-center rounded-full bg-white text-center shadow-lift">
+              <span className="font-display text-lg font-semibold leading-none text-ink">vs</span>
+              <span className={`mt-1 text-xs font-bold ${overallPct > 0 ? "text-pricier-ink" : overallPct < 0 ? "text-cheaper-ink" : "text-muted"}`}>
+                {Math.abs(overallPct) < 0.5 ? "same" : `${overallPct > 0 ? "+" : "−"}${Math.abs(overallPct).toFixed(1)}%`}
+              </span>
+            </span>
           </div>
         </div>
 
@@ -158,7 +164,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         </p>
       </header>
 
-      <section aria-labelledby="side-by-side" className="rounded-xl border border-line bg-white p-6 sm:p-8">
+      <section aria-labelledby="side-by-side" className="rounded-card border border-line bg-white p-6 sm:p-8">
         <h2 id="side-by-side" className="section-title">
           Price levels, category by category
         </h2>
@@ -186,7 +192,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
                       </div>
                     </td>
                   ))}
-                  <td className={`py-4 pl-4 text-right font-semibold ${row.pct > 0 ? "text-amber-ink" : row.pct < 0 ? "text-sign" : "text-muted"}`}>
+                  <td className={`py-4 pl-4 text-right font-semibold ${row.pct > 0 ? "text-pricier-ink" : row.pct < 0 ? "text-cheaper-ink" : "text-muted"}`}>
                     {Math.abs(row.pct) < 0.5 ? "Same" : `${row.pct > 0 ? "+" : "−"}${Math.abs(row.pct).toFixed(1)}%`}
                   </td>
                 </tr>
@@ -197,7 +203,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <SourceNote sources={["bea"]} className="mt-4" />
       </section>
 
-      <section aria-labelledby="dollars-heading" className="rounded-xl border border-line bg-white p-6 sm:p-8">
+      <section aria-labelledby="dollars-heading" className="rounded-card border border-line bg-white p-6 sm:p-8">
         <h2 id="dollars-heading" className="section-title">
           Rent, home values and income
         </h2>
@@ -235,11 +241,11 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
           </p>
           <div className="grid gap-4 sm:grid-cols-3">
             {salaries.map((amount) => (
-              <div key={amount} className="rounded-xl border border-line bg-white p-5">
+              <div key={amount} className="rounded-card border border-line bg-white p-5">
                 <p className="text-sm text-muted">In {from.cityName}</p>
                 <p className="font-display text-xl font-bold">{usd.format(amount)}</p>
                 <p className="mt-3 text-sm text-muted">In {to.cityName}</p>
-                <p className="font-display text-2xl font-extrabold text-sign">{usd.format(equivalent(amount))}</p>
+                <p className="font-display text-2xl font-extrabold text-cheaper-ink">{usd.format(equivalent(amount))}</p>
               </div>
             ))}
           </div>

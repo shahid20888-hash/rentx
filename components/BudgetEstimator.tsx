@@ -104,7 +104,7 @@ export function BudgetEstimator({ placeName, destination, origins, defaultOrigin
             <p className="text-[15px] font-semibold text-ink">Monthly total</p>
             <p className="font-display text-2xl font-extrabold text-ink">{usd.format(result.total)}</p>
           </div>
-          <p className={`text-sm font-semibold ${diff > 0 ? "text-amber-ink" : "text-sign"}`}>
+          <p className={`text-sm font-semibold ${diff > 0 ? "text-pricier-ink" : "text-cheaper-ink"}`}>
             {Math.abs(diff) < 1
               ? "About the same as now."
               : `${usd.format(Math.abs(diff))} a month ${diff > 0 ? "more" : "less"} than now.`}

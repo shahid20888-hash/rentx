@@ -17,7 +17,7 @@ export function PlaceAnalysis({ title, intro, sections }: PlaceAnalysisProps) {
         <h2 id="analysis-heading" className="section-title">
           {title}
         </h2>
-        <p className="mt-4 font-serif text-[1.075rem] leading-[1.8] text-ink/85">{intro}</p>
+        <p className="mt-4 text-[17px] leading-[1.75] text-ink/85">{intro}</p>
         <div className="mt-8 space-y-9">
           {sections.map((section) => (
             <section key={section.id} aria-labelledby={`a-${section.id}`}>
@@ -25,7 +25,7 @@ export function PlaceAnalysis({ title, intro, sections }: PlaceAnalysisProps) {
                 {section.heading}
               </h3>
               {section.paragraphs.map((p, i) => (
-                <p key={i} className="mt-3 font-serif text-[1.05rem] leading-[1.8] text-ink/85">
+                <p key={i} className="mt-3 text-[17px] leading-[1.75] text-ink/85">
                   {p}
                 </p>
               ))}

@@ -7,7 +7,7 @@ type CompareBarsProps = {
   groups: { heading: string; bars: Bar[] }[];
 };
 
-const toneFill = { sign: "fill-sign", amber: "fill-amber", ink: "fill-ink/40" } as const;
+const toneFill = { sign: "fill-cheaper", amber: "fill-pricier", ink: "fill-ink/30" } as const;
 
 /**
  * Horizontal bars on a 0–max scale with a line at the US average (100).
@@ -68,8 +68,8 @@ export function CompareBars({ title, groups }: CompareBarsProps) {
 
 type TrendSeries = { label: string; history: RppHistory; tone: "sign" | "amber" };
 
-const toneStroke = { sign: "stroke-sign", amber: "stroke-amber" } as const;
-const toneDot = { sign: "fill-sign", amber: "fill-amber" } as const;
+const toneStroke = { sign: "stroke-brand", amber: "stroke-ink/40" } as const;
+const toneDot = { sign: "fill-brand", amber: "fill-ink/40" } as const;
 
 /** All-items price level over time for up to two places, against the flat US = 100 line. */
 export function TrendChart({ title, series }: { title: string; series: TrendSeries[] }) {
@@ -117,7 +117,7 @@ export function TrendChart({ title, series }: { title: string; series: TrendSeri
       <figcaption className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink/80">
         {series.map((s) => (
           <span key={s.label} className="inline-flex items-center gap-2">
-            <span aria-hidden="true" className={`inline-block h-1 w-5 rounded ${s.tone === "sign" ? "bg-sign" : "bg-amber"}`} />
+            <span aria-hidden="true" className={`inline-block h-1 w-5 rounded ${s.tone === "sign" ? "bg-brand" : "bg-ink/40"}`} />
             {s.label}
           </span>
         ))}

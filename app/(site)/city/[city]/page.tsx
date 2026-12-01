@@ -3,6 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, US_ACS, getCities, getCityBySlug, getStateByCode } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
+import { PageHero } from "@/components/PageHero";
+import { Photo } from "@/components/Photo";
+import { Gallery } from "@/components/interactive/Gallery";
+import { PlaceCard } from "@/components/interactive/PlaceCard";
+import { MorphLink } from "@/components/interactive/MorphLink";
+import { cityGallery, cityHero } from "@/lib/photos";
+import { citySummary } from "@/lib/placeSummary";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { cityPageSchema } from "@/lib/schema";
@@ -70,8 +77,8 @@ export default async function CityPage({ params }: CityPageProps) {
     .filter((c) => c.slug !== city.slug)
     .map((c) => ({ c, miles: milesBetween(city, c) }))
     .sort((a, b) => a.miles - b.miles)
-    .slice(0, 4);
-  const nearbyCities = nearest.map(({ c }) => ({ label: `${c.cityName}, ${c.stateCode}`, slug: c.slug }));
+    .slice(0, 8);
+  const nearbyCities = nearest.slice(0, 4).map(({ c }) => ({ label: `${c.cityName}, ${c.stateCode}`, slug: c.slug }));
   const compareLinks = nearest.slice(0, 3).map(({ c }) => ({
     label: `${city.cityName} vs ${c.cityName}`,
     pair: `${city.slug}-vs-${c.slug}`
@@ -79,6 +86,10 @@ export default async function CityPage({ params }: CityPageProps) {
   const guideLinks = GUIDES.slice(0, 3).map((guide) => ({ title: guide.meta.title, slug: guide.slug }));
 
   const narrative = buildCityNarrative(city);
+  const gallery = [cityHero(city.slug), ...cityGallery(city.slug)].filter((p): p is NonNullable<typeof p> => Boolean(p));
+  const ordered = allCities.filter((c) => c.slug !== "cambridge-ma" || city.slug === "cambridge-ma");
+  const nextCity = ordered[(ordered.findIndex((c) => c.slug === city.slug) + 1) % ordered.length];
+  const comparePartner = nearest[0]?.c;
   const citySchema = cityPageSchema(city);
 
   const faqs = [
@@ -110,35 +121,44 @@ export default async function CityPage({ params }: CityPageProps) {
   ];
 
   return (
-    <div className="space-y-14">
-      {/* Hero */}
-      <header className="sign-panel space-y-8 px-6 py-8 sm:px-10 sm:py-10">
-        <Breadcrumbs
-          tone="dark"
-          items={[
-            { label: "Home", href: "/" },
-            ...(state ? [{ label: state.name, href: `/state/${state.slug}` }] : []),
-            { label: city.cityName }
-          ]}
-        />
-        <div className="space-y-3">
-          <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-            Cost of living in {city.cityName}, {city.stateCode}
-          </h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-white/90">
-            Prices across the {shortMetro} metro area are {indexPhrase(m.rpp.all)}, and rents are{" "}
-            {indexPhrase(m.rpp.housing)}. The metro is home to {populationLine(city)}.
-          </p>
-        </div>
+    <div className="space-y-16 sm:space-y-20">
+      <PageHero
+        photo={cityHero(city.slug)}
+        morph
+        breadcrumbs={
+          <div className="mb-5">
+            <Breadcrumbs
+              tone="dark"
+              items={[
+                { label: "Home", href: "/" },
+                ...(state ? [{ label: state.name, href: `/state/${state.slug}` }] : []),
+                { label: city.cityName }
+              ]}
+            />
+          </div>
+        }
+        eyebrow={`${state?.name ?? city.stateCode} · ${populationLine(city)}`}
+        title={
+          <>
+            Cost of living in {city.cityName}
+            <span className="text-white/70">, {city.stateCode}</span>
+          </>
+        }
+        lead={
+          <>
+            Prices across the {shortMetro} metro area are {indexPhrase(m.rpp.all)}, and rents are {indexPhrase(m.rpp.housing)}.
+          </>
+        }
+      >
         <StatPills
           items={[
-            { label: "Overall prices", value: m.rpp.all.toFixed(1), note: indexSentence(m.rpp.all), warn: m.rpp.all >= 101 },
-            { label: "Rent level", value: m.rpp.housing.toFixed(1), note: indexSentence(m.rpp.housing), warn: m.rpp.housing >= 101 },
+            { label: "Overall prices", value: m.rpp.all.toFixed(1), note: indexSentence(m.rpp.all), warn: Math.abs(m.rpp.all - 100) < 1 ? undefined : m.rpp.all > 100 },
+            { label: "Rent level", value: m.rpp.housing.toFixed(1), note: indexSentence(m.rpp.housing), warn: Math.abs(m.rpp.housing - 100) < 1 ? undefined : m.rpp.housing > 100 },
             { label: "Median rent", value: usd.format(local.medianRent), note: "per month, in the city" },
             { label: "Median income", value: usd.format(local.medianIncome), note: "per household, per year" }
           ]}
         />
-      </header>
+      </PageHero>
 
       <section className="grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
         <CostBreakdownTable rpp={m.rpp} placeLabel={`the ${shortMetro} metro area`} />
@@ -217,6 +237,17 @@ export default async function CityPage({ params }: CityPageProps) {
         <SourceNote sources={["bea"]} className="mt-6" />
       </section>
 
+      {gallery.length > 0 && (
+        <section aria-labelledby="gallery-heading">
+          <h2 id="gallery-heading" className="section-title">
+            {city.cityName} in photos
+          </h2>
+          <div className="mt-6">
+            <Gallery photos={gallery} title={city.cityName} />
+          </div>
+        </section>
+      )}
+
       <AdSlot slot={AD_SLOT_ARTICLE} />
 
       <PlaceAnalysis
@@ -224,6 +255,47 @@ export default async function CityPage({ params }: CityPageProps) {
         intro={`This analysis of ${city.cityName} combines BEA's ${LATEST_RPP_YEAR} price levels for the ${m.name} metro area with Census 2020–2024 medians for the city itself.`}
         sections={narrative}
       />
+
+      <section aria-labelledby="nearby-heading">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 id="nearby-heading" className="section-title">
+            Nearby cities
+          </h2>
+          <Link href="/cities" className="text-link text-[15px]">
+            All cities
+          </Link>
+        </div>
+        <ul className="no-scrollbar mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4">
+          {nearest.map(({ c, miles }) => (
+            <li key={c.slug} className="w-[72vw] max-w-[280px] shrink-0 snap-start sm:w-[260px]">
+              <PlaceCard place={{ ...citySummary(c), sub: `${c.stateCode} · ${Math.round(miles)} mi` }} variant="tall" />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {comparePartner && (
+        <section aria-labelledby="compare-with-heading">
+          <h2 id="compare-with-heading" className="section-title">
+            Compare with
+          </h2>
+          <MorphLink href={`/compare/${city.slug}-vs-${comparePartner.slug}/`} className="photo-card group mt-6 border border-line">
+            <div className="relative grid aspect-[16/7] grid-cols-2 gap-0.5">
+              <Photo photo={cityHero(city.slug)} sizes="50vw" fill credit="none" />
+              <Photo photo={cityHero(comparePartner.slug)} sizes="50vw" fill credit="none" />
+              <span className="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white font-display text-xl font-semibold text-ink shadow-lift">
+                vs
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-3 p-5">
+              <p className="font-display text-xl font-semibold text-ink">
+                {city.cityName} vs {comparePartner.cityName}
+              </p>
+              <span className="text-[15px] font-semibold text-brand">See the full comparison →</span>
+            </div>
+          </MorphLink>
+        </section>
+      )}
 
       <LocalHelp cityName={city.cityName} stateCode={city.stateCode} stateName={state?.name} lat={city.lat} lng={city.lng} />
 
@@ -243,6 +315,20 @@ export default async function CityPage({ params }: CityPageProps) {
         <FAQ items={faqs} />
         <LeadForm city={city.slug} state={city.stateCode} compact />
       </section>
+
+      <MorphLink href={`/city/${nextCity.slug}/`} className="photo-card group relative block overflow-hidden rounded-[28px] text-white">
+        <div className="relative aspect-[16/9] sm:aspect-[21/8]">
+          <Photo photo={cityHero(nextCity.slug)} sizes="100vw" fill credit="none" />
+          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/40 to-transparent" />
+          <div className="absolute inset-y-0 left-0 flex flex-col justify-center p-6 sm:p-10">
+            <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-white/75">Next city</p>
+            <p className="mt-2 font-display text-4xl font-semibold text-white sm:text-5xl">{nextCity.cityName} →</p>
+            <p className="mt-2 text-white/85">
+              {nextCity.stateCode} · price level {nextCity.metro.rpp.all.toFixed(1)}
+            </p>
+          </div>
+        </div>
+      </MorphLink>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(citySchema) }} />
     </div>

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { getPhoto } from "@/lib/photos";
 import Link from "next/link";
 import { getCities } from "@/lib/data";
 import { Suspense } from "react";
@@ -40,15 +42,13 @@ export default function ComparePage() {
 
   return (
     <div className="space-y-14">
-      <header className="space-y-4">
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-          Compare two cities
-        </h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-ink/80">
-          Every comparison shows BEA price levels for five categories, Census rents, home values and incomes, and the
-          salary you would need in the new city to keep the same buying power.
-        </p>
-      </header>
+      <PageHero
+        photo={getPhoto("page-compare")}
+        size="compact"
+        eyebrow="Compare"
+        title="Compare two cities"
+        lead="Every comparison shows BEA price levels for five categories, Census rents, home values and incomes, and the salary you would need in the new city to keep the same buying power."
+      />
 
       <CompareWidget cities={cities.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
 
@@ -76,7 +76,7 @@ export default function ComparePage() {
                     </span>
                     <span
                       className={`shrink-0 rounded-md px-2 py-1 text-sm font-bold ${
-                        pct > 0 ? "bg-amber-soft text-amber-ink" : pct < 0 ? "bg-sign-soft text-sign" : "bg-paper text-muted"
+                        pct > 0 ? "bg-pricier-soft text-pricier-ink" : pct < 0 ? "bg-cheaper-soft text-cheaper-ink" : "bg-paper text-muted"
                       }`}
                     >
                       {pct === 0 ? "Same" : `${pct > 0 ? "+" : "−"}${Math.abs(pct).toFixed(1)}%`}
