@@ -1,85 +1,74 @@
 /**
- * Generates 1200x630 PNG cover images for articles and the default Open Graph image.
- * Pure typography on the RentX "highway sign" palette: no photos, no people.
+ * Branded 1200x630 Open Graph images: the page's cover photo, a dark gradient, the title in
+ * Fraunces and the RentX logo. Rendered in Chrome (Playwright) so the site's own web fonts are used.
  *
- *   node scripts/make-covers.mjs
+ *   npm run build
+ *   python -m http.server 3141 --directory out      (any static server for ./out)
+ *   node scripts/make-covers.mjs http://localhost:3141
+ *
+ * Output: public/images/og/insight-<slug>.jpg, guide-<slug>.jpg and public/og-default.png (palette PNG)
  */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import sharp from "sharp";
+import { chromium } from "playwright";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const W = 1200;
-const H = 630;
-const C = { ink: "#14212B", paper: "#F2F4F1", sign: "#0A5C45", deep: "#07463A", amber: "#E8A317", white: "#FFFFFF" };
+const BASE = (process.argv[2] ?? "http://localhost:3141").replace(/\/$/, "");
+const OUT = path.join(ROOT, "public", "images", "og");
+fs.mkdirSync(OUT, { recursive: true });
 
-const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const css = fs.readdirSync(path.join(ROOT, "out", "_next", "static", "css")).map((f) => `${BASE}/_next/static/css/${f}`);
+const photos = JSON.parse(fs.readFileSync(path.join(ROOT, "lib", "generated", "photos.json"), "utf8"));
 
-function wrap(text, maxChars) {
-  const words = text.split(" ");
-  const lines = [];
-  let cur = "";
-  for (const w of words) {
-    if ((cur + " " + w).trim().length > maxChars) {
-      lines.push(cur.trim());
-      cur = w;
-    } else cur += " " + w;
-  }
-  if (cur.trim()) lines.push(cur.trim());
-  return lines;
+function entries(file, kind) {
+  const src = fs.readFileSync(path.join(ROOT, "lib", file), "utf8");
+  return [...src.matchAll(/slug: "([^"]+)",\s*meta: \{\s*slug: "[^"]+",\s*title: ("(?:[^"\\]|\\.)*")/g)].map((m) => ({ kind, slug: m[1], title: JSON.parse(m[2]) }));
 }
 
-/** A small bar motif whose heights come from the slug, so no two covers share the same pattern. */
-function bars(seed) {
-  let h = 0;
-  for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const out = [];
-  for (let i = 0; i < 7; i++) {
-    h = (h * 1103515245 + 12345) >>> 0;
-    const height = 40 + (h % 120);
-    out.push(`<rect x="${940 + i * 26}" y="${520 - height}" width="16" height="${height}" rx="3" fill="${i === 3 ? C.amber : "rgba(255,255,255,0.35)"}"/>`);
-  }
-  return out.join("") + `<line x1="930" x2="1130" y1="440" y2="440" stroke="${C.white}" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"/>`;
+const jobs = [
+  ...entries("insights.ts", "insight").map((e) => ({ ...e, photo: `cover-${e.slug}`, eyebrow: "RentX Insights", out: `insight-${e.slug}.jpg` })),
+  ...entries("guides.ts", "guide").map((e) => ({ ...e, photo: `cover-guide-${e.slug}`, eyebrow: "RentX Moving guide", out: `guide-${e.slug}.jpg` })),
+  { kind: "default", title: "Find a city you can afford to love.", photo: "page-home", eyebrow: "Cost of living from official BEA and Census data", out: "../../og-default.png" }
+];
+
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+const browser = await chromium.launch({ channel: "chrome", args: ["--disable-quic"] });
+const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
+for (const j of jobs) {
+  const p = photos[j.photo];
+  const img = p ? `${BASE}/images/photos/${j.photo}-${Math.max(...p.widths.filter((w) => w <= 1600))}.webp` : "";
+  await page.setContent(
+    `<!doctype html><html><head>${css.map((c) => `<link rel="stylesheet" href="${c}">`).join("")}
+    <style>
+      *{margin:0;box-sizing:border-box}
+      body{width:1200px;height:630px;position:relative;overflow:hidden;background:#0B1220;font-family:"Plus Jakarta Sans",sans-serif}
+      .bg{position:absolute;inset:0;background:url('${img}') center/cover}
+      .g{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,32,.92) 0%,rgba(11,18,32,.72) 48%,rgba(11,18,32,.15) 100%),linear-gradient(0deg,rgba(11,18,32,.7),transparent 55%)}
+      .c{position:absolute;left:72px;right:300px;bottom:72px;color:#fff}
+      .e{font-size:22px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+      h1{color:#fff !important;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:${j.title.length > 60 ? 54 : 64}px;line-height:1.05;margin-top:18px;letter-spacing:-.01em}
+      .logo{position:absolute;left:72px;top:60px;display:flex;align-items:center;gap:14px;color:#fff;font-family:"Fraunces",Georgia,serif;font-size:34px;font-weight:600}
+      .logo img{width:52px;height:52px;border-radius:14px}
+      .bar{position:absolute;left:72px;top:140px;width:72px;height:6px;border-radius:3px;background:#2557D6}
+    </style></head><body>
+      <div class="bg"></div><div class="g"></div>
+      <div class="logo"><img src="${BASE}/logo-rentx.png">RentX</div><div class="bar"></div>
+      <div class="c"><div class="e">${esc(j.eyebrow)}</div><h1>${esc(j.title)}</h1></div>
+    </body></html>`,
+    { waitUntil: "networkidle" }
+  );
+  await page.evaluate(() => document.fonts.ready);
+  const file = path.join(OUT, j.out);
+  if (file.endsWith(".png")) await page.screenshot({ path: file, type: "png" });
+  else await page.screenshot({ path: file, type: "jpeg", quality: 84 });
 }
+await browser.close();
+console.log(`Wrote ${jobs.length} OG images`);
 
-function coverSvg({ kicker, title, stat, slug }) {
-  const lines = wrap(title, 26).slice(0, 4);
-  const size = lines.length > 3 ? 54 : 60;
-  const titleSvg = lines
-    .map((l, i) => `<text x="88" y="${210 + i * (size + 12)}" font-size="${size}" font-weight="800" fill="${C.white}" font-family="Arial, Helvetica, sans-serif">${esc(l)}</text>`)
-    .join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-  <rect width="${W}" height="${H}" fill="${C.paper}"/>
-  <rect x="28" y="28" width="${W - 56}" height="${H - 56}" rx="26" fill="${C.sign}"/>
-  <rect x="44" y="44" width="${W - 88}" height="${H - 88}" rx="18" fill="none" stroke="${C.white}" stroke-width="4"/>
-  <rect x="88" y="96" width="${esc(kicker).length * 15 + 40}" height="44" rx="8" fill="${C.amber}"/>
-  <text x="108" y="127" font-size="24" font-weight="700" fill="${C.ink}" font-family="Arial, Helvetica, sans-serif">${esc(kicker.toUpperCase())}</text>
-  ${titleSvg}
-  <text x="88" y="540" font-size="28" font-weight="700" fill="${C.amber}" font-family="Arial, Helvetica, sans-serif">${esc(stat)}</text>
-  <text x="${W - 88}" y="128" text-anchor="end" font-size="30" font-weight="800" fill="${C.white}" font-family="Arial, Helvetica, sans-serif">RentX</text>
-  ${bars(slug)}
-</svg>`;
-}
-
-async function render(svg, dest) {
-  fs.mkdirSync(path.dirname(dest), { recursive: true });
-  await sharp(Buffer.from(svg)).png({ compressionLevel: 9, palette: true }).toFile(dest);
-}
-
-const articles = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "covers.json"), "utf8"));
-for (const a of articles) {
-  await render(coverSvg(a), path.join(ROOT, "public", "images", "insights", `${a.slug}.png`));
-}
-
-await render(
-  coverSvg({
-    kicker: "Cost of living, from federal data",
-    title: "Compare prices, rents and incomes across US cities and states",
-    stat: "BEA price levels · Census rents and incomes",
-    slug: "og-default"
-  }),
-  path.join(ROOT, "public", "og-default.png")
-);
-
-console.log(`Wrote ${articles.length} covers and public/og-default.png`);
+// Shrink the default PNG with a palette (Open Graph scrapers accept PNG up to a few MB, but smaller is faster).
+const sharp = (await import("sharp")).default;
+const def = path.join(ROOT, "public", "og-default.png");
+const small = await sharp(def).png({ palette: true, quality: 82, compressionLevel: 9 }).toBuffer();
+fs.writeFileSync(def, small);
