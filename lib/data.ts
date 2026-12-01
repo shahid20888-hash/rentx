@@ -29,6 +29,18 @@ export type AcsFigures = {
   medianHomeValue: number | null;
   /** Median household income per year (B19013). */
   medianIncome: number;
+  /** Median real estate taxes paid by owners, dollars a year (B25103). */
+  medianRealEstateTaxes?: number | null;
+  /** Mean travel time to work in minutes, workers who do not work from home (B08013 / B08303). */
+  meanCommuteMinutes?: number | null;
+  /** Percent of renter households paying 30% or more of income on gross rent (B25070). */
+  rentBurdenedShare?: number | null;
+  /** Percent of renter households paying 50% or more of income on gross rent (B25070). */
+  severelyRentBurdenedShare?: number | null;
+  /** Median gross rent as a percent of household income (B25071). */
+  medianRentShareOfIncome?: number | null;
+  /** Average household size (B25010). */
+  avgHouseholdSize?: number | null;
 };
 
 export type State = {

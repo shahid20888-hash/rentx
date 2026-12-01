@@ -112,8 +112,7 @@ export function BudgetEstimator({ placeName, destination, origins, defaultOrigin
         </div>
       )}
       <p className="text-xs leading-relaxed text-muted">
-        Uses BEA Regional Price Parities. A planning estimate, not a quote: it ignores taxes and assumes you buy the
-        same kind of things in both places.
+        BEA price parities. An estimate, not a quote; taxes are not included.
       </p>
     </BubbleCard>
   );

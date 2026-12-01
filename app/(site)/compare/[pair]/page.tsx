@@ -17,6 +17,7 @@ import { Photo } from "@/components/Photo";
 import { MorphLink } from "@/components/interactive/MorphLink";
 import { cityHero } from "@/lib/photos";
 import { milesBetween, priceToRent, rentShareOfIncome, usd } from "@/lib/metrics";
+import { compareFacts, compareNarrative } from "@/lib/compareNarrative";
 
 type ComparePairPageProps = {
   params: Promise<{ pair: string }>;
@@ -49,6 +50,18 @@ function describeChange(pct: number) {
 
 const acsOf = (c: City) => c.cityAcs ?? c.metro.acs;
 
+type CategoryChange = { label: string; pct: number };
+
+/** Names the categories that move most, worded correctly whether every category rises, falls or both. */
+function categorySentence(up: CategoryChange, down: CategoryChange) {
+  const name = (r: CategoryChange) => r.label.toLowerCase();
+  if (up.pct > 0.5 && down.pct < -0.5)
+    return `The biggest increase is in ${name(up)} (${describeChange(up.pct)}) and the biggest saving in ${name(down)} (${describeChange(down.pct)}).`;
+  if (down.pct < -0.5) return `Every category is cheaper or about the same; the biggest saving is in ${name(down)} (${describeChange(down.pct)}) and the smallest in ${name(up)} (${describeChange(up.pct)}).`;
+  if (up.pct > 0.5) return `Every category costs more or about the same; the biggest increase is in ${name(up)} (${describeChange(up.pct)}) and the smallest in ${name(down)} (${describeChange(down.pct)}).`;
+  return "Category by category, prices are within half a percent of each other.";
+}
+
 export async function generateMetadata({ params }: ComparePairPageProps): Promise<Metadata> {
   const { pair } = await params;
   const resolved = resolvePair(pair);
@@ -76,6 +89,8 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
   const b = acsOf(to);
   const overallPct = pctChange(from.metro.rpp.all, to.metro.rpp.all);
   const miles = Math.round(milesBetween(from, to));
+  const narrative = compareNarrative(from, to);
+  const facts = compareFacts(from, to);
 
   const rows = COST_ROWS.map((row) => {
     const va = from.metro.rpp[row.key];
@@ -158,9 +173,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
           {sameMetro
             ? `${from.cityName} and ${to.cityName} share a metro area, so BEA's price levels are identical. Rent and income differences between the two cities are in the table below.`
-            : `Moving from ${from.cityName} to ${to.cityName}, overall prices are ${describeChange(overallPct)}. The biggest increase is in ${biggestJump.label.toLowerCase()} (${describeChange(
-                biggestJump.pct
-              )}) and the biggest saving in ${biggestDrop.label.toLowerCase()} (${describeChange(biggestDrop.pct)}). Median rent goes from ${usd.format(a.medianRent)} to ${usd.format(b.medianRent)} a month.`}
+            : `Moving from ${from.cityName} to ${to.cityName}, overall prices are ${describeChange(overallPct)}. ${categorySentence(biggestJump, biggestDrop)} Median rent goes from ${usd.format(a.medianRent)} to ${usd.format(b.medianRent)} a month.`}
         </p>
       </header>
 
@@ -230,6 +243,42 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <SourceNote sources={["acs"]} className="mt-4" note="City figures, not metro-wide." />
       </section>
 
+      <section aria-labelledby="beyond-heading" className="space-y-6">
+        <h2 id="beyond-heading" className="section-title">
+          Beyond the price index: {from.cityName} and {to.cityName} side by side
+        </h2>
+        {narrative.map((n) => (
+          <div key={n.heading} className="max-w-3xl">
+            <h3 className="font-display text-xl font-semibold text-ink">{n.heading}</h3>
+            <p className="mt-2 text-[17px] leading-relaxed text-ink/80">{n.text}</p>
+          </div>
+        ))}
+        <div className="overflow-x-auto rounded-card border border-line bg-white p-6 sm:p-8">
+          <table className="w-full min-w-[560px] text-left text-[15px]">
+            <caption className="sr-only">Housing cost burden, property taxes, commute and household size</caption>
+            <thead className="border-b-2 border-ink text-sm">
+              <tr>
+                <th scope="col" className="py-3 pr-4 font-semibold">Measure</th>
+                <th scope="col" className="px-4 py-3 text-right font-semibold">{from.cityName}</th>
+                <th scope="col" className="px-4 py-3 text-right font-semibold">{to.cityName}</th>
+                <th scope="col" className="py-3 pl-4 text-right font-semibold">US</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {facts.map((r) => (
+                <tr key={r.label}>
+                  <th scope="row" className="py-3 pr-4 font-semibold">{r.label}</th>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.a}</td>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.b}</td>
+                  <td className="py-3 pl-4 text-right tabular-nums text-muted">{r.us}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <SourceNote sources={["acs"]} className="mt-4" note="City figures. Tables B25070, B25103, B08013/B08303 and B25010." />
+        </div>
+      </section>
+
       {!sameMetro && (
         <section aria-labelledby="salary-heading" className="space-y-5">
           <h2 id="salary-heading" className="section-title">
@@ -245,7 +294,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
                 <p className="text-sm text-muted">In {from.cityName}</p>
                 <p className="font-display text-xl font-bold">{usd.format(amount)}</p>
                 <p className="mt-3 text-sm text-muted">In {to.cityName}</p>
-                <p className="font-display text-2xl font-extrabold text-cheaper-ink">{usd.format(equivalent(amount))}</p>
+                <p className={`font-display text-2xl font-extrabold ${equivalent(amount) > amount ? "text-pricier-ink" : "text-cheaper-ink"}`}>{usd.format(equivalent(amount))}</p>
               </div>
             ))}
           </div>

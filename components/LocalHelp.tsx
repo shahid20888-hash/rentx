@@ -64,8 +64,7 @@ export function LocalHelp({ cityName, stateCode, stateName, lat, lng }: LocalHel
           <div className="rounded-xl border border-line bg-white p-5">
             <h3 className="font-display text-lg font-bold">Check an agent&apos;s license</h3>
             <p className="mt-1 text-[15px] leading-relaxed text-ink/75">
-              Before you sign anything, confirm the agent is licensed in {stateName ?? stateCode}. The official lookup
-              is run by the {resource.agency}.
+              Agents in {cityName} must hold a {stateName ?? stateCode} license. Check it with the {resource.agency}.
             </p>
             <a href={resource.licenseLookupUrl} target="_blank" rel="noopener noreferrer" className="text-link mt-3 inline-flex items-center gap-1">
               Official {stateCode} license lookup <ExternalIcon />
@@ -76,8 +75,7 @@ export function LocalHelp({ cityName, stateCode, stateName, lat, lng }: LocalHel
         <div className="rounded-xl border border-line bg-white p-5">
           <h3 className="font-display text-lg font-bold">Free, independent housing advice</h3>
           <p className="mt-1 text-[15px] leading-relaxed text-ink/75">
-            HUD-approved housing counselors help with renting, buying a first home and budgeting, often at little or no
-            cost. Search by ZIP code with the federal government&apos;s tool.
+            Find a HUD-approved counselor near {cityName} for help with renting, buying or budgeting, often free.
           </p>
           <a href={HUD_COUNSELOR_URL} target="_blank" rel="noopener noreferrer" className="text-link mt-3 inline-flex items-center gap-1">
             Find a HUD-approved counselor <ExternalIcon />

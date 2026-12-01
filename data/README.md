@@ -16,6 +16,12 @@ node scripts/build-data.mjs
 | `raw/acs/acsdt5y2024-b25064.psv` | ACS 5-year 2020–2024, B25064 median gross rent | https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25064.dat |
 | `raw/acs/acsdt5y2024-b25077.psv` | ACS 5-year 2020–2024, B25077 median home value | …/acsdt5y2024-b25077.dat |
 | `raw/acs/acsdt5y2024-b19013.psv` | ACS 5-year 2020–2024, B19013 median household income | …/acsdt5y2024-b19013.dat |
+| `raw/acs/acsdt5y2024-b25103.psv` | ACS 5-year 2020–2024, B25103 median real estate taxes paid | …/acsdt5y2024-b25103.dat |
+| `raw/acs/acsdt5y2024-b08013.psv` | ACS 5-year 2020–2024, B08013 aggregate travel time to work (minutes) | …/acsdt5y2024-b08013.dat |
+| `raw/acs/acsdt5y2024-b08303.psv` | ACS 5-year 2020–2024, B08303 travel time to work (total = workers who did not work from home) | …/acsdt5y2024-b08303.dat |
+| `raw/acs/acsdt5y2024-b25070.psv` | ACS 5-year 2020–2024, B25070 gross rent as a percentage of household income | …/acsdt5y2024-b25070.dat |
+| `raw/acs/acsdt5y2024-b25071.psv` | ACS 5-year 2020–2024, B25071 median gross rent as a percentage of household income | …/acsdt5y2024-b25071.dat |
+| `raw/acs/acsdt5y2024-b25010.psv` | ACS 5-year 2020–2024, B25010 average household size | …/acsdt5y2024-b25010.dat |
 | `raw/census/cbsa-est2024-metros.csv` | Census Vintage 2024 population estimates, metro areas only (columns CBSA, NAME, POPESTIMATE2024) | https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/metro/totals/cbsa-est2024-alldata.csv |
 | `raw/census/gaz2024-places.tsv` | Census 2024 Gazetteer, places (USPS, GEOID, NAME, INTPTLAT, INTPTLONG) | https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip |
 
@@ -31,3 +37,6 @@ has to be downloaded by hand before it can be added.
 2. Census publishes new ACS 5-year tables in December: replace the three `.psv` extracts and the
    table year in `lib/sources.ts`.
 3. Run the script, then `npm run build`.
+
+Derived figures: mean commute = B08013_001 ÷ B08303_001; share of renters paying 30%+ of income =
+B25070_007…010 ÷ (B25070_001 − B25070_011, "not computed"); 50%+ = B25070_010 ÷ the same base.

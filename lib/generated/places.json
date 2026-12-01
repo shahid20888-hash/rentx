@@ -1,12 +1,18 @@
 {
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-01",
  "latestRppYear": 2024,
  "acsPeriod": "2020-2024",
  "us": {
   "acs": {
    "medianRent": 1413,
    "medianHomeValue": 332700,
-   "medianIncome": 80734
+   "medianIncome": 80734,
+   "medianRealEstateTaxes": 3119,
+   "meanCommuteMinutes": 26.4,
+   "rentBurdenedShare": 51.1,
+   "severelyRentBurdenedShare": 25.9,
+   "medianRentShareOfIncome": 30.6,
+   "avgHouseholdSize": 2.53
   }
  },
  "states": [
@@ -94,7 +100,13 @@
    "acs": {
     "medianRent": 1007,
     "medianHomeValue": 209900,
-    "medianIncome": 63999
+    "medianIncome": 63999,
+    "medianRealEstateTaxes": 788,
+    "meanCommuteMinutes": 25.5,
+    "rentBurdenedShare": 48.8,
+    "severelyRentBurdenedShare": 25.1,
+    "medianRentShareOfIncome": 29.5,
+    "avgHouseholdSize": 2.48
    }
   },
   {
@@ -181,7 +193,13 @@
    "acs": {
     "medianRent": 1419,
     "medianHomeValue": 352900,
-    "medianIncome": 92788
+    "medianIncome": 92788,
+    "medianRealEstateTaxes": 3901,
+    "meanCommuteMinutes": 19.4,
+    "rentBurdenedShare": 44.6,
+    "severelyRentBurdenedShare": 19.5,
+    "medianRentShareOfIncome": 27.7,
+    "avgHouseholdSize": 2.61
    }
   },
   {
@@ -268,7 +286,13 @@
    "acs": {
     "medianRent": 1543,
     "medianHomeValue": 394500,
-    "medianIncome": 79964
+    "medianIncome": 79964,
+    "medianRealEstateTaxes": 1879,
+    "meanCommuteMinutes": 25.4,
+    "rentBurdenedShare": 51.4,
+    "severelyRentBurdenedShare": 24.7,
+    "medianRentShareOfIncome": 30.8,
+    "avgHouseholdSize": 2.53
    }
   },
   {
@@ -355,7 +379,13 @@
    "acs": {
     "medianRent": 947,
     "medianHomeValue": 188000,
-    "medianIncome": 60773
+    "medianIncome": 60773,
+    "medianRealEstateTaxes": 1040,
+    "meanCommuteMinutes": 22.5,
+    "rentBurdenedShare": 44.8,
+    "severelyRentBurdenedShare": 21.4,
+    "medianRentShareOfIncome": 27.6,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -442,7 +472,13 @@
    "acs": {
     "medianRent": 2036,
     "medianHomeValue": 734700,
-    "medianIncome": 99122
+    "medianIncome": 99122,
+    "medianRealEstateTaxes": 5124,
+    "meanCommuteMinutes": 28.7,
+    "rentBurdenedShare": 55.3,
+    "severelyRentBurdenedShare": 28.8,
+    "medianRentShareOfIncome": 32.8,
+    "avgHouseholdSize": 2.84
    }
   },
   {
@@ -529,7 +565,13 @@
    "acs": {
     "medianRent": 1761,
     "medianHomeValue": 539400,
-    "medianIncome": 95470
+    "medianIncome": 95470,
+    "medianRealEstateTaxes": 2602,
+    "meanCommuteMinutes": 25.2,
+    "rentBurdenedShare": 52.9,
+    "severelyRentBurdenedShare": 25.8,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -616,7 +658,13 @@
    "acs": {
     "medianRent": 1488,
     "medianHomeValue": 366900,
-    "medianIncome": 95781
+    "medianIncome": 95781,
+    "medianRealEstateTaxes": 6643,
+    "meanCommuteMinutes": 26.5,
+    "rentBurdenedShare": 52.6,
+    "severelyRentBurdenedShare": 27.3,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -703,7 +751,13 @@
    "acs": {
     "medianRent": 1401,
     "medianHomeValue": 352000,
-    "medianIncome": 84954
+    "medianIncome": 84954,
+    "medianRealEstateTaxes": 1768,
+    "meanCommuteMinutes": 26,
+    "rentBurdenedShare": 49.6,
+    "severelyRentBurdenedShare": 23.8,
+    "medianRentShareOfIncome": 29.9,
+    "avgHouseholdSize": 2.48
    }
   },
   {
@@ -790,7 +844,13 @@
    "acs": {
     "medianRent": 1954,
     "medianHomeValue": 737100,
-    "medianIncome": 109870
+    "medianIncome": 109870,
+    "medianRealEstateTaxes": 4312,
+    "meanCommuteMinutes": 30,
+    "rentBurdenedShare": 46.6,
+    "severelyRentBurdenedShare": 23.6,
+    "medianRentShareOfIncome": 28.6,
+    "avgHouseholdSize": 1.99
    }
   },
   {
@@ -877,7 +937,13 @@
    "acs": {
     "medianRent": 1669,
     "medianHomeValue": 359000,
-    "medianIncome": 74568
+    "medianIncome": 74568,
+    "medianRealEstateTaxes": 2730,
+    "meanCommuteMinutes": 28,
+    "rentBurdenedShare": 60.1,
+    "severelyRentBurdenedShare": 31.3,
+    "medianRentShareOfIncome": 35.2,
+    "avgHouseholdSize": 2.51
    }
   },
   {
@@ -964,7 +1030,13 @@
    "acs": {
     "medianRent": 1393,
     "medianHomeValue": 303300,
-    "medianIncome": 77353
+    "medianIncome": 77353,
+    "medianRealEstateTaxes": 2341,
+    "meanCommuteMinutes": 28.3,
+    "rentBurdenedShare": 52.4,
+    "severelyRentBurdenedShare": 26.9,
+    "medianRentShareOfIncome": 31.3,
+    "avgHouseholdSize": 2.62
    }
   },
   {
@@ -1051,7 +1123,13 @@
    "acs": {
     "medianRent": 1971,
     "medianHomeValue": 839100,
-    "medianIncome": 100389
+    "medianIncome": 100389,
+    "medianRealEstateTaxes": 2239,
+    "meanCommuteMinutes": 26.2,
+    "rentBurdenedShare": 56.7,
+    "severelyRentBurdenedShare": 28.6,
+    "medianRentShareOfIncome": 33.2,
+    "avgHouseholdSize": 2.85
    }
   },
   {
@@ -1138,7 +1216,13 @@
    "acs": {
     "medianRent": 1238,
     "medianHomeValue": 418600,
-    "medianIncome": 77800
+    "medianIncome": 77800,
+    "medianRealEstateTaxes": 2038,
+    "meanCommuteMinutes": 21.6,
+    "rentBurdenedShare": 46.9,
+    "severelyRentBurdenedShare": 20.5,
+    "medianRentShareOfIncome": 28.7,
+    "avgHouseholdSize": 2.64
    }
   },
   {
@@ -1225,7 +1309,13 @@
    "acs": {
     "medianRent": 1274,
     "medianHomeValue": 263300,
-    "medianIncome": 83390
+    "medianIncome": 83390,
+    "medianRealEstateTaxes": 5298,
+    "meanCommuteMinutes": 27.8,
+    "rentBurdenedShare": 47.9,
+    "severelyRentBurdenedShare": 24.7,
+    "medianRentShareOfIncome": 29.1,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -1312,7 +1402,13 @@
    "acs": {
     "medianRent": 1062,
     "medianHomeValue": 218200,
-    "medianIncome": 71957
+    "medianIncome": 71957,
+    "medianRealEstateTaxes": 1614,
+    "meanCommuteMinutes": 24.1,
+    "rentBurdenedShare": 48.1,
+    "severelyRentBurdenedShare": 24,
+    "medianRentShareOfIncome": 29.1,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -1399,7 +1495,13 @@
    "acs": {
     "medianRent": 972,
     "medianHomeValue": 208000,
-    "medianIncome": 75059
+    "medianIncome": 75059,
+    "medianRealEstateTaxes": 2897,
+    "meanCommuteMinutes": 19.8,
+    "rentBurdenedShare": 43.9,
+    "severelyRentBurdenedShare": 21.8,
+    "medianRentShareOfIncome": 27.4,
+    "avgHouseholdSize": 2.36
    }
   },
   {
@@ -1486,7 +1588,13 @@
    "acs": {
     "medianRent": 1060,
     "medianHomeValue": 217200,
-    "medianIncome": 74275
+    "medianIncome": 74275,
+    "medianRealEstateTaxes": 2798,
+    "meanCommuteMinutes": 19.7,
+    "rentBurdenedShare": 43.5,
+    "severelyRentBurdenedShare": 20.5,
+    "medianRentShareOfIncome": 27.1,
+    "avgHouseholdSize": 2.44
    }
   },
   {
@@ -1573,7 +1681,13 @@
    "acs": {
     "medianRent": 967,
     "medianHomeValue": 205600,
-    "medianIncome": 63726
+    "medianIncome": 63726,
+    "medianRealEstateTaxes": 1544,
+    "meanCommuteMinutes": 24,
+    "rentBurdenedShare": 45.4,
+    "severelyRentBurdenedShare": 22.7,
+    "medianRentShareOfIncome": 28.1,
+    "avgHouseholdSize": 2.43
    }
   },
   {
@@ -1660,7 +1774,13 @@
    "acs": {
     "medianRent": 1064,
     "medianHomeValue": 216500,
-    "medianIncome": 60756
+    "medianIncome": 60756,
+    "medianRealEstateTaxes": 1180,
+    "meanCommuteMinutes": 25.7,
+    "rentBurdenedShare": 54.8,
+    "severelyRentBurdenedShare": 30,
+    "medianRentShareOfIncome": 32.8,
+    "avgHouseholdSize": 2.49
    }
   },
   {
@@ -1747,7 +1867,13 @@
    "acs": {
     "medianRent": 1139,
     "medianHomeValue": 296600,
-    "medianIncome": 74733
+    "medianIncome": 74733,
+    "medianRealEstateTaxes": 3036,
+    "meanCommuteMinutes": 24.6,
+    "rentBurdenedShare": 48.4,
+    "severelyRentBurdenedShare": 21.8,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -1834,7 +1960,13 @@
    "acs": {
     "medianRent": 1705,
     "medianHomeValue": 419900,
-    "medianIncome": 103678
+    "medianIncome": 103678,
+    "medianRealEstateTaxes": 4093,
+    "meanCommuteMinutes": 31.1,
+    "rentBurdenedShare": 51.5,
+    "severelyRentBurdenedShare": 25.9,
+    "medianRentShareOfIncome": 30.8,
+    "avgHouseholdSize": 2.57
    }
   },
   {
@@ -1921,7 +2053,13 @@
    "acs": {
     "medianRent": 1762,
     "medianHomeValue": 562100,
-    "medianIncome": 103960
+    "medianIncome": 103960,
+    "medianRealEstateTaxes": 5992,
+    "meanCommuteMinutes": 29.1,
+    "rentBurdenedShare": 51.8,
+    "severelyRentBurdenedShare": 26.1,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2.44
    }
   },
   {
@@ -2008,7 +2146,13 @@
    "acs": {
     "medianRent": 1129,
     "medianHomeValue": 231600,
-    "medianIncome": 72875
+    "medianIncome": 72875,
+    "medianRealEstateTaxes": 2904,
+    "meanCommuteMinutes": 24.2,
+    "rentBurdenedShare": 50.4,
+    "severelyRentBurdenedShare": 26.4,
+    "medianRentShareOfIncome": 30.2,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -2095,7 +2239,13 @@
    "acs": {
     "medianRent": 1280,
     "medianHomeValue": 329300,
-    "medianIncome": 89062
+    "medianIncome": 89062,
+    "medianRealEstateTaxes": 3357,
+    "meanCommuteMinutes": 22.7,
+    "rentBurdenedShare": 48.1,
+    "severelyRentBurdenedShare": 23.6,
+    "medianRentShareOfIncome": 29.2,
+    "avgHouseholdSize": 2.43
    }
   },
   {
@@ -2182,7 +2332,13 @@
    "acs": {
     "medianRent": 954,
     "medianHomeValue": 169800,
-    "medianIncome": 56447
+    "medianIncome": 56447,
+    "medianRealEstateTaxes": 1215,
+    "meanCommuteMinutes": 25.6,
+    "rentBurdenedShare": 51.3,
+    "severelyRentBurdenedShare": 26,
+    "medianRentShareOfIncome": 30.7,
+    "avgHouseholdSize": 2.49
    }
   },
   {
@@ -2269,7 +2425,13 @@
    "acs": {
     "medianRent": 1033,
     "medianHomeValue": 230300,
-    "medianIncome": 70702
+    "medianIncome": 70702,
+    "medianRealEstateTaxes": 1948,
+    "meanCommuteMinutes": 23.5,
+    "rentBurdenedShare": 45.6,
+    "severelyRentBurdenedShare": 22.2,
+    "medianRentShareOfIncome": 28.1,
+    "avgHouseholdSize": 2.4
    }
   },
   {
@@ -2356,7 +2518,13 @@
    "acs": {
     "medianRent": 1081,
     "medianHomeValue": 375800,
-    "medianIncome": 72509
+    "medianIncome": 72509,
+    "medianRealEstateTaxes": 2693,
+    "meanCommuteMinutes": 19.1,
+    "rentBurdenedShare": 44.8,
+    "severelyRentBurdenedShare": 20.8,
+    "medianRentShareOfIncome": 27.8,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -2443,7 +2611,13 @@
    "acs": {
     "medianRent": 1072,
     "medianHomeValue": 238600,
-    "medianIncome": 76475
+    "medianIncome": 76475,
+    "medianRealEstateTaxes": 3549,
+    "meanCommuteMinutes": 19.2,
+    "rentBurdenedShare": 45.1,
+    "severelyRentBurdenedShare": 21.4,
+    "medianRentShareOfIncome": 27.9,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -2530,7 +2704,13 @@
    "acs": {
     "medianRent": 1597,
     "medianHomeValue": 435400,
-    "medianIncome": 78260
+    "medianIncome": 78260,
+    "medianRealEstateTaxes": 2027,
+    "meanCommuteMinutes": 24.8,
+    "rentBurdenedShare": 55.9,
+    "severelyRentBurdenedShare": 28.3,
+    "medianRentShareOfIncome": 33.1,
+    "avgHouseholdSize": 2.62
    }
   },
   {
@@ -2617,7 +2797,13 @@
    "acs": {
     "medianRent": 1491,
     "medianHomeValue": 402500,
-    "medianIncome": 99031
+    "medianIncome": 99031,
+    "medianRealEstateTaxes": 6667,
+    "meanCommuteMinutes": 26.7,
+    "rentBurdenedShare": 48.2,
+    "severelyRentBurdenedShare": 22.2,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.44
    }
   },
   {
@@ -2704,7 +2890,13 @@
    "acs": {
     "medianRent": 1720,
     "medianHomeValue": 454400,
-    "medianIncome": 103556
+    "medianIncome": 103556,
+    "medianRealEstateTaxes": 9590,
+    "meanCommuteMinutes": 30.5,
+    "rentBurdenedShare": 51.6,
+    "severelyRentBurdenedShare": 26.8,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2.62
    }
   },
   {
@@ -2791,7 +2983,13 @@
    "acs": {
     "medianRent": 1067,
     "medianHomeValue": 248100,
-    "medianIncome": 64059
+    "medianIncome": 64059,
+    "medianRealEstateTaxes": 1731,
+    "meanCommuteMinutes": 23.5,
+    "rentBurdenedShare": 50.2,
+    "severelyRentBurdenedShare": 26.2,
+    "medianRentShareOfIncome": 30.1,
+    "avgHouseholdSize": 2.48
    }
   },
   {
@@ -2878,7 +3076,13 @@
    "acs": {
     "medianRent": 1621,
     "medianHomeValue": 423800,
-    "medianIncome": 85974
+    "medianIncome": 85974,
+    "medianRealEstateTaxes": 6582,
+    "meanCommuteMinutes": 32.6,
+    "rentBurdenedShare": 52.1,
+    "severelyRentBurdenedShare": 28.5,
+    "medianRentShareOfIncome": 31.2,
+    "avgHouseholdSize": 2.49
    }
   },
   {
@@ -2965,7 +3169,13 @@
    "acs": {
     "medianRent": 1228,
     "medianHomeValue": 288900,
-    "medianIncome": 72388
+    "medianIncome": 72388,
+    "medianRealEstateTaxes": 1896,
+    "meanCommuteMinutes": 25.1,
+    "rentBurdenedShare": 48.9,
+    "severelyRentBurdenedShare": 23.6,
+    "medianRentShareOfIncome": 29.5,
+    "avgHouseholdSize": 2.44
    }
   },
   {
@@ -3052,7 +3262,13 @@
    "acs": {
     "medianRent": 954,
     "medianHomeValue": 249900,
-    "medianIncome": 76657
+    "medianIncome": 76657,
+    "medianRealEstateTaxes": 2468,
+    "meanCommuteMinutes": 17.9,
+    "rentBurdenedShare": 38.9,
+    "severelyRentBurdenedShare": 18.3,
+    "medianRentShareOfIncome": 25,
+    "avgHouseholdSize": 2.28
    }
   },
   {
@@ -3139,7 +3355,13 @@
    "acs": {
     "medianRent": 1034,
     "medianHomeValue": 214800,
-    "medianIncome": 71389
+    "medianIncome": 71389,
+    "medianRealEstateTaxes": 2822,
+    "meanCommuteMinutes": 23.4,
+    "rentBurdenedShare": 45.9,
+    "severelyRentBurdenedShare": 23.3,
+    "medianRentShareOfIncome": 28.3,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -3226,7 +3448,13 @@
    "acs": {
     "medianRent": 1014,
     "medianHomeValue": 199800,
-    "medianIncome": 65039
+    "medianIncome": 65039,
+    "medianRealEstateTaxes": 1599,
+    "meanCommuteMinutes": 22.4,
+    "rentBurdenedShare": 46.3,
+    "severelyRentBurdenedShare": 22.6,
+    "medianRentShareOfIncome": 28.4,
+    "avgHouseholdSize": 2.5
    }
   },
   {
@@ -3313,7 +3541,13 @@
    "acs": {
     "medianRent": 1525,
     "medianHomeValue": 477600,
-    "medianIncome": 83011
+    "medianIncome": 83011,
+    "medianRealEstateTaxes": 3876,
+    "meanCommuteMinutes": 23,
+    "rentBurdenedShare": 52.5,
+    "severelyRentBurdenedShare": 26.8,
+    "medianRentShareOfIncome": 31.3,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -3400,7 +3634,13 @@
    "acs": {
     "medianRent": 1209,
     "medianHomeValue": 254500,
-    "medianIncome": 77971
+    "medianIncome": 77971,
+    "medianRealEstateTaxes": 3311,
+    "meanCommuteMinutes": 26.3,
+    "rentBurdenedShare": 48.2,
+    "severelyRentBurdenedShare": 24.9,
+    "medianRentShareOfIncome": 29.2,
+    "avgHouseholdSize": 2.39
    }
   },
   {
@@ -3487,7 +3727,13 @@
    "acs": {
     "medianRent": 1342,
     "medianHomeValue": 404200,
-    "medianIncome": 87796
+    "medianIncome": 87796,
+    "medianRealEstateTaxes": 4900,
+    "meanCommuteMinutes": 25.5,
+    "rentBurdenedShare": 48,
+    "severelyRentBurdenedShare": 23.8,
+    "medianRentShareOfIncome": 29.2,
+    "avgHouseholdSize": 2.39
    }
   },
   {
@@ -3574,7 +3820,13 @@
    "acs": {
     "medianRent": 1180,
     "medianHomeValue": 259000,
-    "medianIncome": 69324
+    "medianIncome": 69324,
+    "medianRealEstateTaxes": 1251,
+    "meanCommuteMinutes": 25.6,
+    "rentBurdenedShare": 52.1,
+    "severelyRentBurdenedShare": 26.3,
+    "medianRentShareOfIncome": 31.1,
+    "avgHouseholdSize": 2.44
    }
   },
   {
@@ -3661,7 +3913,13 @@
    "acs": {
     "medianRent": 946,
     "medianHomeValue": 257400,
-    "medianIncome": 75081
+    "medianIncome": 75081,
+    "medianRealEstateTaxes": 2724,
+    "meanCommuteMinutes": 17.8,
+    "rentBurdenedShare": 39.8,
+    "severelyRentBurdenedShare": 17.7,
+    "medianRentShareOfIncome": 25.9,
+    "avgHouseholdSize": 2.39
    }
   },
   {
@@ -3748,7 +4006,13 @@
    "acs": {
     "medianRent": 1189,
     "medianHomeValue": 286700,
-    "medianIncome": 69595
+    "medianIncome": 69595,
+    "medianRealEstateTaxes": 1442,
+    "meanCommuteMinutes": 25.7,
+    "rentBurdenedShare": 48.8,
+    "severelyRentBurdenedShare": 23.3,
+    "medianRentShareOfIncome": 29.5,
+    "avgHouseholdSize": 2.45
    }
   },
   {
@@ -3835,7 +4099,13 @@
    "acs": {
     "medianRent": 1403,
     "medianHomeValue": 283800,
-    "medianIncome": 78476
+    "medianIncome": 78476,
+    "medianRealEstateTaxes": 4232,
+    "meanCommuteMinutes": 26.7,
+    "rentBurdenedShare": 51.7,
+    "severelyRentBurdenedShare": 25.2,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2.69
    }
   },
   {
@@ -3922,7 +4192,13 @@
    "acs": {
     "medianRent": 1496,
     "medianHomeValue": 489400,
-    "medianIncome": 95166
+    "medianIncome": 95166,
+    "medianRealEstateTaxes": 2525,
+    "meanCommuteMinutes": 22.1,
+    "rentBurdenedShare": 47.2,
+    "severelyRentBurdenedShare": 21.1,
+    "medianRentShareOfIncome": 28.9,
+    "avgHouseholdSize": 2.97
    }
   },
   {
@@ -4009,7 +4285,13 @@
    "acs": {
     "medianRent": 1234,
     "medianHomeValue": 316600,
-    "medianIncome": 81203
+    "medianIncome": 81203,
+    "medianRealEstateTaxes": 5039,
+    "meanCommuteMinutes": 23.5,
+    "rentBurdenedShare": 48.4,
+    "severelyRentBurdenedShare": 24.2,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.28
    }
   },
   {
@@ -4096,7 +4378,13 @@
    "acs": {
     "medianRent": 1579,
     "medianHomeValue": 383700,
-    "medianIncome": 93170
+    "medianIncome": 93170,
+    "medianRealEstateTaxes": 2790,
+    "meanCommuteMinutes": 27.3,
+    "rentBurdenedShare": 48.5,
+    "severelyRentBurdenedShare": 24.1,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.52
    }
   },
   {
@@ -4183,7 +4471,13 @@
    "acs": {
     "medianRent": 1760,
     "medianHomeValue": 564600,
-    "medianIncome": 98141
+    "medianIncome": 98141,
+    "medianRealEstateTaxes": 4556,
+    "meanCommuteMinutes": 26.6,
+    "rentBurdenedShare": 49.9,
+    "severelyRentBurdenedShare": 23.5,
+    "medianRentShareOfIncome": 30,
+    "avgHouseholdSize": 2.5
    }
   },
   {
@@ -4270,7 +4564,13 @@
    "acs": {
     "medianRent": 872,
     "medianHomeValue": 162600,
-    "medianIncome": 59608
+    "medianIncome": 59608,
+    "medianRealEstateTaxes": 865,
+    "meanCommuteMinutes": 26.6,
+    "rentBurdenedShare": 48.9,
+    "severelyRentBurdenedShare": 24.5,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -4357,7 +4657,13 @@
    "acs": {
     "medianRent": 1087,
     "medianHomeValue": 266500,
-    "medianIncome": 77485
+    "medianIncome": 77485,
+    "medianRealEstateTaxes": 3792,
+    "meanCommuteMinutes": 22.2,
+    "rentBurdenedShare": 43.7,
+    "severelyRentBurdenedShare": 20.9,
+    "medianRentShareOfIncome": 27.2,
+    "avgHouseholdSize": 2.33
    }
   },
   {
@@ -4444,7 +4750,13 @@
    "acs": {
     "medianRent": 992,
     "medianHomeValue": 309700,
-    "medianIncome": 76176
+    "medianIncome": 76176,
+    "medianRealEstateTaxes": 1767,
+    "meanCommuteMinutes": 18.8,
+    "rentBurdenedShare": 43.1,
+    "severelyRentBurdenedShare": 20.3,
+    "medianRentShareOfIncome": 27,
+    "avgHouseholdSize": 2.34
    }
   }
  ],
@@ -4540,13 +4852,25 @@
     "acs": {
      "medianRent": 1830,
      "medianHomeValue": 614200,
-     "medianIncome": 99155
+     "medianIncome": 99155,
+     "medianRealEstateTaxes": 10001,
+     "meanCommuteMinutes": 35.6,
+     "rentBurdenedShare": 52.4,
+     "severelyRentBurdenedShare": 28.4,
+     "medianRentShareOfIncome": 31.4,
+     "avgHouseholdSize": 2.62
     }
    },
    "cityAcs": {
     "medianRent": 1821,
     "medianHomeValue": 777600,
-    "medianIncome": 80483
+    "medianIncome": 80483,
+    "medianRealEstateTaxes": 6547,
+    "meanCommuteMinutes": 40.3,
+    "rentBurdenedShare": 52.4,
+    "severelyRentBurdenedShare": 28.9,
+    "medianRentShareOfIncome": 31.3,
+    "avgHouseholdSize": 2.48
    }
   },
   {
@@ -4640,13 +4964,25 @@
     "acs": {
      "medianRent": 2063,
      "medianHomeValue": 871300,
-     "medianIncome": 95958
+     "medianIncome": 95958,
+     "medianRealEstateTaxes": 5854,
+     "meanCommuteMinutes": 29.5,
+     "rentBurdenedShare": 57.5,
+     "severelyRentBurdenedShare": 30.6,
+     "medianRentShareOfIncome": 34,
+     "avgHouseholdSize": 2.83
     }
    },
    "cityAcs": {
     "medianRent": 1933,
     "medianHomeValue": 921200,
-    "medianIncome": 81939
+    "medianIncome": 81939,
+    "medianRealEstateTaxes": 6050,
+    "meanCommuteMinutes": 30.7,
+    "rentBurdenedShare": 59.3,
+    "severelyRentBurdenedShare": 32.6,
+    "medianRentShareOfIncome": 35,
+    "avgHouseholdSize": 2.61
    }
   },
   {
@@ -4740,13 +5076,25 @@
     "acs": {
      "medianRent": 1430,
      "medianHomeValue": 323000,
-     "medianIncome": 90887
+     "medianIncome": 90887,
+     "medianRealEstateTaxes": 6401,
+     "meanCommuteMinutes": 30.3,
+     "rentBurdenedShare": 49,
+     "severelyRentBurdenedShare": 25.3,
+     "medianRentShareOfIncome": 29.6,
+     "avgHouseholdSize": 2.53
     }
    },
    "cityAcs": {
     "medianRent": 1440,
     "medianHomeValue": 334100,
-    "medianIncome": 77902
+    "medianIncome": 77902,
+    "medianRealEstateTaxes": 4943,
+    "meanCommuteMinutes": 33.1,
+    "rentBurdenedShare": 48.3,
+    "severelyRentBurdenedShare": 25.5,
+    "medianRentShareOfIncome": 29.3,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -4840,13 +5188,25 @@
     "acs": {
      "medianRent": 1614,
      "medianHomeValue": 359500,
-     "medianIncome": 90275
+     "medianIncome": 90275,
+     "medianRealEstateTaxes": 5737,
+     "meanCommuteMinutes": 27.9,
+     "rentBurdenedShare": 52.4,
+     "severelyRentBurdenedShare": 24.7,
+     "medianRentShareOfIncome": 31.2,
+     "avgHouseholdSize": 2.73
     }
    },
    "cityAcs": {
     "medianRent": 1472,
     "medianHomeValue": 320700,
-    "medianIncome": 70518
+    "medianIncome": 70518,
+    "medianRealEstateTaxes": 5075,
+    "meanCommuteMinutes": 25.7,
+    "rentBurdenedShare": 51.7,
+    "severelyRentBurdenedShare": 24.7,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -4940,13 +5300,25 @@
     "acs": {
      "medianRent": 1430,
      "medianHomeValue": 298000,
-     "medianIncome": 82168
+     "medianIncome": 82168,
+     "medianRealEstateTaxes": 4810,
+     "meanCommuteMinutes": 29.9,
+     "rentBurdenedShare": 53.1,
+     "severelyRentBurdenedShare": 26.6,
+     "medianRentShareOfIncome": 31.7,
+     "avgHouseholdSize": 2.76
     }
    },
    "cityAcs": {
     "medianRent": 1361,
     "medianHomeValue": 277800,
-    "medianIncome": 64813
+    "medianIncome": 64813,
+    "medianRealEstateTaxes": 4198,
+    "meanCommuteMinutes": 27.2,
+    "rentBurdenedShare": 54.1,
+    "severelyRentBurdenedShare": 27.3,
+    "medianRentShareOfIncome": 32.1,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -5040,13 +5412,25 @@
     "acs": {
      "medianRent": 1869,
      "medianHomeValue": 443300,
-     "medianIncome": 76527
+     "medianIncome": 76527,
+     "medianRealEstateTaxes": 3823,
+     "meanCommuteMinutes": 29.3,
+     "rentBurdenedShare": 64.2,
+     "severelyRentBurdenedShare": 35,
+     "medianRentShareOfIncome": 37.9,
+     "avgHouseholdSize": 2.64
     }
    },
    "cityAcs": {
     "medianRent": 1758,
     "medianHomeValue": 518100,
-    "medianIncome": 62462
+    "medianIncome": 62462,
+    "medianRealEstateTaxes": 4586,
+    "meanCommuteMinutes": 27.3,
+    "rentBurdenedShare": 62.9,
+    "severelyRentBurdenedShare": 34.1,
+    "medianRentShareOfIncome": 37,
+    "avgHouseholdSize": 2.32
    }
   },
   {
@@ -5140,13 +5524,25 @@
     "acs": {
      "medianRent": 2027,
      "medianHomeValue": 579900,
-     "medianIncome": 126684
+     "medianIncome": 126684,
+     "medianRealEstateTaxes": 5251,
+     "meanCommuteMinutes": 32.4,
+     "rentBurdenedShare": 47.8,
+     "severelyRentBurdenedShare": 23.4,
+     "medianRentShareOfIncome": 29.1,
+     "avgHouseholdSize": 2.62
     }
    },
    "cityAcs": {
     "medianRent": 1954,
     "medianHomeValue": 737100,
-    "medianIncome": 109870
+    "medianIncome": 109870,
+    "medianRealEstateTaxes": 4312,
+    "meanCommuteMinutes": 30,
+    "rentBurdenedShare": 46.6,
+    "severelyRentBurdenedShare": 23.6,
+    "medianRentShareOfIncome": 28.6,
+    "avgHouseholdSize": 1.99
    }
   },
   {
@@ -5240,13 +5636,25 @@
     "acs": {
      "medianRent": 1672,
      "medianHomeValue": 367600,
-     "medianIncome": 89724
+     "medianIncome": 89724,
+     "medianRealEstateTaxes": 2920,
+     "meanCommuteMinutes": 31,
+     "rentBurdenedShare": 54.4,
+     "severelyRentBurdenedShare": 27.9,
+     "medianRentShareOfIncome": 32.3,
+     "avgHouseholdSize": 2.67
     }
    },
    "cityAcs": {
     "medianRent": 1711,
     "medianHomeValue": 439600,
-    "medianIncome": 85652
+    "medianIncome": 85652,
+    "medianRealEstateTaxes": 4231,
+    "meanCommuteMinutes": 26.5,
+    "rentBurdenedShare": 51.5,
+    "severelyRentBurdenedShare": 28.1,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2
    }
   },
   {
@@ -5340,13 +5748,25 @@
     "acs": {
      "medianRent": 1480,
      "medianHomeValue": 351900,
-     "medianIncome": 91289
+     "medianIncome": 91289,
+     "medianRealEstateTaxes": 5066,
+     "meanCommuteMinutes": 28.7,
+     "rentBurdenedShare": 51.4,
+     "severelyRentBurdenedShare": 27.4,
+     "medianRentShareOfIncome": 30.8,
+     "avgHouseholdSize": 2.48
     }
    },
    "cityAcs": {
     "medianRent": 1397,
     "medianHomeValue": 243100,
-    "medianIncome": 61953
+    "medianIncome": 61953,
+    "medianRealEstateTaxes": 2003,
+    "meanCommuteMinutes": 31.7,
+    "rentBurdenedShare": 52.3,
+    "severelyRentBurdenedShare": 29.5,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -5440,13 +5860,25 @@
     "acs": {
      "medianRent": 1702,
      "medianHomeValue": 440900,
-     "medianIncome": 88301
+     "medianIncome": 88301,
+     "medianRealEstateTaxes": 1947,
+     "meanCommuteMinutes": 26.4,
+     "rentBurdenedShare": 52.3,
+     "severelyRentBurdenedShare": 25,
+     "medianRentShareOfIncome": 31.2,
+     "avgHouseholdSize": 2.61
     }
    },
    "cityAcs": {
     "medianRent": 1582,
     "medianHomeValue": 420700,
-    "medianIncome": 81332
+    "medianIncome": 81332,
+    "medianRealEstateTaxes": 1850,
+    "meanCommuteMinutes": 25.6,
+    "rentBurdenedShare": 51.8,
+    "severelyRentBurdenedShare": 24.8,
+    "medianRentShareOfIncome": 31,
+    "avgHouseholdSize": 2.65
    }
   },
   {
@@ -5540,13 +5972,25 @@
     "acs": {
      "medianRent": 2023,
      "medianHomeValue": 646300,
-     "medianIncome": 115863
+     "medianIncome": 115863,
+     "medianRealEstateTaxes": 6883,
+     "meanCommuteMinutes": 30.3,
+     "rentBurdenedShare": 51.1,
+     "severelyRentBurdenedShare": 25.8,
+     "medianRentShareOfIncome": 30.6,
+     "avgHouseholdSize": 2.47
     }
    },
    "cityAcs": {
     "medianRent": 2147,
     "medianHomeValue": 731700,
-    "medianIncome": 97344
+    "medianIncome": 97344,
+    "medianRealEstateTaxes": 4456,
+    "meanCommuteMinutes": 30.3,
+    "rentBurdenedShare": 51.2,
+    "severelyRentBurdenedShare": 25.3,
+    "medianRentShareOfIncome": 30.6,
+    "avgHouseholdSize": 2.19
    }
   },
   {
@@ -5640,13 +6084,25 @@
     "acs": {
      "medianRent": 1846,
      "medianHomeValue": 536300,
-     "medianIncome": 89662
+     "medianIncome": 89662,
+     "medianRealEstateTaxes": 3945,
+     "meanCommuteMinutes": 33.2,
+     "rentBurdenedShare": 59,
+     "severelyRentBurdenedShare": 30.3,
+     "medianRentShareOfIncome": 34.4,
+     "avgHouseholdSize": 3.17
     }
    },
    "cityAcs": {
     "medianRent": 1914,
     "medianHomeValue": 584800,
-    "medianIncome": 91045
+    "medianIncome": 91045,
+    "medianRealEstateTaxes": 3428,
+    "meanCommuteMinutes": 31.3,
+    "rentBurdenedShare": 58.6,
+    "severelyRentBurdenedShare": 29.4,
+    "medianRentShareOfIncome": 34,
+    "avgHouseholdSize": 3.21
    }
   },
   {
@@ -5740,13 +6196,25 @@
     "acs": {
      "medianRent": 2474,
      "medianHomeValue": 1140700,
-     "medianIncome": 136027
+     "medianIncome": 136027,
+     "medianRealEstateTaxes": 8522,
+     "meanCommuteMinutes": 31,
+     "rentBurdenedShare": 48.2,
+     "severelyRentBurdenedShare": 24.7,
+     "medianRentShareOfIncome": 29.2,
+     "avgHouseholdSize": 2.61
     }
    },
    "cityAcs": {
     "medianRent": 2476,
     "medianHomeValue": 1394500,
-    "medianIncome": 140970
+    "medianIncome": 140970,
+    "medianRealEstateTaxes": 9862,
+    "meanCommuteMinutes": 30.4,
+    "rentBurdenedShare": 39.6,
+    "severelyRentBurdenedShare": 19.8,
+    "medianRentShareOfIncome": 25.1,
+    "avgHouseholdSize": 2.21
    }
   },
   {
@@ -5840,13 +6308,25 @@
     "acs": {
      "medianRent": 1207,
      "medianHomeValue": 249700,
-     "medianIncome": 76664
+     "medianIncome": 76664,
+     "medianRealEstateTaxes": 3417,
+     "meanCommuteMinutes": 26,
+     "rentBurdenedShare": 50.8,
+     "severelyRentBurdenedShare": 27.2,
+     "medianRentShareOfIncome": 30.5,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1074,
     "medianHomeValue": 83900,
-    "medianIncome": 39938
+    "medianIncome": 39938,
+    "medianRealEstateTaxes": 1402,
+    "meanCommuteMinutes": 24.8,
+    "rentBurdenedShare": 60.7,
+    "severelyRentBurdenedShare": 35.9,
+    "medianRentShareOfIncome": 35.9,
+    "avgHouseholdSize": 2.43
    }
   },
   {
@@ -5940,13 +6420,25 @@
     "acs": {
      "medianRent": 2000,
      "medianHomeValue": 717500,
-     "medianIncome": 115177
+     "medianIncome": 115177,
+     "medianRealEstateTaxes": 6092,
+     "meanCommuteMinutes": 29.2,
+     "rentBurdenedShare": 49,
+     "severelyRentBurdenedShare": 23,
+     "medianRentShareOfIncome": 29.6,
+     "avgHouseholdSize": 2.48
     }
    },
    "cityAcs": {
     "medianRent": 2030,
     "medianHomeValue": 938600,
-    "medianIncome": 123860
+    "medianIncome": 123860,
+    "medianRealEstateTaxes": 7337,
+    "meanCommuteMinutes": 26,
+    "rentBurdenedShare": 43.9,
+    "severelyRentBurdenedShare": 20.4,
+    "medianRentShareOfIncome": 27.4,
+    "avgHouseholdSize": 2
    }
   },
   {
@@ -6040,13 +6532,25 @@
     "acs": {
      "medianRent": 1440,
      "medianHomeValue": 374000,
-     "medianIncome": 99833
+     "medianIncome": 99833,
+     "medianRealEstateTaxes": 3974,
+     "meanCommuteMinutes": 23.9,
+     "rentBurdenedShare": 48.4,
+     "severelyRentBurdenedShare": 23.5,
+     "medianRentShareOfIncome": 29.4,
+     "avgHouseholdSize": 2.47
     }
    },
    "cityAcs": {
     "medianRent": 1371,
     "medianHomeValue": 362200,
-    "medianIncome": 80846
+    "medianIncome": 80846,
+    "medianRealEstateTaxes": 4339,
+    "meanCommuteMinutes": 22,
+    "rentBurdenedShare": 48.1,
+    "severelyRentBurdenedShare": 23.2,
+    "medianRentShareOfIncome": 29.3,
+    "avgHouseholdSize": 2.12
    }
   },
   {
@@ -6140,13 +6644,25 @@
     "acs": {
      "medianRent": 1628,
      "medianHomeValue": 345100,
-     "medianIncome": 74392
+     "medianIncome": 74392,
+     "medianRealEstateTaxes": 2569,
+     "meanCommuteMinutes": 28.3,
+     "rentBurdenedShare": 58,
+     "severelyRentBurdenedShare": 29.3,
+     "medianRentShareOfIncome": 33.9,
+     "avgHouseholdSize": 2.44
     }
    },
    "cityAcs": {
     "medianRent": 1701,
     "medianHomeValue": 420400,
-    "medianIncome": 75475
+    "medianIncome": 75475,
+    "medianRealEstateTaxes": 3264,
+    "meanCommuteMinutes": 24.8,
+    "rentBurdenedShare": 57.4,
+    "severelyRentBurdenedShare": 28,
+    "medianRentShareOfIncome": 33.5,
+    "avgHouseholdSize": 2.31
    }
   },
   {
@@ -6240,13 +6756,25 @@
     "acs": {
      "medianRent": 2246,
      "medianHomeValue": 854700,
-     "medianIncome": 106268
+     "medianIncome": 106268,
+     "medianRealEstateTaxes": 5774,
+     "meanCommuteMinutes": 25.5,
+     "rentBurdenedShare": 57.8,
+     "severelyRentBurdenedShare": 29.6,
+     "medianRentShareOfIncome": 33.9,
+     "avgHouseholdSize": 2.72
     }
    },
    "cityAcs": {
     "medianRent": 2313,
     "medianHomeValue": 906700,
-    "medianIncome": 108077
+    "medianIncome": 108077,
+    "medianRealEstateTaxes": 5945,
+    "meanCommuteMinutes": 23.5,
+    "rentBurdenedShare": 54.7,
+    "severelyRentBurdenedShare": 27.2,
+    "medianRentShareOfIncome": 32.4,
+    "avgHouseholdSize": 2.52
    }
   },
   {
@@ -6340,13 +6868,25 @@
     "acs": {
      "medianRent": 1874,
      "medianHomeValue": 603800,
-     "medianIncome": 105762
+     "medianIncome": 105762,
+     "medianRealEstateTaxes": 3086,
+     "meanCommuteMinutes": 27,
+     "rentBurdenedShare": 51.7,
+     "severelyRentBurdenedShare": 24.6,
+     "medianRentShareOfIncome": 30.8,
+     "avgHouseholdSize": 2.43
     }
    },
    "cityAcs": {
     "medianRent": 1831,
     "medianHomeValue": 616000,
-    "medianIncome": 94718
+    "medianIncome": 94718,
+    "medianRealEstateTaxes": 2751,
+    "meanCommuteMinutes": 24.9,
+    "rentBurdenedShare": 47.6,
+    "severelyRentBurdenedShare": 22.2,
+    "medianRentShareOfIncome": 29.2,
+    "avgHouseholdSize": 2.1
    }
   },
   {
@@ -6440,13 +6980,25 @@
     "acs": {
      "medianRent": 1760,
      "medianHomeValue": 369800,
-     "medianIncome": 78533
+     "medianIncome": 78533,
+     "medianRealEstateTaxes": 2749,
+     "meanCommuteMinutes": 29.2,
+     "rentBurdenedShare": 60.1,
+     "severelyRentBurdenedShare": 29.9,
+     "medianRentShareOfIncome": 35,
+     "avgHouseholdSize": 2.68
     }
    },
    "cityAcs": {
     "medianRent": 1747,
     "medianHomeValue": 394100,
-    "medianIncome": 72336
+    "medianIncome": 72336,
+    "medianRealEstateTaxes": 3213,
+    "meanCommuteMinutes": 26.2,
+    "rentBurdenedShare": 58.3,
+    "severelyRentBurdenedShare": 30.3,
+    "medianRentShareOfIncome": 34.1,
+    "avgHouseholdSize": 2.41
    }
   },
   {
@@ -6540,13 +7092,25 @@
     "acs": {
      "medianRent": 1473,
      "medianHomeValue": 356400,
-     "medianIncome": 83304
+     "medianIncome": 83304,
+     "medianRealEstateTaxes": 2331,
+     "meanCommuteMinutes": 26.6,
+     "rentBurdenedShare": 48.9,
+     "severelyRentBurdenedShare": 23.6,
+     "medianRentShareOfIncome": 29.5,
+     "avgHouseholdSize": 2.54
     }
    },
    "cityAcs": {
     "medianRent": 1612,
     "medianHomeValue": 385700,
-    "medianIncome": 82068
+    "medianIncome": 82068,
+    "medianRealEstateTaxes": 2808,
+    "meanCommuteMinutes": 24.7,
+    "rentBurdenedShare": 49.8,
+    "severelyRentBurdenedShare": 23.9,
+    "medianRentShareOfIncome": 29.9,
+    "avgHouseholdSize": 2.41
    }
   },
   {
@@ -6640,13 +7204,25 @@
     "acs": {
      "medianRent": 1611,
      "medianHomeValue": 391300,
-     "medianIncome": 99470
+     "medianIncome": 99470,
+     "medianRealEstateTaxes": 3922,
+     "meanCommuteMinutes": 29.4,
+     "rentBurdenedShare": 51.9,
+     "severelyRentBurdenedShare": 26.1,
+     "medianRentShareOfIncome": 31,
+     "avgHouseholdSize": 2.49
     }
    },
    "cityAcs": {
     "medianRent": 1331,
     "medianHomeValue": 229600,
-    "medianIncome": 62177
+    "medianIncome": 62177,
+    "medianRealEstateTaxes": 3354,
+    "meanCommuteMinutes": 29.1,
+    "rentBurdenedShare": 53.7,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 32,
+    "avgHouseholdSize": 2.16
    }
   },
   {
@@ -6740,13 +7316,25 @@
     "acs": {
      "medianRent": 1113,
      "medianHomeValue": 244800,
-     "medianIncome": 80196
+     "medianIncome": 80196,
+     "medianRealEstateTaxes": 2939,
+     "meanCommuteMinutes": 24.9,
+     "rentBurdenedShare": 45.8,
+     "severelyRentBurdenedShare": 23.4,
+     "medianRentShareOfIncome": 28.2,
+     "avgHouseholdSize": 2.37
     }
    },
    "cityAcs": {
     "medianRent": 997,
     "medianHomeValue": 197500,
-    "medianIncome": 56160
+    "medianIncome": 56160,
+    "medianRealEstateTaxes": 2033,
+    "meanCommuteMinutes": 22.1,
+    "rentBurdenedShare": 45.7,
+    "severelyRentBurdenedShare": 25,
+    "medianRentShareOfIncome": 28.2,
+    "avgHouseholdSize": 1.92
    }
   },
   {
@@ -6840,13 +7428,25 @@
     "acs": {
      "medianRent": 1363,
      "medianHomeValue": 278800,
-     "medianIncome": 76213
+     "medianIncome": 76213,
+     "medianRealEstateTaxes": 4432,
+     "meanCommuteMinutes": 26.8,
+     "rentBurdenedShare": 52.9,
+     "severelyRentBurdenedShare": 26,
+     "medianRentShareOfIncome": 31.5,
+     "avgHouseholdSize": 2.7
     }
    },
    "cityAcs": {
     "medianRent": 1324,
     "medianHomeValue": 235700,
-    "medianIncome": 65056
+    "medianIncome": 65056,
+    "medianRealEstateTaxes": 4122,
+    "meanCommuteMinutes": 24.5,
+    "rentBurdenedShare": 53.7,
+    "severelyRentBurdenedShare": 26.7,
+    "medianRentShareOfIncome": 32,
+    "avgHouseholdSize": 2.62
    }
   },
   {
@@ -6940,13 +7540,25 @@
     "acs": {
      "medianRent": 1726,
      "medianHomeValue": 465000,
-     "medianIncome": 100431
+     "medianIncome": 100431,
+     "medianRealEstateTaxes": 7140,
+     "meanCommuteMinutes": 27.3,
+     "rentBurdenedShare": 49.1,
+     "severelyRentBurdenedShare": 23,
+     "medianRentShareOfIncome": 29.6,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1729,
     "medianHomeValue": 555300,
-    "medianIncome": 93658
+    "medianIncome": 93658,
+    "medianRealEstateTaxes": 8024,
+    "meanCommuteMinutes": 23.7,
+    "rentBurdenedShare": 47.7,
+    "severelyRentBurdenedShare": 22.4,
+    "medianRentShareOfIncome": 29.1,
+    "avgHouseholdSize": 2.1
    }
   },
   {
@@ -7040,13 +7652,25 @@
     "acs": {
      "medianRent": 1724,
      "medianHomeValue": 559400,
-     "medianIncome": 97436
+     "medianIncome": 97436,
+     "medianRealEstateTaxes": 4765,
+     "meanCommuteMinutes": 25,
+     "rentBurdenedShare": 51.8,
+     "severelyRentBurdenedShare": 25.3,
+     "medianRentShareOfIncome": 31,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1655,
     "medianHomeValue": 581500,
-    "medianIncome": 90919
+    "medianIncome": 90919,
+    "medianRealEstateTaxes": 5743,
+    "meanCommuteMinutes": 24.1,
+    "rentBurdenedShare": 52.5,
+    "severelyRentBurdenedShare": 26.9,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.15
    }
   },
   {
@@ -7140,13 +7764,25 @@
     "acs": {
      "medianRent": 1819,
      "medianHomeValue": 589500,
-     "medianIncome": 97188
+     "medianIncome": 97188,
+     "medianRealEstateTaxes": 4432,
+     "meanCommuteMinutes": 27.1,
+     "rentBurdenedShare": 56.5,
+     "severelyRentBurdenedShare": 29.3,
+     "medianRentShareOfIncome": 33.4,
+     "avgHouseholdSize": 2.7
     }
    },
    "cityAcs": {
     "medianRent": 1779,
     "medianHomeValue": 506300,
-    "medianIncome": 87321
+    "medianIncome": 87321,
+    "medianRealEstateTaxes": 3842,
+    "meanCommuteMinutes": 25.3,
+    "rentBurdenedShare": 55.9,
+    "severelyRentBurdenedShare": 28.3,
+    "medianRentShareOfIncome": 32.8,
+    "avgHouseholdSize": 2.59
    }
   },
   {
@@ -7240,13 +7876,25 @@
     "acs": {
      "medianRent": 1053,
      "medianHomeValue": 215000,
-     "medianIncome": 75762
+     "medianIncome": 75762,
+     "medianRealEstateTaxes": 2827,
+     "meanCommuteMinutes": 25.8,
+     "rentBurdenedShare": 44.6,
+     "severelyRentBurdenedShare": 22.3,
+     "medianRentShareOfIncome": 27.7,
+     "avgHouseholdSize": 2.24
     }
    },
    "cityAcs": {
     "medianRent": 1261,
     "medianHomeValue": 205800,
-    "medianIncome": 65742
+    "medianIncome": 65742,
+    "medianRealEstateTaxes": 1822,
+    "meanCommuteMinutes": 22.7,
+    "rentBurdenedShare": 48.4,
+    "severelyRentBurdenedShare": 25.2,
+    "medianRentShareOfIncome": 29.3,
+    "avgHouseholdSize": 2.03
    }
   },
   {
@@ -7340,13 +7988,25 @@
     "acs": {
      "medianRent": 1626,
      "medianHomeValue": 431000,
-     "medianIncome": 76472
+     "medianIncome": 76472,
+     "medianRealEstateTaxes": 2057,
+     "meanCommuteMinutes": 25.1,
+     "rentBurdenedShare": 57.7,
+     "severelyRentBurdenedShare": 29.8,
+     "medianRentShareOfIncome": 34.1,
+     "avgHouseholdSize": 2.68
     }
    },
    "cityAcs": {
     "medianRent": 1563,
     "medianHomeValue": 427900,
-    "medianIncome": 73877
+    "medianIncome": 73877,
+    "medianRealEstateTaxes": 2065,
+    "meanCommuteMinutes": 25.7,
+    "rentBurdenedShare": 58.6,
+    "severelyRentBurdenedShare": 29.9,
+    "medianRentShareOfIncome": 34.7,
+    "avgHouseholdSize": 2.64
    }
   },
   {
@@ -7440,13 +8100,25 @@
     "acs": {
      "medianRent": 1105,
      "medianHomeValue": 258600,
-     "medianIncome": 81120
+     "medianIncome": 81120,
+     "medianRealEstateTaxes": 3053,
+     "meanCommuteMinutes": 24.7,
+     "rentBurdenedShare": 46.4,
+     "severelyRentBurdenedShare": 24.3,
+     "medianRentShareOfIncome": 28.5,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1001,
     "medianHomeValue": 230900,
-    "medianIncome": 52909
+    "medianIncome": 52909,
+    "medianRealEstateTaxes": 3169,
+    "meanCommuteMinutes": 22.4,
+    "rentBurdenedShare": 50.1,
+    "severelyRentBurdenedShare": 28.5,
+    "medianRentShareOfIncome": 30.1,
+    "avgHouseholdSize": 2.06
    }
   },
   {
@@ -7540,13 +8212,25 @@
     "acs": {
      "medianRent": 1249,
      "medianHomeValue": 287300,
-     "medianIncome": 83460
+     "medianIncome": 83460,
+     "medianRealEstateTaxes": 3126,
+     "meanCommuteMinutes": 23.2,
+     "rentBurdenedShare": 46.3,
+     "severelyRentBurdenedShare": 21.8,
+     "medianRentShareOfIncome": 28.5,
+     "avgHouseholdSize": 2.44
     }
    },
    "cityAcs": {
     "medianRent": 1238,
     "medianHomeValue": 242900,
-    "medianIncome": 69166
+    "medianIncome": 69166,
+    "medianRealEstateTaxes": 2671,
+    "meanCommuteMinutes": 21.7,
+    "rentBurdenedShare": 50.1,
+    "severelyRentBurdenedShare": 24.7,
+    "medianRentShareOfIncome": 30,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -7640,13 +8324,25 @@
     "acs": {
      "medianRent": 1274,
      "medianHomeValue": 300800,
-     "medianIncome": 81945
+     "medianIncome": 81945,
+     "medianRealEstateTaxes": 3976,
+     "meanCommuteMinutes": 23.6,
+     "rentBurdenedShare": 45.6,
+     "severelyRentBurdenedShare": 22.1,
+     "medianRentShareOfIncome": 28.3,
+     "avgHouseholdSize": 2.46
     }
    },
    "cityAcs": {
     "medianRent": 1295,
     "medianHomeValue": 252900,
-    "medianIncome": 66082
+    "medianIncome": 66082,
+    "medianRealEstateTaxes": 3341,
+    "meanCommuteMinutes": 21.5,
+    "rentBurdenedShare": 46.6,
+    "severelyRentBurdenedShare": 23.3,
+    "medianRentShareOfIncome": 28.8,
+    "avgHouseholdSize": 2.28
    }
   },
   {
@@ -7740,13 +8436,25 @@
     "acs": {
      "medianRent": 1191,
      "medianHomeValue": 265900,
-     "medianIncome": 79852
+     "medianIncome": 79852,
+     "medianRealEstateTaxes": 2168,
+     "meanCommuteMinutes": 25.5,
+     "rentBurdenedShare": 48.3,
+     "severelyRentBurdenedShare": 23.9,
+     "medianRentShareOfIncome": 29.3,
+     "avgHouseholdSize": 2.49
     }
    },
    "cityAcs": {
     "medianRent": 1156,
     "medianHomeValue": 224800,
-    "medianIncome": 66219
+    "medianIncome": 66219,
+    "medianRealEstateTaxes": 2037,
+    "meanCommuteMinutes": 24.6,
+    "rentBurdenedShare": 50.6,
+    "severelyRentBurdenedShare": 26.2,
+    "medianRentShareOfIncome": 30.4,
+    "avgHouseholdSize": 2.4
    }
   },
   {
@@ -7840,13 +8548,25 @@
     "acs": {
      "medianRent": 1050,
      "medianHomeValue": 215400,
-     "medianIncome": 70678
+     "medianIncome": 70678,
+     "medianRealEstateTaxes": 3590,
+     "meanCommuteMinutes": 24.2,
+     "rentBurdenedShare": 47.7,
+     "severelyRentBurdenedShare": 24.8,
+     "medianRentShareOfIncome": 29.1,
+     "avgHouseholdSize": 2.28
     }
    },
    "cityAcs": {
     "medianRent": 945,
     "medianHomeValue": 102000,
-    "medianIncome": 40801
+    "medianIncome": 40801,
+    "medianRealEstateTaxes": 1759,
+    "meanCommuteMinutes": 22.5,
+    "rentBurdenedShare": 53.2,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 31.5,
+    "avgHouseholdSize": 2.09
    }
   },
   {
@@ -7940,13 +8660,25 @@
     "acs": {
      "medianRent": 1528,
      "medianHomeValue": 409600,
-     "medianIncome": 85447
+     "medianIncome": 85447,
+     "medianRealEstateTaxes": 2060,
+     "meanCommuteMinutes": 27.8,
+     "rentBurdenedShare": 51.4,
+     "severelyRentBurdenedShare": 23.5,
+     "medianRentShareOfIncome": 30.7,
+     "avgHouseholdSize": 2.46
     }
    },
    "cityAcs": {
     "medianRent": 1586,
     "medianHomeValue": 413600,
-    "medianIncome": 77371
+    "medianIncome": 77371,
+    "medianRealEstateTaxes": 2472,
+    "meanCommuteMinutes": 24.7,
+    "rentBurdenedShare": 53.8,
+    "severelyRentBurdenedShare": 25.5,
+    "medianRentShareOfIncome": 31.8,
+    "avgHouseholdSize": 2.13
    }
   },
   {
@@ -8040,13 +8772,25 @@
     "acs": {
      "medianRent": 2840,
      "medianHomeValue": 1447800,
-     "medianIncome": 162111
+     "medianIncome": 162111,
+     "medianRealEstateTaxes": 9901,
+     "meanCommuteMinutes": 26.6,
+     "rentBurdenedShare": 45.1,
+     "severelyRentBurdenedShare": 21.1,
+     "medianRentShareOfIncome": 27.7,
+     "avgHouseholdSize": 2.84
     }
    },
    "cityAcs": {
     "medianRent": 2669,
     "medianHomeValue": 1233200,
-    "medianIncome": 146427
+    "medianIncome": 146427,
+    "medianRealEstateTaxes": 9393,
+    "meanCommuteMinutes": 27.3,
+    "rentBurdenedShare": 50.3,
+    "severelyRentBurdenedShare": 23.8,
+    "medianRentShareOfIncome": 30.1,
+    "avgHouseholdSize": 2.97
    }
   },
   {
@@ -8140,13 +8884,25 @@
     "acs": {
      "medianRent": 1478,
      "medianHomeValue": 340900,
-     "medianIncome": 82330
+     "medianIncome": 82330,
+     "medianRealEstateTaxes": 2773,
+     "meanCommuteMinutes": 24.9,
+     "rentBurdenedShare": 54.5,
+     "severelyRentBurdenedShare": 27.1,
+     "medianRentShareOfIncome": 32.3,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1714,
     "medianHomeValue": 382500,
-    "medianIncome": 92968
+    "medianIncome": 92968,
+    "medianRealEstateTaxes": 3061,
+    "meanCommuteMinutes": 23.4,
+    "rentBurdenedShare": 54.6,
+    "severelyRentBurdenedShare": 26.1,
+    "medianRentShareOfIncome": 32.2,
+    "avgHouseholdSize": 2.49
    }
   },
   {
@@ -8240,13 +8996,25 @@
     "acs": {
      "medianRent": 1513,
      "medianHomeValue": 343400,
-     "medianIncome": 79643
+     "medianIncome": 79643,
+     "medianRealEstateTaxes": 2549,
+     "meanCommuteMinutes": 26,
+     "rentBurdenedShare": 55.9,
+     "severelyRentBurdenedShare": 27.9,
+     "medianRentShareOfIncome": 32.6,
+     "avgHouseholdSize": 2.49
     }
    },
    "cityAcs": {
     "medianRent": 1465,
     "medianHomeValue": 293700,
-    "medianIncome": 69872
+    "medianIncome": 69872,
+    "medianRealEstateTaxes": 2176,
+    "meanCommuteMinutes": 24.1,
+    "rentBurdenedShare": 56.6,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 32.8,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -8340,13 +9108,25 @@
     "acs": {
      "medianRent": 1307,
      "medianHomeValue": 422500,
-     "medianIncome": 87040
+     "medianIncome": 87040,
+     "medianRealEstateTaxes": 4867,
+     "meanCommuteMinutes": 26.6,
+     "rentBurdenedShare": 49.5,
+     "severelyRentBurdenedShare": 24.9,
+     "medianRentShareOfIncome": 29.8,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1408,
     "medianHomeValue": 362200,
-    "medianIncome": 68119
+    "medianIncome": 68119,
+    "medianRealEstateTaxes": 4418,
+    "meanCommuteMinutes": 25,
+    "rentBurdenedShare": 48,
+    "severelyRentBurdenedShare": 24.8,
+    "medianRentShareOfIncome": 29.2,
+    "avgHouseholdSize": 2.47
    }
   },
   {
@@ -8440,13 +9220,25 @@
     "acs": {
      "medianRent": 1139,
      "medianHomeValue": 306400,
-     "medianIncome": 78218
+     "medianIncome": 78218,
+     "medianRealEstateTaxes": 4420,
+     "meanCommuteMinutes": 22.7,
+     "rentBurdenedShare": 47.6,
+     "severelyRentBurdenedShare": 24.2,
+     "medianRentShareOfIncome": 28.9,
+     "avgHouseholdSize": 2.35
     }
    },
    "cityAcs": {
     "medianRent": 1059,
     "medianHomeValue": 184000,
-    "medianIncome": 54234
+    "medianIncome": 54234,
+    "medianRealEstateTaxes": 3668,
+    "meanCommuteMinutes": 22.4,
+    "rentBurdenedShare": 50.9,
+    "severelyRentBurdenedShare": 26.9,
+    "medianRentShareOfIncome": 30.5,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -8540,13 +9332,25 @@
     "acs": {
      "medianRent": 1573,
      "medianHomeValue": 418400,
-     "medianIncome": 100103
+     "medianIncome": 100103,
+     "medianRealEstateTaxes": 2878,
+     "meanCommuteMinutes": 26.8,
+     "rentBurdenedShare": 48.5,
+     "severelyRentBurdenedShare": 22.4,
+     "medianRentShareOfIncome": 29.3,
+     "avgHouseholdSize": 2.55
     }
    },
    "cityAcs": {
     "medianRent": 1572,
     "medianHomeValue": 415800,
-    "medianIncome": 85395
+    "medianIncome": 85395,
+    "medianRealEstateTaxes": 3048,
+    "meanCommuteMinutes": 23,
+    "rentBurdenedShare": 52.1,
+    "severelyRentBurdenedShare": 24.2,
+    "medianRentShareOfIncome": 30.9,
+    "avgHouseholdSize": 2.27
    }
   },
   {
@@ -8640,13 +9444,25 @@
     "acs": {
      "medianRent": 1124,
      "medianHomeValue": 230000,
-     "medianIncome": 72094
+     "medianIncome": 72094,
+     "medianRealEstateTaxes": 2157,
+     "meanCommuteMinutes": 23.4,
+     "rentBurdenedShare": 48.5,
+     "severelyRentBurdenedShare": 24.7,
+     "medianRentShareOfIncome": 29.4,
+     "avgHouseholdSize": 2.5
     }
    },
    "cityAcs": {
     "medianRent": 1130,
     "medianHomeValue": 231300,
-    "medianIncome": 68656
+    "medianIncome": 68656,
+    "medianRealEstateTaxes": 2311,
+    "meanCommuteMinutes": 22.2,
+    "rentBurdenedShare": 48.8,
+    "severelyRentBurdenedShare": 25.7,
+    "medianRentShareOfIncome": 29.5,
+    "avgHouseholdSize": 2.45
    }
   },
   {
@@ -8740,13 +9556,25 @@
     "acs": {
      "medianRent": 1116,
      "medianHomeValue": 248700,
-     "medianIncome": 73863
+     "medianIncome": 73863,
+     "medianRealEstateTaxes": 1991,
+     "meanCommuteMinutes": 24.1,
+     "rentBurdenedShare": 46.5,
+     "severelyRentBurdenedShare": 22.7,
+     "medianRentShareOfIncome": 28.6,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1120,
     "medianHomeValue": 233900,
-    "medianIncome": 66849
+    "medianIncome": 66849,
+    "medianRealEstateTaxes": 1989,
+    "meanCommuteMinutes": 22.5,
+    "rentBurdenedShare": 47.8,
+    "severelyRentBurdenedShare": 23.6,
+    "medianRentShareOfIncome": 29.1,
+    "avgHouseholdSize": 2.34
    }
   },
   {
@@ -8840,13 +9668,25 @@
     "acs": {
      "medianRent": 1447,
      "medianHomeValue": 353500,
-     "medianIncome": 86679
+     "medianIncome": 86679,
+     "medianRealEstateTaxes": 2532,
+     "meanCommuteMinutes": 25.4,
+     "rentBurdenedShare": 51.2,
+     "severelyRentBurdenedShare": 25.7,
+     "medianRentShareOfIncome": 30.6,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1372,
     "medianHomeValue": 353000,
-    "medianIncome": 64587
+    "medianIncome": 64587,
+    "medianRealEstateTaxes": 3150,
+    "meanCommuteMinutes": 21.7,
+    "rentBurdenedShare": 52,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 31.1,
+    "avgHouseholdSize": 2.1
    }
   },
   {
@@ -8940,13 +9780,25 @@
     "acs": {
      "medianRent": 1220,
      "medianHomeValue": 245900,
-     "medianIncome": 66401
+     "medianIncome": 66401,
+     "medianRealEstateTaxes": 1877,
+     "meanCommuteMinutes": 24.3,
+     "rentBurdenedShare": 53.3,
+     "severelyRentBurdenedShare": 28,
+     "medianRentShareOfIncome": 31.9,
+     "avgHouseholdSize": 2.53
     }
    },
    "cityAcs": {
     "medianRent": 1181,
     "medianHomeValue": 169000,
-    "medianIncome": 51736
+    "medianIncome": 51736,
+    "medianRealEstateTaxes": 1845,
+    "meanCommuteMinutes": 21.1,
+    "rentBurdenedShare": 55.7,
+    "severelyRentBurdenedShare": 29.6,
+    "medianRentShareOfIncome": 33.2,
+    "avgHouseholdSize": 2.39
    }
   },
   {
@@ -9040,13 +9892,25 @@
     "acs": {
      "medianRent": 1583,
      "medianHomeValue": 515400,
-     "medianIncome": 98083
+     "medianIncome": 98083,
+     "medianRealEstateTaxes": 2813,
+     "meanCommuteMinutes": 22.8,
+     "rentBurdenedShare": 48.5,
+     "severelyRentBurdenedShare": 22.1,
+     "medianRentShareOfIncome": 29.4,
+     "avgHouseholdSize": 2.8
     }
    },
    "cityAcs": {
     "medianRent": 1414,
     "medianHomeValue": 539500,
-    "medianIncome": 75090
+    "medianIncome": 75090,
+    "medianRealEstateTaxes": 2729,
+    "meanCommuteMinutes": 19.5,
+    "rentBurdenedShare": 51.1,
+    "severelyRentBurdenedShare": 23.5,
+    "medianRentShareOfIncome": 30.4,
+    "avgHouseholdSize": 2.14
    }
   },
   {
@@ -9140,13 +10004,25 @@
     "acs": {
      "medianRent": 1172,
      "medianHomeValue": 240200,
-     "medianIncome": 71498
+     "medianIncome": 71498,
+     "medianRealEstateTaxes": 1156,
+     "meanCommuteMinutes": 27,
+     "rentBurdenedShare": 51.1,
+     "severelyRentBurdenedShare": 26.2,
+     "medianRentShareOfIncome": 30.6,
+     "avgHouseholdSize": 2.48
     }
    },
    "cityAcs": {
     "medianRent": 1107,
     "medianHomeValue": 158800,
-    "medianIncome": 46051
+    "medianIncome": 46051,
+    "medianRealEstateTaxes": 997,
+    "meanCommuteMinutes": 20.8,
+    "rentBurdenedShare": 55.6,
+    "severelyRentBurdenedShare": 29.9,
+    "medianRentShareOfIncome": 32.9,
+    "avgHouseholdSize": 2.12
    }
   },
   {
@@ -9240,13 +10116,25 @@
     "acs": {
      "medianRent": 1392,
      "medianHomeValue": 389400,
-     "medianIncome": 74468
+     "medianIncome": 74468,
+     "medianRealEstateTaxes": 2844,
+     "meanCommuteMinutes": 24,
+     "rentBurdenedShare": 55.6,
+     "severelyRentBurdenedShare": 30.1,
+     "medianRentShareOfIncome": 33,
+     "avgHouseholdSize": 3.11
     }
    },
    "cityAcs": {
     "medianRent": 1421,
     "medianHomeValue": 374800,
-    "medianIncome": 70991
+    "medianIncome": 70991,
+    "medianRealEstateTaxes": 2723,
+    "meanCommuteMinutes": 22.4,
+    "rentBurdenedShare": 58,
+    "severelyRentBurdenedShare": 31.7,
+    "medianRentShareOfIncome": 34.1,
+    "avgHouseholdSize": 2.97
    }
   },
   {
@@ -9340,13 +10228,25 @@
     "acs": {
      "medianRent": 1202,
      "medianHomeValue": 285300,
-     "medianIncome": 82874
+     "medianIncome": 82874,
+     "medianRealEstateTaxes": 3047,
+     "meanCommuteMinutes": 22,
+     "rentBurdenedShare": 48.8,
+     "severelyRentBurdenedShare": 23.3,
+     "medianRentShareOfIncome": 29.5,
+     "avgHouseholdSize": 2.57
     }
    },
    "cityAcs": {
     "medianRent": 1266,
     "medianHomeValue": 244500,
-    "medianIncome": 69108
+    "medianIncome": 69108,
+    "medianRealEstateTaxes": 2493,
+    "meanCommuteMinutes": 19,
+    "rentBurdenedShare": 49.1,
+    "severelyRentBurdenedShare": 25.1,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.38
    }
   },
   {
@@ -9440,13 +10340,25 @@
     "acs": {
      "medianRent": 1416,
      "medianHomeValue": 333500,
-     "medianIncome": 95118
+     "medianIncome": 95118,
+     "medianRealEstateTaxes": 6436,
+     "meanCommuteMinutes": 24,
+     "rentBurdenedShare": 51.6,
+     "severelyRentBurdenedShare": 27,
+     "medianRentShareOfIncome": 30.9,
+     "avgHouseholdSize": 2.39
     }
    },
    "cityAcs": {
     "medianRent": 1269,
     "medianHomeValue": 228600,
-    "medianIncome": 46411
+    "medianIncome": 46411,
+    "medianRealEstateTaxes": 4603,
+    "meanCommuteMinutes": 23.1,
+    "rentBurdenedShare": 59.4,
+    "severelyRentBurdenedShare": 32.9,
+    "medianRentShareOfIncome": 35.7,
+    "avgHouseholdSize": 2.32
    }
   },
   {
@@ -9540,13 +10452,25 @@
     "acs": {
      "medianRent": 1057,
      "medianHomeValue": 226100,
-     "medianIncome": 72237
+     "medianIncome": 72237,
+     "medianRealEstateTaxes": 4528,
+     "meanCommuteMinutes": 21.5,
+     "rentBurdenedShare": 50.1,
+     "severelyRentBurdenedShare": 27.2,
+     "medianRentShareOfIncome": 30,
+     "avgHouseholdSize": 2.25
     }
    },
    "cityAcs": {
     "medianRent": 1046,
     "medianHomeValue": 164200,
-    "medianIncome": 50041
+    "medianIncome": 50041,
+    "medianRealEstateTaxes": 1622,
+    "meanCommuteMinutes": 19.9,
+    "rentBurdenedShare": 52.3,
+    "severelyRentBurdenedShare": 30.9,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.25
    }
   },
   {
@@ -9640,13 +10564,25 @@
     "acs": {
      "medianRent": 1212,
      "medianHomeValue": 319700,
-     "medianIncome": 70315
+     "medianIncome": 70315,
+     "medianRealEstateTaxes": 2272,
+     "meanCommuteMinutes": 24.3,
+     "rentBurdenedShare": 53.2,
+     "severelyRentBurdenedShare": 26.8,
+     "medianRentShareOfIncome": 31.8,
+     "avgHouseholdSize": 2.36
     }
    },
    "cityAcs": {
     "medianRent": 1145,
     "medianHomeValue": 266200,
-    "medianIncome": 57073
+    "medianIncome": 57073,
+    "medianRealEstateTaxes": 1786,
+    "meanCommuteMinutes": 21.9,
+    "rentBurdenedShare": 55.4,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 32.8,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -9740,13 +10676,25 @@
     "acs": {
      "medianRent": 1078,
      "medianHomeValue": 221700,
-     "medianIncome": 69359
+     "medianIncome": 69359,
+     "medianRealEstateTaxes": 1911,
+     "meanCommuteMinutes": 22.1,
+     "rentBurdenedShare": 45.3,
+     "severelyRentBurdenedShare": 21.5,
+     "medianRentShareOfIncome": 28.1,
+     "avgHouseholdSize": 2.51
     }
    },
    "cityAcs": {
     "medianRent": 1052,
     "medianHomeValue": 205300,
-    "medianIncome": 59838
+    "medianIncome": 59838,
+    "medianRealEstateTaxes": 2005,
+    "meanCommuteMinutes": 18.9,
+    "rentBurdenedShare": 47.8,
+    "severelyRentBurdenedShare": 23.7,
+    "medianRentShareOfIncome": 29,
+    "avgHouseholdSize": 2.34
    }
   },
   {
@@ -9840,13 +10788,25 @@
     "acs": {
      "medianRent": 1143,
      "medianHomeValue": 204600,
-     "medianIncome": 76284
+     "medianIncome": 76284,
+     "medianRealEstateTaxes": 5146,
+     "meanCommuteMinutes": 21,
+     "rentBurdenedShare": 50.5,
+     "severelyRentBurdenedShare": 26.6,
+     "medianRentShareOfIncome": 30.3,
+     "avgHouseholdSize": 2.28
     }
    },
    "cityAcs": {
     "medianRent": 1081,
     "medianHomeValue": 139600,
-    "medianIncome": 47213
+    "medianIncome": 47213,
+    "medianRealEstateTaxes": 3152,
+    "meanCommuteMinutes": 19.3,
+    "rentBurdenedShare": 53.3,
+    "severelyRentBurdenedShare": 30.7,
+    "medianRentShareOfIncome": 32,
+    "avgHouseholdSize": 2.14
    }
   },
   {
@@ -9940,13 +10900,25 @@
     "acs": {
      "medianRent": 1192,
      "medianHomeValue": 268600,
-     "medianIncome": 84829
+     "medianIncome": 84829,
+     "medianRealEstateTaxes": 4395,
+     "meanCommuteMinutes": 20.9,
+     "rentBurdenedShare": 47.7,
+     "severelyRentBurdenedShare": 22.9,
+     "medianRentShareOfIncome": 29,
+     "avgHouseholdSize": 2.48
     }
    },
    "cityAcs": {
     "medianRent": 1187,
     "medianHomeValue": 245500,
-    "medianIncome": 73201
+    "medianIncome": 73201,
+    "medianRealEstateTaxes": 4128,
+    "meanCommuteMinutes": 19.6,
+    "rentBurdenedShare": 50,
+    "severelyRentBurdenedShare": 25,
+    "medianRentShareOfIncome": 30,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -10040,13 +11012,25 @@
     "acs": {
      "medianRent": 2083,
      "medianHomeValue": 897500,
-     "medianIncome": 106195
+     "medianIncome": 106195,
+     "medianRealEstateTaxes": 2553,
+     "meanCommuteMinutes": 26.7,
+     "rentBurdenedShare": 57.7,
+     "severelyRentBurdenedShare": 28.9,
+     "medianRentShareOfIncome": 33.7,
+     "avgHouseholdSize": 2.85
     }
    },
    "cityAcs": {
     "medianRent": 1823,
     "medianHomeValue": 843400,
-    "medianIncome": 86504
+    "medianIncome": 86504,
+    "medianRealEstateTaxes": 2491,
+    "meanCommuteMinutes": 21.9,
+    "rentBurdenedShare": 54.8,
+    "severelyRentBurdenedShare": 28,
+    "medianRentShareOfIncome": 32.4,
+    "avgHouseholdSize": 2.45
    }
   },
   {
@@ -10140,13 +11124,25 @@
     "acs": {
      "medianRent": 1150,
      "medianHomeValue": 264600,
-     "medianIncome": 71240
+     "medianIncome": 71240,
+     "medianRealEstateTaxes": 1275,
+     "meanCommuteMinutes": 24.6,
+     "rentBurdenedShare": 50.7,
+     "severelyRentBurdenedShare": 24.8,
+     "medianRentShareOfIncome": 30.4,
+     "avgHouseholdSize": 2.44
     }
    },
    "cityAcs": {
     "medianRent": 1312,
     "medianHomeValue": 487500,
-    "medianIncome": 71472
+    "medianIncome": 71472,
+    "medianRealEstateTaxes": 2630,
+    "meanCommuteMinutes": 19,
+    "rentBurdenedShare": 50.2,
+    "severelyRentBurdenedShare": 21.5,
+    "medianRentShareOfIncome": 30.1,
+    "avgHouseholdSize": 1.95
    }
   },
   {
@@ -10240,13 +11236,25 @@
     "acs": {
      "medianRent": 1875,
      "medianHomeValue": 564500,
-     "medianIncome": 114565
+     "medianIncome": 114565,
+     "medianRealEstateTaxes": 9039,
+     "meanCommuteMinutes": 31,
+     "rentBurdenedShare": 54.8,
+     "severelyRentBurdenedShare": 28.6,
+     "medianRentShareOfIncome": 32.6,
+     "avgHouseholdSize": 2.65
     }
    },
    "cityAcs": {
     "medianRent": 1450,
     "medianHomeValue": 274900,
-    "medianIncome": 58685
+    "medianIncome": 58685,
+    "medianRealEstateTaxes": 6496,
+    "meanCommuteMinutes": 30.5,
+    "rentBurdenedShare": 59.5,
+    "severelyRentBurdenedShare": 32.6,
+    "medianRentShareOfIncome": 35.7,
+    "avgHouseholdSize": 2.57
    }
   },
   {
@@ -10340,13 +11348,25 @@
     "acs": {
      "medianRent": 1217,
      "medianHomeValue": 260200,
-     "medianIncome": 62655
+     "medianIncome": 62655,
+     "medianRealEstateTaxes": 1565,
+     "meanCommuteMinutes": 24.4,
+     "rentBurdenedShare": 57.5,
+     "severelyRentBurdenedShare": 33.2,
+     "medianRentShareOfIncome": 34.3,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1251,
     "medianHomeValue": 315700,
-    "medianIncome": 56631
+    "medianIncome": 56631,
+    "medianRealEstateTaxes": 2606,
+    "meanCommuteMinutes": 22.6,
+    "rentBurdenedShare": 59.8,
+    "severelyRentBurdenedShare": 35.4,
+    "medianRentShareOfIncome": 35.9,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -10440,13 +11460,25 @@
     "acs": {
      "medianRent": 1145,
      "medianHomeValue": 290200,
-     "medianIncome": 72422
+     "medianIncome": 72422,
+     "medianRealEstateTaxes": 1287,
+     "meanCommuteMinutes": 24.4,
+     "rentBurdenedShare": 47.3,
+     "severelyRentBurdenedShare": 22.5,
+     "medianRentShareOfIncome": 28.9,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1191,
     "medianHomeValue": 239700,
-    "medianIncome": 54039
+    "medianIncome": 54039,
+    "medianRealEstateTaxes": 1527,
+    "meanCommuteMinutes": 20.2,
+    "rentBurdenedShare": 53.8,
+    "severelyRentBurdenedShare": 26.5,
+    "medianRentShareOfIncome": 31.9,
+    "avgHouseholdSize": 2.14
    }
   },
   {
@@ -10540,13 +11572,25 @@
     "acs": {
      "medianRent": 1747,
      "medianHomeValue": 402200,
-     "medianIncome": 80859
+     "medianIncome": 80859,
+     "medianRealEstateTaxes": 3083,
+     "meanCommuteMinutes": 25.9,
+     "rentBurdenedShare": 59.9,
+     "severelyRentBurdenedShare": 30.8,
+     "medianRentShareOfIncome": 35.3,
+     "avgHouseholdSize": 2.25
     }
    },
    "cityAcs": {
     "medianRent": 1894,
     "medianHomeValue": 362500,
-    "medianIncome": 84049
+    "medianIncome": 84049,
+    "medianRealEstateTaxes": 3226,
+    "meanCommuteMinutes": 29.4,
+    "rentBurdenedShare": 59.4,
+    "severelyRentBurdenedShare": 23.2,
+    "medianRentShareOfIncome": 34.3,
+    "avgHouseholdSize": 2.45
    }
   },
   {
@@ -10640,13 +11684,25 @@
     "acs": {
      "medianRent": 1156,
      "medianHomeValue": 287800,
-     "medianIncome": 70783
+     "medianIncome": 70783,
+     "medianRealEstateTaxes": 2428,
+     "meanCommuteMinutes": 24.8,
+     "rentBurdenedShare": 51.9,
+     "severelyRentBurdenedShare": 27.6,
+     "medianRentShareOfIncome": 31.1,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1145,
     "medianHomeValue": 291500,
-    "medianIncome": 68317
+    "medianIncome": 68317,
+    "medianRealEstateTaxes": 2678,
+    "meanCommuteMinutes": 22.4,
+    "rentBurdenedShare": 52.4,
+    "severelyRentBurdenedShare": 28.4,
+    "medianRentShareOfIncome": 31.4,
+    "avgHouseholdSize": 2.27
    }
   },
   {
@@ -10740,13 +11796,25 @@
     "acs": {
      "medianRent": 1300,
      "medianHomeValue": 338300,
-     "medianIncome": 70210
+     "medianIncome": 70210,
+     "medianRealEstateTaxes": 2984,
+     "meanCommuteMinutes": 24.4,
+     "rentBurdenedShare": 56.4,
+     "severelyRentBurdenedShare": 29.8,
+     "medianRentShareOfIncome": 33.9,
+     "avgHouseholdSize": 3.12
     }
    },
    "cityAcs": {
     "medianRent": 1472,
     "medianHomeValue": 371700,
-    "medianIncome": 80540
+    "medianIncome": 80540,
+    "medianRealEstateTaxes": 3619,
+    "meanCommuteMinutes": 23.6,
+    "rentBurdenedShare": 56.8,
+    "severelyRentBurdenedShare": 29.7,
+    "medianRentShareOfIncome": 33.8,
+    "avgHouseholdSize": 3.14
    }
   },
   {
@@ -10840,13 +11908,25 @@
     "acs": {
      "medianRent": 957,
      "medianHomeValue": 140900,
-     "medianIncome": 54338
+     "medianIncome": 54338,
+     "medianRealEstateTaxes": 2279,
+     "meanCommuteMinutes": 22.5,
+     "rentBurdenedShare": 48.7,
+     "severelyRentBurdenedShare": 27.2,
+     "medianRentShareOfIncome": 29.3,
+     "avgHouseholdSize": 3.27
     }
    },
    "cityAcs": {
     "medianRent": 1049,
     "medianHomeValue": 190400,
-    "medianIncome": 61579
+    "medianIncome": 61579,
+    "medianRealEstateTaxes": 3287,
+    "meanCommuteMinutes": 21.9,
+    "rentBurdenedShare": 50.8,
+    "severelyRentBurdenedShare": 28.5,
+    "medianRentShareOfIncome": 30.5,
+    "avgHouseholdSize": 2.95
    }
   },
   {
@@ -10940,13 +12020,25 @@
     "acs": {
      "medianRent": 1280,
      "medianHomeValue": 285900,
-     "medianIncome": 88074
+     "medianIncome": 88074,
+     "medianRealEstateTaxes": 5125,
+     "meanCommuteMinutes": 23.5,
+     "rentBurdenedShare": 47,
+     "severelyRentBurdenedShare": 25.2,
+     "medianRentShareOfIncome": 28.7,
+     "avgHouseholdSize": 2.27
     }
    },
    "cityAcs": {
     "medianRent": 1216,
     "medianHomeValue": 234700,
-    "medianIncome": 61986
+    "medianIncome": 61986,
+    "medianRealEstateTaxes": 5091,
+    "meanCommuteMinutes": 20,
+    "rentBurdenedShare": 51.4,
+    "severelyRentBurdenedShare": 31.2,
+    "medianRentShareOfIncome": 30.8,
+    "avgHouseholdSize": 2
    }
   },
   {
@@ -11040,13 +12132,25 @@
     "acs": {
      "medianRent": 1365,
      "medianHomeValue": 300800,
-     "medianIncome": 84587
+     "medianIncome": 84587,
+     "medianRealEstateTaxes": 4868,
+     "meanCommuteMinutes": 27.5,
+     "rentBurdenedShare": 51.8,
+     "severelyRentBurdenedShare": 25.7,
+     "medianRentShareOfIncome": 31,
+     "avgHouseholdSize": 2.5
     }
    },
    "cityAcs": {
     "medianRent": 1317,
     "medianHomeValue": 206600,
-    "medianIncome": 55494
+    "medianIncome": 55494,
+    "medianRealEstateTaxes": 3829,
+    "meanCommuteMinutes": 24.6,
+    "rentBurdenedShare": 60.9,
+    "severelyRentBurdenedShare": 32.8,
+    "medianRentShareOfIncome": 35,
+    "avgHouseholdSize": 2.6
    }
   },
   {
@@ -11140,13 +12244,25 @@
     "acs": {
      "medianRent": 1135,
      "medianHomeValue": 241100,
-     "medianIncome": 69599
+     "medianIncome": 69599,
+     "medianRealEstateTaxes": 1357,
+     "meanCommuteMinutes": 27.2,
+     "rentBurdenedShare": 54.8,
+     "severelyRentBurdenedShare": 29.3,
+     "medianRentShareOfIncome": 32.7,
+     "avgHouseholdSize": 2.55
     }
    },
    "cityAcs": {
     "medianRent": 1067,
     "medianHomeValue": 234700,
-    "medianIncome": 49994
+    "medianIncome": 49994,
+    "medianRealEstateTaxes": 1459,
+    "meanCommuteMinutes": 21,
+    "rentBurdenedShare": 58.7,
+    "severelyRentBurdenedShare": 34.1,
+    "medianRentShareOfIncome": 35.4,
+    "avgHouseholdSize": 2.37
    }
   },
   {
@@ -11240,13 +12356,25 @@
     "acs": {
      "medianRent": 1426,
      "medianHomeValue": 423700,
-     "medianIncome": 95939
+     "medianIncome": 95939,
+     "medianRealEstateTaxes": 5438,
+     "meanCommuteMinutes": 29.2,
+     "rentBurdenedShare": 50.6,
+     "severelyRentBurdenedShare": 25,
+     "medianRentShareOfIncome": 30.3,
+     "avgHouseholdSize": 2.5
     }
    },
    "cityAcs": {
     "medianRent": 1487,
     "medianHomeValue": 374400,
-    "medianIncome": 70102
+    "medianIncome": 70102,
+    "medianRealEstateTaxes": 4733,
+    "meanCommuteMinutes": 24.1,
+    "rentBurdenedShare": 54.2,
+    "severelyRentBurdenedShare": 27.1,
+    "medianRentShareOfIncome": 32,
+    "avgHouseholdSize": 2.42
    }
   },
   {
@@ -11340,13 +12468,25 @@
     "acs": {
      "medianRent": 1079,
      "medianHomeValue": 180200,
-     "medianIncome": 59751
+     "medianIncome": 59751,
+     "medianRealEstateTaxes": 3650,
+     "meanCommuteMinutes": 24.1,
+     "rentBurdenedShare": 53.5,
+     "severelyRentBurdenedShare": 25.5,
+     "medianRentShareOfIncome": 31.9,
+     "avgHouseholdSize": 2.86
     }
    },
    "cityAcs": {
     "medianRent": 1073,
     "medianHomeValue": 184500,
-    "medianIncome": 59745
+    "medianIncome": 59745,
+    "medianRealEstateTaxes": 3760,
+    "meanCommuteMinutes": 23.4,
+    "rentBurdenedShare": 53.4,
+    "severelyRentBurdenedShare": 25.5,
+    "medianRentShareOfIncome": 31.8,
+    "avgHouseholdSize": 2.74
    }
   },
   {
@@ -11440,13 +12580,25 @@
     "acs": {
      "medianRent": 1193,
      "medianHomeValue": 232400,
-     "medianIncome": 68359
+     "medianIncome": 68359,
+     "medianRealEstateTaxes": 1293,
+     "meanCommuteMinutes": 25,
+     "rentBurdenedShare": 55.4,
+     "severelyRentBurdenedShare": 29.3,
+     "medianRentShareOfIncome": 32.8,
+     "avgHouseholdSize": 2.41
     }
    },
    "cityAcs": {
     "medianRent": 1204,
     "medianHomeValue": 264300,
-    "medianIncome": 55529
+    "medianIncome": 55529,
+    "medianRealEstateTaxes": 1700,
+    "meanCommuteMinutes": 17.7,
+    "rentBurdenedShare": 60,
+    "severelyRentBurdenedShare": 33.4,
+    "medianRentShareOfIncome": 36,
+    "avgHouseholdSize": 2.16
    }
   },
   {
@@ -11540,13 +12692,25 @@
     "acs": {
      "medianRent": 1605,
      "medianHomeValue": 377500,
-     "medianIncome": 85254
+     "medianIncome": 85254,
+     "medianRealEstateTaxes": 1731,
+     "meanCommuteMinutes": 27.7,
+     "rentBurdenedShare": 53.4,
+     "severelyRentBurdenedShare": 26.9,
+     "medianRentShareOfIncome": 31.9,
+     "avgHouseholdSize": 2.44
     }
    },
    "cityAcs": {
     "medianRent": 1722,
     "medianHomeValue": 509700,
-    "medianIncome": 92414
+    "medianIncome": 92414,
+    "medianRealEstateTaxes": 2214,
+    "meanCommuteMinutes": 24.2,
+    "rentBurdenedShare": 54.5,
+    "severelyRentBurdenedShare": 27.8,
+    "medianRentShareOfIncome": 32.7,
+    "avgHouseholdSize": 2.18
    }
   },
   {
@@ -11640,13 +12804,25 @@
     "acs": {
      "medianRent": 1712,
      "medianHomeValue": 362200,
-     "medianIncome": 76107
+     "medianIncome": 76107,
+     "medianRealEstateTaxes": 2858,
+     "meanCommuteMinutes": 29.4,
+     "rentBurdenedShare": 60,
+     "severelyRentBurdenedShare": 32.2,
+     "medianRentShareOfIncome": 35.1,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1858,
     "medianHomeValue": 373500,
-    "medianIncome": 78104
+    "medianIncome": 78104,
+    "medianRealEstateTaxes": 3176,
+    "meanCommuteMinutes": 29.9,
+    "rentBurdenedShare": 65.4,
+    "severelyRentBurdenedShare": 33.2,
+    "medianRentShareOfIncome": 37.2,
+    "avgHouseholdSize": 2.59
    }
   },
   {
@@ -11740,13 +12916,25 @@
     "acs": {
      "medianRent": 1363,
      "medianHomeValue": 266500,
-     "medianIncome": 65978
+     "medianIncome": 65978,
+     "medianRealEstateTaxes": 1933,
+     "meanCommuteMinutes": 30.5,
+     "rentBurdenedShare": 54.2,
+     "severelyRentBurdenedShare": 26.9,
+     "medianRentShareOfIncome": 32.3,
+     "avgHouseholdSize": 2.68
     }
    },
    "cityAcs": {
     "medianRent": 1395,
     "medianHomeValue": 249400,
-    "medianIncome": 64185
+    "medianIncome": 64185,
+    "medianRealEstateTaxes": 1819,
+    "meanCommuteMinutes": 23.1,
+    "rentBurdenedShare": 50.7,
+    "severelyRentBurdenedShare": 25.5,
+    "medianRentShareOfIncome": 30.4,
+    "avgHouseholdSize": 2.33
    }
   },
   {
@@ -11840,13 +13028,25 @@
     "acs": {
      "medianRent": 1487,
      "medianHomeValue": 468900,
-     "medianIncome": 85987
+     "medianIncome": 85987,
+     "medianRealEstateTaxes": 2415,
+     "meanCommuteMinutes": 22.9,
+     "rentBurdenedShare": 48.6,
+     "severelyRentBurdenedShare": 21.4,
+     "medianRentShareOfIncome": 29.4,
+     "avgHouseholdSize": 2.61
     }
    },
    "cityAcs": {
     "medianRent": 1446,
     "medianHomeValue": 484800,
-    "medianIncome": 83904
+    "medianIncome": 83904,
+    "medianRealEstateTaxes": 2883,
+    "meanCommuteMinutes": 18.9,
+    "rentBurdenedShare": 49,
+    "severelyRentBurdenedShare": 24.3,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.28
    }
   },
   {
@@ -11940,13 +13140,25 @@
     "acs": {
      "medianRent": 2317,
      "medianHomeValue": 822700,
-     "medianIncome": 109797
+     "medianIncome": 109797,
+     "medianRealEstateTaxes": 5574,
+     "meanCommuteMinutes": 25.6,
+     "rentBurdenedShare": 58.8,
+     "severelyRentBurdenedShare": 29.4,
+     "medianRentShareOfIncome": 34.3,
+     "avgHouseholdSize": 2.94
     }
    },
    "cityAcs": {
     "medianRent": 2032,
     "medianHomeValue": 652700,
-    "medianIncome": 96212
+    "medianIncome": 96212,
+    "medianRealEstateTaxes": 4485,
+    "meanCommuteMinutes": 25.3,
+    "rentBurdenedShare": 57.2,
+    "severelyRentBurdenedShare": 27.3,
+    "medianRentShareOfIncome": 34,
+    "avgHouseholdSize": 3.76
    }
   },
   {
@@ -12040,13 +13252,25 @@
     "acs": {
      "medianRent": 1039,
      "medianHomeValue": 201100,
-     "medianIncome": 71739
+     "medianIncome": 71739,
+     "medianRealEstateTaxes": 3133,
+     "meanCommuteMinutes": 22,
+     "rentBurdenedShare": 45.4,
+     "severelyRentBurdenedShare": 22.4,
+     "medianRentShareOfIncome": 28.1,
+     "avgHouseholdSize": 2.3
     }
    },
    "cityAcs": {
     "medianRent": 918,
     "medianHomeValue": 100600,
-    "medianIncome": 45247
+    "medianIncome": 45247,
+    "medianRealEstateTaxes": 1673,
+    "meanCommuteMinutes": 20.3,
+    "rentBurdenedShare": 53,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 31.7,
+    "avgHouseholdSize": 2.12
    }
   },
   {
@@ -12140,13 +13364,25 @@
     "acs": {
      "medianRent": 1734,
      "medianHomeValue": 530700,
-     "medianIncome": 92179
+     "medianIncome": 92179,
+     "medianRealEstateTaxes": 3960,
+     "meanCommuteMinutes": 34.1,
+     "rentBurdenedShare": 53.9,
+     "severelyRentBurdenedShare": 25.7,
+     "medianRentShareOfIncome": 31.9,
+     "avgHouseholdSize": 3.19
     }
    },
    "cityAcs": {
     "medianRent": 1577,
     "medianHomeValue": 440900,
-    "medianIncome": 79907
+    "medianIncome": 79907,
+    "medianRealEstateTaxes": 3174,
+    "meanCommuteMinutes": 31.7,
+    "rentBurdenedShare": 55.6,
+    "severelyRentBurdenedShare": 27.9,
+    "medianRentShareOfIncome": 33.1,
+    "avgHouseholdSize": 3.2
    }
   },
   {
@@ -12240,13 +13476,25 @@
     "acs": {
      "medianRent": 1093,
      "medianHomeValue": 231000,
-     "medianIncome": 65565
+     "medianIncome": 65565,
+     "medianRealEstateTaxes": 1777,
+     "meanCommuteMinutes": 23.2,
+     "rentBurdenedShare": 50.7,
+     "severelyRentBurdenedShare": 22.9,
+     "medianRentShareOfIncome": 30.4,
+     "avgHouseholdSize": 2.39
     }
    },
    "cityAcs": {
     "medianRent": 1172,
     "medianHomeValue": 244800,
-    "medianIncome": 61515
+    "medianIncome": 61515,
+    "medianRealEstateTaxes": 2286,
+    "meanCommuteMinutes": 21.7,
+    "rentBurdenedShare": 54.7,
+    "severelyRentBurdenedShare": 24.9,
+    "medianRentShareOfIncome": 32.4,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -12340,13 +13588,25 @@
     "acs": {
      "medianRent": 1699,
      "medianHomeValue": 461800,
-     "medianIncome": 90144
+     "medianIncome": 90144,
+     "medianRealEstateTaxes": 1863,
+     "meanCommuteMinutes": 23.7,
+     "rentBurdenedShare": 54.8,
+     "severelyRentBurdenedShare": 25.9,
+     "medianRentShareOfIncome": 32.3,
+     "avgHouseholdSize": 2.47
     }
    },
    "cityAcs": {
     "medianRent": 1648,
     "medianHomeValue": 452600,
-    "medianIncome": 84818
+    "medianIncome": 84818,
+    "medianRealEstateTaxes": 1765,
+    "meanCommuteMinutes": 22.7,
+    "rentBurdenedShare": 54.3,
+    "severelyRentBurdenedShare": 25.6,
+    "medianRentShareOfIncome": 32,
+    "avgHouseholdSize": 2.36
    }
   },
   {
@@ -12440,13 +13700,25 @@
     "acs": {
      "medianRent": 1055,
      "medianHomeValue": 214100,
-     "medianIncome": 67154
+     "medianIncome": 67154,
+     "medianRealEstateTaxes": 1401,
+     "meanCommuteMinutes": 23.4,
+     "rentBurdenedShare": 46,
+     "severelyRentBurdenedShare": 22.6,
+     "medianRentShareOfIncome": 28.3,
+     "avgHouseholdSize": 2.38
     }
    },
    "cityAcs": {
     "medianRent": 1106,
     "medianHomeValue": 236400,
-    "medianIncome": 63003
+    "medianIncome": 63003,
+    "medianRealEstateTaxes": 1902,
+    "meanCommuteMinutes": 18.5,
+    "rentBurdenedShare": 48.9,
+    "severelyRentBurdenedShare": 24.2,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -12540,13 +13812,25 @@
     "acs": {
      "medianRent": 1534,
      "medianHomeValue": 535500,
-     "medianIncome": 100704
+     "medianIncome": 100704,
+     "medianRealEstateTaxes": 2361,
+     "meanCommuteMinutes": 22.6,
+     "rentBurdenedShare": 45.1,
+     "severelyRentBurdenedShare": 20.7,
+     "medianRentShareOfIncome": 28.2,
+     "avgHouseholdSize": 3.39
     }
    },
    "cityAcs": {
     "medianRent": 1193,
     "medianHomeValue": 467200,
-    "medianIncome": 64171
+    "medianIncome": 64171,
+    "medianRealEstateTaxes": 2297,
+    "meanCommuteMinutes": 18.4,
+    "rentBurdenedShare": 49.7,
+    "severelyRentBurdenedShare": 25,
+    "medianRentShareOfIncome": 29.9,
+    "avgHouseholdSize": 3.02
    }
   },
   {
@@ -12640,13 +13924,25 @@
     "acs": {
      "medianRent": 1150,
      "medianHomeValue": 267400,
-     "medianIncome": 85890
+     "medianIncome": 85890,
+     "medianRealEstateTaxes": 4253,
+     "meanCommuteMinutes": 21,
+     "rentBurdenedShare": 44.5,
+     "severelyRentBurdenedShare": 19.2,
+     "medianRentShareOfIncome": 27.8,
+     "avgHouseholdSize": 2.44
     }
    },
    "cityAcs": {
     "medianRent": 1090,
     "medianHomeValue": 194700,
-    "medianIncome": 65932
+    "medianIncome": 65932,
+    "medianRealEstateTaxes": 3496,
+    "meanCommuteMinutes": 19.5,
+    "rentBurdenedShare": 48.8,
+    "severelyRentBurdenedShare": 22.1,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.3
    }
   },
   {
@@ -12740,13 +14036,25 @@
     "acs": {
      "medianRent": 1500,
      "medianHomeValue": 324300,
-     "medianIncome": 71277
+     "medianIncome": 71277,
+     "medianRealEstateTaxes": 2490,
+     "meanCommuteMinutes": 27.5,
+     "rentBurdenedShare": 58.3,
+     "severelyRentBurdenedShare": 29.8,
+     "medianRentShareOfIncome": 34.5,
+     "avgHouseholdSize": 2.34
     }
    },
    "cityAcs": {
     "medianRent": 1711,
     "medianHomeValue": 285400,
-    "medianIncome": 76924
+    "medianIncome": 76924,
+    "medianRealEstateTaxes": 1903,
+    "meanCommuteMinutes": 34,
+    "rentBurdenedShare": 53.4,
+    "severelyRentBurdenedShare": 25.6,
+    "medianRentShareOfIncome": 31.6,
+    "avgHouseholdSize": 2.88
    }
   },
   {
@@ -12808,13 +14116,25 @@
     "acs": {
      "medianRent": 1638,
      "medianHomeValue": 393600,
-     "medianIncome": 98233
+     "medianIncome": 98233,
+     "medianRealEstateTaxes": 8042,
+     "meanCommuteMinutes": 32.8,
+     "rentBurdenedShare": 55,
+     "severelyRentBurdenedShare": 29.8,
+     "medianRentShareOfIncome": 32.8,
+     "avgHouseholdSize": 2.64
     }
    },
    "cityAcs": {
     "medianRent": 1400,
     "medianHomeValue": 283700,
-    "medianIncome": 60741
+    "medianIncome": 60741,
+    "medianRealEstateTaxes": 5718,
+    "meanCommuteMinutes": 23.8,
+    "rentBurdenedShare": 60,
+    "severelyRentBurdenedShare": 33.3,
+    "medianRentShareOfIncome": 36.8,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -12908,13 +14228,25 @@
     "acs": {
      "medianRent": 1354,
      "medianHomeValue": 372400,
-     "medianIncome": 88804
+     "medianIncome": 88804,
+     "medianRealEstateTaxes": 5932,
+     "meanCommuteMinutes": 21.5,
+     "rentBurdenedShare": 46.6,
+     "severelyRentBurdenedShare": 22.5,
+     "medianRentShareOfIncome": 28.6,
+     "avgHouseholdSize": 2.23
     }
    },
    "cityAcs": {
     "medianRent": 1413,
     "medianHomeValue": 372900,
-    "medianIncome": 78050
+    "medianIncome": 78050,
+    "medianRealEstateTaxes": 6541,
+    "meanCommuteMinutes": 19.4,
+    "rentBurdenedShare": 50.2,
+    "severelyRentBurdenedShare": 26.1,
+    "medianRentShareOfIncome": 30.1,
+    "avgHouseholdSize": 2.06
    }
   },
   {
@@ -13008,13 +14340,25 @@
     "acs": {
      "medianRent": 1016,
      "medianHomeValue": 233300,
-     "medianIncome": 65975
+     "medianIncome": 65975,
+     "medianRealEstateTaxes": 1621,
+     "meanCommuteMinutes": 24.4,
+     "rentBurdenedShare": 47.4,
+     "severelyRentBurdenedShare": 23.1,
+     "medianRentShareOfIncome": 28.8,
+     "avgHouseholdSize": 2.4
     }
    },
    "cityAcs": {
     "medianRent": 1087,
     "medianHomeValue": 233800,
-    "medianIncome": 59268
+    "medianIncome": 59268,
+    "medianRealEstateTaxes": 2025,
+    "meanCommuteMinutes": 21.5,
+    "rentBurdenedShare": 50.7,
+    "severelyRentBurdenedShare": 26,
+    "medianRentShareOfIncome": 30.4,
+    "avgHouseholdSize": 2.35
    }
   },
   {
@@ -13108,13 +14452,25 @@
     "acs": {
      "medianRent": 1033,
      "medianHomeValue": 213000,
-     "medianIncome": 72371
+     "medianIncome": 72371,
+     "medianRealEstateTaxes": 3115,
+     "meanCommuteMinutes": 23.5,
+     "rentBurdenedShare": 49.6,
+     "severelyRentBurdenedShare": 26.5,
+     "medianRentShareOfIncome": 29.8,
+     "avgHouseholdSize": 2.31
     }
    },
    "cityAcs": {
     "medianRent": 955,
     "medianHomeValue": 122000,
-    "medianIncome": 48076
+    "medianIncome": 48076,
+    "medianRealEstateTaxes": 1950,
+    "meanCommuteMinutes": 22.2,
+    "rentBurdenedShare": 53.8,
+    "severelyRentBurdenedShare": 28.7,
+    "medianRentShareOfIncome": 31.7,
+    "avgHouseholdSize": 2.18
    }
   },
   {
@@ -13208,13 +14564,25 @@
     "acs": {
      "medianRent": 1500,
      "medianHomeValue": 471500,
-     "medianIncome": 101203
+     "medianIncome": 101203,
+     "medianRealEstateTaxes": 2629,
+     "meanCommuteMinutes": 23.1,
+     "rentBurdenedShare": 46.1,
+     "severelyRentBurdenedShare": 18.6,
+     "medianRentShareOfIncome": 28.6,
+     "avgHouseholdSize": 3.03
     }
    },
    "cityAcs": {
     "medianRent": 1216,
     "medianHomeValue": 355600,
-    "medianIncome": 72575
+    "medianIncome": 72575,
+    "medianRealEstateTaxes": 2326,
+    "meanCommuteMinutes": 22.5,
+    "rentBurdenedShare": 46.4,
+    "severelyRentBurdenedShare": 20.6,
+    "medianRentShareOfIncome": 28.5,
+    "avgHouseholdSize": 2.53
    }
   },
   {
@@ -13308,13 +14676,25 @@
     "acs": {
      "medianRent": 987,
      "medianHomeValue": 201200,
-     "medianIncome": 70655
+     "medianIncome": 70655,
+     "medianRealEstateTaxes": 2533,
+     "meanCommuteMinutes": 20,
+     "rentBurdenedShare": 43.6,
+     "severelyRentBurdenedShare": 20.9,
+     "medianRentShareOfIncome": 27.2,
+     "avgHouseholdSize": 2.51
     }
    },
    "cityAcs": {
     "medianRent": 975,
     "medianHomeValue": 190800,
-    "medianIncome": 64620
+    "medianIncome": 64620,
+    "medianRealEstateTaxes": 2233,
+    "meanCommuteMinutes": 18.4,
+    "rentBurdenedShare": 44.6,
+    "severelyRentBurdenedShare": 22.4,
+    "medianRentShareOfIncome": 27.5,
+    "avgHouseholdSize": 2.46
    }
   },
   {
@@ -13408,13 +14788,25 @@
     "acs": {
      "medianRent": 1556,
      "medianHomeValue": 339600,
-     "medianIncome": 78476
+     "medianIncome": 78476,
+     "medianRealEstateTaxes": 2311,
+     "meanCommuteMinutes": 25.4,
+     "rentBurdenedShare": 55.7,
+     "severelyRentBurdenedShare": 30.4,
+     "medianRentShareOfIncome": 33.3,
+     "avgHouseholdSize": 2.42
     }
    },
    "cityAcs": {
     "medianRent": 1601,
     "medianHomeValue": 283200,
-    "medianIncome": 72614
+    "medianIncome": 72614,
+    "medianRealEstateTaxes": 1726,
+    "meanCommuteMinutes": 27.8,
+    "rentBurdenedShare": 59.5,
+    "severelyRentBurdenedShare": 38.2,
+    "medianRentShareOfIncome": 37.6,
+    "avgHouseholdSize": 2.82
    }
   },
   {
@@ -13508,13 +14900,25 @@
     "acs": {
      "medianRent": 1077,
      "medianHomeValue": 187700,
-     "medianIncome": 75492
+     "medianIncome": 75492,
+     "medianRealEstateTaxes": 4565,
+     "meanCommuteMinutes": 21.4,
+     "rentBurdenedShare": 50.1,
+     "severelyRentBurdenedShare": 27.7,
+     "medianRentShareOfIncome": 30.1,
+     "avgHouseholdSize": 2.29
     }
    },
    "cityAcs": {
     "medianRent": 1039,
     "medianHomeValue": 138400,
-    "medianIncome": 47819
+    "medianIncome": 47819,
+    "medianRealEstateTaxes": 3210,
+    "meanCommuteMinutes": 18,
+    "rentBurdenedShare": 55.4,
+    "severelyRentBurdenedShare": 34.1,
+    "medianRentShareOfIncome": 32.9,
+    "avgHouseholdSize": 2.14
    }
   },
   {
@@ -13608,13 +15012,25 @@
     "acs": {
      "medianRent": 1120,
      "medianHomeValue": 226100,
-     "medianIncome": 69344
+     "medianIncome": 69344,
+     "medianRealEstateTaxes": 1399,
+     "meanCommuteMinutes": 23.9,
+     "rentBurdenedShare": 51.9,
+     "severelyRentBurdenedShare": 27.5,
+     "medianRentShareOfIncome": 31,
+     "avgHouseholdSize": 2.62
     }
    },
    "cityAcs": {
     "medianRent": 1142,
     "medianHomeValue": 178400,
-    "medianIncome": 55485
+    "medianIncome": 55485,
+    "medianRealEstateTaxes": 1520,
+    "meanCommuteMinutes": 21.1,
+    "rentBurdenedShare": 55.9,
+    "severelyRentBurdenedShare": 29.6,
+    "medianRentShareOfIncome": 32.9,
+    "avgHouseholdSize": 2.56
    }
   },
   {
@@ -13708,13 +15124,25 @@
     "acs": {
      "medianRent": 1466,
      "medianHomeValue": 396100,
-     "medianIncome": 83500
+     "medianIncome": 83500,
+     "medianRealEstateTaxes": 3048,
+     "meanCommuteMinutes": 24.1,
+     "rentBurdenedShare": 51,
+     "severelyRentBurdenedShare": 25.7,
+     "medianRentShareOfIncome": 30.5,
+     "avgHouseholdSize": 2.32
     }
    },
    "cityAcs": {
     "medianRent": 1508,
     "medianHomeValue": 392800,
-    "medianIncome": 81619
+    "medianIncome": 81619,
+    "medianRealEstateTaxes": 3263,
+    "meanCommuteMinutes": 22.3,
+    "rentBurdenedShare": 48.5,
+    "severelyRentBurdenedShare": 22.9,
+    "medianRentShareOfIncome": 29.4,
+    "avgHouseholdSize": 2.21
    }
   },
   {
@@ -13808,13 +15236,25 @@
     "acs": {
      "medianRent": 1212,
      "medianHomeValue": 253100,
-     "medianIncome": 80919
+     "medianIncome": 80919,
+     "medianRealEstateTaxes": 3190,
+     "meanCommuteMinutes": 22.5,
+     "rentBurdenedShare": 43.9,
+     "severelyRentBurdenedShare": 21.6,
+     "medianRentShareOfIncome": 27.5,
+     "avgHouseholdSize": 2.37
     }
    },
    "cityAcs": {
     "medianRent": 1062,
     "medianHomeValue": 124200,
-    "medianIncome": 48099
+    "medianIncome": 48099,
+    "medianRealEstateTaxes": 2370,
+    "meanCommuteMinutes": 20.1,
+    "rentBurdenedShare": 49,
+    "severelyRentBurdenedShare": 27.4,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.23
    }
   },
   {
@@ -13908,13 +15348,25 @@
     "acs": {
      "medianRent": 1072,
      "medianHomeValue": 200500,
-     "medianIncome": 61644
+     "medianIncome": 61644,
+     "medianRealEstateTaxes": 1426,
+     "meanCommuteMinutes": 25,
+     "rentBurdenedShare": 54.4,
+     "severelyRentBurdenedShare": 28,
+     "medianRentShareOfIncome": 32.3,
+     "avgHouseholdSize": 2.47
     }
    },
    "cityAcs": {
     "medianRent": 1055,
     "medianHomeValue": 111700,
-    "medianIncome": 42071
+    "medianIncome": 42071,
+    "medianRealEstateTaxes": 1352,
+    "meanCommuteMinutes": 19.9,
+    "rentBurdenedShare": 60.3,
+    "severelyRentBurdenedShare": 31.3,
+    "medianRentShareOfIncome": 35.9,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -14008,13 +15460,25 @@
     "acs": {
      "medianRent": 1157,
      "medianHomeValue": 307200,
-     "medianIncome": 81650
+     "medianIncome": 81650,
+     "medianRealEstateTaxes": 1665,
+     "meanCommuteMinutes": 21.6,
+     "rentBurdenedShare": 39.1,
+     "severelyRentBurdenedShare": 16.9,
+     "medianRentShareOfIncome": 25.2,
+     "avgHouseholdSize": 2.63
     }
    },
    "cityAcs": {
     "medianRent": 1065,
     "medianHomeValue": 349600,
-    "medianIncome": 62695
+    "medianIncome": 62695,
+    "medianRealEstateTaxes": 1946,
+    "meanCommuteMinutes": 18.5,
+    "rentBurdenedShare": 49.2,
+    "severelyRentBurdenedShare": 25.3,
+    "medianRentShareOfIncome": 29.6,
+    "avgHouseholdSize": 2.23
    }
   },
   {
@@ -14108,13 +15572,25 @@
     "acs": {
      "medianRent": 1264,
      "medianHomeValue": 405300,
-     "medianIncome": 77488
+     "medianIncome": 77488,
+     "medianRealEstateTaxes": 3309,
+     "meanCommuteMinutes": 22.9,
+     "rentBurdenedShare": 51.7,
+     "severelyRentBurdenedShare": 24.6,
+     "medianRentShareOfIncome": 30.9,
+     "avgHouseholdSize": 2.45
     }
    },
    "cityAcs": {
     "medianRent": 1215,
     "medianHomeValue": 363500,
-    "medianIncome": 70064
+    "medianIncome": 70064,
+    "medianRealEstateTaxes": 2947,
+    "meanCommuteMinutes": 20.6,
+    "rentBurdenedShare": 52.9,
+    "severelyRentBurdenedShare": 25.8,
+    "medianRentShareOfIncome": 31.6,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -14208,13 +15684,25 @@
     "acs": {
      "medianRent": 939,
      "medianHomeValue": 176300,
-     "medianIncome": 65486
+     "medianIncome": 65486,
+     "medianRealEstateTaxes": 2794,
+     "meanCommuteMinutes": 20.8,
+     "rentBurdenedShare": 44.2,
+     "severelyRentBurdenedShare": 23.3,
+     "medianRentShareOfIncome": 27.5,
+     "avgHouseholdSize": 2.31
     }
    },
    "cityAcs": {
     "medianRent": 901,
     "medianHomeValue": 114500,
-    "medianIncome": 49724
+    "medianIncome": 49724,
+    "medianRealEstateTaxes": 1849,
+    "meanCommuteMinutes": 19.8,
+    "rentBurdenedShare": 46.3,
+    "severelyRentBurdenedShare": 24.9,
+    "medianRentShareOfIncome": 28.4,
+    "avgHouseholdSize": 2.21
    }
   },
   {
@@ -14308,13 +15796,25 @@
     "acs": {
      "medianRent": 1163,
      "medianHomeValue": 272400,
-     "medianIncome": 72161
+     "medianIncome": 72161,
+     "medianRealEstateTaxes": 1707,
+     "meanCommuteMinutes": 24.1,
+     "rentBurdenedShare": 45,
+     "severelyRentBurdenedShare": 22,
+     "medianRentShareOfIncome": 28,
+     "avgHouseholdSize": 2.43
     }
    },
    "cityAcs": {
     "medianRent": 1256,
     "medianHomeValue": 283200,
-    "medianIncome": 64523
+    "medianIncome": 64523,
+    "medianRealEstateTaxes": 2265,
+    "meanCommuteMinutes": 18.5,
+    "rentBurdenedShare": 46.4,
+    "severelyRentBurdenedShare": 24.2,
+    "medianRentShareOfIncome": 28.6,
+    "avgHouseholdSize": 2.26
    }
   },
   {
@@ -14408,13 +15908,25 @@
     "acs": {
      "medianRent": 1525,
      "medianHomeValue": 353100,
-     "medianIncome": 88197
+     "medianIncome": 88197,
+     "medianRealEstateTaxes": 6759,
+     "meanCommuteMinutes": 23.5,
+     "rentBurdenedShare": 53.5,
+     "severelyRentBurdenedShare": 27.9,
+     "medianRentShareOfIncome": 31.9,
+     "avgHouseholdSize": 2.38
     }
    },
    "cityAcs": {
     "medianRent": 1488,
     "medianHomeValue": 287100,
-    "medianIncome": 56851
+    "medianIncome": 56851,
+    "medianRealEstateTaxes": 6430,
+    "meanCommuteMinutes": 21.5,
+    "rentBurdenedShare": 56.6,
+    "severelyRentBurdenedShare": 29.5,
+    "medianRentShareOfIncome": 33.5,
+    "avgHouseholdSize": 2.29
    }
   },
   {
@@ -14508,13 +16020,25 @@
     "acs": {
      "medianRent": 2023,
      "medianHomeValue": 646300,
-     "medianIncome": 115863
+     "medianIncome": 115863,
+     "medianRealEstateTaxes": 6883,
+     "meanCommuteMinutes": 30.3,
+     "rentBurdenedShare": 51.1,
+     "severelyRentBurdenedShare": 25.8,
+     "medianRentShareOfIncome": 30.6,
+     "avgHouseholdSize": 2.47
     }
    },
    "cityAcs": {
     "medianRent": 2787,
     "medianHomeValue": 1092100,
-    "medianIncome": 130748
+    "medianIncome": 130748,
+    "medianRealEstateTaxes": 4802,
+    "meanCommuteMinutes": 25.8,
+    "rentBurdenedShare": 45,
+    "severelyRentBurdenedShare": 21.2,
+    "medianRentShareOfIncome": 27.9,
+    "avgHouseholdSize": 2.05
    }
   },
   {
@@ -14608,13 +16132,25 @@
     "acs": {
      "medianRent": 1966,
      "medianHomeValue": 756300,
-     "medianIncome": 103994
+     "medianIncome": 103994,
+     "medianRealEstateTaxes": 3998,
+     "meanCommuteMinutes": 22.3,
+     "rentBurdenedShare": 59.9,
+     "severelyRentBurdenedShare": 33.9,
+     "medianRentShareOfIncome": 35,
+     "avgHouseholdSize": 2.3
     }
    },
    "cityAcs": {
     "medianRent": 2018,
     "medianHomeValue": 1039500,
-    "medianIncome": 87493
+    "medianIncome": 87493,
+    "medianRealEstateTaxes": 5322,
+    "meanCommuteMinutes": 18.1,
+    "rentBurdenedShare": 66.1,
+    "severelyRentBurdenedShare": 45.2,
+    "medianRentShareOfIncome": 44.1,
+    "avgHouseholdSize": 2.12
    }
   }
  ]

@@ -163,7 +163,7 @@ export function buildCityNarrative(city: City): NarrativeSection[] {
       id: "trend",
       heading: `How ${city.cityName}'s prices moved relative to the US`,
       paragraphs: [
-        `Between ${BASE_YEAR} and ${LATEST_RPP_YEAR} the metro's overall price level ${dir} relative to the national average, from ${m.rppHistory[String(BASE_YEAR)].all.toFixed(1)} to ${m.rpp.all.toFixed(1)}, while its rent level moved ${hch >= 0 ? "up" : "down"} ${Math.abs(hch).toFixed(1)} points${stateTrend}.`,
+        `Between ${BASE_YEAR} and ${LATEST_RPP_YEAR} the price level of the metro around ${city.cityName} ${dir} relative to the national average, from ${m.rppHistory[String(BASE_YEAR)].all.toFixed(1)} to ${m.rpp.all.toFixed(1)}, while its rent level moved ${hch >= 0 ? "up" : "down"} ${Math.abs(hch).toFixed(1)} points${stateTrend}.`,
         `Across the full BEA series back to ${years[0]}, the relative price level around ${city.cityName} was highest in ${peakYear} (${m.rppHistory[String(peakYear)].all.toFixed(1)}) and lowest in ${lowYear} (${m.rppHistory[String(lowYear)].all.toFixed(1)}).`
       ]
     });
@@ -301,6 +301,30 @@ export function buildStateNarrative(state: State): NarrativeSection[] {
       ]
     });
   }
+
+  // 6. Living costs beyond prices: rent burden, property taxes, commuting (Census ACS 2020-2024).
+  const a = state.acs;
+  const extra: string[] = [];
+  if (a.rentBurdenedShare != null && US_ACS.rentBurdenedShare != null) {
+    const bRank = rankBy(STATES, state, (s) => s.acs.rentBurdenedShare ?? 0);
+    extra.push(
+      `${a.rentBurdenedShare.toFixed(1)}% of ${state.name} renter households spend 30% or more of their income on rent, ${ordinal(bRank)} lowest of 51 (US: ${US_ACS.rentBurdenedShare.toFixed(1)}%), and ${(a.severelyRentBurdenedShare ?? 0).toFixed(1)}% spend half or more.`
+    );
+  }
+  if (a.medianRealEstateTaxes && a.medianHomeValue) {
+    const rate = (a.medianRealEstateTaxes / a.medianHomeValue) * 100;
+    const tRank = rankBy(STATES, state, (s) => (s.acs.medianRealEstateTaxes && s.acs.medianHomeValue ? s.acs.medianRealEstateTaxes / s.acs.medianHomeValue : 0));
+    extra.push(
+      `Homeowners report a median ${usd.format(a.medianRealEstateTaxes)} a year in real estate taxes, about ${rate.toFixed(2)}% of the median home value and the ${ordinal(tRank)} lowest ratio among the states and DC (US median: ${usd.format(US_ACS.medianRealEstateTaxes ?? 0)}).`
+    );
+  }
+  if (a.meanCommuteMinutes) {
+    const cRank = rankBy(STATES, state, (s) => s.acs.meanCommuteMinutes ?? 0);
+    extra.push(
+      `Workers who travel to a job average ${a.meanCommuteMinutes.toFixed(1)} minutes each way, the ${ordinal(cRank)} shortest commute of 51, or about ${Math.round((a.meanCommuteMinutes * 2 * 250) / 60)} hours over 250 workdays.`
+    );
+  }
+  if (extra.length) sections.push({ id: "daily", heading: "Rent burden, property taxes and commuting", paragraphs: extra });
 
   return sections;
 }

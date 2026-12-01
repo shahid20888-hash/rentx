@@ -148,6 +148,59 @@ function readAcs(table) {
 
 const ACS = { rent: readAcs("b25064"), homeValue: readAcs("b25077"), income: readAcs("b19013") };
 
+/** Multi-column ACS table: GEO_ID -> { B25070_E001: n, ... } (estimates only; suppressed cells dropped). */
+function readAcsCols(table) {
+  const lines = fs.readFileSync(raw("acs", `acsdt5y2024-${table}.psv`), "utf8").split(/\r?\n/);
+  const head = lines[0].split("|");
+  const map = new Map();
+  for (const line of lines.slice(1)) {
+    if (!line) continue;
+    const cells = line.split("|");
+    const row = {};
+    head.forEach((h, i) => {
+      if (/_E\d+$/.test(h)) {
+        const v = Number(cells[i]);
+        if (Number.isFinite(v) && v >= 0) row[h] = v;
+      }
+    });
+    map.set(cells[0], row);
+  }
+  return map;
+}
+
+// Extra ACS 5-year 2020-2024 tables (www2.census.gov table-based summary file):
+//   B25103 median real estate taxes paid, B08013 aggregate travel time to work, B08303 workers by travel time
+//   (total = workers who did not work from home), B25070 gross rent as a share of household income,
+//   B25071 median gross rent as a share of household income, B25010 average household size.
+const EXTRA = {
+  taxes: readAcsCols("b25103"),
+  travelAgg: readAcsCols("b08013"),
+  travelWorkers: readAcsCols("b08303"),
+  burden: readAcsCols("b25070"),
+  burdenMedian: readAcsCols("b25071"),
+  hhSize: readAcsCols("b25010")
+};
+
+function acsExtra(geoId) {
+  const tax = EXTRA.taxes.get(geoId)?.B25103_E001;
+  const agg = EXTRA.travelAgg.get(geoId)?.B08013_E001;
+  const workers = EXTRA.travelWorkers.get(geoId)?.B08303_E001;
+  const b = EXTRA.burden.get(geoId);
+  const computed = b && b.B25070_E001 - (b.B25070_E011 ?? 0);
+  const burdened = b ? (b.B25070_E007 ?? 0) + (b.B25070_E008 ?? 0) + (b.B25070_E009 ?? 0) + (b.B25070_E010 ?? 0) : 0;
+  const severe = b?.B25070_E010 ?? 0;
+  const median = EXTRA.burdenMedian.get(geoId)?.B25071_E001;
+  const size = EXTRA.hhSize.get(geoId)?.B25010_E001;
+  return {
+    medianRealEstateTaxes: tax > 0 ? tax : null,
+    meanCommuteMinutes: agg > 0 && workers > 0 ? round1(agg / workers) : null,
+    rentBurdenedShare: computed > 0 ? round1((burdened / computed) * 100) : null,
+    severelyRentBurdenedShare: computed > 0 ? round1((severe / computed) * 100) : null,
+    medianRentShareOfIncome: median > 0 ? median : null,
+    avgHouseholdSize: size > 0 ? size : null
+  };
+}
+
 function acsFor(geoId) {
   const rent = ACS.rent.get(geoId);
   const homeValue = ACS.homeValue.get(geoId);
@@ -156,7 +209,8 @@ function acsFor(geoId) {
   return {
     medianRent: rent.value,
     medianHomeValue: homeValue ? homeValue.value : null,
-    medianIncome: income.value
+    medianIncome: income.value,
+    ...acsExtra(geoId)
   };
 }
 
