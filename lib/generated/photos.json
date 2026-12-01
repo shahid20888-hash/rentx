@@ -1,0 +1,4215 @@
+{
+ "city-austin-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJYgCdAEDyWyK2tWwAP7T22HSbeJxIB3nP0m/B3UZ2Og2OVTPsjAE+59YEV0PCGq5Eslw43pcGRK6S0h3VyB4ex8kwAAA",
+  "alt": "Skyline of Austin, Texas",
+  "credit": "city-austin-tx-hero"
+ },
+ "city-new-york-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAgAA4BaJZgCdAClXyZG6oAA+E+oy/Vz/4cURwqJPJwELAXcqpTHrDUk6XvvbTUil0Fz2+xNaOSAA0zdNUXYAAA=",
+  "alt": "Skyline of New York, New York",
+  "credit": "city-new-york-ny-hero"
+ },
+ "city-los-angeles-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1028,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAA4BaJZgCdADdIYXKBQAA/tt3l5uF82RA9HnqFaNFHho0jIRYA1brhG2kvjn28cf3IM2KAVxrIZKNYl38hvF0c65Ce71n5WyEBry/2rwwAAA=",
+  "alt": "Skyline of Los Angeles, California",
+  "credit": "city-los-angeles-ca-hero"
+ },
+ "city-chicago-il-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 774,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAgAA4BaJZQCdAEWNMX42NNAAPz3adtk4hXUOLihre9zg0MCCJkWhH+6RZlwn//V5RFnSrJwof1bC26kGSbEAN+uSUAA",
+  "alt": "Skyline of Chicago, Illinois",
+  "credit": "city-chicago-il-hero"
+ },
+ "city-dallas-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 504,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAUAA4BaJZACdAEORnvAsAD+fW0T/xJAXJVmNyWfYoH/BG/8CMdhGtvnj3rCDT9A4yAA",
+  "alt": "Skyline of Dallas, Texas",
+  "credit": "city-dallas-tx-hero"
+ },
+ "city-houston-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 360,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAQAA4BaJYwCw7EPAKcF1AD6n+XhYpDiHZIapnf808WBfGPNnWn8zWAAAA==",
+  "alt": "Skyline of Houston, Texas",
+  "credit": "city-houston-tx-hero"
+ },
+ "city-miami-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 568,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAYAA4BaJagCdH8ADlPNKbAA/VB95oSrhCma1IoVlGn89hiWtP8zdYivrkh/YU5w3RX5arRAAA==",
+  "alt": "Skyline of Miami, Florida",
+  "credit": "city-miami-fl-hero"
+ },
+ "city-washington-dc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1042,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAoAA4BaJQBOiP/wPQnA8AD+sVKAHOqAbayR/aEmGOP4pc9UV9J7FJvfoyhi2QxBQ//wu+GAfAXAPgQoBAAA",
+  "alt": "Skyline of Washington, District of Columbia",
+  "credit": "city-washington-dc-hero"
+ },
+ "city-philadelphia-pa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 667,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAcAA4BaJQBOgCPSXXeCoIAA/qMMNnKfvrHNJiv47+mzqxMe5VcAMsok74OHFFOiZwAA",
+  "alt": "Skyline of Philadelphia, Pennsylvania",
+  "credit": "city-philadelphia-pa-hero"
+ },
+ "city-atlanta-ga-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJZgCdADiaFOMTyMAAAD+BRBo0JO2H7h8oSeycdzCj8fP40rj5+5EGbDNHCNYH/xXZByPAFgQktz/FHXmS4WBATimAq6Yp82G5h/PAAA=",
+  "alt": "Skyline of Atlanta, Georgia",
+  "credit": "city-atlanta-ga-hero"
+ },
+ "city-phoenix-az-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAA4BaJYwCdAEOtrYNYAD8+30XXfAvGZ1tH2dq/lvAr3+LEKUzYjSYrU3p8miNhZkJ106mbBB3KamZRLHsh2e6KQe5AAA=",
+  "alt": "Skyline of Phoenix, Arizona",
+  "credit": "city-phoenix-az-hero"
+ },
+ "city-boston-ma-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 320,
+  "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoQAAMAA4BaJQBWACKV/Z3DTAD+q0CG1Gcp+ekiqBw+pex7ZFAAAA==",
+  "alt": "Skyline of Boston, Massachusetts",
+  "credit": "city-boston-ma-hero"
+ },
+ "city-riverside-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAkAA4BaJQBOgCIBa1awBYAA/eHmm9P2LPweLdtwJb5TRKXhABWdXC11zu4AXKAAAA==",
+  "alt": "Skyline of Riverside, California",
+  "credit": "city-riverside-ca-hero"
+ },
+ "city-detroit-mi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 319,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAMAA4BaJZQC7AEPdqa0i0AA/sd/5s6AO3pHHvfIMjyHuMpUpQSZI+rsEW9o0wAAAA==",
+  "alt": "Skyline of Detroit, Michigan",
+  "credit": "city-detroit-mi-hero"
+ },
+ "city-san-francisco-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 667,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAcAA4BaJYwCdEf/gegOvWroAP1udXYfV4WjfN3kl2pCRzvZEwsM46/27QiLMgc+Uw7luszQgAAA",
+  "alt": "Skyline of San Francisco, California",
+  "credit": "city-san-francisco-ca-hero"
+ },
+ "city-seattle-wa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1047,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoAA4BaJZgCdAEO0B9HjIAA/tq+V+K1FRw1pxk8EbAr8zDoVpmwmRVncQpCzPvzebmcskIg+r696Mg4Cjsx9XXAsY2K2NnAAA==",
+  "alt": "Skyline of Seattle, Washington",
+  "credit": "city-seattle-wa-hero"
+ },
+ "city-minneapolis-mn-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 540,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAUAA4BaJYgCdAEO+Tj65QAA/trXL4klrbUSI3YEK2tZhBk3mVylPZd/t7FWer30+lTgUihU4gauKIAP4AAA",
+  "alt": "Skyline of Minneapolis, Minnesota",
+  "credit": "city-minneapolis-mn-hero"
+ },
+ "city-tampa-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 677,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAcAA4BaJZACdGuAAvfSTqH6gAD4MvlNx8RDoWu3FKSJSxIXHVUjE+of/BYjKAmJjnZik4Py7jD4XsGBQalHfgAAAA==",
+  "alt": "Skyline of Tampa, Florida",
+  "credit": "city-tampa-fl-hero"
+ },
+ "city-san-diego-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 393,
+  "blur": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAADQAQCdASoQAAQAA4BaJYwCdAEUoxtC8AD+72ax9GrzdDwybsDAAA==",
+  "alt": "Skyline of San Diego, California",
+  "credit": "city-san-diego-ca-hero"
+ },
+ "city-orlando-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 519,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAUAA4BaJYwC7AEVVymNYAD2KnB7LsVQtf8vnDSXNkNjOL6qYEriM+vgAA==",
+  "alt": "Lake Eola and downtown, Orlando, Florida",
+  "credit": "city-orlando-fl-hero"
+ },
+ "city-denver-co-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 960,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAoAA4BaJZACdGuAAt63GsmcAAD94wlwWwjr/fn7OBQ/9RC5DFkVARuzTT4exRZVmsFZgo6E7btGPC4zOEr/AAA=",
+  "alt": "Skyline of Denver, Colorado",
+  "credit": "city-denver-co-hero"
+ },
+ "city-baltimore-md-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 391,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAQAA4BaJYgCdAEOuwXvAAD+7vMAti+1sTlTevnXojhqcjERSu5RhZD9eWfsqgAAAA==",
+  "alt": "Skyline of Baltimore, Maryland",
+  "credit": "city-baltimore-md-hero"
+ },
+ "city-charlotte-nc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1011,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAoAA4BaJQBOgCGa/26IOAD+sef/RE/4qtVtGvFPfSrFcyRWldlR3NCAnj587tPy6JasT/U32zuJBFQkGUDkbrDyoJviv5hyD4EzhcPF7AAA",
+  "alt": "Skyline of Charlotte, North Carolina",
+  "credit": "city-charlotte-nc-hero"
+ },
+ "city-st-louis-mo-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAwAA4BaJbACdAB1UqqAAPpg3LaUQbSrQVdDZczr67Pj/U9cvEsSgj0SIe5l45eaj0QFUcAwCdXwXinQY1w/Mm84AA==",
+  "alt": "Skyline of St. Louis, Missouri",
+  "credit": "city-st-louis-mo-hero"
+ },
+ "city-san-antonio-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsAA4BaJZQAAudkEoVxIAD++G8zbs9FNS2aO9p1KnRst89zQo1FQIziKboEFoBrt0oAAAA=",
+  "alt": "Skyline of San Antonio, Texas",
+  "credit": "city-san-antonio-tx-hero"
+ },
+ "city-portland-or-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 427,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAQAA4BaJZQCdAEOczSzQADLT68T6GR8fZv/GThqLxhVxintmw/eB/BAAA==",
+  "alt": "Skyline of Portland, Oregon",
+  "credit": "city-portland-or-hero"
+ },
+ "city-pittsburgh-pa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 390,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAQAA4BaJYwCdAEPA6VjsAD98HKb8beaFLO2kOLDHcAPNzpwUPIMagczVgFoAAA=",
+  "alt": "Skyline of Pittsburgh, Pennsylvania",
+  "credit": "city-pittsburgh-pa-hero"
+ },
+ "city-sacramento-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 948,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAkAA4BaJbACdAEClonpMYAA/eMiYtbpLYIhRb4P3QbjgHQfhznwKtCKUA7na53HdNYTlGFeyL/nMVSWlmPlllPRJQebZzS8bF2wrTO50NAA",
+  "alt": "Skyline of Sacramento, California",
+  "credit": "city-sacramento-ca-hero"
+ },
+ "city-las-vegas-nv-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJYgCdAD0DArFbC/aAP70XyjahpSXxb0ltdltUmGaup1C5JEGM2jNDMadyIETWp5ZNgimmlWUiCQVET9GibRaMocxYdXAAAA=",
+  "alt": "Skyline of Las Vegas, Nevada",
+  "credit": "city-las-vegas-nv-hero"
+ },
+ "city-kansas-city-mo-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1064,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoQAAsAA4BaJYwCdABVCAAA3IeNvX394QrAkPgwSrGnTTsnKSxjeFxIqDPHBWXwGN6Vh44lOifAAA==",
+  "alt": "Skyline of Kansas City, Missouri",
+  "credit": "city-kansas-city-mo-hero"
+ },
+ "city-cincinnati-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJZACdAEQMyRBYDAA/lnqMv6jn4br7qWvBBYc8/zGYCaVbr13nYNru6tSyRnNCma5XnMqZehWLs6XlTTD9EKGasAAAA==",
+  "alt": "Skyline of Cincinnati, Ohio",
+  "credit": "city-cincinnati-oh-hero"
+ },
+ "city-columbus-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1093,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJQBOgB8vgGwJYAD+6DxeKZU4SfA2FZ36B49LO1dSlbEOnQ9bAUz9kJlpbnk1V2WPd6i+Wm8dY57SUjShZ1ZIGoPwFpAA",
+  "alt": "Skyline of Columbus, Ohio",
+  "credit": "city-columbus-oh-hero"
+ },
+ "city-indianapolis-in-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAwAA4BaJbACdAEeZ289lAagAAD+wdhX14bTv6MkEEyJoU60JjuxTq5hb2OTwlnD4s8Ue1LkyLXrD2QbzTqgx4CMqQgJI1tpAAWe1J6Pc1sWZ944HAAA",
+  "alt": "Skyline of Indianapolis, Indiana",
+  "credit": "city-indianapolis-in-hero"
+ },
+ "city-cleveland-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 919,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAkAA4BaJQBOiP/wPVk3o99QAPfftftCwLsT+Fv0gxmolu0yJGwwXiHNeOk6gWZCQIAA",
+  "alt": "Skyline of Cleveland, Ohio",
+  "credit": "city-cleveland-oh-hero"
+ },
+ "city-nashville-tn-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1000,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAoAA4BaJYwCdADW9Fh3MIAA/HkS2z/mhJGptPS3oDg1MMsvpoTchwJaxnlbEjEW+H8Av5kr1Der08AAAA==",
+  "alt": "Skyline of Nashville, Tennessee",
+  "credit": "city-nashville-tn-hero"
+ },
+ "city-san-jose-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 829,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAgAA4BaJQBOgCHXdAv1QAD+BZjvyuYK0oD4Ayx6EsER09g/vCQ+33IPPgUhc4VqwAAA",
+  "alt": "Skyline of San Jose, California",
+  "credit": "city-san-jose-ca-hero"
+ },
+ "city-virginia-beach-va-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1086,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAsAA4BaJQBOj+ADCJGGSMgbsAD+6ydlLg95JX0ljWXGBWkK0v5/LOLMwrgcTBteU28UIfF7Q0/r1Fr1VKUFbaHuNzYHTvEBo/4pIzdsgAAA",
+  "alt": "The oceanfront, Virginia Beach, Virginia",
+  "credit": "city-virginia-beach-va-hero"
+ },
+ "city-jacksonville-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 378,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAQAA4BaJQBOgCHgJ+XkAAD6np+4pNkohialaa3wjXB7HrF9BhcSYwXdFQ2SvGAAAA==",
+  "alt": "Skyline of Jacksonville, Florida",
+  "credit": "city-jacksonville-fl-hero"
+ },
+ "city-providence-ri-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAwAA4BaJZACdAEe1545x5wA/rQSUH5fynzSAHkWVPiljJ656Yh52XPr/32/1QSltIWfyAA=",
+  "alt": "Skyline of Providence, Rhode Island",
+  "credit": "city-providence-ri-hero"
+ },
+ "city-milwaukee-wi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJYwCdAENk0qoAAD+7/HAsujnpAvlUg33PLIdSwzas+u0P3fVw/fzdmtv5Smu2+n+Usdc6VjroWtqMQAAAA==",
+  "alt": "Skyline of Milwaukee, Wisconsin",
+  "credit": "city-milwaukee-wi-hero"
+ },
+ "city-raleigh-nc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 892,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAkAA4BaJYwCdAEN0rBusMAA+UFAtLhn/S2S2xzlRCH5eDi/oBusocea2maDUosaVnoe9iJiQAAA",
+  "alt": "Downtown, Raleigh, North Carolina",
+  "credit": "city-raleigh-nc-hero"
+ },
+ "city-oklahoma-city-ok-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 904,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAkAA4BaJYwCdAD0n/oytAAA/vCl2RhYGWaASNSH/V4pUN7qKyb8aFOLP6vHJ3vJEAuRTef6VUMwOoFZDaO029F2JTzXH9btWLXBoAA=",
+  "alt": "Skyline of Oklahoma City, Oklahoma",
+  "credit": "city-oklahoma-city-ok-hero"
+ },
+ "city-richmond-va-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 834,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAgAA4BaJQBOjXAASCAht+AA2/FNBH5kcugD0TSIUx627CbAGPNe5VILiUZG//3lsj6MIPBALLA5rUAAAA==",
+  "alt": "Skyline of Richmond, Virginia",
+  "credit": "city-richmond-va-hero"
+ },
+ "city-louisville-ky-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsAA4BaJZACdAELZE/TUe1QAP74aVmzVabfSuF78+kuN8WEMbH4VLlPaVzxuS7bpszrc8Ykxjkl3yAAAA==",
+  "alt": "Skyline of Louisville, Kentucky",
+  "credit": "city-louisville-ky-hero"
+ },
+ "city-memphis-tn-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1064,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJaACdACoNIh/zoAA/N3cbdvG/eTYcoXRdE5Ltks5+DMYN1dDCDaNNyIWATegtk/5IbZDcnIgsqq/6OKX8UGSzgAAAA==",
+  "alt": "Skyline of Memphis, Tennessee",
+  "credit": "city-memphis-tn-hero"
+ },
+ "city-salt-lake-city-ut-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 521,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAUAA4BaJQBOgCHf6giaAADiB8EDtfG3uWfu4X5HIyO54d/ZlTdKuIAAAA==",
+  "alt": "Skyline of Salt Lake City, Utah",
+  "credit": "city-salt-lake-city-ut-hero"
+ },
+ "city-fresno-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkAA4BaJQBOgCGrFadOAAD+D92LIBGNOzNFpBbGE8oH97NT+GXfe1vJ6EWd0LLxBTAA",
+  "alt": "Downtown, Fresno, California",
+  "credit": "city-fresno-ca-hero"
+ },
+ "city-birmingham-al-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1069,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJbACdIExF/9TZ3OoAP616CgUeKBa9m6Xd6hTEXr80aC23AmFCx5tVmGchbVAOYakr+qSQvS9HPQAc2jiqpiqG2HU/rruwAAAAA==",
+  "alt": "Skyline of Birmingham, Alabama",
+  "credit": "city-birmingham-al-hero"
+ },
+ "city-grand-rapids-mi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 432,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAQAA4BaJQBOgCIClYmpOAD947EPhF1kTfXcxKYKyvFDtcBuOYL/JmZIAA==",
+  "alt": "Skyline of Grand Rapids, Michigan",
+  "credit": "city-grand-rapids-mi-hero"
+ },
+ "city-hartford-ct-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAwAA4BaJYgCdGuAD0PtVRFXdkAA/rQTFQJIOtz/WxHaCGM5eP8ZY/sWU7IqH5XXAGu9UBi3BCPL9T5UYqb8SxkzwTcVRckmcyzfBNA2Fe+YAAA=",
+  "alt": "Skyline of Hartford, Connecticut",
+  "credit": "city-hartford-ct-hero"
+ },
+ "city-tucson-az-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJaACdAD6yLreNQAA/NdjXvLYK8kZuMk7/9VzEIQsPhoh0fXFlRgSslTo1xzEYbc0tGR0xnrghTSvFsEc82eCKIc4f14cN49WQE+kroDWNpQ3AAA=",
+  "alt": "Skyline of Tucson, Arizona",
+  "credit": "city-tucson-az-hero"
+ },
+ "city-buffalo-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAsAA4BaJQBOgCPw5WLddIAAAP5ZuV6pdDtVcDK+pvJqvVhOgpZNEpiFLZRtdLWQ3JvwAAA=",
+  "alt": "Skyline of Buffalo, New York",
+  "credit": "city-buffalo-ny-hero"
+ },
+ "city-rochester-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAwAA4BaJQBOgCHYLj+W6AD+7Z3FrXWF73GEXN1Bfoct5TFFBoOPLgIlDnPGYW9p5p4n5amDjpDaBXarYWqj/wiN1KmXgpAAAA==",
+  "alt": "Skyline of Rochester, New York",
+  "credit": "city-rochester-ny-hero"
+ },
+ "city-tulsa-ok-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJZACdAC3dSCfaAAA/mYtLr/cAlZ7CEaK95XWXubtSBLdL63YqsnDA8FoaRO5jeupLaBdM0E/1OBbJkg2SOv0AAA=",
+  "alt": "Skyline of Tulsa, Oklahoma",
+  "credit": "city-tulsa-ok-hero"
+ },
+ "city-honolulu-hi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJQBOgCIjm42zffAA/vOafn3C2PI5MMqbT8yzJcSwZwmC9ZdbmfLyLO7OT0pgAAA=",
+  "alt": "Skyline of Honolulu, Hawaii",
+  "credit": "city-honolulu-hi-hero"
+ },
+ "city-omaha-ne-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1214,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJZACdAYsjySOSZ0oAP7tlvvfGAYbduEgDaFnJlY3N6M0x/PxzwCCEwc72c37BH94oK4AVWuw1sSyaxDW3WpPYmpsIAAA",
+  "alt": "Skyline of Omaha, Nebraska",
+  "credit": "city-omaha-ne-hero"
+ },
+ "city-greenville-sc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1119,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbACdAEOOoSviAAA8XUa2pdCwoGq3OJ1XDdpFNjsaEBAM/VR4V6rA8rqd7otBUfkQ/fKmlonxQfQ62p2C5ZM5cAAAA==",
+  "alt": "Skyline of Greenville, South Carolina",
+  "credit": "city-greenville-sc-hero"
+ },
+ "city-bridgeport-ct-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 961,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAoAA4BaJbACdAD0FsKUyAD8jIl1DXs8lUjV3cUFfy1dZ9uAuzjbjz754ucUb9y1clSqMaqFmO6+OYAAAA==",
+  "alt": "Skyline of Bridgeport, Connecticut",
+  "credit": "city-bridgeport-ct-hero"
+ },
+ "city-new-orleans-la-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1051,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAoAA4BaJZACdAEDpTbSdcEJgAD89yeB+o9pTcXTPPEe9cmfRj3uQ1HgMR9qqnoqJ1tc+apfMARlHoPXvrlZhPLakw3D36Yk8crCS5W/2OSgsAA=",
+  "alt": "The French Quarter, New Orleans, Louisiana",
+  "credit": "city-new-orleans-la-hero"
+ },
+ "city-knoxville-tn-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJQBOgCHhGSl0ACH8AAD+9AMLAsFpjSUZVVfb+YY6iTemVAqWITHtTvyAi7lEOoCUJ0qxK2/7Y+OcEEHVdk90AAA=",
+  "alt": "Skyline of Knoxville, Tennessee",
+  "credit": "city-knoxville-tn-hero"
+ },
+ "city-albuquerque-nm-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAkAA4BaJQBOjXAAWHtdsfQDZADJddIQT9ddJm/cx4EFP3jpIBwDwbnPa/UfceTaBVd2ioxjh1QjltOUOAAA",
+  "alt": "Skyline of Albuquerque, New Mexico",
+  "credit": "city-albuquerque-nm-hero"
+ },
+ "city-bakersfield-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 363,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoQAAQAA4BaJQAAQ/VWExwA/f0+eXRwMCAyh71sHkKSYpPU75crgJK9ErUM9hFWOcFQJCb4HFAAAA==",
+  "alt": "Skyline of Bakersfield, California",
+  "credit": "city-bakersfield-ca-hero"
+ },
+ "city-mcallen-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAkAA4BaJQBOgCHcVnguAAD+sFS0SpVUgKTYDZaFLVDv0kzTOMgyFN/wwfq/cfiFC+OAAAA=",
+  "alt": "Skyline of McAllen, Texas",
+  "credit": "city-mcallen-tx-hero"
+ },
+ "city-north-port-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1063,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJZAC7AClIMACgAD+gNmH18KpHQ2BXCKjA3k0l/FIWl4SCNNIiOnkeVg/AAAA",
+  "alt": "Skyline of North Port, Florida",
+  "credit": "city-north-port-fl-hero"
+ },
+ "city-albany-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAwAA4BaJZQC7ADwhHnWXAAA/ursoxpcHM6cdODh9sSt5yHbRw9uLmCeX+2bXDvzwhEEP2aNqUA76iRoAA==",
+  "alt": "Skyline of Albany, New York",
+  "credit": "city-albany-ny-hero"
+ },
+ "city-allentown-pa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 899,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAkAA4BaJYwAAubQu4WAAP7u83QHdeA5ilcDgaU0/Afhf5FrudYXxsqMe+rwNxpXyIZsnqwAAA==",
+  "alt": "Skyline of Allentown, Pennsylvania",
+  "credit": "city-allentown-pa-hero"
+ },
+ "city-baton-rouge-la-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 935,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJZQCdAEQTRhAEwAA/phAyXo2tuPmTo6KISFBtQSlYRgplgOVkb1duDJgIIL9MnfECw1QTXyAAA==",
+  "alt": "Skyline of Baton Rouge, Louisiana",
+  "credit": "city-baton-rouge-la-hero"
+ },
+ "city-charleston-sc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkAA4BaJagCdAD2A+ywAAD+kSnR8C0Qfx5v3PtCfeMOEuHUqZVJWRu99P3+M0AAAA==",
+  "alt": "The Ravenel Bridge, Charleston, South Carolina",
+  "credit": "city-charleston-sc-hero"
+ },
+ "city-columbia-sc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJagCdAEPABoLOayHAAD+9hEWNIhyw9HfZlwPPbhMahxnNY4EMbRF3uIxYkxpk349FnIdgEhRMqyB7pusi5d6+VeUOQqDHDG3XFzREggAAA==",
+  "alt": "Skyline of Columbia, South Carolina",
+  "credit": "city-columbia-sc-hero"
+ },
+ "city-worcester-ma-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAsAA4BaJZQCw7ELhUa4R0/wAAD+5ytxWwVbQotjJ2dQzFusw49gkgMjUw5QRFByw1G9+y76ByruR2j6wseLhQaNAAAA",
+  "alt": "Skyline of Worcester, Massachusetts",
+  "credit": "city-worcester-ma-hero"
+ },
+ "city-el-paso-tx-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 801,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAgAA4BaJYgCdGuAAop4O7xxXAD+c0MZiSDA6/utRkTJlT7+TYhaUoqyBgjgxu/IaJ+PPIkceH1DwPsC9VMcAAA=",
+  "alt": "Skyline of El Paso, Texas",
+  "credit": "city-el-paso-tx-hero"
+ },
+ "city-cape-coral-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAwAA4BaJYgCdAEDn3LxsFwA/sjpeFDwLb2gse92gKcvSwIsBUOk4O7xPK3WdDtBGWlAXY8hiFDCKfAAAA==",
+  "alt": "Cape Coral, Cape Coral, Florida",
+  "credit": "city-cape-coral-fl-hero"
+ },
+ "city-lakeland-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAgCdASoQAAkAA4BaJZACdH8IwBb/4HsfZkwJhgD+qhw/9sg4pJSEjHnlVFuCZyEFhKiBQD7K1ohEgcrxD2mLy2OAAjHoAAA=",
+  "alt": "Skyline of Lakeland, Florida",
+  "credit": "city-lakeland-fl-hero"
+ },
+ "city-boise-id-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 353,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAQAA4BaJQBOgCKUZBxzoAD6n62zrE1FQyzc76F4s4ZFzhRpQY3x4+UnNFDomAAAAA==",
+  "alt": "Skyline of Boise, Idaho",
+  "credit": "city-boise-id-hero"
+ },
+ "city-oxnard-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 603,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAYAA4BaJYwCdADdYyme1QAA/mTcswetndfzcTU8cl/jKXNFxG+i0PRM47CjGnWLgAAA",
+  "alt": "Channel Islands Harbor, Oxnard, California",
+  "credit": "city-oxnard-ca-hero"
+ },
+ "city-dayton-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAgAA4BaJagCdAEPNhSc2AAA/lv/VpOkMgoqGltkGABxeCInOEv55GrwBM7P1Y8nyC5V86jhT/VK9XIOS4cAAAA=",
+  "alt": "Skyline of Dayton, Ohio",
+  "credit": "city-dayton-oh-hero"
+ },
+ "city-greensboro-nc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 564,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAYAA4BaJQBOgBL1HPQAAPyuAfj/tTYuOr6Tk9hVHSKvMDJ/cyIIB4uHjShkAAA=",
+  "alt": "Downtown, Greensboro, North Carolina",
+  "credit": "city-greensboro-nc-hero"
+ },
+ "city-stockton-ca-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 987,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAoAA4BaJQBOj+ADBmF/JjiYAP5b2FSNtNXRBQMFQ+TI6T/lvfgpTInSsyc5yv/xT0VuRLnhVHKq7Ng4AA==",
+  "alt": "Skyline of Stockton, California",
+  "credit": "city-stockton-ca-hero"
+ },
+ "city-colorado-springs-co-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 887,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAkAA4BaJQBdgB6tzrWRAAD+1h6fblBvcqi6KMQVtx5CICd8gaZnFGvU7d9hubCHIWg3m11viZj+FgA=",
+  "alt": "Skyline of Colorado Springs, Colorado",
+  "credit": "city-colorado-springs-co-hero"
+ },
+ "city-little-rock-ar-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJZgCdAEfnLaltPUAAP6XkO5B2bdroDvbm+a22JdJOgblnBXL5fuBiVhzxQ+/YWiUvF0tn4OOlO9ca/2W6SeEMKMgh0AA",
+  "alt": "Skyline of Little Rock, Arkansas",
+  "credit": "city-little-rock-ar-hero"
+ },
+ "city-provo-ut-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJZQCdAEObiy76rAAAP5b/6aHelvYLAdLo7lqjETKs/mp//yA3d5BBlPXebEpIddwgNxv6UMG3F4WiJhD36cF82JhlPfscCIyAAAA",
+  "alt": "Skyline of Provo, Utah",
+  "credit": "city-provo-ut-hero"
+ },
+ "city-des-moines-ia-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1068,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoQAAsAA4BaJYwC7AEQ5X603vEW66AA/vYjfjlal/3DVrdY2hrYPtyoYMuEo1oZSEXdoXepDizXBuY+ghCZXhjZfF44fQPZgJ8tvXD4rtoAAA==",
+  "alt": "Skyline of Des Moines, Iowa",
+  "credit": "city-des-moines-ia-hero"
+ },
+ "city-poughkeepsie-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJZACdAEPQ1kOGAAA/dgaD+n2AZb22HDXv6Un7/OAl8xayUhc8xc2zc9qSLrNIBYY5Wo5SeOgAA==",
+  "alt": "Skyline of Poughkeepsie, New York",
+  "credit": "city-poughkeepsie-ny-hero"
+ },
+ "city-winston-salem-nc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 873,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAkAA4BaJZACdGuAAfPRq6/sAAD+VPyEVrCuQgMycwUTX6ZOB7KOs3OUfkk9U3sxPzjtliU0RZeJSTaGHqHm/VgAAA==",
+  "alt": "Skyline of Winston-Salem, North Carolina",
+  "credit": "city-winston-salem-nc-hero"
+ },
+ "city-madison-wi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAgCdASoQAAwAA4BaJbACdH8G6A5/8Dz/MrAA/tQaKVPDU5NWdg1xjQzRYJU7fk8GLCMhr3fPsRcVCgfnnN0HoAA=",
+  "alt": "Skyline of Madison, Wisconsin",
+  "credit": "city-madison-wi-hero"
+ },
+ "city-deltona-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABQAQCdASoQAAwAA4BaJQAAQTiAAP6sIlcnd2mHW8a1XyG3MLz7HAHBNYQ6jxy4kcfBpMjt7r/XuvcopzAAAA==",
+  "alt": "Deltona, Deltona, Florida",
+  "credit": "city-deltona-fl-hero"
+ },
+ "city-akron-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAkAA4BaJQBOkCYivf7iHfQAAPyO72dLzuY1zTfqFmeNjBKA2zH3dzsytV1mnlg89wSioEnb3wmLq5/AG3X7B5NqLqTUROdoITYWFmAQ8AAA",
+  "alt": "Skyline of Akron, Ohio",
+  "credit": "city-akron-oh-hero"
+ },
+ "city-ogden-ut-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 981,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAoAA4BaJQBOgB9AwQwAAPcevabhatbo9Hi2Mq8FBVJID64SbFBDVpLFr8nTgAA=",
+  "alt": "Ogden below the Wasatch Range, Ogden, Utah",
+  "credit": "city-ogden-ut-hero"
+ },
+ "city-wichita-ks-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJZQCdAEPgmDYuAAA/tNWECuo0YnC5UvYM++eiuYDyPeo86+09s+QhT0oz1XaUgiwY4d/gAA=",
+  "alt": "Skyline of Wichita, Kansas",
+  "credit": "city-wichita-ks-hero"
+ },
+ "city-syracuse-ny-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 889,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAkAA4BaJYwCdAELZSPPHwAA3lgvaOHCSW6PN4mBW1oWmR7RciRp2j9bZJ3k3yfQ+t3MgZW3ssxJTaj22e8XAAA=",
+  "alt": "Clinton Square, Syracuse, New York",
+  "credit": "city-syracuse-ny-hero"
+ },
+ "city-augusta-ga-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1098,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJQBOj+ACrZEylPJiAAD+6F/LVXyXj5hpGfMKoHBSlcHMEbDEJ/PhfF/coHct1H8nxygdSx3yLQ5oLADUBFh9sXVk9r7HBwMKMmo+KJcXmifQAAA=",
+  "alt": "Skyline of Augusta, Georgia",
+  "credit": "city-augusta-ga-hero"
+ },
+ "city-palm-bay-fl-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAwAA4BaJbAAAsfrUJ8IXEQA+6Led/nRgZh4Jmc9cYTk3NcUpRffh6P0SKwBc8nL4PdzJG95d21K5pTsSc89n+ZGUo4sBo3GvbAvpr/qrqgRAowmgAAA",
+  "alt": "Palm Bay, Palm Bay, Florida",
+  "credit": "city-palm-bay-fl-hero"
+ },
+ "city-durham-nc-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACdADSD0LA6kkAAPe1wRSvkxoenRvmsVdacGVjsye/uBp4/b8ov9DxCw63F0GgjSfUUIi3NMiJma40jSr5uzkiraaZlBXeQAAA",
+  "alt": "The American Tobacco Campus, Durham, North Carolina",
+  "credit": "city-durham-nc-hero"
+ },
+ "city-jackson-ms-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAA4BaJbACdFQAA5Tc5l7tAAD+5BZqDpGdwZaSYwfbGtneJ7WB1cmDhp0zFV3GOLcCMaRdZt9/sY0fb3rd8LJHjh0ejK/QuqAmv8zLu5n880/xefspVeOgAA==",
+  "alt": "The Mississippi State Capitol, Jackson, Mississippi",
+  "credit": "city-jackson-ms-hero"
+ },
+ "city-harrisburg-pa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1100,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAsAA4BaJbACdADpM4cd9V5iAPyJ2bG6Q/uj/5j5UlZEJ4HMOn4Tg6zJDIA4G5yA3+sBhDTFJh5HGMMbrKuPxNktUm9b6Uhy3rfueyJVWbfEG3tn5prhAgAAAA==",
+  "alt": "The Pennsylvania State Capitol, Harrisburg, Pennsylvania",
+  "credit": "city-harrisburg-pa-hero"
+ },
+ "city-fayetteville-ar-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAkAA4BaJQBOgCHwy9EC4YAA/urs+QPNgD9bNQl5+SB3smKqwLwrFHI5nkVKGkqeaKJ5bAV/M/qP54COwAAA",
+  "alt": "Skyline of Fayetteville, Arkansas",
+  "credit": "city-fayetteville-ar-hero"
+ },
+ "city-spokane-wa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAwAA4BaJYwCdAEOzCxIm4AA/upyjFzYpV1wIPVmEakDevzpA7U9Dv8Gp1AVtElDyz2mfAAAAA==",
+  "alt": "Skyline of Spokane, Washington",
+  "credit": "city-spokane-wa-hero"
+ },
+ "city-chattanooga-tn-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 550,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAUAA4BaJZACdAD0c5wTQAD82XljnGd09EqisSDm/5axBcYyc+Y6yQDrFYrmc0SZDaxgAAA=",
+  "alt": "Skyline of Chattanooga, Tennessee",
+  "credit": "city-chattanooga-tn-hero"
+ },
+ "city-toledo-oh-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 478,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAUAA4BaJZQC7AEQUGovQ4AA/uhR8ccUKK9dsR70LITZVxHjxcvwcG8zKnMP8N9C1AAA",
+  "alt": "Skyline of Toledo, Ohio",
+  "credit": "city-toledo-oh-hero"
+ },
+ "city-new-haven-ct-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 960,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAoAA4BaJQBOjXAAUB+3vPr0gAD3jl+utu1zeEE/d0Q5TKQI1WmcOmkd2thUytbw2ZnSwqKES7AvR1kr3q4AAAA=",
+  "alt": "The New Haven Green, New Haven, Connecticut",
+  "credit": "city-new-haven-ct-hero"
+ },
+ "city-cambridge-ma-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 320,
+  "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoQAAMAA4BaJZwC7AEOO6sAAPyP+TETWsAIybXQUVKQfbAA",
+  "alt": "Skyline of Cambridge, Massachusetts",
+  "credit": "city-cambridge-ma-hero"
+ },
+ "city-boulder-co-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAsAA4BaJQBOgCDC8zAAAP7rMnxGo1TzGb81nY5ci9Lod+5EfFW9nuMXPbhRvEiOHL+egd3BHMeWBopxJgaep4kYAA==",
+  "alt": "Skyline of Boulder, Colorado",
+  "credit": "city-boulder-co-hero"
+ },
+ "state-alabama-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1068,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJbACdAEekuv7Ct3YAP62W/Q+Koqzh7OYp0+obVMjnnfn0YJyPa7hNfAb0IW3niUFFVgsAAA=",
+  "alt": "The beach at Gulf Shores, Alabama",
+  "credit": "state-alabama-hero"
+ },
+ "state-alaska-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 384,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAQAA4BaJbACdAEKgTcwAPy03EXClIDGm1nSeUijg0eoYiqpHuMHEudVWD/TfqVSp4AA",
+  "alt": "Landscape in Alaska",
+  "credit": "state-alaska-hero"
+ },
+ "state-arkansas-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 488,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAUAA4BaJaACdAD1dVRrwAD33zvGmNU9xh4f971tCFHyrpiqC2Xk4OCAKV9Y4g1qhklgKjuLdmbBCwa/5qUB0AA=",
+  "alt": "Hawksbill Crag in the Ozarks, Arkansas",
+  "credit": "state-arkansas-hero"
+ },
+ "state-arizona-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1147,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJbACdAEPLq4DdbsgAM42vpWjaZBimxz/IYU1rB/8wqkno/bZs52KAILGnTqIUCcne2A0rDWIvAM4hhYJJ94EUrDgsPgHLuEmHAAA",
+  "alt": "Landscape in Arizona",
+  "credit": "state-arizona-hero"
+ },
+ "state-california-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQAAkAA4BaJbACdH8IwABZrIz2iAD+kJ2TEFZjZYPAUvgre7UI9/QAghBChhDSink3kOEs4j+bzrj2u7AAAA==",
+  "alt": "Landscape in California",
+  "credit": "state-california-hero"
+ },
+ "state-connecticut-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 623,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAYAA4BaJbACdADOi2HiAAD9/HP+IhxNKUFEeeZa3jDS6M9KsiBszifBAtUT1ip9ALcIMEHs9N7PSwJO8DmkAAA=",
+  "alt": "Landscape in Connecticut",
+  "credit": "state-connecticut-hero"
+ },
+ "state-colorado-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1048,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAoAA4BaJbACdH8AGBu3be4qXEAA2+Q1A++qKgTHo4GLmLQQWyI73ZSqu+309hTZSEpkJT3q9IWmbXdgl0A4K37wz2/rq+TOQMxQ3dGSqK39gWGAAA==",
+  "alt": "Landscape in Colorado",
+  "credit": "state-colorado-hero"
+ },
+ "state-delaware-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJQBOgCP4jP58bEcAAP545q32V1J08unIGvrIaLAFnV4+hzmX2KrpOpBjyCFfIuUY1CzAAAA=",
+  "alt": "Cape Henlopen State Park, Delaware",
+  "credit": "state-delaware-hero"
+ },
+ "state-hawaii-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1000,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAoAA4BaJagCdH8AF3WW9cAA/unutr2rsOUKjQIRf1CEryIgiyO+dpc3eXbQOL0Z3KSKfX9xy17K9MBD/L/HW4WD827FDr9zWdU4gAA=",
+  "alt": "Waimea Canyon on Kauai, Hawaii",
+  "credit": "state-hawaii-hero"
+ },
+ "state-georgia-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJbACdGuAAkRAjWTZu4AA/vKGO5uZyY6WW2YQT6BtL5vjM5WEt611mk06xAZ2IOzWXFaetjhNSAXH42Wx06GeEmvg2K7sEZAYgLcj/jF6I/vy1xP4QAAA",
+  "alt": "Landscape in Georgia",
+  "credit": "state-georgia-hero"
+ },
+ "state-florida-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJbACdH8AFXLt9wAAAM3xRyZTtveNZLlz1dtBQbEXdHd8zXT/XRrIqKTQYRwTPRaeUAMgklFSESIZjgtUs4paQAA=",
+  "alt": "The Everglades, Florida",
+  "credit": "state-florida-hero"
+ },
+ "state-district-of-columbia-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoQAAsAA4BaJYwCdH8AGBrmDoZSWgAA/qMtXcrEplqfH6Lh7SHgXyA/H0b5ykL3CqP51nbedoBI3xWME59E+XhgA5gVUi7k3UUeXO68AAA=",
+  "alt": "The Washington Monument, District of Columbia",
+  "credit": "state-district-of-columbia-hero"
+ },
+ "state-indiana-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAwAA4BaJZgCdAEO9EAEFw4AAP5b29MpBidyCbedZRyXz4CJvk54X4p8knisDhIPUGlTnwd0ZmOEiS/SAcWPCrjDgaAA",
+  "alt": "Landscape in Indiana",
+  "credit": "state-indiana-hero"
+ },
+ "state-idaho-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJYgCdAEOxG+ygAAA/lulwuXCvhiPe71/I/u+eJK1eoLXos8Ff+W2bwrWix/Y1s6CU3YY1zPiENc3UtuC37jGA3YAAA==",
+  "alt": "Landscape in Idaho",
+  "credit": "state-idaho-hero"
+ },
+ "state-illinois-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJZgC7AEWeKCvLIAA/vaT9+Sy3FKAd6CRkSF1rhnjXmZnUs0I9rvqu/O+K1xYD68XKeSmpvejrE3Br4EkAAAA",
+  "alt": "Starved Rock State Park, Illinois",
+  "credit": "state-illinois-hero"
+ },
+ "state-iowa-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1068,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAsAA4BaJbACdH8AGZw1D0BXrAAA/uhNSn+Jvb+ocief6sNKDa+z2wC749RIK4PWY4aC13c3iDPRVWRdn3oo+RqhtwOboaYXqvV0l5Hqgzg2algXmwqJAAA=",
+  "alt": "Landscape in Iowa",
+  "credit": "state-iowa-hero"
+ },
+ "state-kansas-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1063,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsAA4BaJagCdGuAAsyJtRRQAMtEIW1t2XpvSVmVYu7tY0lqxXsCFtudm88Fl/86Yv5A25+AAA==",
+  "alt": "Landscape in Kansas",
+  "credit": "state-kansas-hero"
+ },
+ "state-maryland-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAwAA4BaJbACdAD7HzYn27Ok4ADJcN+dKsDpJxCcpmMkMlEtXlsbxZgH+BMe3Q0Tj8lapjiQHh9/1px4hItY60QWvcdeCcQuxDt/qz6UmKfAsXC4Ph8jBBx4cbI/QAA=",
+  "alt": "The Maryland State House in Annapolis, Maryland",
+  "credit": "state-maryland-hero"
+ },
+ "state-kentucky-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1064,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJQBOkCYjBqkqeKAAAPalicGSQTWJ1oz5+XQkfPA6vtrvbrk41FcMHOSDLGU5R6qZ6JUoMIUanN99GEWgSacAAAA=",
+  "alt": "Landscape in Kentucky",
+  "credit": "state-kentucky-hero"
+ },
+ "state-louisiana-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAwAA4BaJZgCdADcCXuAAP7FgcArnK+db2PbC0Q0bp3JEe7hk42/mFCI1gJNMPNm4ueW90AAAA==",
+  "alt": "Landscape in Louisiana",
+  "credit": "state-louisiana-hero"
+ },
+ "state-maine-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAwAA4BaJYgCdAEOu/ZSX0YAAP7wb5Gby7+CN7Ig4jIBhSDW62DC5P5XUQoJmIubXewNGDztIyLGBgwikDsAAAA=",
+  "alt": "Acadia National Park, Maine",
+  "credit": "state-maine-hero"
+ },
+ "state-massachusetts-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAwAA4BaJZgCdADyXh0TAAD+dpvcwKdnCO8P6Z7ZBqr/iFa3euJeF5Tzth9jMAA=",
+  "alt": "Cape Cod, Massachusetts",
+  "credit": "state-massachusetts-hero"
+ },
+ "state-minnesota-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAsAA4BaJYwCdAELz8P4w/lDgAD30+o4pOXqBh7cFvsx9EbbtplOuSRB07WfOGv/Bp3VdgJ0Znbg3BpefkASDaB8dCYv3QE8AA==",
+  "alt": "Split Rock Lighthouse on Lake Superior, Minnesota",
+  "credit": "state-minnesota-hero"
+ },
+ "state-mississippi-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJbACdADpkjidIAD749ya7PaEXONw/DttuW1Cm3706D6eKW16NVsXmLRUK1uahvFjY97bYkNl+krl3hL7aB3YAAA=",
+  "alt": "Landscape in Mississippi",
+  "credit": "state-mississippi-hero"
+ },
+ "state-missouri-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsAA4BaJYwC7AEO077bEAD+l5zOSzCI099BOF8IJuo4thqJMnNcowAB0aZanmAAAA==",
+  "alt": "Ha Ha Tonka State Park, Missouri",
+  "credit": "state-missouri-hero"
+ },
+ "state-michigan-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJagCdAENy6XhesAA/tTsqMAg1FeGoD458Msmk7FsIKq+SMp+GnCnBV7iVTXElpgdNOsnxit+aT52oQ2R8a+T4+Xk0AAA",
+  "alt": "Landscape in Michigan",
+  "credit": "state-michigan-hero"
+ },
+ "state-montana-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJbACdGuAAno1Q4AAAOJnLWGP9xZHjtD2wR529Te5K9S/w9iuyZGh9BIHYFv6wLueffB2P2GY23ck5txAAA==",
+  "alt": "Landscape in Montana",
+  "credit": "state-montana-hero"
+ },
+ "state-nevada-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJbACdGuAAs0n7UImAADLRFYePo8WfeB0hXkYH97OWi47NVhaJ9pUEtw4t5zK8KTrI19wuoj33up49FvZyYZqbUx40CuBMAA=",
+  "alt": "Red Rock Canyon, Nevada",
+  "credit": "state-nevada-hero"
+ },
+ "state-nebraska-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJZgCdAEPfyxYAAD+7irEAlCf51b7U8PPve/mkw/iOcxDi8+CalgUPTBTJIRz6ZEWeMW5oAUAAA==",
+  "alt": "Chimney Rock, Nebraska",
+  "credit": "state-nebraska-hero"
+ },
+ "state-new-hampshire-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAwAA4BaJZACsAEOtZCPQAD+9+aqrXz8FTyfSgYknGK6L3CD3bA/T1jFFAAA",
+  "alt": "The White Mountains, New Hampshire",
+  "credit": "state-new-hampshire-hero"
+ },
+ "state-new-york-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJZwC7AEQE0MLcgAA/ud7NhFeqa6ejDtdwjLt3UDtAF8UBLWV9WV/7hYHvJGlhSAAAA==",
+  "alt": "Landscape in New York",
+  "credit": "state-new-york-hero"
+ },
+ "state-new-jersey-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJQBOgBe8i/5GAAD+C6ELZbRWB6Y+efTC2zw4AoHYlAHv0hSipMqXannrWFK7kmzb0tQ6UVWcfuSmPR9lRSaQ51KUBAAA",
+  "alt": "Landscape in New Jersey",
+  "credit": "state-new-jersey-hero"
+ },
+ "state-new-mexico-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJYwCdAEDH01Otno2AAD+1MrsdfTemeMQSGPKAFOUBOHzokdaR3aPU7B45B5+d4mvAA5BE2elumn15D0ZFazXT7gCAAAA",
+  "alt": "White Sands, New Mexico",
+  "credit": "state-new-mexico-hero"
+ },
+ "state-north-carolina-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 932,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAkAA4BaJbACdLoAAxm6D52gAP3jlSkJLLN8N6lWHYgKEN/a3eKLI7p/3Q/9HRXDN0q5JugAAA==",
+  "alt": "The Outer Banks, North Carolina",
+  "credit": "state-north-carolina-hero"
+ },
+ "state-oklahoma-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1140,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAAsAA4BaJZwAAp1emSdZ7AQA/vXO0a1po14+5FH1dLXi9zY0F8zZcW8AEXWAAAA=",
+  "alt": "Landscape in Oklahoma",
+  "credit": "state-oklahoma-hero"
+ },
+ "state-north-dakota-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJZgCdGuAAsX56gAA/uenpgOOSDs8BFyzxEmRUVnWbmR9QfqT6bnT0raaZ3EqKf2J1s4Pg7PFisf/24B68yXvCC5+E3OgF4AAAA==",
+  "alt": "Theodore Roosevelt National Park, North Dakota",
+  "credit": "state-north-dakota-hero"
+ },
+ "state-pennsylvania-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJYwC7AYulv75m5WQAAD+5gqg21DHSNcl/0mFxaheB2W3z5wLq+X8mBoM66W7n/fg5NRSXW0ijrdHZ0vOxnSIKum58cxyUQ95o3vjAAA=",
+  "alt": "Ohiopyle State Park, Pennsylvania",
+  "credit": "state-pennsylvania-hero"
+ },
+ "state-ohio-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1060,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJaAAAu1yLq+l8AD++BvLW2w6ac+ov7ZdHBS0jc1BDp2e7FsWtGzzwjUnzIBIoJRcNIYAAAA=",
+  "alt": "Landscape in Ohio",
+  "credit": "state-ohio-hero"
+ },
+ "state-south-carolina-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 626,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAYAA4BaJQBOgCKS5BxBuADeZ6Xj5plVI3VpFZD1b4BoXKTR29+vZkuYY+8vRG5QprjdhvOORagXBgYuhAAA",
+  "alt": "Landscape in South Carolina",
+  "credit": "state-south-carolina-hero"
+ },
+ "state-south-dakota-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 578,
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAYAA4BaJQBOgCHXgIIAAP6yP7Hwv8Gvm9wSWVUr7QJGep4XqVQAAAA=",
+  "alt": "Landscape in South Dakota",
+  "credit": "state-south-dakota-hero"
+ },
+ "state-utah-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1051,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAoAA4BaJQBOj+DE/wPQlTormADLT8fJVA2yowdz28ddhXvMa/OBE77wFyG0I59s8Axp4dgifafTJUO8glA4pn7PS1UTOXoAAA==",
+  "alt": "Landscape in Utah",
+  "credit": "state-utah-hero"
+ },
+ "state-rhode-island-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJYwCw7EQ5EL55gAA/PMs6DfvYEzevlYrO1OlNA/IjL2hFS7iptXVDYtI1uE8RB+JcisF+NNqSjnEmSiglTQsWTAAAA==",
+  "alt": "Landscape in Rhode Island",
+  "credit": "state-rhode-island-hero"
+ },
+ "state-oregon-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1202,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJbACdADOnRsLngAA/tBHMVGGJ+4GDgmzqvRDqK4ytEVhjmK6ZHggWisb0SmnjD6Kpc/fvjLIbM4LPU7uZJYAAAA=",
+  "alt": "Landscape in Oregon",
+  "credit": "state-oregon-hero"
+ },
+ "state-texas-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1035,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAoAA4BaJQBdgCHfIzRgAAD+70MdKHKJ1+m/r/iwxd/9P0GaWADcm6JhtyEkAAA=",
+  "alt": "Landscape in Texas",
+  "credit": "state-texas-hero"
+ },
+ "state-tennessee-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1065,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJagCdAELY44Al0XHAAD+dSnkn0nblvnJRW0DDECttxwYgiMqukyImkinobvD+Uv3FIrlJ45Y5t/7mDX0tMpBr6Y6Gu+gAAA=",
+  "alt": "Landscape in Tennessee",
+  "credit": "state-tennessee-hero"
+ },
+ "state-virginia-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 720,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAcAA4BaJYgCdADcEQHwAAD3zMY6Hg7rSneExOl/+H7YNa5ePfKn1YAAAA==",
+  "alt": "Landscape in Virginia",
+  "credit": "state-virginia-hero"
+ },
+ "state-west-virginia-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 835,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAgAA4BaJbACdAEDXXPQBgAA/tflCc1Q+Xo9SOmvl4reYqvDXDi2GPfmxpLMleCxhhkzWCAZBXrxo763nh76OfR2TZF34qqKSkBIAAA=",
+  "alt": "Landscape in West Virginia",
+  "credit": "state-west-virginia-hero"
+ },
+ "state-vermont-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1063,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJbACdAEQ7H8oAAD+2nDgs64KuUREWrHsso8a0LGKo5nLLHkLlhvMF1FSSfYElrTbCeYdMxNipxfs+29Lp430zROx9glAAAA=",
+  "alt": "Landscape in Vermont",
+  "credit": "state-vermont-hero"
+ },
+ "state-wyoming-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAsAA4BaJQBOgCPzkBpCAAD+7/nT/weRQeGkr8jOC4ofyKbiV04cM2i5nF+AAAA=",
+  "alt": "Landscape in Wyoming",
+  "credit": "state-wyoming-hero"
+ },
+ "state-washington-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJQBOgCIfprYWIjoAAP62GxfdPtXZw86PHvp4wVvt1lsthKs6fAEzF22z/MZkhEuOE1AyFedJlInWe3GMllAMnKbcVYZFkAA=",
+  "alt": "Landscape in Washington",
+  "credit": "state-washington-hero"
+ },
+ "state-wisconsin-hero": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJbACdAEO9ffV+4AA/t/tcMHSPqrJ13FFaMZFlZJ93SgFH3vQJ1MI30VA4dqR+0L8LUwyxIrfm9h5w9ysAAAA",
+  "alt": "Landscape in Wisconsin",
+  "credit": "state-wisconsin-hero"
+ },
+ "cover-where-income-goes-furthest": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1077,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsAA4BaJagCdAENqdhwObgAAMsam149FBbuvA0cdZiP4etQZrcQZl4XI5udv0jK2IwJ0pu2WOQA",
+  "alt": "The Utah State Capitol in Salt Lake City",
+  "credit": "cover-where-income-goes-furthest"
+ },
+ "cover-hud-fair-market-rents-explained": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAwAA4BaJYwCdEf/gWYJndeHgAD+v47M623Q3MWK5d5Q+Mv7JgzipqEnFX/vrHTcYdCLszpPe0czvKNsAAAA",
+  "alt": "Apartment buildings",
+  "credit": "cover-hud-fair-market-rents-explained"
+ },
+ "cover-price-to-rent-ratios-by-metro": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 621,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAYAA4BaJQBOgCIIzEVmAADLSua+eV/tqFju3K7r8sr0c1PnJ8ksOKV/iWdqzxA+TxHG+Vj+SbiLN/9QAA==",
+  "alt": "Victorian houses known as the Painted Ladies in San Francisco",
+  "credit": "cover-price-to-rent-ratios-by-metro"
+ },
+ "cover-most-and-least-expensive-states-2024": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 251,
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAIAA4BaJYwC7AENb2o7oADyojJGUX2kg6I30mXWDT/20jFCiyWYwAA=",
+  "alt": "The Golden Gate Bridge in San Francisco",
+  "credit": "cover-most-and-least-expensive-states-2024"
+ },
+ "cover-salary-needed-before-relocating": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABQAgCdASoQAAsAA4BaJZACdEf/geiSY8yGy+AA/h/fpa1luBllBYAUeT1rt0T0vdxWVSbctyqUZcEC0a5sesp9xdNMt8p70Y08+AAA",
+  "alt": "Denver skyline with the Rocky Mountains",
+  "credit": "cover-salary-needed-before-relocating"
+ },
+ "cover-new-york-vs-florida-cost-of-living": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1160,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJZgCdAEO5EojuEAA/kq39RiEJRQqnZ9gXx1V3rm9UW0cy+8oAWEplA2CG+XzYMHFEWorclKepttnBtJdXmdgYi2g054jpsd5DsLahWrC7B9KFe4AAA==",
+  "alt": "Miami Beach",
+  "credit": "cover-new-york-vs-florida-cost-of-living"
+ },
+ "cover-moving-from-california-to-texas": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1066,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsAA4BaJYwCdADp4jiEwYAAAP73eu/HsmO+HnF45l7FoY6yjdk153WVKn6gLwUVyhAp0rpD6AKWp29BPeENHueY0LfwXDgAAA==",
+  "alt": "The Texas State Capitol in Austin",
+  "credit": "cover-moving-from-california-to-texas"
+ },
+ "cover-cheapest-large-metros-for-renters": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAgAA4BaJYwCdAEO03KmAAD8AoIbQDE4E2OOldYFU3ysr/cIchEN0Daczyhw0WRzIAAA",
+  "alt": "Pittsburgh from Point State Park",
+  "credit": "cover-cheapest-large-metros-for-renters"
+ },
+ "cover-hud-approved-housing-counseling": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 692,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAcAA4BaJQBOgMV95OX0JRSjwAD+q+XnxaugDd/nnI4LdnrEdQ5OQGjKo/G3PDyIACarG3ggQFZHhomBN2miBCgAAA==",
+  "alt": "A public library reading room",
+  "credit": "cover-hud-approved-housing-counseling"
+ },
+ "cover-hidden-costs-of-moving-to-another-state": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJQBOgCIFw9d21EAA94UutX9RCpR6K3RvqH4DlgNjDtx9aG79spxD+VvgAA==",
+  "alt": "An interstate highway interchange",
+  "credit": "cover-hidden-costs-of-moving-to-another-state"
+ },
+ "cover-remote-work-lower-cost-metro-near-a-hub": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAgAA4BaJbACdAEVSU9YC9OAAP7p+lakOosDNPc3JUXCuIlotWlOZFcn5eUMvQoPlqmBPK+dSUY3H/6vNkzVG37mg5qrAAA=",
+  "alt": "30th Street Station in Philadelphia",
+  "credit": "cover-remote-work-lower-cost-metro-near-a-hub"
+ },
+ "cover-how-to-verify-a-real-estate-agent-license": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1201,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJZgCdAD2Px/B3MHIAAD8fkwu6Ylxagdz2tKTQHFC6LMMYD42KU0lWEspzDlY9KZ1tVapSbluxg3lT4NdXbevWvbK7E0eweo8Y3+1yqyYAA==",
+  "alt": "A house with a front porch",
+  "credit": "cover-how-to-verify-a-real-estate-agent-license"
+ },
+ "cover-utility-prices-by-state": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1064,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJbACdAEPPEtz+wJgAP6RY0D73MAZRwlriFnm5sbtVt5oLuTduuFoPSBwqX0XKV6hKzPdbAS8duwCgdJzlMuDf2ADutRuxj0rgC8Ts2Zk9DJdgAA=",
+  "alt": "Hoover Dam on the Colorado River",
+  "credit": "cover-utility-prices-by-state"
+ },
+ "cover-what-a-cost-of-living-index-can-tell-you": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAwAA4BaJZgCdAEVTLzb1uUVwAD+fot8DzM5TMAr+9IXhKhNlNINe02h5CuOnEGSyNnskvRLnRhno37LUXwpiEHfamL/gy5y3Ja5sn+p5RRHawUA16I1wWwys2AA",
+  "alt": "Produce at a farmers market",
+  "credit": "cover-what-a-cost-of-living-index-can-tell-you"
+ },
+ "cover-guide-moving-checklist": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJYgCdAC1z+pz/2wAAP7zXOZoPkHQUl1LbPCrtS3nkkeOrxwPlzY8Sn30IAyMUPTFySVt2o/5VGrKHCzwhCsSEQOmHllyr1cOnTHzzONgx6jQAAA=",
+  "alt": "Interstate 70 through Glenwood Canyon",
+  "credit": "cover-guide-moving-checklist"
+ },
+ "cover-first-time-buyer-programs-state-housing-finance-agencies": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAwAA4BaJaACdAEQXMpe/DrAAP6JMqXnbcYaxZW5E1J5K333ps3nUVFhVjXVm80vrhpg485CRKR+zMMSnxxKoLEdRBfMQDF+hB4uXtfqUDh6pcAAAA==",
+  "alt": "Row houses in Baltimore",
+  "credit": "cover-first-time-buyer-programs-state-housing-finance-agencies"
+ },
+ "cover-guide-cost-of-living-basics": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAwAA4BaJQBOgBdAlvs2EgAA/tPnHPYuskQ+8kKBOfaZskkOQTW7VnThHd3NcyWMw/02NPFgheh/OTbnFkZXmaFN9da3fdg4/pDAi7FYYiAA",
+  "alt": "Union Station in Denver",
+  "credit": "cover-guide-cost-of-living-basics"
+ },
+ "page-home": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAgCdASoQAAsAA4BaJYwCdAEPCDEHXaX+AAD9+v4jMWlHN64qIcbel0RLNPU7jLmlxOMlrVLwkEAA",
+  "alt": "The Chicago skyline at dusk",
+  "credit": "page-home"
+ },
+ "page-states": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 443,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAgCdASoQAAQAA4BaJagCdGuAt/8D0Tu+NBAAzfPYMrGcb1f7DnIWxzuwvh1c5Bk6ZHl4tbhu8SvXNacTWzuwAAA=",
+  "alt": "Monument Valley on the Arizona–Utah border",
+  "credit": "page-states"
+ },
+ "cover-guide-rent-vs-buy": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1200,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAwAA4BaJZgCdAEPOdBcgAD9lEIeG/XMAP1ArFECJLtxFJF65zEjwwIpUWJhCUJ8gRwZg9bazmL6he9HsNf343FqpMh72RcWlin6tQWQAA==",
+  "alt": "A street of brownstone row houses",
+  "credit": "cover-guide-rent-vs-buy"
+ },
+ "page-cities": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 899,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAA4BaJQBOgCII0YU3gAD+kSIqr1uVcjzn8QM+WRloCKA5SVbfh++E0PBVZ1SHoL/OsgAAAA==",
+  "alt": "Seattle with Mount Rainier",
+  "credit": "page-cities"
+ },
+ "page-compare": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 372,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAQAA4BaJZACdEf/ggbs2MNAAPQNarqlFh0zWTk7vW/HhUbn6HmLY6ePUeHYJt3fVidmYdmUAA==",
+  "alt": "The Brooklyn Bridge and Manhattan",
+  "credit": "page-compare"
+ },
+ "page-guides": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJbACdADxB9iFbAAA/QJh6T+DbTIsYhaiUluA/BjsKJe2u7Lk1Am1neDUkceXUUrnA60yuz6pdqnTBlrr2hxntW4npQ+DgP/o7wAA",
+  "alt": "The Blue Ridge Mountains",
+  "credit": "page-guides"
+ },
+ "page-find-a-pro": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 413,
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAQAA4BaJZwAAxbladBCAAD30xYUn93J6bnE5gvGisN9vuI/XeEgQAA=",
+  "alt": "Rainbow Row in Charleston",
+  "credit": "page-find-a-pro"
+ },
+ "page-contact": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1067,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJZACdAEUq4bROt8AAPi1IiJ+AprXZL3BW80IHwvbQ5e5PPbkSrywnYYF/2vhF3T5TltzvlD6SBh+Eo0QFnqAXb0cm5+T1nAAAA==",
+  "alt": "Savannah's historic district",
+  "credit": "page-contact"
+ },
+ "page-insights": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 603,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAYAA4BaJYwCdADNHMQhgAD5BZUxVlllPmLyb0seS9FQvKF1STnKkefHUL0T+kkkHzO208hcUoAA",
+  "alt": "A San Francisco cable car",
+  "credit": "page-insights"
+ },
+ "page-about": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1059,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAsAA4BaJQBOgBPUyx+EAP7U/QF+DQDNJkeQ4CWCGQ1I/O1gp2pIxHp2UAIR120UEDUNvKsQaiuVZCiyiN6w0ewAAA==",
+  "alt": "The Grand Canyon",
+  "credit": "page-about"
+ },
+ "page-methodology": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1205,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJQBOgBQ2JT7GogAA/tzuBPLNW8qPuHhTgiWVCo9l96kQOmEBf46W4FndnTdbUMomBgDQ38PrZMsD+HFsAFSOO5Hq7LGoAAA=",
+  "alt": "The Library of Congress reading room",
+  "credit": "page-methodology"
+ },
+ "city-new-york-ny-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 400,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAUAA4BaJQBOiP/wNzkn1YAA/e2PXSNgaimn/PN04f66bP5enKAXn8ISkjGJk1s1Z9+AAAA=",
+  "alt": "Downtown New York, New York",
+  "credit": "city-new-york-ny-g1"
+ },
+ "city-los-angeles-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAwAA4BaJYgC7AEOw6MeOAAA/vYMVd/GfZBEqdU3O9IzqxHlZ2Of4Va0ZPpqfP1+tFxAbFGNIrkRiSEd7loiAAA=",
+  "alt": "Downtown Los Angeles, California",
+  "credit": "city-los-angeles-ca-g1"
+ },
+ "city-dallas-tx-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 488,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAYAA4BaJagCdAEU93w8UwAA/NlfPWoInYHwhYyMNj8C23Zf9AravUoj5fkmGfE+L+1kcdjoitCAAAA=",
+  "alt": "Downtown Dallas, Texas",
+  "credit": "city-dallas-tx-g1"
+ },
+ "city-houston-tx-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 780,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAoAA4BaJQBOgBe/5Ab4gAD+7bHsWpJKwWa8uH+mkJXFc+u7a1DeuReKugL0xKl+srknyGD32jzoW07PK5lSyheBxt5eu5m3svtPJAA=",
+  "alt": "Downtown Houston, Texas",
+  "credit": "city-houston-tx-g1"
+ },
+ "city-chicago-il-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 538,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAcAA4BaJaACdGuAAvpwJJLTCADLN3egCDkkBp5TvL72KJqHD6g+vRtMMS5TYPtoO5osS530TjWAAAA=",
+  "alt": "Downtown Chicago, Illinois",
+  "credit": "city-chicago-il-g1"
+ },
+ "city-los-angeles-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJaQAAp124cixMgAA/uiSGxUK7mEZoC8NbDOCx884dGe5kgrF6xkuhPuMEDwSLLnbAZtKgwm7f/oSDgAAAA==",
+  "alt": "Los Angeles, California",
+  "credit": "city-los-angeles-ca-g2"
+ },
+ "city-dallas-tx-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 801,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAsAA4BaJbACdACyWkAQYADJ2Ovbtj0/l2gp/uzs8LUG6wvHXrnOsZakB512vtnh5nKSs4+6SzRwcuOB6b9x06L1z+hJMZFBfNYUgOuAAA==",
+  "alt": "Dallas, Texas",
+  "credit": "city-dallas-tx-g2"
+ },
+ "city-new-york-ny-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAkAA4BaJQBOgB6MftqgAP6Prbz04Y1zWo4HO/zSCyRxNR2Hw4lrpJHjNDAwmZyWjvwqhrLwAA==",
+  "alt": "New York, New York",
+  "credit": "city-new-york-ny-g2"
+ },
+ "city-chicago-il-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAwAA4BaJZwAAfYhF7i6AAD+wglin9c0ni/R66o9Vcwn7UNtwK2rRvVaxSUQtg/2ngMzePaBtaAQkDznp0uLeQ4AAA==",
+  "alt": "Chicago, Illinois",
+  "credit": "city-chicago-il-g2"
+ },
+ "city-miami-fl-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 797,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsAA4BaJbACdAD0OX8lEADydFkqUtvwrDtoxlxQ/bIVqZBiPCiRtniuGRI0RAMtAbpNa7+AAA==",
+  "alt": "Downtown Miami, Florida",
+  "credit": "city-miami-fl-g1"
+ },
+ "city-atlanta-ga-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJZwAAjAxGbvswAD+sX8X14kWBhqoQkpfh8y8HsO6LzGRJ9bODOQ1JayqvBWRg3ACzD8AAAA=",
+  "alt": "Downtown Atlanta, Georgia",
+  "credit": "city-atlanta-ga-g1"
+ },
+ "city-philadelphia-pa-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 500,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAcAA4BaJYwCdIExFcjKKi2AAPjlgQ0qy4fYJkWleZNTBCtq8c+G/iFLmoendWXgCeDq+Oe+at6XAAA=",
+  "alt": "Downtown Philadelphia, Pennsylvania",
+  "credit": "city-philadelphia-pa-g1"
+ },
+ "city-houston-tx-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJbACdGuAAsu13/4ddAAA/iaPkjPWkMEQ6yl4BpGqzFZRmTFVahBAEf5BUr/FUKuBjIWAmxdXBUSE2PlQobfVzy6+8F2fAS5kYTYAAAA=",
+  "alt": "Houston, Texas",
+  "credit": "city-houston-tx-g2"
+ },
+ "city-phoenix-az-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAsAA4BaJQBOgBtl/L2RpAAA9wbiTNEk2bU87bGwCHwibhfUAAAA",
+  "alt": "Downtown Phoenix, Arizona",
+  "credit": "city-phoenix-az-g1"
+ },
+ "city-philadelphia-pa-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 500,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAcAA4BaJYwCdAEO0CN5+gAA/f06WTYDUb7SxzCoSud2Gvs0s3+QYLIyz9PEdWgtFH+pIAA=",
+  "alt": "Philadelphia, Pennsylvania",
+  "credit": "city-philadelphia-pa-g2"
+ },
+ "city-miami-fl-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAQCdASoQAAwAA4BaJbACdABVCAAA/VDzByR/VVuCgxeTnzyKaamABgrXExXRIGsRmmYqT/xSzapHtwqbqH8huqUVDRVDzQU8quUXsprxhC18YajBI7jym0PhgAAA",
+  "alt": "Miami, Florida",
+  "credit": "city-miami-fl-g2"
+ },
+ "city-atlanta-ga-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAQCdASoQAAwAA4BaJbACdADY4/24AP7p4atLD97udK8Kk/iXlmcmHnDMNBfwktdHVC49KcJ/JPhSKsIO31wSYqlqRJcy4DVR9lSVtlMQSSGUVbzdf/gAAAA=",
+  "alt": "Atlanta, Georgia",
+  "credit": "city-atlanta-ga-g2"
+ },
+ "city-boston-ma-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAwAgCdASoQAAsAA4BaJQBOgCHg0SR5pem6AAD+6oKRGhx1X7gN/5ip2nnV/imodydJ+XudKYIAtJhB3eAAAA==",
+  "alt": "Downtown Boston, Massachusetts",
+  "credit": "city-boston-ma-g1"
+ },
+ "city-san-francisco-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 480,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAYAA4BaJQBOgCHhGZyuUAD+W+52MDXQLhL6QxQ6bo016YDeoaFTEJgmmIA5ZDYM3zDAAAA=",
+  "alt": "Downtown San Francisco, California",
+  "credit": "city-san-francisco-ca-g1"
+ },
+ "city-riverside-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJQBOgCP+L6YLnGdWAAD+ps8j5lJBu6p+Hy9OqHtFZ2DdtQafCRZ8hqUqdHc42mIm0ZBG5EYZhNu1MAwuHEs7ttBvrYddj8ZjJ3BWAAA=",
+  "alt": "Downtown Riverside, California",
+  "credit": "city-riverside-ca-g1"
+ },
+ "city-phoenix-az-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJagCdAEOeG4EFAD8++TJegziZL/JAPNHEIfR7VOMp/PEXB/8/uKBpmo1roM9H0/Cdd5W2CXVnCKSjtzA06hvwAA=",
+  "alt": "Phoenix, Arizona",
+  "credit": "city-phoenix-az-g2"
+ },
+ "city-san-francisco-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 750,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJYgCdAEOlriVekAA/urx5g2RiW++t4P2sJSRavo1+7mhphhdBlsjZYTQiIh7jwh+MYY5bSzb4FdBOqjsYAAA",
+  "alt": "San Francisco, California",
+  "credit": "city-san-francisco-ca-g2"
+ },
+ "city-detroit-mi-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJbACdGuAAsxVYAAA/iaR0Z4225PnyQ5Z/R63sZiiCwo3Dom4CvcOe/23ixVUDgAAAA==",
+  "alt": "Downtown Detroit, Michigan",
+  "credit": "city-detroit-mi-g1"
+ },
+ "city-seattle-wa-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 750,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAA4BaJZgCdACZFjXHpIAA/Xbp8T4eoG7PlkpPQiHOd6sWwX7qwp0Pqyg6ZvHqFsXB6pQgtOa8GaAPZQwXDIYWpyVF/w4Nv5DL/eFAJuG4AAA=",
+  "alt": "Downtown Seattle, Washington",
+  "credit": "city-seattle-wa-g1"
+ },
+ "city-riverside-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQAAwAA4BaJZwAAptz9XRAAM3z9kY1ItjltJv1hmexbt3ylAR71hDSajwIqEJXihoxuVl5uHz32Q632lAzJliDR7VntV6O5CAAAA==",
+  "alt": "Riverside, California",
+  "credit": "city-riverside-ca-g2"
+ },
+ "city-tampa-fl-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 689,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJYgCdAC2hzDEAAD+WiYiB0ickqZ4qgBuKF34qrvFaYCtfaRGlPIBPkF+O4nxvwBWVw73S9PcmpjlwSbC0gAA",
+  "alt": "Downtown Tampa, Florida",
+  "credit": "city-tampa-fl-g1"
+ },
+ "city-minneapolis-mn-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJZwAAfRRnyMYAAD+7/v2f4Gh2jV525tvVLrPi06mlearx/O79cvBomZV0MARZ18ku7Pspz3NQARoAAA=",
+  "alt": "Minneapolis, Minnesota",
+  "credit": "city-minneapolis-mn-g2"
+ },
+ "city-tampa-fl-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 534,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAcAA4BaJZQCdAEO4ddwAADiaOMZIX1b+2gk7z8zWyq3BPT4gnVFlC04WREgzD5E/9QyoIBEhAF4ABUoAAAA",
+  "alt": "Tampa, Florida",
+  "credit": "city-tampa-fl-g2"
+ },
+ "city-san-diego-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 610,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAgAA4BaJaACdAERF2CAgAD+8eFHRYkJnJ2TN+BP0uLwq980DPinvOuoUqkf9/NwFnAAAAA=",
+  "alt": "Downtown San Diego, California",
+  "credit": "city-san-diego-ca-g1"
+ },
+ "city-denver-co-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 632,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAgAA4BaJQBOjXAARNcZ2wAA/dWYWtXnPae3RO43AKBRDTV0B733vPfS8r7fQKnpOwtDg7AAAA==",
+  "alt": "Downtown Denver, Colorado",
+  "credit": "city-denver-co-g1"
+ },
+ "city-seattle-wa-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAwAA4BaJZwAAjpDL5s+QADNd1JfMlGWWEK9poZEmT+atsVVFYepRaSsCuXL9uqFmygujL2Nf0PT8fZimjgA",
+  "alt": "Seattle, Washington",
+  "credit": "city-seattle-wa-g2"
+ },
+ "city-charlotte-nc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 858,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJbACdAEDE4ea6b4AAPqT9MlL8p03+6IqaGHHxElME/kNwvc5Y0PrxXGnEnylqinfNcw/yrQQv7wUjCN0DD+Zpitns9ysSvhWAAAA",
+  "alt": "Downtown Charlotte, North Carolina",
+  "credit": "city-charlotte-nc-g1"
+ },
+ "city-baltimore-md-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 279,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAQAA4BaJZQCdAEOyFdtoADiZ9oEr3xZF5r8Jcw+itlwiqGel7lY3vmLSk4oYAA=",
+  "alt": "Downtown Baltimore, Maryland",
+  "credit": "city-baltimore-md-g1"
+ },
+ "city-denver-co-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoQAAwAA4BaJbACdAD0o0/QSDujRUAA/pGpejBcVj3uROhWS+KMCwWrHiKxuyLeeQy8hYDL3vSi2E0m6eMwzVdPtZyU6nQAAAA=",
+  "alt": "Denver, Colorado",
+  "credit": "city-denver-co-g2"
+ },
+ "city-st-louis-mo-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 799,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJbACdAEOy9KAAADKke/v9CqNDq/bims1pjjA8yZwSRdl56LQNq4iv//lQQUl/GYt/PfiFrIMx7O/XU2McWhIAAA=",
+  "alt": "Downtown St. Louis, Missouri",
+  "credit": "city-st-louis-mo-g1"
+ },
+ "city-san-antonio-tx-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 490,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAcAA4BaJaACdGuAAs0qwZsOAAD+6Vr3JDmgMQtbeCIy/ewUam6IDOe1VWpHwrcLON7nsVUc/n3MKV9eg2XMMhj8wVS1IKI1IUtOZdQAAA==",
+  "alt": "Downtown San Antonio, Texas",
+  "credit": "city-san-antonio-tx-g1"
+ },
+ "city-austin-tx-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJQBOgCHom42cOIqAAP7zfY3sXQ9W/TGyQK0fe0weeRT/YZOJTJ2kUWKHigY0JOhjJZZRIAA=",
+  "alt": "Downtown Austin, Texas",
+  "credit": "city-austin-tx-g1"
+ },
+ "city-charlotte-nc-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJaACdAEPdXqo6s4AAPyMdvOTPjrQC5LHNhaiKqd/eEgcFapNE0yIfOFffijK27MxXXXlcLIbKQAA",
+  "alt": "Charlotte, North Carolina",
+  "credit": "city-charlotte-nc-g2"
+ },
+ "city-portland-or-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 242,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAMAA4BaJYgCdH8AFBTJ7NYAAP7sVwQ0ebA6oSGPHKJkWzGpq6f95HVbHBqc/PljpoRCcA14V3nM4gA=",
+  "alt": "Downtown Portland, Oregon",
+  "credit": "city-portland-or-g1"
+ },
+ "city-san-antonio-tx-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAwAA4BaJZgCdAEQEmAEl5AA/tb3MIUknFpisG/bGZWnxs9qxl6bMg2mfRdJJYtsOryb0TGq0WOmTZdZCvfwaqDUq0uO+IHvAFqtoUmyUVBTIAA=",
+  "alt": "San Antonio, Texas",
+  "credit": "city-san-antonio-tx-g2"
+ },
+ "city-st-louis-mo-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJQBOj+AB0EYsAAD+0LkxQgPOBVbMeWPsjQHra8P3t48o3Cy/TBJ2oGC7EW4DPSt+9AVgokLDJePEV6YCuCozKRRvAAAA",
+  "alt": "St. Louis, Missouri",
+  "credit": "city-st-louis-mo-g2"
+ },
+ "city-sacramento-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 676,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAkAA4BaJZACdGuAApib20XbAAD+VgaqWFVg+nV+sts7hUDRjxHCHmY06OgNomNydntvpmSsxL7LZw5KFtR8hQAAAA==",
+  "alt": "Downtown Sacramento, California",
+  "credit": "city-sacramento-ca-g1"
+ },
+ "city-austin-tx-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoQAAsAA4BaJYgCdGuAAsoPdeN4XYAA/fAEdZSN4yh/mxDeapR1cvmZEelo1sUGqeg8xy6O604S1ks4OGTq6NkaoHffhZzFHmjhXTL7QAA=",
+  "alt": "Austin, Texas",
+  "credit": "city-austin-tx-g2"
+ },
+ "city-pittsburgh-pa-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 801,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJYwCdAEOgv3VKAAA9kcuY6kp/GMu9PfcDjbVGe3FiF3utq3Wc+ymDubLRydNkAA=",
+  "alt": "Downtown Pittsburgh, Pennsylvania",
+  "credit": "city-pittsburgh-pa-g1"
+ },
+ "city-las-vegas-nv-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 210,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAMAA4BaJaACdAEDfZ7T7cAA/u98WgSfRRuEgc0aGhtSjMt8YWXloTxPNS4boHf6vmI8AAA=",
+  "alt": "Downtown Las Vegas, Nevada",
+  "credit": "city-las-vegas-nv-g1"
+ },
+ "city-san-diego-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 801,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJQBdgCLGdENrI6AAAP6r28thUYnuTfnIHXotNgV913XhK4bmuMQopqR9t5xPq1LcVsPWTXzdZ0t/FCQAAA==",
+  "alt": "San Diego, California",
+  "credit": "city-san-diego-ca-g2"
+ },
+ "city-cincinnati-oh-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 268,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAQAA4BaJQBdgCHw2l6SAAD98H2roOb9m68APi1MRHCQ9b9q+np8klFBF6FwAAA=",
+  "alt": "Downtown Cincinnati, Ohio",
+  "credit": "city-cincinnati-oh-g1"
+ },
+ "city-kansas-city-mo-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAwAA4BaJYwCdAEfZSheUdP5gAD+4Z/SkbUU2apznI5EiIBrk5DdvGScc9DtSjHkrr36c3JqON5MRkHnVlVQAAA=",
+  "alt": "Downtown Kansas City, Missouri",
+  "credit": "city-kansas-city-mo-g1"
+ },
+ "city-sacramento-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsAA4BaJbACdAEOw3QAAP22KNWqfDL4NyDQhOU9xMRpKzy9nzkFTh7k3/khgN/6V2HD/W1pEMpFgAA=",
+  "alt": "Sacramento, California",
+  "credit": "city-sacramento-ca-g2"
+ },
+ "city-pittsburgh-pa-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJZgCdADbWa0FSwAA/KZNBq3hxEZNBLQh1BXfid/OiphhunFCBPUOlaz8c8Qri2DHRgzbjeD9GI6xR6aBFu1P7N7FjQCRMAA=",
+  "alt": "Pittsburgh, Pennsylvania",
+  "credit": "city-pittsburgh-pa-g2"
+ },
+ "city-indianapolis-in-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 739,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABQAgCdASoQAAoAA4BaJbACdGuAAs25F0qK/gAA/uvfW2ilEe+felv8kJlPXE1vbEurHMdrq/1vyb98eATIeLsfF2GLsAAA",
+  "alt": "Downtown Indianapolis, Indiana",
+  "credit": "city-indianapolis-in-g1"
+ },
+ "city-cincinnati-oh-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 879,
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAQCdASoQAAwAA4BaJbACdADZsdsS8AAA/u7zhrcycvJ4tM2lDJ197Mo5W9r1KLMTYrCuXZWmjYmjv93a+jxu+8EbkI+KbLT77VsltkxS0zGu9vE91cmc5cjzwZf1JAgGopQx2Ubbi/NQAAA=",
+  "alt": "Cincinnati, Ohio",
+  "credit": "city-cincinnati-oh-g2"
+ },
+ "city-columbus-oh-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 796,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJYwCdAEWS/1QL/wAAP5pTBs/kdKRXD6iOoVJctn98uXOhjcmojg9fEV6z9mRdDXbovXU9snmhGdQsBiYppg9ya+GC5GMAAA=",
+  "alt": "Downtown Columbus, Ohio",
+  "credit": "city-columbus-oh-g1"
+ },
+ "city-cleveland-oh-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 641,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAkAA4BaJaACdACyLsoAAPjShKVpmgkZdEr/MLDZhtVV8CBhoVhLqGei1/8hK6pBTQeQkrJEJRGtBMAAAA==",
+  "alt": "Downtown Cleveland, Ohio",
+  "credit": "city-cleveland-oh-g1"
+ },
+ "city-kansas-city-mo-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAwAA4BaJYgC7ADp4f/d3K9AAPyyrV6uLPjXt6m2bZ6P3uLuEXaBT37dRABgYLGHo8UGc8Uk7m5tmCKN7+w6oe1UwAAA",
+  "alt": "Kansas City, Missouri",
+  "credit": "city-kansas-city-mo-g2"
+ },
+ "city-nashville-tn-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 751,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoAA4BaJagCdADydJ+YWAAA/vWe4pArGqQxAUvlL9sf2S2xs67a7ItkSz0i4XqcV1GwCRqZJxlDs1m2buVigU2yer+IDygAAA==",
+  "alt": "Downtown Nashville, Tennessee",
+  "credit": "city-nashville-tn-g1"
+ },
+ "city-san-jose-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJYwCdAEQI7NSRAAAyz60r0RsOUTTQaPkAw+vagksZpewdbsAAA==",
+  "alt": "Downtown San Jose, California",
+  "credit": "city-san-jose-ca-g1"
+ },
+ "city-indianapolis-in-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJbACdADcffe8ewAA+vJ/COzGLAcKrGhqMRqnuJtKEBSdYArzv+/d/bpr5WTutlUYRSfmiJIuR/9aDAP08JLXX68YDk69lCANITzCuLOsjU8onNdgAA==",
+  "alt": "Indianapolis, Indiana",
+  "credit": "city-indianapolis-in-g2"
+ },
+ "city-cleveland-oh-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJYwCdAD0SBU0vkAA/t/5LGOHBHEm9zGyb4dDgd//o/9KRUXbBz7M5nVlGo1CZlBPCiSAAAA=",
+  "alt": "Cleveland, Ohio",
+  "credit": "city-cleveland-oh-g2"
+ },
+ "city-nashville-tn-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJZQC7AEQC4+/eAAA/urlslAWT30c/dGI1cU+8iWCIz0VieZUTrhxCxP1eSvwv9VrOMFQQ9WfMuqEEMwf5G11W247xqwAAAA=",
+  "alt": "Nashville, Tennessee",
+  "credit": "city-nashville-tn-g2"
+ },
+ "city-virginia-beach-va-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACQAQCdASoQAAwAA4BaJQBOgBZK7ngA1n2GgAkA8eaDFqCdErKvHQP+GbMTAAAA",
+  "alt": "Downtown Virginia Beach, Virginia",
+  "credit": "city-virginia-beach-va-g1"
+ },
+ "city-jacksonville-fl-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 600,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAgAA4BaJQBOgBQcHniPAAD+lLD7V5Vau3zSXsfuUw3qtSjuHJcvyGYlAGkXh98AeZGgM9zD/AAA",
+  "alt": "Downtown Jacksonville, Florida",
+  "credit": "city-jacksonville-fl-g1"
+ },
+ "city-san-jose-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAwAA4BaJbACdEf/gUH9XGb9bADeMm82/OOKqnuh3lXQwMIpnT75gbHjJa2861WKX9FlryUC9VG2pTXFwkQ8/yARmgL6JyK14TSUxBnstNCa0jWiFJgA",
+  "alt": "San Jose, California",
+  "credit": "city-san-jose-ca-g2"
+ },
+ "city-providence-ri-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJYgCdAD1bdSfgAD+sfCgvJT+40Xkly6M0NdTQxGSuHh5NGesF7GTY6Q31l9eiZ8aXeP9vvY1FPwy+/FKrSNCfTqeAuwAAAA=",
+  "alt": "Downtown Providence, Rhode Island",
+  "credit": "city-providence-ri-g1"
+ },
+ "city-columbus-oh-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 901,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJQBOgBCazevqAAD+H7SeJt4NSy0oJTfNMMbAW3Ri92H5tAErVQqKpuXCeZur56F2rrY2XdcAAA==",
+  "alt": "Columbus, Ohio",
+  "credit": "city-columbus-oh-g2"
+ },
+ "city-milwaukee-wi-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJZQCw7DweST8t34AAP6jNKserPt3poDr3u/W7SpF3QQ0/w089xC7hkcK1wxjhEhocq9XgRU8qd200ZNp2SjJbUcpnwmcInyYAA==",
+  "alt": "Downtown Milwaukee, Wisconsin",
+  "credit": "city-milwaukee-wi-g1"
+ },
+ "city-raleigh-nc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJZQC7ACzUbPfgAD+8eCfmP0V7F8q+4m8b9v8bWjY2ufiiHixfYrFybsf/Je3DSirvowliQ+KJqkcGYAAAA==",
+  "alt": "Downtown Raleigh, North Carolina",
+  "credit": "city-raleigh-nc-g1"
+ },
+ "city-jacksonville-fl-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 773,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJQBOgB6BN1ciCOAA/h/uioPmvAkdh2FkU8FOonL1wqQj6XYySPXevGofFac9p6Gj/SbLwVt4JmC8Mbm/AAAA",
+  "alt": "Jacksonville, Florida",
+  "credit": "city-jacksonville-fl-g2"
+ },
+ "city-providence-ri-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 676,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAkAA4BaJZACdAEDHoBNqADiMkX6fcDd3xeH/bipyeKDhHXq6pJBHV1OP6OuqyG7pvpJ4K+vtELXa6jfp6/zMY5LTSKOCnt3AAAA",
+  "alt": "Providence, Rhode Island",
+  "credit": "city-providence-ri-g2"
+ },
+ "city-milwaukee-wi-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJbACdADjOJGh9gAA4Ca9XaiH/SUtsbNx6SUpLx/hxxHJjFppRHet8t+3gW6Vb1GCxijIgWVEldGfd+GZ2aLBOirxuF/72JHwAA==",
+  "alt": "Milwaukee, Wisconsin",
+  "credit": "city-milwaukee-wi-g2"
+ },
+ "city-richmond-va-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 334,
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoQAAQAA4BaJZwAApEFL1AA/b+Re9Ut/G6FfJJi3nejJ0uvDVpRrrAQIAA=",
+  "alt": "Downtown Richmond, Virginia",
+  "credit": "city-richmond-va-g1"
+ },
+ "city-oklahoma-city-ok-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAwAA4BaJYwCdAEOum7nQAD+lgm6eS2lcYYeuG61FroYOdXgedjaQ/W6JEcHksAAAA==",
+  "alt": "Downtown Oklahoma City, Oklahoma",
+  "credit": "city-oklahoma-city-ok-g1"
+ },
+ "city-louisville-ky-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJZQCdADo500AAADic3hHSqD3L0U6Sw5nX9A2ybiRwUwOS31KUiLqtfIoFIgJAs1zKclVfY5J7/AA",
+  "alt": "Louisville, Kentucky",
+  "credit": "city-louisville-ky-g2"
+ },
+ "city-memphis-tn-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAQCdASoQAAsAA4BaJagCdAC6wLBTAAD+mEzT3MZtkRx73h5Ox0kJmZbXeHWQ2Ar1gFfFWfRIXAgKMi/3T18inpor1b631wuYOBVPX4YAKd92ZDLNuzDkBxAJF+57TbaAAA==",
+  "alt": "Downtown Memphis, Tennessee",
+  "credit": "city-memphis-tn-g1"
+ },
+ "city-salt-lake-city-ut-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgCHXGEuggAD+01AjfgRF9kPqVJ4VP6A+8VWhlZO2EFqMJmWuz7mIR8AA",
+  "alt": "Downtown Salt Lake City, Utah",
+  "credit": "city-salt-lake-city-ut-g1"
+ },
+ "city-oklahoma-city-ok-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJagCdAEUpB2g2IcAAP7hq90lZXaToyr7acGLdFAw3g2D5kW43gYBLbKiAZTlkAnRC5QCQ19vfC31803bF+O8OiiZLblF3k3DgAAA",
+  "alt": "Oklahoma City, Oklahoma",
+  "credit": "city-oklahoma-city-ok-g2"
+ },
+ "city-memphis-tn-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 720,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAoAA4BaJQBOjXAAWayWpQAA/sUcI0cpom47nh45TcGe022OHTpW6F60zBa+R8Sr3/QJV9OZ715AAAA=",
+  "alt": "Memphis, Tennessee",
+  "credit": "city-memphis-tn-g2"
+ },
+ "city-grand-rapids-mi-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 443,
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAwAgCdASoQAAYAA4BaJZgCdGuAAs24je7wwAD+6NGGoz1Pk0WKHxzW/HMtaVQvrbmGH1zfb4wAAA==",
+  "alt": "Downtown Grand Rapids, Michigan",
+  "credit": "city-grand-rapids-mi-g1"
+ },
+ "city-birmingham-al-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJQBOjXAAUNrK6DoAAMtDm3qXboCDt2m3F9B6RIiuPayn2zysMFFQMGSu1kXqRv8fADlWZ47of1QA",
+  "alt": "Downtown Birmingham, Alabama",
+  "credit": "city-birmingham-al-g1"
+ },
+ "city-hartford-ct-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 903,
+  "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAwAA4BaJZQCdAD1cTwcO8AA3hKM9dbX3vfsM4OJ35nVIZNMcgAA",
+  "alt": "Downtown Hartford, Connecticut",
+  "credit": "city-hartford-ct-g1"
+ },
+ "city-fresno-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 799,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJQBOkCYiTuCnhLIAAP4iw0vTiEOK2hYdFA+EJbTN8GZ6b4f4Lq8pTdKJe0N0tjY1ZJ0k9C9kUY5iSZAAAA==",
+  "alt": "Fresno, California",
+  "credit": "city-fresno-ca-g2"
+ },
+ "city-hartford-ct-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 662,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAkAA4BaJYwCdH8AFcHgkQjAAP7u8pR7knt9VYvh5HN67A28SP6+iOvsXbxas8cbDpbmhRqji5yQdaxQDmPuMAA=",
+  "alt": "Hartford, Connecticut",
+  "credit": "city-hartford-ct-g2"
+ },
+ "city-tucson-az-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAwAA4BaJbACdAEO4rFjVUgAAPGPHq7xDF4nKi9r120G2GjUqSjgL+kVCkc7aS3/eOCGhsv4z+NvdFoHz8RgWRtIAAAA",
+  "alt": "Downtown Tucson, Arizona",
+  "credit": "city-tucson-az-g1"
+ },
+ "city-grand-rapids-mi-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAwAA4BaJQBOgCBTeOyuh4aQAP7z76HbK2nc58mbvJ1aJfkEN51eWxvSUax5JeXVxrSCjGq15/tRYUs5G1u2S2/sX3Ps2nlYk7prkFVrXB5aF6feTZdAAAA=",
+  "alt": "Grand Rapids, Michigan",
+  "credit": "city-grand-rapids-mi-g2"
+ },
+ "city-buffalo-ny-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAkAA4BaJYwCdAD1cs5EmrwA/LSbe5wxoUC/zBDYoMojest+gT5+NghXvZ8jnxCV8x7HpdgYskgA",
+  "alt": "Downtown Buffalo, New York",
+  "credit": "city-buffalo-ny-g1"
+ },
+ "city-birmingham-al-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 591,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAgAA4BaJagCdAEMW/S4AAD+j6pdlc7Uw+M6Yd08XtOoJFDQSZimOARGQO6+3rn1ZKAA",
+  "alt": "Birmingham, Alabama",
+  "credit": "city-birmingham-al-g2"
+ },
+ "city-rochester-ny-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABQAgCdASoQAAwAA4BaJQBOjXAAWbuWmlwCrAAA/lm8s4zxZ4bPZG+nV+oBnN23u27ge/oJIf3CeEiTJS8VRjmUXC6EYHcEtdAAAA==",
+  "alt": "Downtown Rochester, New York",
+  "credit": "city-rochester-ny-g1"
+ },
+ "city-omaha-ne-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 767,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAoAA4BaJZgCdGuAAtEBiLRxAAD+56hQGP+l6iLLHyUo2k0knF6OUkZ/YwfTLRjHU7kkM06jrG8/1YyV14uXsVgAAA==",
+  "alt": "Downtown Omaha, Nebraska",
+  "credit": "city-omaha-ne-g1"
+ },
+ "city-tulsa-ok-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJagCdADhV34stjIAAP6Upcwi10GPrF+qdFLOK5m6T5wxN6quu7biOpbk1eOVOtD7663Afeiz2z8wzcZkmlb1Y+AAAA==",
+  "alt": "Downtown Tulsa, Oklahoma",
+  "credit": "city-tulsa-ok-g1"
+ },
+ "city-buffalo-ny-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJYwCdAEfh/37WFAA/pgsdbzGIig68/HvQq0rf18JhGbk/PSAOmEfeeajKFXwlwI4H1HZxSToed0TrnEBdslIAAA=",
+  "alt": "Buffalo, New York",
+  "credit": "city-buffalo-ny-g2"
+ },
+ "city-honolulu-hi-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwAgCdASoQAAwAA4BaJZgCdAxQEA0ZXgv2+RJAAP39DnkTsp6tuTijl1iGzff2KySNW0Pv9eaCmB8qMdcrvhMcb+py87qJJsuClK8+j5TxyP1eztgF+ix4crd2zXzNqQ4V+a4pWAAAAA==",
+  "alt": "Downtown Honolulu, Hawaii",
+  "credit": "city-honolulu-hi-g1"
+ },
+ "city-greenville-sc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAwAA4BaJbACdAEO7mBjDgIAAP14p3+rrAxJHN4l5dpxRomtW68HPId+0w8lLrLJsI2Vfy8/fAmUy9heiSB8EUyQJK1fO8ZKTAlxC+TrfBBN2+jh0rAAAAA=",
+  "alt": "Downtown Greenville, South Carolina",
+  "credit": "city-greenville-sc-g1"
+ },
+ "city-rochester-ny-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 599,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQAAgAA4BaJYwCdIExGBnVMVLIAADMoSFcaf2DW08/yyPwYoWZd07DNRRgC4Qiv7oHFsw1zWT1H4AA",
+  "alt": "Rochester, New York",
+  "credit": "city-rochester-ny-g2"
+ },
+ "city-tulsa-ok-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAsAA4BaJYgCdAEOvD8RNwAA/H9SizXc3XH9K/xERaduxkJz+dmWUlfEQc5ExPpwK60KweMtjfgA",
+  "alt": "Tulsa, Oklahoma",
+  "credit": "city-tulsa-ok-g2"
+ },
+ "city-bridgeport-ct-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABQAgCdASoQAAsAA4BaJbACdGuAAs3cczrvyAAA8qJqlSYS8smXNaiUTN+SgY+aDeTsLYt+UR11NxSKLN053u/K6dyeJAAA",
+  "alt": "Downtown Bridgeport, Connecticut",
+  "credit": "city-bridgeport-ct-g1"
+ },
+ "city-knoxville-tn-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJYwCdAEVk8G/6GAA/vHcGXbZxNlk6s6lf2gGMMwN2+Ek7ptc2BlUlosQYquQ1Hkg0sap+2hAAA==",
+  "alt": "Downtown Knoxville, Tennessee",
+  "credit": "city-knoxville-tn-g1"
+ },
+ "city-new-orleans-la-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAkAA4BaJQBOgBQLL1TAAP6yMWvX1NLRSRVEkPbMMwAh+ftOkqG62fR/qXO42X4izVqwJmUsVC/lvQ4AAA==",
+  "alt": "Downtown New Orleans, Louisiana",
+  "credit": "city-new-orleans-la-g1"
+ },
+ "city-bridgeport-ct-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAwAA4BaJbACdAEOorsh8AAA3jJOVfhFXCpp0bxM0YhGLGVbi3w6lrcFVscn3t3k63514nJ7i2FKcnAfGgAA",
+  "alt": "Bridgeport, Connecticut",
+  "credit": "city-bridgeport-ct-g2"
+ },
+ "city-greenville-sc-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 798,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJQBOgMXX4SKNfy33+kwAAP39JM+LNdZj7M65+2prAdLG6nYwuwu/gu4KQRIrfazK/ABh/WfZrFBOPKT1IsXnicuntoD8cmX5JB7WuOkmf0X8NAAAAA==",
+  "alt": "Greenville, South Carolina",
+  "credit": "city-greenville-sc-g2"
+ },
+ "city-knoxville-tn-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAkAA4BaJbACdADR8ZyNgAD9nFhjVbmQwKRPMU//D/IXbJemvvNXYh1kra+F7vL4MmCuWXnpmeTlKAjOhySOjK9lKDhV5CFI/CgAAAA=",
+  "alt": "Knoxville, Tennessee",
+  "credit": "city-knoxville-tn-g2"
+ },
+ "city-new-orleans-la-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 737,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAA4BaJZACdADb+yQGXAAA4ZoD315Oy4z8ZN5AeV3KkbBzIiDiK9DWBs5alFQv7/x1gE5w4VlrZSK2Md63KnaZtIENkHOW/QNhiDyo1NQAAAA=",
+  "alt": "New Orleans, Louisiana",
+  "credit": "city-new-orleans-la-g2"
+ },
+ "city-albuquerque-nm-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 649,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAkAA4BaJQBOgBQM0X4AAN5ahvqR96MCPK+KEN7WamUx4hnqR0UPN7jf+nMveewwv7H6jHSGj1aypByxgpdNYAAAAA==",
+  "alt": "Downtown Albuquerque, New Mexico",
+  "credit": "city-albuquerque-nm-g1"
+ },
+ "city-baton-rouge-la-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAkAA4BaJZgCdAEPDCmdc4AA/vQl09hqq+QEnTHzvw93Ck5TznxFK8ZOTgGXdCP8DYtgpzDIwmTgfkj6ZWn12KMFx+wKAAA=",
+  "alt": "Downtown Baton Rouge, Louisiana",
+  "credit": "city-baton-rouge-la-g1"
+ },
+ "city-albany-ny-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 715,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAoAA4BaJQBOgCHNJlSyswAA/I+OzPpX5F32iRTTaNO48xxXekZGUkXBd0OJKvw7XjxVCAAAAA==",
+  "alt": "Albany, New York",
+  "credit": "city-albany-ny-g2"
+ },
+ "city-worcester-ma-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJZACdGuAAsurAvoAAADwP3Lh1YOlkl1eUKrqafhKYPnXPa4iOq/EwunxCAV/wEHRZoTenU6gOlHX2DPHPM/W14l0VMAwAAA=",
+  "alt": "Downtown Worcester, Massachusetts",
+  "credit": "city-worcester-ma-g1"
+ },
+ "city-el-paso-tx-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJZgCdGuAAoltmkqJcAD+ePQyaRNuq8NhxgedkoHt2Nk+4qxiA3FohCTQ/WTXfIGsF92hj0PPbXWUa99xQSsIVkRgXzLiFYQAAA==",
+  "alt": "Downtown El Paso, Texas",
+  "credit": "city-el-paso-tx-g1"
+ },
+ "city-columbia-sc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 718,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAoAA4BaJZgCdGuAAnrt3LyAAPdQVFN7ZYaghbfrIvI99P7EnQwPnSuvfQc0cbqk/8RN+u30tBjwv220cMPF5Ex4hgAA",
+  "alt": "Downtown Columbia, South Carolina",
+  "credit": "city-columbia-sc-g1"
+ },
+ "city-charleston-sc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAwAA4BaJQBOgCHWrJ8AAP3dfU4LKdRgPBpOQmG2pmrrKTZDcm/AAAA=",
+  "alt": "Downtown Charleston, South Carolina",
+  "credit": "city-charleston-sc-g1"
+ },
+ "city-charleston-sc-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAwAA4BaJYwCdAEVzcZDuSIAAP7wOcaipwyl/AVmKvL97rYTB7zXEEsw8qCGGmpX/zS4/LC1fJf3c6bfUf7t2Ig+AAAA",
+  "alt": "Charleston, South Carolina",
+  "credit": "city-charleston-sc-g2"
+ },
+ "city-columbia-sc-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJbACdAEQNpTdG9YAAP6RPrY0wsQuoDen8Cb/pr7+PsWTsI+f+xNsEMxwqgbaMozW97bLX1jdhwcsyqZs8tfyR2UsjukrpV0AAA==",
+  "alt": "Columbia, South Carolina",
+  "credit": "city-columbia-sc-g2"
+ },
+ "city-boise-id-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 146,
+  "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAIAA4BaJYwCdAD0YDEaEADyl347sa361JPx78fzP1jW1OugAAAA",
+  "alt": "Downtown Boise, Idaho",
+  "credit": "city-boise-id-g1"
+ },
+ "city-oxnard-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJZgCdAEOwJFX3UAA/d1z7n4n8DvXp4X2Hr6ZGLEuW4cIcRE0OL+K161ByMz+Q7L60nQQAAA=",
+  "alt": "Downtown Oxnard, California",
+  "credit": "city-oxnard-ca-g1"
+ },
+ "city-lakeland-fl-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 799,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJZACdAEPEHuVgAAA/pAzdVnS1RbTkSAi8WQaCdxK72sSdjokoZsOlvC6D2aKbkZbR+mAAAA=",
+  "alt": "Downtown Lakeland, Florida",
+  "credit": "city-lakeland-fl-g1"
+ },
+ "city-cape-coral-fl-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 606,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAgAA4BaJYgCdH8AGAEdTNLgAMsfKPwANfpDshlaCv+FYbq/IsmaY+QbJJ8Tv8Zkb5EYAAA=",
+  "alt": "Cape Coral, Florida",
+  "credit": "city-cape-coral-fl-g2"
+ },
+ "city-worcester-ma-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAwAA4BaJZACdABuMFdAAP6lkjrPx3tmkGd9yWQWpKm7M1krJKA38DvkPJ+JiELk92ZQRAF0tVQiG2jxuaOYf4W/ssOwgushYjHrhYBbcAAA",
+  "alt": "Worcester, Massachusetts",
+  "credit": "city-worcester-ma-g2"
+ },
+ "city-dayton-oh-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJYgCdAEOukh1cwAA/u+8RsNsnfPupZhqxAXSk9OaYVzCvuJzHJrKEzVlckXhsqUK/kzZfRyNpod6Ta3E/AAA",
+  "alt": "Downtown Dayton, Ohio",
+  "credit": "city-dayton-oh-g1"
+ },
+ "city-stockton-ca-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 609,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAgAA4BaJQBOgCGZFXhtwAD88vovvONyiufRlxXglg8QeaB6a4PyDhqgNYsqtztNmkke3V30X8crtAA=",
+  "alt": "Downtown Stockton, California",
+  "credit": "city-stockton-ca-g1"
+ },
+ "city-greensboro-nc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAA4BaJZwAAudriCny8AD+763Jcr1ILJfAzLcgt4ZBu7FUYroO/kDHULkvVK3oS5mbY/gAAA==",
+  "alt": "Downtown Greensboro, North Carolina",
+  "credit": "city-greensboro-nc-g1"
+ },
+ "city-boise-id-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 960,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAA0AA4BaJZgCdAEQE5w63k0gAPy0KgxTZlTf28mi7NoOKXe2GekStNYc+lU03aAFErWcQdOCbTB4R/w1uAc39wNC8q0Gv9Cj3GIBRLa+b0REjxH5/HD10AA=",
+  "alt": "Boise, Idaho",
+  "credit": "city-boise-id-g2"
+ },
+ "city-colorado-springs-co-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 718,
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAoAA4BaJYwCdADwGmoTc0AAAP6EGIeUlRAuB5xMaQExQH8/HnsOhMNXF+7tujUsjy8RNlFiOOCOgAA=",
+  "alt": "Downtown Colorado Springs, Colorado",
+  "credit": "city-colorado-springs-co-g1"
+ },
+ "city-dayton-oh-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 857,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJagCdH8AGJq3vvSL4AD+4V9rNXcpNatNcn5ffpbyjbTXAUDf3ioANgQ/CsS6z/Hh182+HTbXRXmjj0U/1/IsAAA=",
+  "alt": "Dayton, Ohio",
+  "credit": "city-dayton-oh-g2"
+ },
+ "city-stockton-ca-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAsAA4BaJZACdAEfnTiziRjBwAD+9KAjM5eROfY4CtS9qsYUsRtvbc6TjJD4ZtBFJjIMabY2vwh5Pj9burNojCgAAA==",
+  "alt": "Stockton, California",
+  "credit": "city-stockton-ca-g2"
+ },
+ "city-little-rock-ar-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 742,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAgCdASoQAAoAA4BaJbACdGuAAvq9fFcfbQ2AAP5rQfTZS5ALO3iXmvxqSdLn7LuGAGGmwe03KMY0elXzMp42DTU24njH0TNbwW0OuHpdnkcL1ZhC1qCAUAA=",
+  "alt": "Downtown Little Rock, Arkansas",
+  "credit": "city-little-rock-ar-g1"
+ },
+ "city-des-moines-ia-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 728,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAoAA4BaJZwC7ADcrbypjLCcAAD+6pdx+s2rxEFM1d59vlFoK17QCHp/2NdWGRn/6+LcXGvFfHYixSbmHh10R9JzEpViE00JAAAA",
+  "alt": "Downtown Des Moines, Iowa",
+  "credit": "city-des-moines-ia-g1"
+ },
+ "city-provo-ut-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQAgCdASoQAAwAA4BaJQBYdsXc7Wlz5N2ODCAA/tz/Sq3WiuRvonO82uvgOnp27sb6Dp1yyVwbZM3pyZbPA16AZ5wopf+1rYBLI1ofKzXGp2pkomtFVQD0BQyCoY1tGkDaMGBUkACNAAAA",
+  "alt": "Downtown Provo, Utah",
+  "credit": "city-provo-ut-g1"
+ },
+ "city-little-rock-ar-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJQBOgBuK/V8ANAAA/kE9q3KkLveSiXRbHnMszsLSssGc3lJ1XCIIgsa7vBTwbka9C/1P6qm31hYJIYPQ972MAAA=",
+  "alt": "Little Rock, Arkansas",
+  "credit": "city-little-rock-ar-g2"
+ },
+ "city-des-moines-ia-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 724,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAoAA4BaJZwAAuRbeIMgpQAA/uq275gFAbgol3+Qb66vVmRSoFLD/qQdMsaM3pkErTZqaX6Qxey1mhEJuUAA",
+  "alt": "Des Moines, Iowa",
+  "credit": "city-des-moines-ia-g2"
+ },
+ "city-poughkeepsie-ny-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 393,
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAUAA4BaJZQAAudD/H4S4AD+QT6Jq4kMHA12MU1N2huUpIqqYVMHtqBSwjdLMAA=",
+  "alt": "Downtown Poughkeepsie, New York",
+  "credit": "city-poughkeepsie-ny-g1"
+ },
+ "city-provo-ut-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 384,
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAUAA4BaJaAC7AEQMWyriAD8j8qPsD22+sT8MYZ1YON41wHRjHbIlLa2AAAA",
+  "alt": "Provo, Utah",
+  "credit": "city-provo-ut-g2"
+ },
+ "city-winston-salem-nc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBOgB6M2efEAgAA/eGgOCj/zPwDmCsSWEB40Gef56+XTj3tfk2O1dr6RLDCTLCDiU6OA2AAAA==",
+  "alt": "Downtown Winston-Salem, North Carolina",
+  "credit": "city-winston-salem-nc-g1"
+ },
+ "city-akron-oh-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 341,
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAUAA4BaJaAC7AD52ge3AADfym2vZS9JCh0BBwVq6+yhT2b5jr0SGtG+oXZWp28pFdBS5gmIR8AA",
+  "alt": "Downtown Akron, Ohio",
+  "credit": "city-akron-oh-g1"
+ },
+ "city-madison-wi-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAQCdASoQAAwAA4BaJYwCdAEfbIVUQIAA/pEeP8TO7JDif7FUJmiZZQAAAA==",
+  "alt": "Downtown Madison, Wisconsin",
+  "credit": "city-madison-wi-g1"
+ },
+ "city-colorado-springs-co-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 692,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAkAA4BaJYgCdAEVjfwDgQQAAPyP2IQUWgDSS0VRkx4AwAeVJASJaZKZAn6j9rEqnS+VSEGKvIT6hdOp8/q6GrrRDC5VvPAAAA==",
+  "alt": "Colorado Springs, Colorado",
+  "credit": "city-colorado-springs-co-g2"
+ },
+ "city-poughkeepsie-ny-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAwAA4BaJbACdAD7KiZbQSluQADeM9RFRzi+hlRE4PQhVuglElBgajP/QFpjM1dGvNFU9vs8m+ZYbmgfZOpkEN4AAA==",
+  "alt": "Poughkeepsie, New York",
+  "credit": "city-poughkeepsie-ny-g2"
+ },
+ "city-wichita-ks-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 663,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAA4BaJZwCsAEOzKi9AAD+8jFxO2Nc2GwOCLdu3XSrvJ3VEE//Fa70nToJOWtyM3hSHjAAAA==",
+  "alt": "Downtown Wichita, Kansas",
+  "credit": "city-wichita-ks-g1"
+ },
+ "city-ogden-ut-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 323,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAQAA4BaJZgCdAD2Kh5BwAD8NpO2jaUMHzZpT9h5VB/lcPr+Mzul2m1IAg/Dgs4X+lgA",
+  "alt": "Downtown Ogden, Utah",
+  "credit": "city-ogden-ut-g1"
+ },
+ "city-winston-salem-nc-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAwAA4BaJbACdGuAAoXOsJEdbQAA/r2MEQRX+kMk+d019Eu8Zdy/o63lxEUmAYN4mzDun0B+5/iq2mQAz2Jzistp+Ppsz6LITiGR1osqc/ZsqjmXWxOCgAA=",
+  "alt": "Winston-Salem, North Carolina",
+  "credit": "city-winston-salem-nc-g2"
+ },
+ "city-madison-wi-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJYwCsAYulq1X0VWjLAAA/rd6/8ziIeJ59eDuHjbzJKkyYGuwLxunpRIOD1ZIqUtdK9Nf4S2PTuO1DUeZsizk9JI11ggGNECi3Fu4AAA=",
+  "alt": "Madison, Wisconsin",
+  "credit": "city-madison-wi-g2"
+ },
+ "city-wichita-ks-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQAgCdASoQAAsAA4BaJbACdDiAAUn6s8/gscAA/uAL2uDdcummQeuKgBWszrvlLawAOAes8SSoRRFPUSllsA8+JRBVjSVTSIC/ssMIKRBdBbiinxv8pRRNn/hfMVKxjh+5/hVkYifIG/Cxm85K8wtt6IAAAA==",
+  "alt": "Wichita, Kansas",
+  "credit": "city-wichita-ks-g2"
+ },
+ "city-durham-nc-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 248,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAMAA4BaJZwAAt4rdpTQAPlwB5Fre+McBR11dbvV10JBOGGnU1kFyNWVekaEwcWAUAAA",
+  "alt": "Downtown Durham, North Carolina",
+  "credit": "city-durham-nc-g1"
+ },
+ "city-ogden-ut-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoQAAwAA4BaJQBOjXAAWldJ9ZBiI9gA/rI8isv2BT3rVzhGkQeafJvJ1igru25aP+2ca8nDI87T6JJ6ovV6nLbiRBCAeUp5hHEHhAAA",
+  "alt": "Ogden, Utah",
+  "credit": "city-ogden-ut-g2"
+ },
+ "city-augusta-ga-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 572,
+  "blur": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACQAQCdASoQAAgAA4BaJbACdH8AITAA/tAT6kCgpjq0aR9h0lBOAAAA",
+  "alt": "Downtown Augusta, Georgia",
+  "credit": "city-augusta-ga-g1"
+ },
+ "city-palm-bay-fl-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJQBOgBnzoweuEAAA/A4LHtO5LQN+aq7p8eyS2wSqyo+is/lmr0zPqBJOu0oKYfwe8fo+245bjKU01ApxIEZVAAA=",
+  "alt": "Palm Bay, Florida",
+  "credit": "city-palm-bay-fl-g2"
+ },
+ "city-harrisburg-pa-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 528,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAcAA4BaJbACdAEQMwTktYAA/Nkw2HHt4LJ/AiK9s4paZRUEUxt351GJiXpKdJ/lMB8MmjK5Y1zMSG4gXT5Eu4rwLI2KAAA=",
+  "alt": "Downtown Harrisburg, Pennsylvania",
+  "credit": "city-harrisburg-pa-g1"
+ },
+ "city-harrisburg-pa-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJZgCdAEPQhbqAAD+Zcv5pJikhLHBrwH4IszVaKLe/OwUI6Vd/1wM9eZL6cuX1oVr1qgvB25iIfUMAAA=",
+  "alt": "Harrisburg, Pennsylvania",
+  "credit": "city-harrisburg-pa-g2"
+ },
+ "city-augusta-ga-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAQCdASoQAAwAA4BaJYgCdACfOIPYAAD+x3c4hKATfH1Z95ucchGvCmLc31zSu4IiLcYqJv9jgzrYTMUtXbZgQk/zCJsaR3cfDleeC/crrYsVJcwmkTTw1sTIgrYKCpwAAA==",
+  "alt": "Augusta, Georgia",
+  "credit": "city-augusta-ga-g2"
+ },
+ "city-spokane-wa-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 515,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAgCdASoQAAcAA4BaJYgCdH8AFcNuKqw5gAD+50GDhD1dCSPXQgk6aiN8PsDMPlUal8trx5TUugAA",
+  "alt": "Downtown Spokane, Washington",
+  "credit": "city-spokane-wa-g1"
+ },
+ "city-fayetteville-ar-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 904,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJQBOgCG0ngn+IAD+9hnkH9YZdtGIxE2B77p69q+VKiJH8mlw0/egVs5YT6es6Y2fyafqd3M/qOCgAAA=",
+  "alt": "Downtown Fayetteville, Arkansas",
+  "credit": "city-fayetteville-ar-g1"
+ },
+ "city-jackson-ms-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoQAAwAA4BaJaAAAbp3gAAA/tCh4UCWmAkBL9bzwsE3U+2hEslu5wLmr2+EjTGHH9OCd/hpcbShM+r7fo10e4AA",
+  "alt": "Jackson, Mississippi",
+  "credit": "city-jackson-ms-g2"
+ },
+ "city-chattanooga-tn-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 786,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAoAA4BaJQBOgCHPDCUvAAD+Zr8mFQ57p9hQEfK0iL+6ZVRUjoeK06HhLwu6w2FnrCgQi9Ygb7sXKsYAAA==",
+  "alt": "Downtown Chattanooga, Tennessee",
+  "credit": "city-chattanooga-tn-g1"
+ },
+ "city-fayetteville-ar-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAwAA4BaJYgCdH8AExST0wLbAAD0dDStA3qbhfKsPEC5lSexAsTabz90xPya5GSDMxHBn7QRMtm/Q/cCUZ0LxmAm+n+fLhUluJ9drmGSh7F6MYhM54t/l2cmsQAA",
+  "alt": "Fayetteville, Arkansas",
+  "credit": "city-fayetteville-ar-g2"
+ },
+ "city-new-haven-ct-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 675,
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJbACdAEQDm3YAAD8jjhFYW9D/z60320+ZdqFrykK0gThJFA0Zt0Uf6KVSJWtm0tksl1iGAdHsZV8Bc4KQAAA",
+  "alt": "Downtown New Haven, Connecticut",
+  "credit": "city-new-haven-ct-g1"
+ },
+ "city-cambridge-ma-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJYwCdADJzLeDYQAA/pTrB8XuS1uu+FNdh+CO9+LA0QXholbM2Hb5qL+aXL8vdYLxIfVmxTlsF+MsjVOAAA==",
+  "alt": "Cambridge, Massachusetts",
+  "credit": "city-cambridge-ma-g2"
+ },
+ "city-boulder-co-g1": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 800,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJbACdEf/gel7XuqOwADMY1xFI/7Z+BElbdC8VyFqw4nqRXmX6BhJxhALWrTngYdbuqtK/Nwa/6opk1/pka3CuADihvWpgAA=",
+  "alt": "Downtown Boulder, Colorado",
+  "credit": "city-boulder-co-g1"
+ },
+ "city-new-haven-ct-g2": {
+  "widths": [
+   400,
+   800,
+   1200
+  ],
+  "width": 1200,
+  "height": 900,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoQAAwAA4BaJbACdGuAt/8CVFc9qCAA/h2AxtnrS8Kod/d2XIq1yXcXCt5zX7kULE5JLQLmE6llNKVtFwL7WcdAS6de1Ow37mt4vfz3rGWAAAAA",
+  "alt": "New Haven, Connecticut",
+  "credit": "city-new-haven-ct-g2"
+ }
+}

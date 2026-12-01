@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(INSIGHTS_PUBLISHED ? [buildEntry("/insights/", { changeFrequency: "weekly", priority: 0.9 })] : []),
     buildEntry("/compare/", { changeFrequency: "weekly", priority: 0.8 }),
     buildEntry("/methodology/", { changeFrequency: "monthly", priority: 0.6 }),
+    buildEntry("/image-credits/", { changeFrequency: "monthly", priority: 0.3 }),
     buildEntry("/find-a-pro/", { changeFrequency: "weekly", priority: 0.7 }),
     buildEntry("/about/", { changeFrequency: "monthly", priority: 0.5 }),
     buildEntry("/contact/", { changeFrequency: "monthly", priority: 0.4 }),
