@@ -54,6 +54,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     buildEntry("/editorial-policy/", { changeFrequency: "monthly", priority: 0.4 }),
     buildEntry("/cookie-policy/", { changeFrequency: "yearly", priority: 0.2 }),
     buildEntry("/dmca/", { changeFrequency: "yearly", priority: 0.2 }),
+    buildEntry("/accessibility/", { changeFrequency: "yearly", priority: 0.2 }),
+    buildEntry("/author/shahid-saleem/", { changeFrequency: "monthly", priority: 0.4 }),
     buildEntry("/advertising-disclosure/", { changeFrequency: "yearly", priority: 0.2 })
   ];
 

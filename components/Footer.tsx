@@ -2,6 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Route } from "next";
 import { Container } from "./Container";
+import { PrivacySettingsLink } from "./PrivacySettingsLink";
+
+const LEGAL_TITLE = "Legal";
 
 const columns = [
   {
@@ -25,7 +28,7 @@ const columns = [
     ]
   },
   {
-    title: "Legal",
+    title: LEGAL_TITLE,
     links: [
       { href: "/privacy-policy", label: "Privacy policy" },
       { href: "/terms", label: "Terms and conditions" },
@@ -33,7 +36,8 @@ const columns = [
       { href: "/cookie-policy", label: "Cookie policy" },
       { href: "/advertising-disclosure", label: "Advertising disclosure" },
       { href: "/dmca", label: "DMCA" },
-      { href: "/image-credits", label: "Image credits" }
+      { href: "/image-credits", label: "Image credits" },
+      { href: "/accessibility", label: "Accessibility" }
     ]
   }
 ] as const;
@@ -114,6 +118,11 @@ export function Footer({ strip = [] }: FooterProps) {
                     </Link>
                   </li>
                 ))}
+                {column.title === LEGAL_TITLE && (
+                  <li>
+                    <PrivacySettingsLink className="inline-block py-0.5 no-underline transition hover:text-white" />
+                  </li>
+                )}
               </ul>
             </div>
           ))}

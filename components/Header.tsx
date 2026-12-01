@@ -19,7 +19,8 @@ const navItems = [
 const moreItems = [
   { href: "/about", label: "About" },
   { href: "/methodology", label: "Methodology" },
-  { href: "/contact", label: "Contact" }
+  { href: "/contact", label: "Contact" },
+  { href: "/privacy-policy", label: "Privacy" }
 ] as const;
 
 type HeaderProps = {

@@ -1,64 +1,75 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { Route } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { BubbleCard } from "@/components/BubbleCard";
+import { LATEST_RPP_YEAR, ACS_PERIOD } from "@/lib/data";
+import { LEGAL_UPDATED, LegalPage, LegalSection } from "@/components/LegalPage";
 
 export const metadata: Metadata = buildMetadata({
   title: "Disclaimer",
-  description: "Important limitations on how you should use RentX cost-of-living information.",
+  description: "RentX figures are estimates from BEA and Census data with set years and limits. They are not professional advice. Read this before relying on them.",
   path: "/disclaimer/"
 });
 
 export default function DisclaimerPage() {
-  const lastUpdated = "November 30, 2026";
-
   return (
-    <div className="space-y-10">
-      <header className="space-y-4 border-b border-line pb-10">
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Disclaimer</h1>
-        <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
-          RentX publishes informational content for research and education. The material on this website is not legal, tax, investment, or financial advice.
+    <LegalPage
+      title="Disclaimer"
+      lead="RentX publishes information for research and education. Read this before you rely on any figure for a decision."
+      lastUpdated={LEGAL_UPDATED}
+    >
+      <LegalSection title="Estimates, not quotes">
+        <p>
+          Every number on RentX describes an average or median for a whole state, metro area or city. Your own costs
+          depend on the neighbourhood, the size and age of the home, your household, your habits and the prices on the
+          day you sign. Budget and salary translations are planning estimates: they do not include income, sales or
+          property taxes unless a page says so.
         </p>
-        <p className="text-sm text-muted">Last updated: {lastUpdated}</p>
-      </header>
+      </LegalSection>
 
-      <BubbleCard as="section" className="max-w-prose space-y-10 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">General Information Only</h2>
-          <p>
-            Price levels on RentX are the U.S. Bureau of Economic Analysis&apos;s Regional Price Parities; rents, home values
-            and incomes are Census Bureau American Community Survey 5-year estimates (2020–2024). Rankings, ratios and
-            budget estimates are calculated from those figures as described on our{" "}
-            <Link className="text-link" href={"/methodology" as Route}>methodology page</Link>. They describe averages and
-            medians for whole metro areas, cities and states, and do not include taxes. Your own costs will depend on the
-            neighborhood, your household and current market prices, which can differ from survey figures.
-          </p>
-        </section>
+      <LegalSection title="Data sources and years">
+        <ul className="list-disc space-y-1 pl-5">
+          <li>
+            Price levels: U.S. Bureau of Economic Analysis, Regional Price Parities, {LATEST_RPP_YEAR} (released in
+            2026). They compare prices between places in the same year; they are not an inflation rate.
+          </li>
+          <li>
+            Rents, home values, incomes, real estate taxes, commute times, rent burden and household size: Census Bureau
+            American Community Survey 5-year estimates, {ACS_PERIOD}, in {ACS_PERIOD.slice(-4)} dollars. Five-year estimates
+            pool responses over that whole period and carry margins of error.
+          </li>
+          <li>Population: Census Bureau Vintage 2024 estimates.</li>
+        </ul>
+        <p>
+          Articles name their own sources and years where they use other data. Market rents for vacant units today are
+          often higher than the survey medians, which include long-term tenants. The{" "}
+          <Link className="text-link" href="/methodology">methodology page</Link> explains every formula.
+        </p>
+      </LegalSection>
 
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">No Professional Advice</h2>
-          <h3 className="pt-2 font-display text-base font-bold text-ink">Financial and legal decisions</h3>
-          <p>
-            Do not treat this site as a substitute for licensed professional advice. Consult qualified experts before making contractual or financial commitments.
-          </p>
-          <h3 className="pt-2 font-display text-base font-bold text-ink">External resources</h3>
-          <p>
-            We may link to third-party websites for convenience. We do not control third-party content and are not responsible for their claims or practices.
-          </p>
-        </section>
+      <LegalSection title="Not professional advice">
+        <p>
+          Nothing on RentX is financial, investment, legal, tax or real-estate advice. RentX is not a broker, lender or
+          adviser and has no business relationship with any agent. Before signing a lease, buying a home or accepting a
+          job offer, check current prices yourself and talk to a qualified, licensed professional.
+        </p>
+      </LegalSection>
 
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Limitation of Responsibility</h2>
-          <p>
-            By using RentX, you agree that decisions made using this information are your responsibility. We make reasonable efforts to maintain quality but cannot guarantee uninterrupted service or error-free content.
-          </p>
-          <p>
-            Additional legal terms are available in our{" "}
-            <Link className="text-link" href="/terms">Terms &amp; Conditions</Link>.
-          </p>
-        </section>
-      </BubbleCard>
-    </div>
+      <LegalSection title="External links">
+        <p>
+          Links to government agencies, Google Maps and other websites are provided for convenience. We check them
+          regularly, but agencies move pages and we cannot guarantee that a linked site is current, available or
+          accurate. We are not responsible for content on sites we do not run.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Errors and corrections">
+        <p>
+          If you find a mistake, tell us through the <Link className="text-link" href="/contact">contact page</Link>. We
+          check every report against the source and correct the page; see our{" "}
+          <Link className="text-link" href="/editorial-policy">Editorial Policy</Link>. Use of the site is also subject
+          to our <Link className="text-link" href="/terms">Terms and Conditions</Link>.
+        </p>
+      </LegalSection>
+    </LegalPage>
   );
 }

@@ -1,62 +1,69 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BubbleCard } from "@/components/BubbleCard";
 import { buildMetadata } from "@/lib/seo";
+import { LEGAL_UPDATED, LegalPage, LegalSection, SUPPORT_EMAIL } from "@/components/LegalPage";
 
 export const metadata: Metadata = buildMetadata({
-  title: "DMCA Policy",
-  description: "Read the RentX copyright policy and DMCA takedown request process.",
+  title: "DMCA and Copyright Policy",
+  description: "How to report content or a photo on RentX that you believe infringes your copyright, what a notice must include, and how counter-notices work.",
   path: "/dmca/"
 });
 
 export default function DmcaPage() {
-  const lastUpdated = "April 27, 2026";
-
   return (
-    <div className="space-y-10">
-      <header className="space-y-4 border-b border-line pb-10">
-        <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">DMCA Policy</h1>
-        <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
-          RentX respects intellectual property rights and responds to valid copyright notices in accordance with the Digital Millennium Copyright Act (DMCA).
+    <LegalPage
+      title="DMCA and Copyright Policy"
+      lead="RentX respects copyright. Every photo is used under a licence that allows reuse and is credited. If you believe something here infringes your rights, tell us and we will act quickly."
+      lastUpdated={LEGAL_UPDATED}
+    >
+      <LegalSection title="Before you write">
+        <p>
+          Most photos on RentX come from Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA licences. The{" "}
+          <Link className="text-link" href="/image-credits">Image Credits</Link> page lists each photo&apos;s author,
+          source, licence and the changes we made. If a credit is wrong or incomplete, we will fix it as soon as you let us
+          know.
         </p>
-        <p className="text-sm text-muted">Last updated: {lastUpdated}</p>
-      </header>
+      </LegalSection>
 
-      <BubbleCard as="section" className="max-w-prose space-y-10 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Submitting a DMCA Notice</h2>
-          <p>
-            If you believe your copyrighted work appears on RentX without authorization, send a written notice containing:
-          </p>
-          <ul className="list-disc space-y-1 pl-5">
-            <li>Your full legal name and valid contact information.</li>
-            <li>Identification of the copyrighted work claimed to be infringed.</li>
-            <li>The exact URL or location of the allegedly infringing content.</li>
-            <li>A good-faith statement that use is not authorized.</li>
-            <li>A statement under penalty of perjury that your notice is accurate.</li>
-          </ul>
-        </section>
+      <LegalSection title="How to send a notice">
+        <p>
+          Email <a className="text-link" href={`mailto:${SUPPORT_EMAIL}?subject=Copyright%20notice`}>{SUPPORT_EMAIL}</a>{" "}
+          with the subject &ldquo;Copyright notice&rdquo; and include:
+        </p>
+        <ol className="list-decimal space-y-1 pl-5">
+          <li>Your full name, address, telephone number and email address.</li>
+          <li>The copyrighted work you believe is infringed (a link or description).</li>
+          <li>The exact address (URL) of the page on RentX and, for images, which image.</li>
+          <li>A statement that you have a good-faith belief that the use is not authorised by the owner, its agent or the law.</li>
+          <li>A statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or authorised to act for the owner.</li>
+          <li>Your physical or electronic signature.</li>
+        </ol>
+      </LegalSection>
 
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Where to Send Notices</h2>
-          <p>
-            Email all DMCA notifications to{" "}
-            <a className="text-link" href="mailto:support@rentx.us">support@rentx.us</a>.
-          </p>
-        </section>
+      <LegalSection title="What happens next">
+        <p>
+          We acknowledge complete notices within five business days. If the notice is valid, we remove or disable access to
+          the material and, where we can, tell the person who supplied it. Incomplete notices may delay action, and we may
+          ask for more information.
+        </p>
+      </LegalSection>
 
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-bold">Counter-Notice and Review</h2>
-          <h3 className="pt-2 font-display text-base font-bold text-ink">Notice processing</h3>
-          <p>
-            After receiving a compliant notice, we may remove or limit access to the disputed material while we review the claim. We may also request additional information from either party.
-          </p>
-          <p>
-            For broader policy context, refer to our{" "}
-            <Link className="text-link" href="/terms">Terms &amp; Conditions</Link>.
-          </p>
-        </section>
-      </BubbleCard>
-    </div>
+      <LegalSection title="Counter-notices">
+        <p>
+          If material you provided was removed and you believe that was a mistake or that you have the right to use it,
+          you can send a counter-notice to the same address with your contact details, the removed material and its former
+          location, a statement under penalty of perjury that you believe it was removed by mistake, and your consent to
+          the jurisdiction of the appropriate court. We may restore the material unless the original complainant tells us
+          they have started legal action.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Misuse">
+        <p>
+          Knowingly false notices or counter-notices can make the sender liable for damages. Use of the site is also
+          governed by our <Link className="text-link" href="/terms">Terms and Conditions</Link>.
+        </p>
+      </LegalSection>
+    </LegalPage>
   );
 }
