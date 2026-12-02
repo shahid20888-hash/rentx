@@ -124,9 +124,26 @@ const robotsRes = await get(`${BASE}/robots.txt`);
 const robots = robotsRes.status === 200 ? await robotsRes.text() : "";
 if (robotsRes.status !== 200) add("robots", `robots.txt returned ${robotsRes.status}`);
 if (!/^sitemap:\s*https:\/\/rentx\.us\/sitemap\.xml/im.test(robots)) add("robots", "robots.txt does not point to https://rentx.us/sitemap.xml");
-for (const line of robots.split("\n")) {
-  const m = line.match(/^disallow:\s*(\S*)/i);
-  if (m && (m[1] === "/" || /^\/(city|state|insights|guides|compare|cities|states)\b/.test(m[1]))) add("robots", `robots.txt blocks content: ${line.trim()}`);
+// Only groups that apply to Google Search and AdSense matter. Cloudflare's managed robots.txt adds
+// "Disallow: /" groups for AI-training crawlers (GPTBot, CCBot, Google-Extended...), which affect neither.
+{
+  const CARE = new Set(["*", "googlebot", "mediapartners-google"]);
+  let agents = [];
+  let inRules = false;
+  for (const raw of robots.split("\n")) {
+    const line = raw.replace(/#.*/, "").trim();
+    const ua = line.match(/^user-agent:\s*(.+)$/i);
+    if (ua) {
+      if (inRules) agents = [];
+      agents.push(ua[1].trim().toLowerCase());
+      inRules = false;
+      continue;
+    }
+    const m = line.match(/^disallow:\s*(\S*)/i);
+    if (m || /^allow:/i.test(line)) inRules = true;
+    if (m && agents.some((a) => CARE.has(a)) && (m[1] === "/" || /^\/(city|state|insights|guides|compare|cities|states)\b/.test(m[1])))
+      add("robots", `robots.txt blocks content for ${agents.join(", ")}: ${line}`);
+  }
 }
 
 const smRes = await get(`${BASE}/sitemap.xml`);
