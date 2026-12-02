@@ -41,8 +41,10 @@ const check = (node, file) => {
   }
   if (type === "BreadcrumbList")
     node.itemListElement.forEach((it, i) => {
-      if (it.position !== i + 1 || !it.name || !it.item) errors.push(`${file}: breadcrumb item ${i + 1} incomplete`);
+      if (it.position !== i + 1 || !it.name || (!it.item && i !== node.itemListElement.length - 1)) errors.push(`${file}: breadcrumb item ${i + 1} incomplete`);
     });
+  if (type === "BreadcrumbList")
+    for (const it of node.itemListElement) if (it.item && !/^https:\/\/rentx\.us\/(.*\/)?$/.test(it.item)) errors.push(`${file}: breadcrumb item is not a canonical https://rentx.us/.../ URL: ${it.item}`);
   if (type === "FAQPage")
     node.mainEntity.forEach((q) => {
       if (q["@type"] !== "Question" || !q.name || !q.acceptedAnswer?.text) errors.push(`${file}: FAQ question "${q.name ?? "?"}" has no answer text`);

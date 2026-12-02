@@ -13,7 +13,9 @@ import { mkdirSync } from "node:fs";
 import { chromium } from "playwright";
 
 const BASE = (process.argv[2] ?? "http://localhost:3150").replace(/\/$/, "");
-const SHOTS = process.argv.includes("--shots");
+const SHOTS = process.argv.some((a) => a.startsWith("--shots"));
+const SHOT_DIR = process.argv.find((a) => a.startsWith("--shots="))?.slice(8) ?? "docs/screenshots/final";
+const SHOT_WIDTHS = [360, 390, 768, 1440];
 const WIDTHS = [360, 390, 768, 1024, 1440];
 const PAGES = [
   "/",
@@ -72,10 +74,10 @@ for (const width of WIDTHS) {
     if (res.overflow > 1) problems.push(`${width}px ${path}: horizontal scroll ${res.overflow}px`);
     for (const s of res.small) problems.push(`${width}px ${path}: small tap target ${s}`);
     for (const e of errs) problems.push(`${width}px ${path}: ${e}`);
-    if (SHOTS && (width === 390 || width === 1440) && SHOT_PAGES.includes(path)) {
-      mkdirSync("docs/screenshots/final", { recursive: true });
+    if (SHOTS && SHOT_WIDTHS.includes(width) && SHOT_PAGES.includes(path)) {
+      mkdirSync(SHOT_DIR, { recursive: true });
       const name = path === "/" ? "home" : path.split("/").filter(Boolean).join("-");
-      await page.screenshot({ path: `docs/screenshots/final/${name}-${width}.png`, fullPage: true });
+      await page.screenshot({ path: `${SHOT_DIR}/${name}-${width}.png`, fullPage: true });
     }
     await page.close();
   }

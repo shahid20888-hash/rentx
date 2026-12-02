@@ -4,7 +4,7 @@
  *   node scripts/audit-images.mjs
  *
  * - Every photo id belongs to one subject (a city, a state, an article/guide cover or a page hero).
- * - The same source file (Commons title / URL) must not be used for two subjects.
+ * - The same source file (Commons title / URL) must not be used twice (two subjects, or hero + gallery).
  * - Perceptual hash (dHash, 9x8 grey) of every photo catches near-duplicates even when resized or re-encoded.
  * - Every photo has a complete credit with an allowed licence; every credit has a photo.
  * Exit code 1 when a problem is found.
@@ -50,6 +50,8 @@ for (const [id, c] of Object.entries(credits)) {
 for (const [src, ids] of bySource) {
   const subjects = new Set(ids.map(subjectOf));
   if (subjects.size > 1) problems.push(`same source file for ${[...subjects].join(" + ")}: ${ids.join(", ")} (${src})`);
+  // Same subject too: a hero and a gallery photo cut from one file would show the same picture twice on a page.
+  else if (ids.length > 1) problems.push(`same source file used twice on one page: ${ids.join(", ")} (${src})`);
 }
 
 // Perceptual near-duplicates across different subjects.
