@@ -142,7 +142,7 @@ export const STATE_RESOURCES: Record<string, StateResource> = {
   },
   MO: {
     agency: "Missouri Real Estate Commission (Division of Professional Registration)",
-    licenseLookupUrl: "https://pr.mo.gov/licensee-search.asp",
+    licenseLookupUrl: "https://pr.mo.gov/realestate.asp",
     check: "unreachable"
   },
   MT: {
@@ -217,7 +217,7 @@ export const STATE_RESOURCES: Record<string, StateResource> = {
   },
   SC: {
     agency: "South Carolina Real Estate Commission (LLR)",
-    licenseLookupUrl: "https://verify.llronline.com/LicLookup/Re/Re.aspx?div=40",
+    licenseLookupUrl: "https://www.llr.sc.gov/re/",
     check: "unreachable"
   },
   SD: {
