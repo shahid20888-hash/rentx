@@ -257,7 +257,7 @@ export const STATE_RESOURCES: Record<string, StateResource> = {
   },
   WV: {
     agency: "West Virginia Real Estate Commission",
-    licenseLookupUrl: "https://www.wvrec.org/",
+    licenseLookupUrl: "https://rec.wv.gov/",
     check: "ok"
   },
   WI: {
