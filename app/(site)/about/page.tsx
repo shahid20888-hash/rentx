@@ -4,6 +4,7 @@ import { getPhoto } from "@/lib/photos";
 import Link from "next/link";
 import type { Route } from "next";
 import { buildMetadata } from "@/lib/seo";
+import { AUTHOR_BIO, AUTHOR_SIGNATURE } from "@/lib/author";
 import { BubbleCard } from "@/components/BubbleCard";
 
 export const metadata: Metadata = buildMetadata({
@@ -13,7 +14,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function AboutPage() {
-  const lastUpdated = "December 1, 2026";
+  const lastUpdated = "December 2, 2026";
 
   return (
     <div className="space-y-10">
@@ -38,6 +39,15 @@ export default function AboutPage() {
             team behind the site, and no article is published under a made-up name.
           </p>
         </section>
+
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">About the author: why I built RentX</h2>
+          {AUTHOR_BIO.map((para) => (
+            <p key={para.slice(0, 24)}>{para}</p>
+          ))}
+          <p className="font-semibold text-ink">{AUTHOR_SIGNATURE}</p>
+        </section>
+
 
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">Why the site exists</h2>

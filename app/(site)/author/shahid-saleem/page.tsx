@@ -5,6 +5,7 @@ import { INSIGHTS } from "@/lib/insights";
 import { GUIDES } from "@/lib/guides";
 import { formatDateLabel } from "@/lib/date";
 import { AUTHOR_NAME, AUTHOR_PATH, personSchema } from "@/lib/schema";
+import { AUTHOR_BIO, AUTHOR_JOB_TITLE, AUTHOR_SIGNATURE } from "@/lib/author";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BubbleCard } from "@/components/BubbleCard";
 
@@ -26,10 +27,18 @@ export default function AuthorPage() {
       <header className="space-y-4 border-b border-line pb-10">
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About", href: "/about" }, { label: AUTHOR_NAME }]} />
         <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">{AUTHOR_NAME}</h1>
-        <p className="text-lg text-ink/80">Founder and editor of RentX</p>
+        <p className="text-lg text-ink/80">{AUTHOR_JOB_TITLE}</p>
       </header>
 
       <BubbleCard as="section" className="max-w-prose space-y-8 p-6 text-[16px] leading-relaxed text-ink/85 sm:p-10">
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-bold">About the author: why I built RentX</h2>
+          {AUTHOR_BIO.map((para) => (
+            <p key={para.slice(0, 24)}>{para}</p>
+          ))}
+          <p className="font-semibold text-ink">{AUTHOR_SIGNATURE}</p>
+        </section>
+
         <section className="space-y-3">
           <h2 className="font-display text-xl font-bold">What {AUTHOR_NAME} does at RentX</h2>
           <p>

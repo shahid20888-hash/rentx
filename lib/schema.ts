@@ -1,4 +1,5 @@
 import { SITE_NAME, SITE_URL } from "./seo";
+import { AUTHOR_BIO, AUTHOR_JOB_TITLE } from "./author";
 import type { City } from "./data";
 import { LATEST_RPP_YEAR } from "./data";
 
@@ -28,7 +29,8 @@ export function personSchema() {
     "@id": AUTHOR_ID,
     name: AUTHOR_NAME,
     url: `${SITE_URL}${AUTHOR_PATH}`,
-    jobTitle: "Founder and editor",
+    jobTitle: AUTHOR_JOB_TITLE,
+    description: AUTHOR_BIO.join(" "),
     worksFor: { "@type": "Organization", name: SITE_NAME, url: SITE_URL }
   };
 }
