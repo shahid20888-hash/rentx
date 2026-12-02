@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Route } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, US_ACS, getCities, getCityBySlug, getStateByCode } from "@/lib/data";
@@ -28,6 +28,7 @@ import { CompareBars, TrendChart } from "@/components/PriceCharts";
 import { SourceNote } from "@/components/SourceNote";
 import { PlaceAnalysis } from "@/components/PlaceAnalysis";
 import { buildCityNarrative, ordinal, populationLine } from "@/lib/placeNarrative";
+import { compareHref } from "@/lib/comparePairs";
 import { budgetOrigins, cityRank, milesBetween, pctDiff, rentShareOfIncome, usd } from "@/lib/metrics";
 
 type CityPageProps = {
@@ -81,7 +82,7 @@ export default async function CityPage({ params }: CityPageProps) {
   const nearbyCities = nearest.slice(0, 4).map(({ c }) => ({ label: `${c.cityName}, ${c.stateCode}`, slug: c.slug }));
   const compareLinks = nearest.slice(0, 3).map(({ c }) => ({
     label: `${city.cityName} vs ${c.cityName}`,
-    pair: `${city.slug}-vs-${c.slug}`
+    href: compareHref(city.slug, c.slug)
   }));
   const guideLinks = GUIDES.slice(0, 3).map((guide) => ({ title: guide.meta.title, slug: guide.slug }));
 
@@ -174,8 +175,8 @@ export default async function CityPage({ params }: CityPageProps) {
               <h2 className="font-display text-lg font-bold">Compare {city.cityName} with nearby cities</h2>
               <ul className="mt-3 space-y-2">
                 {compareLinks.map((link) => (
-                  <li key={link.pair}>
-                    <Link href={`/compare/${link.pair}`} className="text-link">
+                  <li key={link.href}>
+                    <Link href={link.href as Route} className="text-link">
                       {link.label}
                     </Link>
                   </li>
@@ -279,7 +280,7 @@ export default async function CityPage({ params }: CityPageProps) {
           <h2 id="compare-with-heading" className="section-title">
             Compare with
           </h2>
-          <MorphLink href={`/compare/${city.slug}-vs-${comparePartner.slug}/`} className="photo-card group mt-6 border border-line">
+          <MorphLink href={compareHref(city.slug, comparePartner.slug)} className="photo-card group mt-6 border border-line">
             <div className="relative grid aspect-[16/7] grid-cols-2 gap-0.5">
               <Photo photo={cityHero(city.slug)} sizes="50vw" fill credit="none" />
               <Photo photo={cityHero(comparePartner.slug)} sizes="50vw" fill credit="none" />

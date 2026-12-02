@@ -1,11 +1,9 @@
-import { CITIES, STATES, getCityBySlug } from "./data";
-import { milesBetween } from "./metrics";
-import { buildCityNarrative, buildStateNarrative } from "./placeNarrative";
+import { getCityBySlug } from "./data";
 
 /**
  * Hand-picked moves people commonly research: big-metro to lower-cost metro, regional neighbors,
- * and coast-to-coast job moves. Only these are pre-built and listed in the sitemap; any other pair
- * still renders on demand but is marked noindex so we never publish thousands of near-identical pages.
+ * and coast-to-coast job moves. These, plus the legacy pairs below, are the only pair pages that are built;
+ * any other pair is compared in the browser on /compare/ so we never publish near-identical pages.
  */
 const FEATURED: [string, string][] = [
   ["san-francisco-ca", "austin-tx"],
@@ -100,28 +98,29 @@ export function isIndexedPair(pair: string): boolean {
 }
 
 /**
- * Every pair page the site links to, so a static export can pre-build all of them:
- * featured pairs, each city's three nearest neighbors, the cheaper/pricier pairs named in
- * city and state analyses, plus the reverse of each (every pair page links to its reverse).
- * Pairs outside the featured list are built with noindex.
+ * Every pair page that is built: the indexed pairs (featured + legacy pairs that pass the content audit,
+ * all in the sitemap) plus the remaining legacy pairs from Search Console, which render with noindex so
+ * those old URLs keep working. No other pair has a page; links to other pairs go to the quick compare
+ * tool on /compare/ (see compareHref).
  */
 export function getAllLinkedPairs(): string[] {
-  const pairs = new Set([...getFeaturedPairs(), ...LEGACY_PAIRS.filter(bothCitiesExist)]);
-  const fromLinks = (sections: { links?: { href: string }[] }[]) => {
-    for (const s of sections) for (const l of s.links ?? []) if (l.href.startsWith("/compare/")) pairs.add(l.href.replace("/compare/", "").replace(/\/$/, ""));
-  };
-  for (const city of CITIES) {
-    CITIES.filter((c) => c.slug !== city.slug)
-      .map((c) => ({ c, miles: milesBetween(city, c) }))
-      .sort((a, b) => a.miles - b.miles)
-      .slice(0, 3)
-      .forEach(({ c }) => pairs.add(`${city.slug}-vs-${c.slug}`));
-    fromLinks(buildCityNarrative(city));
-  }
-  for (const state of STATES) fromLinks(buildStateNarrative(state));
-  for (const p of [...pairs]) {
-    const [a, b] = p.split("-vs-");
-    pairs.add(`${b}-vs-${a}`);
-  }
-  return [...pairs].sort();
+  return [...new Set([...getIndexedPairs(), ...LEGACY_PAIRS.filter(bothCitiesExist)])].sort();
+}
+
+let built: Set<string> | null = null;
+const isBuilt = (pair: string) => (built ??= new Set(getAllLinkedPairs())).has(pair);
+
+/**
+ * Link target for comparing two cities: the pair page if it is built (in either order), otherwise the
+ * quick compare tool on /compare/, which compares any two cities in the browser.
+ */
+export function compareHref(fromSlug: string, toSlug: string): string {
+  if (isBuilt(`${fromSlug}-vs-${toSlug}`)) return `/compare/${fromSlug}-vs-${toSlug}/`;
+  if (isBuilt(`${toSlug}-vs-${fromSlug}`)) return `/compare/${toSlug}-vs-${fromSlug}/`;
+  return `/compare/?from=${fromSlug}&to=${toSlug}#quick-compare`;
+}
+
+/** True when the pair has its own page. */
+export function isBuiltPair(pair: string): boolean {
+  return isBuilt(pair);
 }

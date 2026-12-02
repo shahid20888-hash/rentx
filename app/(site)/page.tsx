@@ -21,6 +21,7 @@ import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOT_HOME } from "@/lib/ads";
 import { secondaryButtonClass } from "@/components/ui/Button";
+import { compareHref } from "@/lib/comparePairs";
 
 export const metadata: Metadata = buildMetadata({
   title: "Compare the cost of living in US cities",
@@ -217,7 +218,7 @@ export default function HomePage() {
             const pct = Math.round(((B.metro.rpp.all - A.metro.rpp.all) / A.metro.rpp.all) * 1000) / 10;
             return (
               <li key={`${a}-${b}`} className="w-[80vw] max-w-[340px] shrink-0 snap-start md:w-auto md:max-w-none">
-                <MorphLink href={`/compare/${a}-vs-${b}/`} className="photo-card group border border-line">
+                <MorphLink href={compareHref(a, b)} className="photo-card group border border-line">
                   <div className="relative grid aspect-[16/10] grid-cols-2 gap-0.5">
                     <Photo photo={cityHero(a)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" alt="" />
                     <Photo photo={cityHero(b)} sizes="(min-width: 768px) 200px, 50vw" fill credit="none" alt="" />

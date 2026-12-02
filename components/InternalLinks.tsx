@@ -1,11 +1,12 @@
 import Link from "next/link";
+import type { Route } from "next";
 import { BubbleCard } from "./BubbleCard";
 import { Badge } from "./ui/Badge";
 import { primaryButtonClass } from "./ui/Button";
 
 type GuideLink = { title: string; slug: string };
 type CityLink = { label: string; slug: string };
-type CompareLink = { label: string; pair: string };
+type CompareLink = { label: string; href: string };
 
 type CityInternalLinksProps = {
   kind: "city";
@@ -76,7 +77,7 @@ export function InternalLinks(props: InternalLinksProps) {
             </ul>
             <div className="flex flex-wrap gap-2">
               {props.compareLinks.slice(0, 3).map((link) => (
-                <Link key={link.pair} href={`/compare/${link.pair}`} className="inline-block py-1 no-underline">
+                <Link key={link.href} href={link.href as Route} className="inline-block py-1 no-underline">
                   <Badge>{link.label}</Badge>
                 </Link>
               ))}

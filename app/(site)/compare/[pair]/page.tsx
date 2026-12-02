@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
-import { getAllLinkedPairs, isIndexedPair } from "@/lib/comparePairs";
+import { getAllLinkedPairs, isBuiltPair, isIndexedPair } from "@/lib/comparePairs";
 import type { City } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -313,9 +313,11 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <Link href={`/city/${to.slug}`} className={secondaryButtonClass}>
           {to.cityName} details
         </Link>
-        <Link href={`/compare/${to.slug}-vs-${from.slug}`} className={primaryButtonClass}>
-          Reverse the comparison
-        </Link>
+        {isBuiltPair(`${to.slug}-vs-${from.slug}`) && (
+          <Link href={`/compare/${to.slug}-vs-${from.slug}`} className={primaryButtonClass}>
+            Reverse the comparison
+          </Link>
+        )}
       </div>
     </div>
   );

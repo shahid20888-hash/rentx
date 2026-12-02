@@ -1,5 +1,6 @@
 import type { City, State } from "./data";
 import { CITIES, LATEST_RPP_YEAR, STATES, US_ACS, getStateByCode } from "./data";
+import { compareHref } from "./comparePairs";
 import articleData from "./generated/article-data.json";
 
 const FACTS = (articleData as unknown as { facts: { childcare: { all: Record<string, { infant: number; share: number }> }; insurance: { us: number; all: Record<string, number> } } }).facts;
@@ -140,7 +141,7 @@ export function buildCityNarrative(city: City): NarrativeSection[] {
     nearParas.push(
       `The closest cheaper metro RentX tracks is ${cheaper.c.cityName}, ${cheaper.c.stateCode}, about ${Math.round(cheaper.miles)} miles away, with overall prices of ${cheaper.c.metro.rpp.all.toFixed(1)} and a median rent ${pctWord(rentDiff)} ${city.cityName}'s.`
     );
-    nearLinks.push({ href: `/compare/${city.slug}-vs-${cheaper.c.slug}`, label: `${city.cityName} vs ${cheaper.c.cityName}` });
+    nearLinks.push({ href: compareHref(city.slug, cheaper.c.slug), label: `${city.cityName} vs ${cheaper.c.cityName}` });
   } else {
     nearParas.push(`No metro RentX tracks has lower overall prices than ${city.cityName}, so there is no cheaper option to point to among the largest US metros.`);
   }
@@ -148,7 +149,7 @@ export function buildCityNarrative(city: City): NarrativeSection[] {
     nearParas.push(
       `In the other direction, the nearest pricier metro is ${pricier.c.cityName}, ${pricier.c.stateCode} (${Math.round(pricier.miles)} miles, overall ${pricier.c.metro.rpp.all.toFixed(1)}), where the same basket of goods and services costs ${(((pricier.c.metro.rpp.all - m.rpp.all) / m.rpp.all) * 100).toFixed(1)}% more.`
     );
-    nearLinks.push({ href: `/compare/${city.slug}-vs-${pricier.c.slug}`, label: `${city.cityName} vs ${pricier.c.cityName}` });
+    nearLinks.push({ href: compareHref(city.slug, pricier.c.slug), label: `${city.cityName} vs ${pricier.c.cityName}` });
   }
   sections.push({ id: "nearby", heading: "Nearby cheaper and pricier options", paragraphs: nearParas, links: nearLinks });
 
@@ -288,7 +289,7 @@ export function buildStateNarrative(state: State): NarrativeSection[] {
         `Among the ${cities.length} ${state.name} metros on RentX, overall prices run from ${lo.metro.rpp.all.toFixed(1)} in ${lo.cityName} to ${hi.metro.rpp.all.toFixed(1)} in ${hi.cityName}. Median rent is ${usd.format(loRent)} in ${lo.cityName} and ${usd.format(hiRent)} in ${hi.cityName}, a difference of ${usd.format(Math.abs(hiRent - loRent))} a month or ${usd.format(Math.abs(hiRent - loRent) * 12)} a year.`,
         `For a household paying ${usd.format(hiRent)} in ${hi.cityName}, a move to ${lo.cityName} would cut ${share(Math.abs(hiRent - loRent) / hiRent)} from the rent bill while staying under the same state tax rules.`
       ],
-      links: [{ href: `/compare/${hi.slug}-vs-${lo.slug}`, label: `${hi.cityName} vs ${lo.cityName}` }]
+      links: [{ href: compareHref(hi.slug, lo.slug), label: `${hi.cityName} vs ${lo.cityName}` }]
     });
   } else if (cities.length === 1) {
     const c = cities[0];
