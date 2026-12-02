@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { SITE_URL } from "@/lib/seo";
 import { breadcrumbSchema } from "@/lib/schema";
 
 type Crumb = {
@@ -21,7 +20,8 @@ export function Breadcrumbs({ items, showSchema = true, tone = "light" }: Breadc
     breadcrumbSchema(
       items.map((item, index) => ({
         name: item.label,
-        url: item.href ? `${SITE_URL.replace(/\/$/, "")}${item.href}` : SITE_URL,
+        // The current page is the last crumb: no "item" (Google then uses the page URL).
+        url: index === lastIndex ? undefined : (item.href ?? "/"),
         position: index + 1
       }))
     );

@@ -51,8 +51,16 @@ export function websiteSchema() {
 
 type BreadcrumbItem = {
   name: string;
-  url: string;
+  /** Omit for the current page: the last crumb's "item" is optional and Google uses the page URL. */
+  url?: string;
 };
+
+/** Absolute https://rentx.us URL with a trailing slash, matching the canonical URLs. */
+function absoluteUrl(url: string) {
+  const u = new URL(url, SITE_URL);
+  if (!u.pathname.endsWith("/")) u.pathname += "/";
+  return u.toString();
+}
 
 export function breadcrumbSchema(items: BreadcrumbItem[]) {
   return {
@@ -62,9 +70,7 @@ export function breadcrumbSchema(items: BreadcrumbItem[]) {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: item.url.startsWith("http")
-        ? item.url
-        : `${SITE_URL}${item.url.startsWith("/") ? item.url : `/${item.url}`}`
+      ...(item.url ? { item: absoluteUrl(item.url) } : {})
     }))
   };
 }
