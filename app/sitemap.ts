@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getCities, getStates } from "@/lib/data";
 import { GUIDES } from "@/lib/guides";
 import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
-import { getFeaturedPairs } from "@/lib/comparePairs";
+import { getIndexedPairs } from "@/lib/comparePairs";
 
 // Generated at build time for the static export.
 export const dynamic = "force-static";
@@ -90,7 +90,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   // Only curated pairs go in the sitemap, so search engines are not flooded with near-duplicate URLs.
-  const compareEntries = getFeaturedPairs().map((pair) =>
+  const compareEntries = getIndexedPairs().map((pair) =>
     buildEntry(`/compare/${pair}/`, {
       changeFrequency: "monthly",
       priority: 0.6

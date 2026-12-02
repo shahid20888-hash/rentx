@@ -7,6 +7,7 @@
  * with a permanent redirect, so search engines see a single version of each page.
  */
 import { onRequestPost } from "./contact";
+import { legacyRedirect } from "./redirects";
 
 interface Env {
   ASSETS: { fetch(request: Request): Promise<Response> };
@@ -23,9 +24,18 @@ const worker = {
 
     // http -> https and www.rentx.us -> rentx.us. workers.dev and local previews are left alone.
     const isProdHost = url.hostname === CANONICAL_HOST || url.hostname === `www.${CANONICAL_HOST}`;
+    // Old URLs from the previous site go straight to their final page in the same single hop.
+    const legacy = legacyRedirect(pathname);
     if (isProdHost && (url.protocol === "http:" || url.hostname !== CANONICAL_HOST)) {
       url.protocol = "https:";
       url.hostname = CANONICAL_HOST;
+      if (legacy) url.pathname = legacy;
+      // Add the trailing slash here too, so http://www.rentx.us/city/x is one hop, not two.
+      else if (!url.pathname.endsWith("/") && !/\.[a-z0-9]+$/i.test(url.pathname)) url.pathname += "/";
+      return Response.redirect(url.toString(), 301);
+    }
+    if (legacy) {
+      url.pathname = legacy;
       return Response.redirect(url.toString(), 301);
     }
 
@@ -39,7 +49,13 @@ const worker = {
       return onRequestPost({ request, env });
     }
 
-    return withHeaders(await env.ASSETS.fetch(request), pathname);
+    const res = await env.ASSETS.fetch(request);
+    // The assets layer adds a missing trailing slash with a temporary redirect; make it permanent.
+    if (res.status === 307 || res.status === 308) {
+      const to = res.headers.get("Location");
+      if (to) return Response.redirect(new URL(to, url).toString(), 301);
+    }
+    return withHeaders(res, pathname);
   }
 };
 

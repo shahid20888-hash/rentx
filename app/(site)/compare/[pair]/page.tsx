@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
-import { getAllLinkedPairs, isFeaturedPair } from "@/lib/comparePairs";
+import { getAllLinkedPairs, isIndexedPair } from "@/lib/comparePairs";
 import type { City } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -74,7 +74,7 @@ export async function generateMetadata({ params }: ComparePairPageProps): Promis
       pct
     )} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(acsOf(from).medianRent)} vs ${usd.format(acsOf(to).medianRent)}.`,
     path: `/compare/${pair}/`,
-    noindex: !isFeaturedPair(pair)
+    noindex: !isIndexedPair(pair)
   });
 }
 
