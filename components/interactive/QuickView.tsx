@@ -83,7 +83,7 @@ function Body({ place, titleId }: { place: PlaceSummary; titleId: string }) {
   );
 }
 
-function useDialogBehaviour(open: boolean, onClose: () => void, panel: React.RefObject<HTMLDivElement | null>, returnFocus: HTMLElement | null) {
+function useDialogBehavior(open: boolean, onClose: () => void, panel: React.RefObject<HTMLDivElement | null>, returnFocus: HTMLElement | null) {
   useEffect(() => {
     if (!open) return;
     const el = panel.current;
@@ -130,7 +130,7 @@ type QuickViewProps = {
 export function QuickView({ place, open, mode, onClose, returnFocus, onPointerEnter, onPointerLeave }: QuickViewProps) {
   const panel = useRef<HTMLDivElement>(null);
   const titleId = `qv-${place.kind}-${place.slug}`;
-  useDialogBehaviour(open, onClose, panel, returnFocus);
+  useDialogBehavior(open, onClose, panel, returnFocus);
 
   // Swipe down to close the sheet.
   const startY = useRef<number | null>(null);

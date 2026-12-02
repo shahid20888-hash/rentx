@@ -28,7 +28,7 @@ export default function StatesPage() {
         size="compact"
         eyebrow="50 states + DC"
         title="Explore states"
-        lead={`Every state and the District of Columbia, coloured by BEA's ${LATEST_RPP_YEAR} price level. Tap a state for a quick look.`}
+        lead={`Every state and the District of Columbia, colored by BEA's ${LATEST_RPP_YEAR} price level. Tap a state for a quick look.`}
       />
       <PlaceExplorer items={items} noun="states" />
       <h2 className="section-title pt-6">All states ranked</h2>

@@ -142,7 +142,7 @@ export default function HomePage() {
           Prices across the country
         </h2>
         <p className="mt-3 max-w-2xl text-[17px] text-ink/75">
-          Each state is coloured by BEA&apos;s {LATEST_RPP_YEAR} overall price level. Green is cheaper than the US average, orange is
+          Each state is colored by BEA&apos;s {LATEST_RPP_YEAR} overall price level. Green is cheaper than the US average, orange is
           pricier.
         </p>
         <div className="mt-8">

@@ -5,7 +5,7 @@ import type { Credit } from "@/lib/photos";
 
 /**
  * Credit shown on a photo: appears on hover on desktop; on touch screens an ⓘ button toggles it.
- * Links to the photographer/source and the licence, as CC BY and CC BY-SA require.
+ * Links to the photographer/source and the license, as CC BY and CC BY-SA require.
  */
 export function PhotoCredit({ credit }: { credit: Credit }) {
   const [open, setOpen] = useState(false);

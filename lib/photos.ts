@@ -3,7 +3,7 @@ import credits from "../data/image-credits.json";
 
 /**
  * Photo manifest written by scripts/fetch-photos.mjs. Every photo has a credit entry in
- * data/image-credits.json (author, licence, source), shown on the photo and on /image-credits/.
+ * data/image-credits.json (author, license, source), shown on the photo and on /image-credits/.
  */
 export type PhotoEntry = {
   widths: number[];

@@ -4,10 +4,10 @@ import { cityHero, stateHero, type Photo } from "./photos";
 
 import { pctDiff } from "./metrics";
 
-/** Cards are client components; drop the inline blur data so it is not serialised into every page. */
+/** Cards are client components; drop the inline blur data so it is not serialized into every page. */
 const lite = (p: Photo | null): Photo | null => (p ? { ...p, blur: "" } : null);
 
-/** Compact, serialisable facts for cards and the QuickView bubble. All values come from places.json. */
+/** Compact, serializable facts for cards and the QuickView bubble. All values come from places.json. */
 export type PlaceSummary = {
   kind: "city" | "state";
   slug: string;

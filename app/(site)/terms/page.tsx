@@ -5,7 +5,7 @@ import { LEGAL_UPDATED, LegalPage, LegalSection, SUPPORT_EMAIL } from "@/compone
 
 export const metadata: Metadata = buildMetadata({
   title: "Terms and Conditions",
-  description: "The terms for using RentX: informational use only, no financial or real-estate advice, data limits, image licences, external links and liability.",
+  description: "The terms for using RentX: informational use only, no financial or real-estate advice, data limits, image licenses, external links and liability.",
   path: "/terms/"
 });
 
@@ -56,16 +56,16 @@ export default function TermsPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="Intellectual property and image licences">
+      <LegalSection title="Intellectual property and image licenses">
         <p>
           The text, design, code and charts of RentX belong to RentX. The underlying federal statistics are public
           domain works of the US government.
         </p>
         <p>
-          Photos are used under their own licences (public domain, CC0, CC BY or CC BY-SA, mostly from Wikimedia Commons)
+          Photos are used under their own licenses (public domain, CC0, CC BY or CC BY-SA, mostly from Wikimedia Commons)
           and remain the property of their authors. Each photo is credited on the page and on our{" "}
-          <Link className="text-link" href="/image-credits">Image Credits</Link> page with its author, source, licence
-          and any changes. If you reuse a photo, follow its own licence, not these terms.
+          <Link className="text-link" href="/image-credits">Image Credits</Link> page with its author, source, license
+          and any changes. If you reuse a photo, follow its own license, not these terms.
         </p>
       </LegalSection>
 

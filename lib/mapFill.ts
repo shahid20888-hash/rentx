@@ -1,4 +1,4 @@
-/** Map colour for a price level: green below 100, neutral near 100, orange above. Data colours only. */
+/** Map color for a price level: green below 100, neutral near 100, orange above. Data colors only. */
 export function mapFill(level: number) {
   if (Math.abs(level - 100) < 1) return "#E4E8F0";
   const t = Math.max(-1, Math.min(1, (level - 100) / 12));

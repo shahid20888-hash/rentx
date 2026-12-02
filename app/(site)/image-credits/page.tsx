@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = buildMetadata({
   title: "Image credits",
-  description: "Every photo used on RentX, with its photographer, licence and source. Place photos come from Wikimedia Commons; lifestyle photos from Pexels.",
+  description: "Every photo used on RentX, with its photographer, license and source. Place photos come from Wikimedia Commons; lifestyle photos from Pexels.",
   path: "/image-credits/"
 });
 
@@ -23,7 +23,7 @@ export default function ImageCreditsPage() {
           {Object.entries(bySource)
             .map(([s, n]) => `${n} from ${s}`)
             .join(" and ")}
-          . Place photos are from Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA licences; lifestyle photos are
+          . Place photos are from Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA licenses; lifestyle photos are
           from Pexels under the Pexels License. Photos of people are stock photos of models, not RentX users or customers. All
           photos were resized and converted to WebP.
         </p>
@@ -35,7 +35,7 @@ export default function ImageCreditsPage() {
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Photo</th>
               <th scope="col" className="px-4 py-3 font-semibold">Author</th>
-              <th scope="col" className="px-4 py-3 font-semibold">Licence</th>
+              <th scope="col" className="px-4 py-3 font-semibold">License</th>
               <th scope="col" className="px-4 py-3 font-semibold">Used on</th>
             </tr>
           </thead>

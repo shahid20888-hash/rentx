@@ -12,7 +12,7 @@ export function USMap({ states, viewBox }: { states: MapState[]; viewBox: string
   const places = Object.fromEntries(states.map((s) => [s.code, s.place]));
   return (
     <USMapInteractive places={places}>
-      <svg viewBox={viewBox} role="img" aria-label="Map of US states coloured by overall price level" className="h-auto w-full">
+      <svg viewBox={viewBox} role="img" aria-label="Map of US states colored by overall price level" className="h-auto w-full">
         {states.map((s) => (
           <path
             key={s.code}

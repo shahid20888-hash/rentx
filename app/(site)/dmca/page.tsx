@@ -13,14 +13,14 @@ export default function DmcaPage() {
   return (
     <LegalPage
       title="DMCA and Copyright Policy"
-      lead="RentX respects copyright. Every photo is used under a licence that allows reuse and is credited. If you believe something here infringes your rights, tell us and we will act quickly."
+      lead="RentX respects copyright. Every photo is used under a license that allows reuse and is credited. If you believe something here infringes your rights, tell us and we will act quickly."
       lastUpdated={LEGAL_UPDATED}
     >
       <LegalSection title="Before you write">
         <p>
-          Most photos on RentX come from Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA licences. The{" "}
+          Most photos on RentX come from Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA licenses. The{" "}
           <Link className="text-link" href="/image-credits">Image Credits</Link> page lists each photo&apos;s author,
-          source, licence and the changes we made. If a credit is wrong or incomplete, we will fix it as soon as you let us
+          source, license and the changes we made. If a credit is wrong or incomplete, we will fix it as soon as you let us
           know.
         </p>
       </LegalSection>
@@ -34,8 +34,8 @@ export default function DmcaPage() {
           <li>Your full name, address, telephone number and email address.</li>
           <li>The copyrighted work you believe is infringed (a link or description).</li>
           <li>The exact address (URL) of the page on RentX and, for images, which image.</li>
-          <li>A statement that you have a good-faith belief that the use is not authorised by the owner, its agent or the law.</li>
-          <li>A statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or authorised to act for the owner.</li>
+          <li>A statement that you have a good-faith belief that the use is not authorized by the owner, its agent or the law.</li>
+          <li>A statement that the information in your notice is accurate and, under penalty of perjury, that you are the owner or authorized to act for the owner.</li>
           <li>Your physical or electronic signature.</li>
         </ol>
       </LegalSection>
