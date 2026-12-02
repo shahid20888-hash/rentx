@@ -24,6 +24,7 @@ const columns = [
       { href: "/methodology", label: "Methodology and sources" },
       { href: "/editorial-policy", label: "Editorial policy" },
       { href: "/about", label: "About RentX" },
+      { href: "/author/shahid-saleem", label: "About the author" },
       { href: "/contact", label: "Contact us" }
     ]
   },
