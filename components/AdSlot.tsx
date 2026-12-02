@@ -27,6 +27,15 @@ export function AdSlot({ slot, className = "" }: AdSlotProps) {
   useEffect(() => {
     const el = ref.current;
     if (!slot || !el) return;
+    // Mirror AdSense's data-ad-status onto the wrapper, so the label shows only for a filled ad and an
+    // unfilled slot disappears completely (CSS :has() does the same in modern browsers).
+    const ins = el.querySelector("ins");
+    const sync = () => {
+      const status = ins?.getAttribute("data-ad-status");
+      if (status) el.dataset.adStatus = status;
+    };
+    const watch = new MutationObserver(sync);
+    if (ins) watch.observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
     const request = () => {
       try {
         (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -36,7 +45,7 @@ export function AdSlot({ slot, className = "" }: AdSlotProps) {
     };
     if (!("IntersectionObserver" in window)) {
       request();
-      return;
+      return () => watch.disconnect();
     }
     const io = new IntersectionObserver(
       (entries) => {
@@ -48,7 +57,10 @@ export function AdSlot({ slot, className = "" }: AdSlotProps) {
       { rootMargin: "400px 0px" }
     );
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      io.disconnect();
+      watch.disconnect();
+    };
   }, [slot]);
 
   if (!slot) return null;

@@ -53,7 +53,8 @@ function withHeaders(res: Response, pathname: string): Response {
   const type = h.get("Content-Type") ?? "";
   if (pathname.startsWith("/_next/static/")) {
     h.set("Cache-Control", "public, max-age=31536000, immutable");
-  } else if (type.includes("text/html")) {
+  } else if (type.includes("text/html") || pathname === "/sitemap.xml" || pathname === "/robots.txt" || pathname === "/ads.txt") {
+    // Always revalidate pages, the sitemap, robots.txt and ads.txt so a new deploy is seen at once.
     h.set("Cache-Control", "public, max-age=0, must-revalidate");
   }
   h.set("X-Content-Type-Options", "nosniff");
