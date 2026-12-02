@@ -18,8 +18,15 @@ export function PrivacySettingsLink({ className = "", label = "Privacy settings"
     const fc = window.googlefc;
     if (!fc) return; // fall through to the cookie policy link
     e.preventDefault();
+    // If the consent platform never runs the callback (no message published yet), go to the cookie policy.
+    let handled = false;
+    const fallback = window.setTimeout(() => {
+      if (!handled) window.location.href = "/cookie-policy/#manage";
+    }, 1500);
     fc.callbackQueue = fc.callbackQueue || [];
     fc.callbackQueue.push(() => {
+      handled = true;
+      window.clearTimeout(fallback);
       if (typeof window.googlefc?.showRevocationMessage === "function") window.googlefc.showRevocationMessage();
       else window.location.href = "/cookie-policy/#manage";
     });
