@@ -73,6 +73,9 @@ function withHeaders(res: Response, pathname: string): Response {
     // Always revalidate pages, the sitemap, robots.txt and ads.txt so a new deploy is seen at once.
     h.set("Cache-Control", "public, max-age=0, must-revalidate");
   }
+  // Blood Fighters store assets may be loaded from any site (same rule as public/_headers,
+  // which the assets layer skips because this Worker runs first).
+  if (pathname.startsWith("/bf-assets/")) h.set("Access-Control-Allow-Origin", "*");
   h.set("X-Content-Type-Options", "nosniff");
   h.set("Referrer-Policy", "strict-origin-when-cross-origin");
   h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()");

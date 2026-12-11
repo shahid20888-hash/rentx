@@ -1,0 +1,3 @@
+# Blood Fighters store assets: readable from any site (CORS).
+/bf-assets/*
+  Access-Control-Allow-Origin: *
