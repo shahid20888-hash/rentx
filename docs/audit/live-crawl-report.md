@@ -1,6 +1,6 @@
 # Site audit: https://rentx.us
 
-Run: 2026-12-02T07:54:28.811Z
+Run: 2026-12-13T11:03:15.679Z
 
 - Pages crawled: 282 (indexable: 279, sitemap URLs: 279)
 - Deliberately noindex compare pages (not in sitemap): 2
