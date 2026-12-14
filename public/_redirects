@@ -1,0 +1,13 @@
+# Removed compare pairs: to the reverse pair when it is built, otherwise to /compare/.
+/compare/dallas-tx-vs-austin-tx/ /compare/austin-tx-vs-dallas-tx/ 301
+/compare/dallas-tx-vs-austin-tx /compare/austin-tx-vs-dallas-tx/ 301
+/compare/austin-tx-vs-houston-tx/ /compare/ 301
+/compare/austin-tx-vs-houston-tx /compare/ 301
+/compare/houston-tx-vs-austin-tx/ /compare/ 301
+/compare/houston-tx-vs-austin-tx /compare/ 301
+/compare/seattle-wa-vs-san-francisco-ca/ /compare/san-francisco-ca-vs-seattle-wa/ 301
+/compare/seattle-wa-vs-san-francisco-ca /compare/san-francisco-ca-vs-seattle-wa/ 301
+/compare/san-diego-ca-vs-los-angeles-ca/ /compare/ 301
+/compare/san-diego-ca-vs-los-angeles-ca /compare/ 301
+/compare/dallas-tx-vs-denver-co/ /compare/ 301
+/compare/dallas-tx-vs-denver-co /compare/ 301
