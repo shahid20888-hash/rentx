@@ -8,6 +8,8 @@ import { TOPIC_LABEL, guideCover, insightCover, readingMinutes } from "@/lib/art
 import { tocFor } from "@/lib/toc";
 import { ArticleLayout } from "@/components/ArticleLayout";
 import { AdSlot } from "@/components/AdSlot";
+import { NextCompare } from "@/components/NextCompare";
+import { articleNextLinks } from "@/lib/nextLinks";
 
 type GuidePageProps = {
   params: Promise<{
@@ -78,7 +80,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
         cover={guideCover(guide.slug)}
         toc={tocFor("guides", guide.slug)}
         related={related}
-        after={<AdSlot format="multiplex" placement="article-multiplex" />}
+        after={
+          <>
+            <AdSlot format="multiplex" placement="article-multiplex" />
+            <div className="mt-14">
+              <NextCompare links={articleNextLinks()} />
+            </div>
+          </>
+        }
         next={{ href: `/guides/${nextGuide.slug}/`, title: nextGuide.meta.title, minutes: readingMinutes("guides", nextGuide.slug), photo: guideCover(nextGuide.slug) }}
       >
         <Article />

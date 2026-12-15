@@ -124,3 +124,12 @@ export function compareHref(fromSlug: string, toSlug: string): string {
 export function isBuiltPair(pair: string): boolean {
   return isBuilt(pair);
 }
+
+/** Built pair pages that include a city, indexed pages first. Each entry gives the other city's slug. */
+export function builtPairsFor(slug: string): { pair: string; other: string; indexed: boolean }[] {
+  return getAllLinkedPairs()
+    .map((pair) => ({ pair, parts: pair.split("-vs-") }))
+    .filter(({ parts }) => parts.length === 2 && parts.includes(slug))
+    .map(({ pair, parts }) => ({ pair, other: parts[0] === slug ? parts[1] : parts[0], indexed: isIndexedPair(pair) }))
+    .sort((a, b) => Number(b.indexed) - Number(a.indexed));
+}
