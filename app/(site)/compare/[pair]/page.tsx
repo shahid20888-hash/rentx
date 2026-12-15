@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, getCities } from "@/lib/data";
 import { getAllLinkedPairs, isBuiltPair, isIndexedPair } from "@/lib/comparePairs";
 import type { City } from "@/lib/data";
-import { buildMetadata } from "@/lib/seo";
+import { TITLE_YEAR, buildMetadata, fitTitle } from "@/lib/seo";
+import { MovingCosts } from "@/components/MovingCosts";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { COST_ROWS } from "@/components/CostBreakdownTable";
 import { IndexMeter } from "@/components/IndexMeter";
@@ -68,7 +69,12 @@ export async function generateMetadata({ params }: ComparePairPageProps): Promis
   const [from, to] = resolved;
   const pct = pctChange(from.metro.rpp.all, to.metro.rpp.all);
   return buildMetadata({
-    title: `${from.cityName} vs ${to.cityName} cost of living`,
+    title: fitTitle([
+      `Moving from ${from.cityName} to ${to.cityName}: Cost of Living Compared (${TITLE_YEAR})`,
+      `Moving from ${from.cityName} to ${to.cityName}: Cost of Living (${TITLE_YEAR})`,
+      `Moving from ${from.cityName} to ${to.cityName} (${TITLE_YEAR})`,
+      `${from.cityName} vs ${to.cityName} cost of living`
+    ]),
     description: `Moving from ${from.cityName}, ${from.stateCode} to ${to.cityName}, ${to.stateCode}? Prices are ${describeChange(
       pct
     )} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(acsOf(from).medianRent)} vs ${usd.format(acsOf(to).medianRent)}.`,
@@ -302,6 +308,8 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
           <SourceNote sources={["bea"]} />
         </section>
       )}
+
+      <MovingCosts from={from} to={to} a={a} b={b} miles={miles} overallPct={overallPct} equivalent75k={equivalent(75000)} />
 
       <AdSlot format="inArticle" placement="compare-before-faq" />
 
