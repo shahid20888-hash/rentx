@@ -88,14 +88,15 @@ export function AdSlot({ format = "display", slot, placement, insStyle, classNam
           request();
         }
       },
-      { rootMargin: "400px 0px" }
+      // Multiplex reserves no height, so it is requested earlier and fills while still below the fold.
+      { rootMargin: format === "multiplex" ? "1200px 0px" : "400px 0px" }
     );
     io.observe(el);
     return () => {
       io.disconnect();
       watch.disconnect();
     };
-  }, [unit]);
+  }, [unit, format]);
 
   if (!unit) return null;
 

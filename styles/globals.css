@@ -287,8 +287,31 @@ select:-webkit-autofill {
     --ad-min: 250px;
   }
 }
+/*
+ * Multiplex (end of articles): its height depends on how many items Google returns, so no fixed box is
+ * reserved. Until AdSense reports "filled" the slot takes no space and shows no label or dividers; it is
+ * requested well before it scrolls into view (AdSlot), so it normally fills below the viewport and
+ * nothing the reader sees moves.
+ */
 .ad-slot--multiplex {
-  --ad-min: 400px;
+  --ad-min: 0px;
+  min-height: 1px;
+  margin-block: 0;
+  padding-block: 0;
+  border-width: 0;
+}
+.ad-slot--multiplex .ad-label {
+  display: none;
+}
+.ad-slot--multiplex:has(ins[data-ad-status="filled"]),
+.ad-slot--multiplex[data-ad-status="filled"] {
+  margin-block: 2.5rem;
+  padding-block: 0.75rem;
+  border-width: 1px;
+}
+.ad-slot--multiplex:has(ins[data-ad-status="filled"]) .ad-label,
+.ad-slot--multiplex[data-ad-status="filled"] .ad-label {
+  display: block;
 }
 /* The sidebar box is sized by SidebarAd before the ad is requested. */
 .ad-slot--sidebar {
