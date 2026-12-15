@@ -1,0 +1,424 @@
+{
+ "dataset": "Average renters insurance (HO-4) premium by state",
+ "dataYear": 2023,
+ "published": "July 2026",
+ "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023, Table 5",
+ "sourceUrl": "https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf",
+ "extractedFrom": "data/raw/naic/ho4-average-premium-2023.csv",
+ "note": "Average premium = written premium / written exposures (policy-years). Per month = annual / 12.",
+ "countrywide": {
+  "annualPremium": 173,
+  "monthlyPremium": 14.42,
+  "policyYears": 22301933.3
+ },
+ "states": [
+  {
+   "state": "South Dakota",
+   "code": "SD",
+   "slug": "south-dakota",
+   "annualPremium": 125,
+   "monthlyPremium": 10.42,
+   "rankCheapest": 1
+  },
+  {
+   "state": "North Dakota",
+   "code": "ND",
+   "slug": "north-dakota",
+   "annualPremium": 127,
+   "monthlyPremium": 10.58,
+   "rankCheapest": 2
+  },
+  {
+   "state": "Wisconsin",
+   "code": "WI",
+   "slug": "wisconsin",
+   "annualPremium": 133,
+   "monthlyPremium": 11.08,
+   "rankCheapest": 3
+  },
+  {
+   "state": "Minnesota",
+   "code": "MN",
+   "slug": "minnesota",
+   "annualPremium": 137,
+   "monthlyPremium": 11.42,
+   "rankCheapest": 4
+  },
+  {
+   "state": "Wyoming",
+   "code": "WY",
+   "slug": "wyoming",
+   "annualPremium": 141,
+   "monthlyPremium": 11.75,
+   "rankCheapest": 5
+  },
+  {
+   "state": "Iowa",
+   "code": "IA",
+   "slug": "iowa",
+   "annualPremium": 142,
+   "monthlyPremium": 11.83,
+   "rankCheapest": 6
+  },
+  {
+   "state": "Delaware",
+   "code": "DE",
+   "slug": "delaware",
+   "annualPremium": 146,
+   "monthlyPremium": 12.17,
+   "rankCheapest": 7
+  },
+  {
+   "state": "Maine",
+   "code": "ME",
+   "slug": "maine",
+   "annualPremium": 146,
+   "monthlyPremium": 12.17,
+   "rankCheapest": 7
+  },
+  {
+   "state": "Nebraska",
+   "code": "NE",
+   "slug": "nebraska",
+   "annualPremium": 146,
+   "monthlyPremium": 12.17,
+   "rankCheapest": 7
+  },
+  {
+   "state": "Utah",
+   "code": "UT",
+   "slug": "utah",
+   "annualPremium": 148,
+   "monthlyPremium": 12.33,
+   "rankCheapest": 10
+  },
+  {
+   "state": "New Jersey",
+   "code": "NJ",
+   "slug": "new-jersey",
+   "annualPremium": 151,
+   "monthlyPremium": 12.58,
+   "rankCheapest": 11
+  },
+  {
+   "state": "Idaho",
+   "code": "ID",
+   "slug": "idaho",
+   "annualPremium": 152,
+   "monthlyPremium": 12.67,
+   "rankCheapest": 12
+  },
+  {
+   "state": "New Hampshire",
+   "code": "NH",
+   "slug": "new-hampshire",
+   "annualPremium": 153,
+   "monthlyPremium": 12.75,
+   "rankCheapest": 13
+  },
+  {
+   "state": "Pennsylvania",
+   "code": "PA",
+   "slug": "pennsylvania",
+   "annualPremium": 153,
+   "monthlyPremium": 12.75,
+   "rankCheapest": 13
+  },
+  {
+   "state": "District of Columbia",
+   "code": "DC",
+   "slug": "district-of-columbia",
+   "annualPremium": 155,
+   "monthlyPremium": 12.92,
+   "rankCheapest": 15
+  },
+  {
+   "state": "Illinois",
+   "code": "IL",
+   "slug": "illinois",
+   "annualPremium": 155,
+   "monthlyPremium": 12.92,
+   "rankCheapest": 15
+  },
+  {
+   "state": "Vermont",
+   "code": "VT",
+   "slug": "vermont",
+   "annualPremium": 155,
+   "monthlyPremium": 12.92,
+   "rankCheapest": 15
+  },
+  {
+   "state": "Virginia",
+   "code": "VA",
+   "slug": "virginia",
+   "annualPremium": 158,
+   "monthlyPremium": 13.17,
+   "rankCheapest": 18
+  },
+  {
+   "state": "Kentucky",
+   "code": "KY",
+   "slug": "kentucky",
+   "annualPremium": 160,
+   "monthlyPremium": 13.33,
+   "rankCheapest": 19
+  },
+  {
+   "state": "Oregon",
+   "code": "OR",
+   "slug": "oregon",
+   "annualPremium": 160,
+   "monthlyPremium": 13.33,
+   "rankCheapest": 19
+  },
+  {
+   "state": "Maryland",
+   "code": "MD",
+   "slug": "maryland",
+   "annualPremium": 162,
+   "monthlyPremium": 13.5,
+   "rankCheapest": 21
+  },
+  {
+   "state": "Kansas",
+   "code": "KS",
+   "slug": "kansas",
+   "annualPremium": 163,
+   "monthlyPremium": 13.58,
+   "rankCheapest": 22
+  },
+  {
+   "state": "Montana",
+   "code": "MT",
+   "slug": "montana",
+   "annualPremium": 163,
+   "monthlyPremium": 13.58,
+   "rankCheapest": 22
+  },
+  {
+   "state": "Ohio",
+   "code": "OH",
+   "slug": "ohio",
+   "annualPremium": 163,
+   "monthlyPremium": 13.58,
+   "rankCheapest": 22
+  },
+  {
+   "state": "Washington",
+   "code": "WA",
+   "slug": "washington",
+   "annualPremium": 165,
+   "monthlyPremium": 13.75,
+   "rankCheapest": 25
+  },
+  {
+   "state": "Arizona",
+   "code": "AZ",
+   "slug": "arizona",
+   "annualPremium": 166,
+   "monthlyPremium": 13.83,
+   "rankCheapest": 26
+  },
+  {
+   "state": "Colorado",
+   "code": "CO",
+   "slug": "colorado",
+   "annualPremium": 166,
+   "monthlyPremium": 13.83,
+   "rankCheapest": 26
+  },
+  {
+   "state": "Indiana",
+   "code": "IN",
+   "slug": "indiana",
+   "annualPremium": 167,
+   "monthlyPremium": 13.92,
+   "rankCheapest": 28
+  },
+  {
+   "state": "California",
+   "code": "CA",
+   "slug": "california",
+   "annualPremium": 171,
+   "monthlyPremium": 14.25,
+   "rankCheapest": 29
+  },
+  {
+   "state": "West Virginia",
+   "code": "WV",
+   "slug": "west-virginia",
+   "annualPremium": 172,
+   "monthlyPremium": 14.33,
+   "rankCheapest": 30
+  },
+  {
+   "state": "Missouri",
+   "code": "MO",
+   "slug": "missouri",
+   "annualPremium": 173,
+   "monthlyPremium": 14.42,
+   "rankCheapest": 31
+  },
+  {
+   "state": "Nevada",
+   "code": "NV",
+   "slug": "nevada",
+   "annualPremium": 174,
+   "monthlyPremium": 14.5,
+   "rankCheapest": 32
+  },
+  {
+   "state": "North Carolina",
+   "code": "NC",
+   "slug": "north-carolina",
+   "annualPremium": 174,
+   "monthlyPremium": 14.5,
+   "rankCheapest": 32
+  },
+  {
+   "state": "New York",
+   "code": "NY",
+   "slug": "new-york",
+   "annualPremium": 176,
+   "monthlyPremium": 14.67,
+   "rankCheapest": 34
+  },
+  {
+   "state": "Connecticut",
+   "code": "CT",
+   "slug": "connecticut",
+   "annualPremium": 177,
+   "monthlyPremium": 14.75,
+   "rankCheapest": 35
+  },
+  {
+   "state": "New Mexico",
+   "code": "NM",
+   "slug": "new-mexico",
+   "annualPremium": 177,
+   "monthlyPremium": 14.75,
+   "rankCheapest": 35
+  },
+  {
+   "state": "Hawaii",
+   "code": "HI",
+   "slug": "hawaii",
+   "annualPremium": 178,
+   "monthlyPremium": 14.83,
+   "rankCheapest": 37
+  },
+  {
+   "state": "Michigan",
+   "code": "MI",
+   "slug": "michigan",
+   "annualPremium": 178,
+   "monthlyPremium": 14.83,
+   "rankCheapest": 37
+  },
+  {
+   "state": "Massachusetts",
+   "code": "MA",
+   "slug": "massachusetts",
+   "annualPremium": 180,
+   "monthlyPremium": 15,
+   "rankCheapest": 39
+  },
+  {
+   "state": "Rhode Island",
+   "code": "RI",
+   "slug": "rhode-island",
+   "annualPremium": 184,
+   "monthlyPremium": 15.33,
+   "rankCheapest": 40
+  },
+  {
+   "state": "Florida",
+   "code": "FL",
+   "slug": "florida",
+   "annualPremium": 186,
+   "monthlyPremium": 15.5,
+   "rankCheapest": 41
+  },
+  {
+   "state": "South Carolina",
+   "code": "SC",
+   "slug": "south-carolina",
+   "annualPremium": 187,
+   "monthlyPremium": 15.58,
+   "rankCheapest": 42
+  },
+  {
+   "state": "Tennessee",
+   "code": "TN",
+   "slug": "tennessee",
+   "annualPremium": 189,
+   "monthlyPremium": 15.75,
+   "rankCheapest": 43
+  },
+  {
+   "state": "Alaska",
+   "code": "AK",
+   "slug": "alaska",
+   "annualPremium": 193,
+   "monthlyPremium": 16.08,
+   "rankCheapest": 44
+  },
+  {
+   "state": "Texas",
+   "code": "TX",
+   "slug": "texas",
+   "annualPremium": 201,
+   "monthlyPremium": 16.75,
+   "rankCheapest": 45
+  },
+  {
+   "state": "Georgia",
+   "code": "GA",
+   "slug": "georgia",
+   "annualPremium": 206,
+   "monthlyPremium": 17.17,
+   "rankCheapest": 46
+  },
+  {
+   "state": "Arkansas",
+   "code": "AR",
+   "slug": "arkansas",
+   "annualPremium": 208,
+   "monthlyPremium": 17.33,
+   "rankCheapest": 47
+  },
+  {
+   "state": "Alabama",
+   "code": "AL",
+   "slug": "alabama",
+   "annualPremium": 219,
+   "monthlyPremium": 18.25,
+   "rankCheapest": 48
+  },
+  {
+   "state": "Oklahoma",
+   "code": "OK",
+   "slug": "oklahoma",
+   "annualPremium": 220,
+   "monthlyPremium": 18.33,
+   "rankCheapest": 49
+  },
+  {
+   "state": "Louisiana",
+   "code": "LA",
+   "slug": "louisiana",
+   "annualPremium": 250,
+   "monthlyPremium": 20.83,
+   "rankCheapest": 50
+  },
+  {
+   "state": "Mississippi",
+   "code": "MS",
+   "slug": "mississippi",
+   "annualPremium": 263,
+   "monthlyPremium": 21.92,
+   "rankCheapest": 51
+  }
+ ]
+}

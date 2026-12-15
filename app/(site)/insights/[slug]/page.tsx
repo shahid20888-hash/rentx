@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata, ogAlt } from "@/lib/seo";
-import { articleSchema } from "@/lib/schema";
+import { articleSchema, datasetSchema } from "@/lib/schema";
 import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
 import { getCityBySlug } from "@/lib/data";
 import { citySummary } from "@/lib/placeSummary";
@@ -11,6 +11,8 @@ import { ArticleLayout } from "@/components/ArticleLayout";
 import { PlaceCard } from "@/components/interactive/PlaceCard";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
+import { NextCompare } from "@/components/NextCompare";
+import { articleNextLinks } from "@/lib/nextLinks";
 
 type InsightPageProps = {
   params: Promise<{
@@ -113,12 +115,23 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
                 </ul>
               </section>
             )}
+            <div className="mt-14">
+              <NextCompare links={articleNextLinks(meta.relatedCities)} />
+            </div>
           </>
         }
       >
         <Article />
       </ArticleLayout>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      {meta.dataset && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(datasetSchema({ ...meta.dataset, pagePath: `/insights/${insight.slug}/`, dateModified: meta.updatedAt ?? meta.date }))
+          }}
+        />
+      )}
     </>
   );
 }

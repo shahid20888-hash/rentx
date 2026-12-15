@@ -177,3 +177,35 @@ export function articleSchema(guide: ArticleInput) {
   };
 }
 
+
+type DatasetInput = {
+  name: string;
+  description: string;
+  temporalCoverage: string;
+  sourceName: string;
+  sourceUrl: string;
+  /** Site path of the published data file, e.g. /data/naic-ho4.json. */
+  filePath: string;
+  /** Page that presents the dataset. */
+  pagePath: string;
+  dateModified?: string;
+};
+
+/** schema.org Dataset for a table an article publishes in full, with its source and data file. */
+export function datasetSchema(d: DatasetInput) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: d.name,
+    description: d.description,
+    url: `${SITE_URL}${d.pagePath}`,
+    temporalCoverage: d.temporalCoverage,
+    spatialCoverage: { "@type": "Place", name: "United States" },
+    isAccessibleForFree: true,
+    ...(d.dateModified ? { dateModified: d.dateModified } : {}),
+    creator: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    isBasedOn: d.sourceUrl,
+    citation: d.sourceName,
+    distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE_URL}${d.filePath}` }]
+  };
+}

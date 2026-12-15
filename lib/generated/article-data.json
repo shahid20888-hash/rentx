@@ -307,6 +307,477 @@
    ],
    "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25103 and B25077. The percentage is RentX's ratio of the two medians, not a legal tax rate."
   },
+  "ptax-all": {
+   "caption": "Median property tax paid and home value, every state and DC",
+   "columns": [
+    "State",
+    "Median tax paid / year",
+    "Median home value",
+    "Tax as % of value"
+   ],
+   "rows": [
+    [
+     {
+      "text": "Alabama",
+      "href": "/state/alabama/"
+     },
+     "$788",
+     "$209,900",
+     "0.38%"
+    ],
+    [
+     {
+      "text": "Alaska",
+      "href": "/state/alaska/"
+     },
+     "$3,901",
+     "$352,900",
+     "1.11%"
+    ],
+    [
+     {
+      "text": "Arizona",
+      "href": "/state/arizona/"
+     },
+     "$1,879",
+     "$394,500",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "Arkansas",
+      "href": "/state/arkansas/"
+     },
+     "$1,040",
+     "$188,000",
+     "0.55%"
+    ],
+    [
+     {
+      "text": "California",
+      "href": "/state/california/"
+     },
+     "$5,124",
+     "$734,700",
+     "0.70%"
+    ],
+    [
+     {
+      "text": "Colorado",
+      "href": "/state/colorado/"
+     },
+     "$2,602",
+     "$539,400",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "$6,643",
+     "$366,900",
+     "1.81%"
+    ],
+    [
+     {
+      "text": "Delaware",
+      "href": "/state/delaware/"
+     },
+     "$1,768",
+     "$352,000",
+     "0.50%"
+    ],
+    [
+     {
+      "text": "District of Columbia",
+      "href": "/state/district-of-columbia/"
+     },
+     "$4,312",
+     "$737,100",
+     "0.58%"
+    ],
+    [
+     {
+      "text": "Florida",
+      "href": "/state/florida/"
+     },
+     "$2,730",
+     "$359,000",
+     "0.76%"
+    ],
+    [
+     {
+      "text": "Georgia",
+      "href": "/state/georgia/"
+     },
+     "$2,341",
+     "$303,300",
+     "0.77%"
+    ],
+    [
+     {
+      "text": "Hawaii",
+      "href": "/state/hawaii/"
+     },
+     "$2,239",
+     "$839,100",
+     "0.27%"
+    ],
+    [
+     {
+      "text": "Idaho",
+      "href": "/state/idaho/"
+     },
+     "$2,038",
+     "$418,600",
+     "0.49%"
+    ],
+    [
+     {
+      "text": "Illinois",
+      "href": "/state/illinois/"
+     },
+     "$5,298",
+     "$263,300",
+     "2.01%"
+    ],
+    [
+     {
+      "text": "Indiana",
+      "href": "/state/indiana/"
+     },
+     "$1,614",
+     "$218,200",
+     "0.74%"
+    ],
+    [
+     {
+      "text": "Iowa",
+      "href": "/state/iowa/"
+     },
+     "$2,897",
+     "$208,000",
+     "1.39%"
+    ],
+    [
+     {
+      "text": "Kansas",
+      "href": "/state/kansas/"
+     },
+     "$2,798",
+     "$217,200",
+     "1.29%"
+    ],
+    [
+     {
+      "text": "Kentucky",
+      "href": "/state/kentucky/"
+     },
+     "$1,544",
+     "$205,600",
+     "0.75%"
+    ],
+    [
+     {
+      "text": "Louisiana",
+      "href": "/state/louisiana/"
+     },
+     "$1,180",
+     "$216,500",
+     "0.55%"
+    ],
+    [
+     {
+      "text": "Maine",
+      "href": "/state/maine/"
+     },
+     "$3,036",
+     "$296,600",
+     "1.02%"
+    ],
+    [
+     {
+      "text": "Maryland",
+      "href": "/state/maryland/"
+     },
+     "$4,093",
+     "$419,900",
+     "0.97%"
+    ],
+    [
+     {
+      "text": "Massachusetts",
+      "href": "/state/massachusetts/"
+     },
+     "$5,992",
+     "$562,100",
+     "1.07%"
+    ],
+    [
+     {
+      "text": "Michigan",
+      "href": "/state/michigan/"
+     },
+     "$2,904",
+     "$231,600",
+     "1.25%"
+    ],
+    [
+     {
+      "text": "Minnesota",
+      "href": "/state/minnesota/"
+     },
+     "$3,357",
+     "$329,300",
+     "1.02%"
+    ],
+    [
+     {
+      "text": "Mississippi",
+      "href": "/state/mississippi/"
+     },
+     "$1,215",
+     "$169,800",
+     "0.72%"
+    ],
+    [
+     {
+      "text": "Missouri",
+      "href": "/state/missouri/"
+     },
+     "$1,948",
+     "$230,300",
+     "0.85%"
+    ],
+    [
+     {
+      "text": "Montana",
+      "href": "/state/montana/"
+     },
+     "$2,693",
+     "$375,800",
+     "0.72%"
+    ],
+    [
+     {
+      "text": "Nebraska",
+      "href": "/state/nebraska/"
+     },
+     "$3,549",
+     "$238,600",
+     "1.49%"
+    ],
+    [
+     {
+      "text": "Nevada",
+      "href": "/state/nevada/"
+     },
+     "$2,027",
+     "$435,400",
+     "0.47%"
+    ],
+    [
+     {
+      "text": "New Hampshire",
+      "href": "/state/new-hampshire/"
+     },
+     "$6,667",
+     "$402,500",
+     "1.66%"
+    ],
+    [
+     {
+      "text": "New Jersey",
+      "href": "/state/new-jersey/"
+     },
+     "$9,590",
+     "$454,400",
+     "2.11%"
+    ],
+    [
+     {
+      "text": "New Mexico",
+      "href": "/state/new-mexico/"
+     },
+     "$1,731",
+     "$248,100",
+     "0.70%"
+    ],
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "$6,582",
+     "$423,800",
+     "1.55%"
+    ],
+    [
+     {
+      "text": "North Carolina",
+      "href": "/state/north-carolina/"
+     },
+     "$1,896",
+     "$288,900",
+     "0.66%"
+    ],
+    [
+     {
+      "text": "North Dakota",
+      "href": "/state/north-dakota/"
+     },
+     "$2,468",
+     "$249,900",
+     "0.99%"
+    ],
+    [
+     {
+      "text": "Ohio",
+      "href": "/state/ohio/"
+     },
+     "$2,822",
+     "$214,800",
+     "1.31%"
+    ],
+    [
+     {
+      "text": "Oklahoma",
+      "href": "/state/oklahoma/"
+     },
+     "$1,599",
+     "$199,800",
+     "0.80%"
+    ],
+    [
+     {
+      "text": "Oregon",
+      "href": "/state/oregon/"
+     },
+     "$3,876",
+     "$477,600",
+     "0.81%"
+    ],
+    [
+     {
+      "text": "Pennsylvania",
+      "href": "/state/pennsylvania/"
+     },
+     "$3,311",
+     "$254,500",
+     "1.30%"
+    ],
+    [
+     {
+      "text": "Rhode Island",
+      "href": "/state/rhode-island/"
+     },
+     "$4,900",
+     "$404,200",
+     "1.21%"
+    ],
+    [
+     {
+      "text": "South Carolina",
+      "href": "/state/south-carolina/"
+     },
+     "$1,251",
+     "$259,000",
+     "0.48%"
+    ],
+    [
+     {
+      "text": "South Dakota",
+      "href": "/state/south-dakota/"
+     },
+     "$2,724",
+     "$257,400",
+     "1.06%"
+    ],
+    [
+     {
+      "text": "Tennessee",
+      "href": "/state/tennessee/"
+     },
+     "$1,442",
+     "$286,700",
+     "0.50%"
+    ],
+    [
+     {
+      "text": "Texas",
+      "href": "/state/texas/"
+     },
+     "$4,232",
+     "$283,800",
+     "1.49%"
+    ],
+    [
+     {
+      "text": "Utah",
+      "href": "/state/utah/"
+     },
+     "$2,525",
+     "$489,400",
+     "0.52%"
+    ],
+    [
+     {
+      "text": "Vermont",
+      "href": "/state/vermont/"
+     },
+     "$5,039",
+     "$316,600",
+     "1.59%"
+    ],
+    [
+     {
+      "text": "Virginia",
+      "href": "/state/virginia/"
+     },
+     "$2,790",
+     "$383,700",
+     "0.73%"
+    ],
+    [
+     {
+      "text": "Washington",
+      "href": "/state/washington/"
+     },
+     "$4,556",
+     "$564,600",
+     "0.81%"
+    ],
+    [
+     {
+      "text": "West Virginia",
+      "href": "/state/west-virginia/"
+     },
+     "$865",
+     "$162,600",
+     "0.53%"
+    ],
+    [
+     {
+      "text": "Wisconsin",
+      "href": "/state/wisconsin/"
+     },
+     "$3,792",
+     "$266,500",
+     "1.42%"
+    ],
+    [
+     {
+      "text": "Wyoming",
+      "href": "/state/wyoming/"
+     },
+     "$1,767",
+     "$309,700",
+     "0.57%"
+    ]
+   ],
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25103 and B25077. The percentage is RentX's ratio of the two medians, not a legal tax rate."
+  },
   "commute-longest": {
    "caption": "Longest average commutes among the largest metros",
    "columns": [
@@ -1541,6 +2012,477 @@
     ]
    ],
    "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5, countrywide. Shares are of HO-4 policy-years (exposures)."
+  },
+  "renters-insurance-all": {
+   "caption": "Average renters insurance (HO-4) premium, every state and DC, 2023",
+   "columns": [
+    "State",
+    "Average premium / year",
+    "Per month (year ÷ 12)",
+    "Rank (1 = cheapest)"
+   ],
+   "rows": [
+    [
+     {
+      "text": "South Dakota",
+      "href": "/state/south-dakota/"
+     },
+     "$125",
+     "$10.42",
+     "1"
+    ],
+    [
+     {
+      "text": "North Dakota",
+      "href": "/state/north-dakota/"
+     },
+     "$127",
+     "$10.58",
+     "2"
+    ],
+    [
+     {
+      "text": "Wisconsin",
+      "href": "/state/wisconsin/"
+     },
+     "$133",
+     "$11.08",
+     "3"
+    ],
+    [
+     {
+      "text": "Minnesota",
+      "href": "/state/minnesota/"
+     },
+     "$137",
+     "$11.42",
+     "4"
+    ],
+    [
+     {
+      "text": "Wyoming",
+      "href": "/state/wyoming/"
+     },
+     "$141",
+     "$11.75",
+     "5"
+    ],
+    [
+     {
+      "text": "Iowa",
+      "href": "/state/iowa/"
+     },
+     "$142",
+     "$11.83",
+     "6"
+    ],
+    [
+     {
+      "text": "Delaware",
+      "href": "/state/delaware/"
+     },
+     "$146",
+     "$12.17",
+     "7"
+    ],
+    [
+     {
+      "text": "Maine",
+      "href": "/state/maine/"
+     },
+     "$146",
+     "$12.17",
+     "7"
+    ],
+    [
+     {
+      "text": "Nebraska",
+      "href": "/state/nebraska/"
+     },
+     "$146",
+     "$12.17",
+     "7"
+    ],
+    [
+     {
+      "text": "Utah",
+      "href": "/state/utah/"
+     },
+     "$148",
+     "$12.33",
+     "10"
+    ],
+    [
+     {
+      "text": "New Jersey",
+      "href": "/state/new-jersey/"
+     },
+     "$151",
+     "$12.58",
+     "11"
+    ],
+    [
+     {
+      "text": "Idaho",
+      "href": "/state/idaho/"
+     },
+     "$152",
+     "$12.67",
+     "12"
+    ],
+    [
+     {
+      "text": "New Hampshire",
+      "href": "/state/new-hampshire/"
+     },
+     "$153",
+     "$12.75",
+     "13"
+    ],
+    [
+     {
+      "text": "Pennsylvania",
+      "href": "/state/pennsylvania/"
+     },
+     "$153",
+     "$12.75",
+     "13"
+    ],
+    [
+     {
+      "text": "District of Columbia",
+      "href": "/state/district-of-columbia/"
+     },
+     "$155",
+     "$12.92",
+     "15"
+    ],
+    [
+     {
+      "text": "Illinois",
+      "href": "/state/illinois/"
+     },
+     "$155",
+     "$12.92",
+     "15"
+    ],
+    [
+     {
+      "text": "Vermont",
+      "href": "/state/vermont/"
+     },
+     "$155",
+     "$12.92",
+     "15"
+    ],
+    [
+     {
+      "text": "Virginia",
+      "href": "/state/virginia/"
+     },
+     "$158",
+     "$13.17",
+     "18"
+    ],
+    [
+     {
+      "text": "Kentucky",
+      "href": "/state/kentucky/"
+     },
+     "$160",
+     "$13.33",
+     "19"
+    ],
+    [
+     {
+      "text": "Oregon",
+      "href": "/state/oregon/"
+     },
+     "$160",
+     "$13.33",
+     "19"
+    ],
+    [
+     {
+      "text": "Maryland",
+      "href": "/state/maryland/"
+     },
+     "$162",
+     "$13.50",
+     "21"
+    ],
+    [
+     {
+      "text": "Kansas",
+      "href": "/state/kansas/"
+     },
+     "$163",
+     "$13.58",
+     "22"
+    ],
+    [
+     {
+      "text": "Montana",
+      "href": "/state/montana/"
+     },
+     "$163",
+     "$13.58",
+     "22"
+    ],
+    [
+     {
+      "text": "Ohio",
+      "href": "/state/ohio/"
+     },
+     "$163",
+     "$13.58",
+     "22"
+    ],
+    [
+     {
+      "text": "Washington",
+      "href": "/state/washington/"
+     },
+     "$165",
+     "$13.75",
+     "25"
+    ],
+    [
+     {
+      "text": "Arizona",
+      "href": "/state/arizona/"
+     },
+     "$166",
+     "$13.83",
+     "26"
+    ],
+    [
+     {
+      "text": "Colorado",
+      "href": "/state/colorado/"
+     },
+     "$166",
+     "$13.83",
+     "26"
+    ],
+    [
+     {
+      "text": "Indiana",
+      "href": "/state/indiana/"
+     },
+     "$167",
+     "$13.92",
+     "28"
+    ],
+    [
+     {
+      "text": "California",
+      "href": "/state/california/"
+     },
+     "$171",
+     "$14.25",
+     "29"
+    ],
+    [
+     {
+      "text": "West Virginia",
+      "href": "/state/west-virginia/"
+     },
+     "$172",
+     "$14.33",
+     "30"
+    ],
+    [
+     {
+      "text": "Missouri",
+      "href": "/state/missouri/"
+     },
+     "$173",
+     "$14.42",
+     "31"
+    ],
+    [
+     {
+      "text": "Nevada",
+      "href": "/state/nevada/"
+     },
+     "$174",
+     "$14.50",
+     "32"
+    ],
+    [
+     {
+      "text": "North Carolina",
+      "href": "/state/north-carolina/"
+     },
+     "$174",
+     "$14.50",
+     "32"
+    ],
+    [
+     {
+      "text": "New York",
+      "href": "/state/new-york/"
+     },
+     "$176",
+     "$14.67",
+     "34"
+    ],
+    [
+     {
+      "text": "Connecticut",
+      "href": "/state/connecticut/"
+     },
+     "$177",
+     "$14.75",
+     "35"
+    ],
+    [
+     {
+      "text": "New Mexico",
+      "href": "/state/new-mexico/"
+     },
+     "$177",
+     "$14.75",
+     "35"
+    ],
+    [
+     {
+      "text": "Hawaii",
+      "href": "/state/hawaii/"
+     },
+     "$178",
+     "$14.83",
+     "37"
+    ],
+    [
+     {
+      "text": "Michigan",
+      "href": "/state/michigan/"
+     },
+     "$178",
+     "$14.83",
+     "37"
+    ],
+    [
+     {
+      "text": "Massachusetts",
+      "href": "/state/massachusetts/"
+     },
+     "$180",
+     "$15.00",
+     "39"
+    ],
+    [
+     {
+      "text": "Rhode Island",
+      "href": "/state/rhode-island/"
+     },
+     "$184",
+     "$15.33",
+     "40"
+    ],
+    [
+     {
+      "text": "Florida",
+      "href": "/state/florida/"
+     },
+     "$186",
+     "$15.50",
+     "41"
+    ],
+    [
+     {
+      "text": "South Carolina",
+      "href": "/state/south-carolina/"
+     },
+     "$187",
+     "$15.58",
+     "42"
+    ],
+    [
+     {
+      "text": "Tennessee",
+      "href": "/state/tennessee/"
+     },
+     "$189",
+     "$15.75",
+     "43"
+    ],
+    [
+     {
+      "text": "Alaska",
+      "href": "/state/alaska/"
+     },
+     "$193",
+     "$16.08",
+     "44"
+    ],
+    [
+     {
+      "text": "Texas",
+      "href": "/state/texas/"
+     },
+     "$201",
+     "$16.75",
+     "45"
+    ],
+    [
+     {
+      "text": "Georgia",
+      "href": "/state/georgia/"
+     },
+     "$206",
+     "$17.17",
+     "46"
+    ],
+    [
+     {
+      "text": "Arkansas",
+      "href": "/state/arkansas/"
+     },
+     "$208",
+     "$17.33",
+     "47"
+    ],
+    [
+     {
+      "text": "Alabama",
+      "href": "/state/alabama/"
+     },
+     "$219",
+     "$18.25",
+     "48"
+    ],
+    [
+     {
+      "text": "Oklahoma",
+      "href": "/state/oklahoma/"
+     },
+     "$220",
+     "$18.33",
+     "49"
+    ],
+    [
+     {
+      "text": "Louisiana",
+      "href": "/state/louisiana/"
+     },
+     "$250",
+     "$20.83",
+     "50"
+    ],
+    [
+     {
+      "text": "Mississippi",
+      "href": "/state/mississippi/"
+     },
+     "$263",
+     "$21.92",
+     "51"
+    ]
+   ],
+   "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5. Per month is the annual average divided by 12."
   }
  },
  "facts": {
@@ -2308,6 +3250,8 @@
    }
   },
   "insurance": {
+   "year": 2023,
+   "sourceUrl": "https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf",
    "us": 173,
    "usPolicyYears": 22301933.3,
    "all": {
@@ -2362,6 +3306,1291 @@
     "west-virginia": 172,
     "wisconsin": 133,
     "wyoming": 141
+   },
+   "rank": {
+    "south-dakota": 1,
+    "north-dakota": 2,
+    "wisconsin": 3,
+    "minnesota": 4,
+    "wyoming": 5,
+    "iowa": 6,
+    "delaware": 7,
+    "maine": 7,
+    "nebraska": 7,
+    "utah": 10,
+    "new-jersey": 11,
+    "idaho": 12,
+    "new-hampshire": 13,
+    "pennsylvania": 13,
+    "district-of-columbia": 15,
+    "illinois": 15,
+    "vermont": 15,
+    "virginia": 18,
+    "kentucky": 19,
+    "oregon": 19,
+    "maryland": 21,
+    "kansas": 22,
+    "montana": 22,
+    "ohio": 22,
+    "washington": 25,
+    "arizona": 26,
+    "colorado": 26,
+    "indiana": 28,
+    "california": 29,
+    "west-virginia": 30,
+    "missouri": 31,
+    "nevada": 32,
+    "north-carolina": 32,
+    "new-york": 34,
+    "connecticut": 35,
+    "new-mexico": 35,
+    "hawaii": 37,
+    "michigan": 37,
+    "massachusetts": 39,
+    "rhode-island": 40,
+    "florida": 41,
+    "south-carolina": 42,
+    "tennessee": 43,
+    "alaska": 44,
+    "texas": 45,
+    "georgia": 46,
+    "arkansas": 47,
+    "alabama": 48,
+    "oklahoma": 49,
+    "louisiana": 50,
+    "mississippi": 51
+   },
+   "count": 51
+  },
+  "commuteBands": {
+   "source": "Census Bureau, American Community Survey 5-year estimates 2020–2024, table B08303",
+   "us": {
+    "workers": 135071605,
+    "under15": 26,
+    "from15to29": 36.6,
+    "from30to44": 20.8,
+    "from45to59": 8,
+    "over60": 8.6
+   },
+   "states": {
+    "AL": {
+     "workers": 2032250,
+     "under15": 25.5,
+     "from15to29": 38.9,
+     "from30to44": 20.9,
+     "from45to59": 7.7,
+     "over60": 6.9
+    },
+    "AK": {
+     "workers": 318886,
+     "under15": 44.9,
+     "from15to29": 37,
+     "from30to44": 9.7,
+     "from45to59": 3.4,
+     "over60": 5.1
+    },
+    "AZ": {
+     "workers": 2759204,
+     "under15": 25.2,
+     "from15to29": 38.7,
+     "from30to44": 21.9,
+     "from45to59": 7.7,
+     "over60": 6.5
+    },
+    "AR": {
+     "workers": 1210077,
+     "under15": 34.3,
+     "from15to29": 37.4,
+     "from30to44": 16.9,
+     "from45to59": 5.8,
+     "over60": 5.6
+    },
+    "CA": {
+     "workers": 15217109,
+     "under15": 22,
+     "from15to29": 36.4,
+     "from30to44": 22.2,
+     "from45to59": 8.3,
+     "over60": 11.1
+    },
+    "CO": {
+     "workers": 2428800,
+     "under15": 26.5,
+     "from15to29": 37.9,
+     "from30to44": 21.5,
+     "from45to59": 7.3,
+     "over60": 6.8
+    },
+    "CT": {
+     "workers": 1523672,
+     "under15": 26.2,
+     "from15to29": 38.4,
+     "from30to44": 20,
+     "from45to59": 6.7,
+     "over60": 8.7
+    },
+    "DE": {
+     "workers": 409187,
+     "under15": 24.8,
+     "from15to29": 40.9,
+     "from30to44": 18.9,
+     "from45to59": 7.7,
+     "over60": 7.8
+    },
+    "DC": {
+     "workers": 250037,
+     "under15": 12.9,
+     "from15to29": 35.7,
+     "from30to44": 32.4,
+     "from45to59": 11,
+     "over60": 8
+    },
+    "FL": {
+     "workers": 8733746,
+     "under15": 20.2,
+     "from15to29": 37,
+     "from30to44": 24.6,
+     "from45to59": 9.4,
+     "over60": 8.7
+    },
+    "GA": {
+     "workers": 4330077,
+     "under15": 22.5,
+     "from15to29": 35.5,
+     "from30to44": 22.2,
+     "from45to59": 9.8,
+     "over60": 10
+    },
+    "HI": {
+     "workers": 629203,
+     "under15": 24.9,
+     "from15to29": 34.9,
+     "from30to44": 23.5,
+     "from45to59": 8.7,
+     "over60": 8
+    },
+    "ID": {
+     "workers": 786486,
+     "under15": 37.3,
+     "from15to29": 36.7,
+     "from30to44": 15.4,
+     "from45to59": 5.4,
+     "over60": 5.1
+    },
+    "IL": {
+     "workers": 5176936,
+     "under15": 24.9,
+     "from15to29": 33.1,
+     "from30to44": 22.3,
+     "from45to59": 10,
+     "over60": 9.8
+    },
+    "IN": {
+     "workers": 2911623,
+     "under15": 30,
+     "from15to29": 37.9,
+     "from30to44": 19.4,
+     "from45to59": 6.6,
+     "over60": 6.1
+    },
+    "IA": {
+     "workers": 1429254,
+     "under15": 41.8,
+     "from15to29": 36.8,
+     "from30to44": 13.1,
+     "from45to59": 4.1,
+     "over60": 4.1
+    },
+    "KS": {
+     "workers": 1282882,
+     "under15": 40.2,
+     "from15to29": 38.2,
+     "from30to44": 14.2,
+     "from45to59": 3.7,
+     "over60": 3.7
+    },
+    "KY": {
+     "workers": 1810946,
+     "under15": 30.3,
+     "from15to29": 39.1,
+     "from30to44": 18.1,
+     "from45to59": 6.4,
+     "over60": 6.2
+    },
+    "LA": {
+     "workers": 1827601,
+     "under15": 28.3,
+     "from15to29": 37.6,
+     "from30to44": 18.9,
+     "from45to59": 7.1,
+     "over60": 8
+    },
+    "ME": {
+     "workers": 571737,
+     "under15": 32.7,
+     "from15to29": 33.8,
+     "from30to44": 19,
+     "from45to59": 7.6,
+     "over60": 6.9
+    },
+    "MD": {
+     "workers": 2523285,
+     "under15": 18.3,
+     "from15to29": 33,
+     "from30to44": 24.5,
+     "from45to59": 11.5,
+     "over60": 12.7
+    },
+    "MA": {
+     "workers": 2952691,
+     "under15": 22.9,
+     "from15to29": 32.7,
+     "from30to44": 22.9,
+     "from45to59": 9.9,
+     "over60": 11.6
+    },
+    "MI": {
+     "workers": 4015497,
+     "under15": 29.1,
+     "from15to29": 38.5,
+     "from30to44": 19.5,
+     "from45to59": 6.9,
+     "over60": 6
+    },
+    "MN": {
+     "workers": 2421905,
+     "under15": 32.2,
+     "from15to29": 39.1,
+     "from30to44": 18.2,
+     "from45to59": 5.6,
+     "over60": 4.9
+    },
+    "MS": {
+     "workers": 1169686,
+     "under15": 28.6,
+     "from15to29": 37.1,
+     "from30to44": 19.8,
+     "from45to59": 6.9,
+     "over60": 7.6
+    },
+    "MO": {
+     "workers": 2574505,
+     "under15": 29.8,
+     "from15to29": 39.1,
+     "from30to44": 19.5,
+     "from45to59": 6.2,
+     "over60": 5.4
+    },
+    "MT": {
+     "workers": 473194,
+     "under15": 45.1,
+     "from15to29": 35.6,
+     "from30to44": 11.2,
+     "from45to59": 3.4,
+     "over60": 4.8
+    },
+    "NE": {
+     "workers": 901719,
+     "under15": 41,
+     "from15to29": 39.4,
+     "from30to44": 12.6,
+     "from45to59": 3.4,
+     "over60": 3.6
+    },
+    "NV": {
+     "workers": 1303175,
+     "under15": 22.8,
+     "from15to29": 42.9,
+     "from30to44": 23.5,
+     "from45to59": 5.5,
+     "over60": 5.4
+    },
+    "NH": {
+     "workers": 611272,
+     "under15": 27.8,
+     "from15to29": 34.9,
+     "from30to44": 20.1,
+     "from45to59": 8.1,
+     "over60": 9.1
+    },
+    "NJ": {
+     "workers": 3811377,
+     "under15": 21.7,
+     "from15to29": 33,
+     "from30to44": 21.9,
+     "from45to59": 9.7,
+     "over60": 13.7
+    },
+    "NM": {
+     "workers": 804501,
+     "under15": 33.5,
+     "from15to29": 37.3,
+     "from30to44": 16.4,
+     "from45to59": 6,
+     "over60": 6.8
+    },
+    "NY": {
+     "workers": 7916632,
+     "under15": 20.5,
+     "from15to29": 30,
+     "from30to44": 22,
+     "from45to59": 10.6,
+     "over60": 16.8
+    },
+    "NC": {
+     "workers": 4253446,
+     "under15": 26.3,
+     "from15to29": 39.5,
+     "from30to44": 20.4,
+     "from45to59": 7.4,
+     "over60": 6.5
+    },
+    "ND": {
+     "workers": 374339,
+     "under15": 51.1,
+     "from15to29": 32.9,
+     "from30to44": 8.3,
+     "from45to59": 3.1,
+     "over60": 4.7
+    },
+    "OH": {
+     "workers": 4880908,
+     "under15": 29.3,
+     "from15to29": 40.8,
+     "from30to44": 19.1,
+     "from45to59": 5.7,
+     "over60": 5.1
+    },
+    "OK": {
+     "workers": 1646575,
+     "under15": 33,
+     "from15to29": 39,
+     "from30to44": 17.5,
+     "from45to59": 5.4,
+     "over60": 5
+    },
+    "OR": {
+     "workers": 1641028,
+     "under15": 32.5,
+     "from15to29": 37.9,
+     "from30to44": 18,
+     "from45to59": 5.9,
+     "over60": 5.7
+    },
+    "PA": {
+     "workers": 5241463,
+     "under15": 26.7,
+     "from15to29": 36.2,
+     "from30to44": 20.7,
+     "from45to59": 8.2,
+     "over60": 8.1
+    },
+    "RI": {
+     "workers": 476010,
+     "under15": 26,
+     "from15to29": 38.8,
+     "from30to44": 20.4,
+     "from45to59": 7.1,
+     "over60": 7.8
+    },
+    "SC": {
+     "workers": 2145615,
+     "under15": 25.1,
+     "from15to29": 38.9,
+     "from30to44": 21.3,
+     "from45to59": 8,
+     "over60": 6.8
+    },
+    "SD": {
+     "workers": 413167,
+     "under15": 48.6,
+     "from15to29": 34.8,
+     "from30to44": 10.1,
+     "from45to59": 3,
+     "over60": 3.6
+    },
+    "TN": {
+     "workers": 2887629,
+     "under15": 24.9,
+     "from15to29": 38.5,
+     "from30to44": 21.3,
+     "from45to59": 8.1,
+     "over60": 7.1
+    },
+    "TX": {
+     "workers": 12229639,
+     "under15": 24.7,
+     "from15to29": 36.2,
+     "from30to44": 22.3,
+     "from45to59": 8.7,
+     "over60": 8.2
+    },
+    "UT": {
+     "workers": 1392457,
+     "under15": 32.7,
+     "from15to29": 40.1,
+     "from30to44": 16.9,
+     "from45to59": 5.6,
+     "over60": 4.7
+    },
+    "VT": {
+     "workers": 276271,
+     "under15": 33.2,
+     "from15to29": 35.6,
+     "from30to44": 18.6,
+     "from45to59": 6.7,
+     "over60": 5.9
+    },
+    "VA": {
+     "workers": 3534599,
+     "under15": 23,
+     "from15to29": 37.5,
+     "from30to44": 21.9,
+     "from45to59": 8.7,
+     "over60": 8.9
+    },
+    "WA": {
+     "workers": 3038507,
+     "under15": 25.8,
+     "from15to29": 36.8,
+     "from30to44": 20.4,
+     "from45to59": 8.1,
+     "over60": 8.8
+    },
+    "WV": {
+     "workers": 667516,
+     "under15": 28.5,
+     "from15to29": 36.1,
+     "from30to44": 17.9,
+     "from45to59": 7.8,
+     "over60": 9.7
+    },
+    "WI": {
+     "workers": 2594090,
+     "under15": 34.4,
+     "from15to29": 38.3,
+     "from30to44": 17.2,
+     "from45to59": 5.3,
+     "over60": 4.8
+    },
+    "WY": {
+     "workers": 259194,
+     "under15": 54.2,
+     "from15to29": 27.5,
+     "from30to44": 8.6,
+     "from45to59": 3.7,
+     "over60": 6.1
+    }
+   },
+   "metros": {
+    "10420": {
+     "workers": 293676,
+     "under15": 28.5,
+     "from15to29": 40.7,
+     "from30to44": 19.9,
+     "from45to59": 6.8,
+     "over60": 4.1
+    },
+    "10580": {
+     "workers": 377846,
+     "under15": 27.5,
+     "from15to29": 42.6,
+     "from30to44": 19.7,
+     "from45to59": 5.8,
+     "over60": 4.5
+    },
+    "10740": {
+     "workers": 363427,
+     "under15": 24.8,
+     "from15to29": 42.7,
+     "from30to44": 20.6,
+     "from45to59": 5.9,
+     "over60": 6.2
+    },
+    "10900": {
+     "workers": 368081,
+     "under15": 24.8,
+     "from15to29": 39.1,
+     "from30to44": 19.1,
+     "from45to59": 6.9,
+     "over60": 10.1
+    },
+    "12060": {
+     "workers": 2464155,
+     "under15": 17.4,
+     "from15to29": 33.1,
+     "from30to44": 25.5,
+     "from45to59": 12,
+     "over60": 12.1
+    },
+    "12260": {
+     "workers": 252398,
+     "under15": 25.6,
+     "from15to29": 42.4,
+     "from30to44": 19.9,
+     "from45to59": 7.2,
+     "over60": 4.8
+    },
+    "12420": {
+     "workers": 963018,
+     "under15": 21.4,
+     "from15to29": 36.9,
+     "from30to44": 24.3,
+     "from45to59": 9.6,
+     "over60": 7.7
+    },
+    "12540": {
+     "workers": 329952,
+     "under15": 27,
+     "from15to29": 45.6,
+     "from30to44": 16,
+     "from45to59": 4.1,
+     "over60": 7.2
+    },
+    "12580": {
+     "workers": 1175726,
+     "under15": 19.1,
+     "from15to29": 35.8,
+     "from30to44": 24.4,
+     "from45to59": 10.4,
+     "over60": 10.3
+    },
+    "12940": {
+     "workers": 363080,
+     "under15": 22.8,
+     "from15to29": 36.9,
+     "from30to44": 22.6,
+     "from45to59": 9.1,
+     "over60": 8.5
+    },
+    "13820": {
+     "workers": 481528,
+     "under15": 20.4,
+     "from15to29": 38.8,
+     "from30to44": 24.6,
+     "from45to59": 9.4,
+     "over60": 6.8
+    },
+    "14260": {
+     "workers": 331575,
+     "under15": 27.6,
+     "from15to29": 42.9,
+     "from30to44": 19.9,
+     "from45to59": 5.7,
+     "over60": 3.9
+    },
+    "14460": {
+     "workers": 2082780,
+     "under15": 20.1,
+     "from15to29": 31.8,
+     "from30to44": 24.6,
+     "from45to59": 11,
+     "over60": 12.5
+    },
+    "14500": {
+     "workers": 120174,
+     "under15": 33.1,
+     "from15to29": 38.5,
+     "from30to44": 16.8,
+     "from45to59": 6.3,
+     "over60": 5.3
+    },
+    "14860": {
+     "workers": 387621,
+     "under15": 24.5,
+     "from15to29": 33.2,
+     "from30to44": 18.9,
+     "from45to59": 8.1,
+     "over60": 15.3
+    },
+    "15380": {
+     "workers": 482067,
+     "under15": 30.4,
+     "from15to29": 44.9,
+     "from30to44": 17.3,
+     "from45to59": 3.8,
+     "over60": 3.4
+    },
+    "15980": {
+     "workers": 296607,
+     "under15": 18.8,
+     "from15to29": 34.8,
+     "from30to44": 26,
+     "from45to59": 10.6,
+     "over60": 9.7
+    },
+    "16700": {
+     "workers": 358180,
+     "under15": 20.4,
+     "from15to29": 37.5,
+     "from30to44": 24.2,
+     "from45to59": 9.7,
+     "over60": 8.2
+    },
+    "16740": {
+     "workers": 1097656,
+     "under15": 21.6,
+     "from15to29": 38.7,
+     "from30to44": 23.8,
+     "from45to59": 9.3,
+     "over60": 6.6
+    },
+    "16860": {
+     "workers": 235613,
+     "under15": 24.6,
+     "from15to29": 43.1,
+     "from30to44": 22,
+     "from45to59": 5.8,
+     "over60": 4.5
+    },
+    "16980": {
+     "workers": 3818069,
+     "under15": 19.4,
+     "from15to29": 32,
+     "from30to44": 25.1,
+     "from45to59": 11.8,
+     "over60": 11.7
+    },
+    "17140": {
+     "workers": 950029,
+     "under15": 23.8,
+     "from15to29": 41.7,
+     "from30to44": 23,
+     "from45to59": 6.5,
+     "over60": 4.9
+    },
+    "17410": {
+     "workers": 894510,
+     "under15": 25.7,
+     "from15to29": 41.4,
+     "from30to44": 22.6,
+     "from45to59": 6,
+     "over60": 4.3
+    },
+    "17820": {
+     "workers": 324155,
+     "under15": 26.5,
+     "from15to29": 44.2,
+     "from30to44": 19,
+     "from45to59": 4.5,
+     "over60": 5.7
+    },
+    "17900": {
+     "workers": 356585,
+     "under15": 25.1,
+     "from15to29": 40.2,
+     "from30to44": 22.1,
+     "from45to59": 7.1,
+     "over60": 5.5
+    },
+    "18140": {
+     "workers": 890206,
+     "under15": 25.5,
+     "from15to29": 44.2,
+     "from30to44": 20.3,
+     "from45to59": 5.6,
+     "over60": 4.4
+    },
+    "19100": {
+     "workers": 3313866,
+     "under15": 20.5,
+     "from15to29": 35.6,
+     "from30to44": 25.5,
+     "from45to59": 10.2,
+     "over60": 8.3
+    },
+    "19430": {
+     "workers": 341458,
+     "under15": 30.5,
+     "from15to29": 45.1,
+     "from30to44": 16,
+     "from45to59": 4.1,
+     "over60": 4.3
+    },
+    "19660": {
+     "workers": 257637,
+     "under15": 24.4,
+     "from15to29": 37.4,
+     "from30to44": 20.3,
+     "from45to59": 7.8,
+     "over60": 10.1
+    },
+    "19740": {
+     "workers": 1256847,
+     "under15": 19.9,
+     "from15to29": 38.2,
+     "from30to44": 26.5,
+     "from45to59": 8.8,
+     "over60": 6.7
+    },
+    "19780": {
+     "workers": 321011,
+     "under15": 31.4,
+     "from15to29": 45.8,
+     "from30to44": 15.6,
+     "from45to59": 4.1,
+     "over60": 3.1
+    },
+    "19820": {
+     "workers": 1707586,
+     "under15": 22.8,
+     "from15to29": 38.6,
+     "from30to44": 24.1,
+     "from45to59": 8.4,
+     "over60": 6.2
+    },
+    "20500": {
+     "workers": 232103,
+     "under15": 25.4,
+     "from15to29": 43.3,
+     "from30to44": 19.7,
+     "from45to59": 6.1,
+     "over60": 5.6
+    },
+    "21340": {
+     "workers": 353835,
+     "under15": 22.7,
+     "from15to29": 45.6,
+     "from30to44": 22.5,
+     "from45to59": 5.1,
+     "over60": 4.1
+    },
+    "22220": {
+     "workers": 246258,
+     "under15": 30.7,
+     "from15to29": 44.3,
+     "from30to44": 16.7,
+     "from45to59": 4.8,
+     "over60": 3.6
+    },
+    "23420": {
+     "workers": 431773,
+     "under15": 26.7,
+     "from15to29": 43.4,
+     "from30to44": 18.8,
+     "from45to59": 5.1,
+     "over60": 6
+    },
+    "24340": {
+     "workers": 509570,
+     "under15": 31.8,
+     "from15to29": 42.4,
+     "from30to44": 16.5,
+     "from45to59": 5.3,
+     "over60": 4.1
+    },
+    "24660": {
+     "workers": 326997,
+     "under15": 29.2,
+     "from15to29": 42.7,
+     "from30to44": 18,
+     "from45to59": 4.7,
+     "over60": 5.4
+    },
+    "24860": {
+     "workers": 398351,
+     "under15": 24.6,
+     "from15to29": 41.9,
+     "from30to44": 21.8,
+     "from45to59": 7,
+     "over60": 4.7
+    },
+    "25420": {
+     "workers": 243987,
+     "under15": 30.7,
+     "from15to29": 42.4,
+     "from30to44": 17,
+     "from45to59": 5.4,
+     "over60": 4.4
+    },
+    "25540": {
+     "workers": 485006,
+     "under15": 26.8,
+     "from15to29": 42,
+     "from30to44": 20.9,
+     "from45to59": 5.3,
+     "over60": 5
+    },
+    "26420": {
+     "workers": 3032377,
+     "under15": 17.5,
+     "from15to29": 33.8,
+     "from30to44": 26.6,
+     "from45to59": 11.6,
+     "over60": 10.4
+    },
+    "26900": {
+     "workers": 902962,
+     "under15": 23.5,
+     "from15to29": 39.5,
+     "from30to44": 24.5,
+     "from45to59": 7.2,
+     "over60": 5.3
+    },
+    "27140": {
+     "workers": 247676,
+     "under15": 22.8,
+     "from15to29": 43,
+     "from30to44": 22.5,
+     "from45to59": 6.7,
+     "over60": 5.1
+    },
+    "27260": {
+     "workers": 669967,
+     "under15": 20.3,
+     "from15to29": 40.4,
+     "from30to44": 26.1,
+     "from45to59": 7.8,
+     "over60": 5.4
+    },
+    "28140": {
+     "workers": 935301,
+     "under15": 26.2,
+     "from15to29": 43.7,
+     "from30to44": 20.6,
+     "from45to59": 5.6,
+     "over60": 3.9
+    },
+    "28880": {
+     "workers": 283718,
+     "under15": 25.5,
+     "from15to29": 31.2,
+     "from30to44": 16.9,
+     "from45to59": 9.1,
+     "over60": 17.2
+    },
+    "28940": {
+     "workers": 384498,
+     "under15": 23.3,
+     "from15to29": 43,
+     "from30to44": 22.3,
+     "from45to59": 6.8,
+     "over60": 4.6
+    },
+    "29460": {
+     "workers": 302675,
+     "under15": 17.8,
+     "from15to29": 37.7,
+     "from30to44": 21.5,
+     "from45to59": 11.7,
+     "over60": 11.3
+    },
+    "29820": {
+     "workers": 947872,
+     "under15": 19,
+     "from15to29": 44.8,
+     "from30to44": 26.3,
+     "from45to59": 5.3,
+     "over60": 4.5
+    },
+    "30780": {
+     "workers": 316208,
+     "under15": 27.9,
+     "from15to29": 40,
+     "from30to44": 21.1,
+     "from45to59": 6.4,
+     "over60": 4.5
+    },
+    "31080": {
+     "workers": 5160865,
+     "under15": 18.2,
+     "from15to29": 35.4,
+     "from30to44": 25.5,
+     "from45to59": 9.5,
+     "over60": 11.3
+    },
+    "31140": {
+     "workers": 578627,
+     "under15": 23.4,
+     "from15to29": 45.3,
+     "from30to44": 20.9,
+     "from45to59": 6,
+     "over60": 4.5
+    },
+    "31540": {
+     "workers": 310007,
+     "under15": 30.7,
+     "from15to29": 43.2,
+     "from30to44": 18,
+     "from45to59": 4.7,
+     "over60": 3.4
+    },
+    "32580": {
+     "workers": 313630,
+     "under15": 31.9,
+     "from15to29": 40.9,
+     "from30to44": 18.7,
+     "from45to59": 4,
+     "over60": 4.5
+    },
+    "32820": {
+     "workers": 553545,
+     "under15": 22.3,
+     "from15to29": 43.5,
+     "from30to44": 23.6,
+     "from45to59": 6.7,
+     "over60": 4
+    },
+    "33100": {
+     "workers": 2607045,
+     "under15": 16.8,
+     "from15to29": 36.4,
+     "from30to44": 26.8,
+     "from45to59": 10.1,
+     "over60": 9.9
+    },
+    "33340": {
+     "workers": 665030,
+     "under15": 27.3,
+     "from15to29": 43.6,
+     "from30to44": 20.6,
+     "from45to59": 4.5,
+     "over60": 3.9
+    },
+    "33460": {
+     "workers": 1543647,
+     "under15": 24.9,
+     "from15to29": 42.7,
+     "from30to44": 21.6,
+     "from45to59": 6.3,
+     "over60": 4.4
+    },
+    "34980": {
+     "workers": 885701,
+     "under15": 21.4,
+     "from15to29": 35.4,
+     "from30to44": 24.3,
+     "from45to59": 10.5,
+     "over60": 8.4
+    },
+    "35300": {
+     "workers": 242407,
+     "under15": 28,
+     "from15to29": 43.5,
+     "from30to44": 17.3,
+     "from45to59": 5.1,
+     "over60": 6.1
+    },
+    "35380": {
+     "workers": 398408,
+     "under15": 25.1,
+     "from15to29": 41,
+     "from30to44": 21.6,
+     "from45to59": 6.2,
+     "over60": 6.1
+    },
+    "35620": {
+     "workers": 7904165,
+     "under15": 16.2,
+     "from15to29": 27.3,
+     "from30to44": 24.1,
+     "from45to59": 12.4,
+     "over60": 20
+    },
+    "35840": {
+     "workers": 312372,
+     "under15": 22.5,
+     "from15to29": 39.4,
+     "from30to44": 24.2,
+     "from45to59": 7.5,
+     "over60": 6.4
+    },
+    "36260": {
+     "workers": 272394,
+     "under15": 28.4,
+     "from15to29": 42.6,
+     "from30to44": 17.8,
+     "from45to59": 6.3,
+     "over60": 4.9
+    },
+    "36420": {
+     "workers": 626047,
+     "under15": 26.1,
+     "from15to29": 42.7,
+     "from30to44": 21.4,
+     "from45to59": 5.5,
+     "over60": 4.3
+    },
+    "36540": {
+     "workers": 432941,
+     "under15": 30.6,
+     "from15to29": 47.1,
+     "from30to44": 16.1,
+     "from45to59": 3.2,
+     "over60": 3
+    },
+    "36740": {
+     "workers": 1137319,
+     "under15": 17.9,
+     "from15to29": 35.4,
+     "from30to44": 27.8,
+     "from45to59": 10.4,
+     "over60": 8.5
+    },
+    "37100": {
+     "workers": 337659,
+     "under15": 26.1,
+     "from15to29": 42.2,
+     "from30to44": 17.5,
+     "from45to59": 6.4,
+     "over60": 7.7
+    },
+    "37340": {
+     "workers": 240989,
+     "under15": 22.4,
+     "from15to29": 42.6,
+     "from30to44": 22,
+     "from45to59": 6.7,
+     "over60": 6.3
+    },
+    "37980": {
+     "workers": 2495957,
+     "under15": 21.1,
+     "from15to29": 34.7,
+     "from30to44": 24.1,
+     "from45to59": 10.3,
+     "over60": 9.7
+    },
+    "38060": {
+     "workers": 1927852,
+     "under15": 21.9,
+     "from15to29": 39,
+     "from30to44": 23.6,
+     "from45to59": 8.7,
+     "over60": 6.8
+    },
+    "38300": {
+     "workers": 978226,
+     "under15": 25.6,
+     "from15to29": 36.7,
+     "from30to44": 22.3,
+     "from45to59": 8.4,
+     "over60": 6.9
+    },
+    "38900": {
+     "workers": 989113,
+     "under15": 24.7,
+     "from15to29": 40.3,
+     "from30to44": 21.7,
+     "from45to59": 7.3,
+     "over60": 6
+    },
+    "39300": {
+     "workers": 731152,
+     "under15": 25.7,
+     "from15to29": 36.9,
+     "from30to44": 20.5,
+     "from45to59": 7.9,
+     "over60": 9.2
+    },
+    "39340": {
+     "workers": 283097,
+     "under15": 33.6,
+     "from15to29": 36.7,
+     "from30to44": 17.8,
+     "from45to59": 6.6,
+     "over60": 5.4
+    },
+    "39580": {
+     "workers": 567322,
+     "under15": 20.4,
+     "from15to29": 39.3,
+     "from30to44": 24.3,
+     "from45to59": 9.4,
+     "over60": 6.6
+    },
+    "40060": {
+     "workers": 550249,
+     "under15": 22.1,
+     "from15to29": 42.8,
+     "from30to44": 23.2,
+     "from45to59": 6.6,
+     "over60": 5.3
+    },
+    "40140": {
+     "workers": 1809184,
+     "under15": 20.5,
+     "from15to29": 32.6,
+     "from30to44": 20.4,
+     "from45to59": 8.9,
+     "over60": 17.7
+    },
+    "40380": {
+     "workers": 432978,
+     "under15": 31.9,
+     "from15to29": 45.1,
+     "from30to44": 15.7,
+     "from45to59": 3.8,
+     "over60": 3.4
+    },
+    "40900": {
+     "workers": 892509,
+     "under15": 23.5,
+     "from15to29": 39.1,
+     "from30to44": 22.7,
+     "from45to59": 6.7,
+     "over60": 8
+    },
+    "41180": {
+     "workers": 1175702,
+     "under15": 24.1,
+     "from15to29": 40.6,
+     "from30to44": 23,
+     "from45to59": 7.2,
+     "over60": 5
+    },
+    "41620": {
+     "workers": 543683,
+     "under15": 25.9,
+     "from15to29": 45.6,
+     "from30to44": 19,
+     "from45to59": 5.4,
+     "over60": 4.1
+    },
+    "41700": {
+     "workers": 1073303,
+     "under15": 21.6,
+     "from15to29": 39.1,
+     "from30to44": 24,
+     "from45to59": 8.1,
+     "over60": 7.3
+    },
+    "41740": {
+     "workers": 1329787,
+     "under15": 21,
+     "from15to29": 42.9,
+     "from30to44": 23.1,
+     "from45to59": 6.9,
+     "over60": 6.1
+    },
+    "41860": {
+     "workers": 1753627,
+     "under15": 18.4,
+     "from15to29": 33.3,
+     "from30to44": 23.8,
+     "from45to59": 10.5,
+     "over60": 13.9
+    },
+    "41940": {
+     "workers": 767036,
+     "under15": 19.4,
+     "from15to29": 42.6,
+     "from30to44": 22.6,
+     "from45to59": 7.7,
+     "over60": 7.7
+    },
+    "42660": {
+     "workers": 1600370,
+     "under15": 19.5,
+     "from15to29": 35.6,
+     "from30to44": 24.4,
+     "from45to59": 10,
+     "over60": 10.5
+    },
+    "44060": {
+     "workers": 231148,
+     "under15": 28.3,
+     "from15to29": 44.3,
+     "from30to44": 18.3,
+     "from45to59": 4.6,
+     "over60": 4.5
+    },
+    "44700": {
+     "workers": 301691,
+     "under15": 23.9,
+     "from15to29": 34.1,
+     "from30to44": 15.3,
+     "from45to59": 6.7,
+     "over60": 20.1
+    },
+    "45060": {
+     "workers": 268349,
+     "under15": 32.8,
+     "from15to29": 43.9,
+     "from30to44": 14.8,
+     "from45to59": 4,
+     "over60": 4.4
+    },
+    "45300": {
+     "workers": 1257786,
+     "under15": 21.3,
+     "from15to29": 35.9,
+     "from30to44": 23.4,
+     "from45to59": 10.2,
+     "over60": 9.2
+    },
+    "45780": {
+     "workers": 256908,
+     "under15": 32.8,
+     "from15to29": 46.3,
+     "from30to44": 13.5,
+     "from45to59": 3.5,
+     "over60": 3.9
+    },
+    "46060": {
+     "workers": 400031,
+     "under15": 23.6,
+     "from15to29": 42.4,
+     "from30to44": 23.1,
+     "from45to59": 6.6,
+     "over60": 4.2
+    },
+    "46140": {
+     "workers": 429231,
+     "under15": 28.4,
+     "from15to29": 45.3,
+     "from30to44": 18,
+     "from45to59": 4.5,
+     "over60": 3.9
+    },
+    "46520": {
+     "workers": 451346,
+     "under15": 22.4,
+     "from15to29": 35.5,
+     "from30to44": 25.1,
+     "from45to59": 8.9,
+     "over60": 8.2
+    },
+    "47260": {
+     "workers": 784808,
+     "under15": 24,
+     "from15to29": 41.8,
+     "from30to44": 21.5,
+     "from45to59": 7,
+     "over60": 5.8
+    },
+    "47900": {
+     "workers": 2494262,
+     "under15": 15.5,
+     "from15to29": 31.4,
+     "from30to44": 26.4,
+     "from45to59": 12.9,
+     "over60": 13.8
+    },
+    "48620": {
+     "workers": 285571,
+     "under15": 32.7,
+     "from15to29": 47.3,
+     "from30to44": 14.5,
+     "from45to59": 2.6,
+     "over60": 2.9
+    },
+    "49180": {
+     "workers": 277677,
+     "under15": 27,
+     "from15to29": 42.8,
+     "from30to44": 18.8,
+     "from45to59": 5.5,
+     "over60": 6
+    },
+    "49340": {
+     "workers": 368994,
+     "under15": 25.4,
+     "from15to29": 31.5,
+     "from30to44": 20.8,
+     "from45to59": 10.1,
+     "over60": 12.2
+    }
    }
   }
  }

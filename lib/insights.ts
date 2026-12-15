@@ -46,6 +46,8 @@ export type InsightMeta = {
   keyNumbers?: { value: string; label: string }[];
   /** Short FAQ shown after the article, with FAQPage structured data. */
   faq?: { question: string; answer: string }[];
+  /** A data table the article publishes in full; rendered as schema.org Dataset. */
+  dataset?: { name: string; description: string; temporalCoverage: string; sourceName: string; sourceUrl: string; filePath: string };
 };
 
 export type InsightDefinition = {
@@ -128,16 +130,26 @@ export const INSIGHTS: InsightDefinition[] = [
     slug: "renters-insurance-by-state",
     meta: {
       slug: "renters-insurance-by-state",
-      title: "Renters Insurance: What It Covers and What It Costs by State",
-      description: "Average renters insurance premiums for every state from the NAIC's 2023 data, what an HO-4 policy covers and leaves out, and how to pick a coverage amount.",
+      title: "Renters Insurance Cost by State: Averages, Coverage and Requirements",
+      seoTitle: "Renters Insurance Cost by State (2023 NAIC Data)",
+      description: "Renters insurance averaged $173 a year ($14.42 a month) in 2023, per NAIC. Every state ranked, whether it's required and how to pay less.",
       date: "2026-12-01",
+      updatedAt: "2026-12-15",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-renters-insurance-by-state.jpg",
       coverAlt: "Cover: Renters Insurance: What It Covers and What It Costs by State",
       topic: "moving",
       relatedCities: ["new-orleans-la", "jackson-ms", "oklahoma-city-ok", "houston-tx", "miami-fl", "minneapolis-mn"],
-      keyNumbers: [{"value": "$173", "label": "Average US renters insurance premium for 2023"}, {"value": "$263", "label": "Mississippi's average, the highest of any state"}],
-      faq: [{"question": "How much does renters insurance cost?", "answer": "The average US renters (HO-4) premium was $173 for 2023, about $14 a month, according to the NAIC. State averages ranged from $125 in South Dakota to $263 in Mississippi."}, {"question": "Does renters insurance cover floods?", "answer": "No. Standard renters policies exclude flood damage. Renters can buy contents coverage through FEMA's National Flood Insurance Program or from private flood insurers."}, {"question": "How much renters insurance coverage do I need?", "answer": "Estimate what it would cost to replace everything you own at today's prices. The most common choice in 2023 was $20,000 to $24,999 of coverage, with an average premium of $156; about three in four policies were under $35,000."}]
+      keyNumbers: [{"value": "$173", "label": "Average US renters insurance premium per year, 2023 (NAIC)"}, {"value": "$14.42", "label": "Per month: the annual average divided by 12"}],
+      faq: [{"question": "How much does renters insurance cost per month?", "answer": "The US average renters (HO-4) premium was $173 a year for policies written in 2023, which is $14.42 a month when divided by 12, according to the NAIC. It is the latest year the NAIC has published."}, {"question": "What is the average cost of renters insurance in 2026?", "answer": "No official 2026 average exists yet. The latest NAIC figures cover 2023: $173 a year on average. Prices quoted today are likely to be somewhat higher, so use the 2023 averages to compare states rather than as a quote."}, {"question": "Which states have the cheapest and most expensive renters insurance?", "answer": "In 2023 South Dakota had the lowest average premium, $125 a year, followed by North Dakota ($127) and Wisconsin ($133). Mississippi was highest at $263, followed by Louisiana ($250), Oklahoma ($220) and Alabama ($219)."}, {"question": "Is renters insurance required by law?", "answer": "Renters insurance is usually a lease requirement rather than a legal one: the NAIC notes that some landlords and companies may require it. Read your lease, and ask your state's insurance department if you are unsure. The landlord's own policy does not cover your belongings."}, {"question": "How much renters insurance coverage do I need?", "answer": "Estimate what it would cost to replace everything you own at today's prices. The most common choice in 2023 was $20,000 to $24,999 of coverage, with an average premium of $156 a year; about three in four policies were under $35,000."}, {"question": "How much is renters insurance in Arizona?", "answer": "Arizona's average renters premium was $166 a year in 2023, or $13.83 a month, slightly below the US average of $173. It ranked 26th of 51, counting from the cheapest."}, {"question": "Does renters insurance cover floods?", "answer": "No. Standard renters policies exclude flood damage. Renters can buy contents coverage through FEMA's National Flood Insurance Program or from private flood insurers."}],
+      dataset: {
+        name: "Average renters insurance (HO-4) premium by state, 2023",
+        description: "Average annual renters insurance premium for every US state and the District of Columbia, with the monthly equivalent and a rank from cheapest to most expensive, extracted from Table 5 of the NAIC homeowners insurance report (data for 2023).",
+        temporalCoverage: "2023",
+        sourceName: "National Association of Insurance Commissioners (NAIC)",
+        sourceUrl: "https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf",
+        filePath: "/data/naic-ho4.json"
+      }
     },
     Component: RentersInsuranceByState
   },

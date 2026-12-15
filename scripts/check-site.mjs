@@ -28,7 +28,7 @@ function norm(href, from) {
   const u = new URL(href, BASE + from);
   if (u.origin === BASE || u.origin === SITE) {
     if (u.pathname.startsWith("/_next/")) return null; // framework assets and the image optimizer
-    if (/\.(png|jpe?g|webp|svg|ico|txt|xml|webmanifest|css|js)$/.test(u.pathname)) return { asset: u.pathname };
+    if (/\.(png|jpe?g|webp|svg|ico|txt|xml|json|pdf|webmanifest|css|js)$/.test(u.pathname)) return { asset: u.pathname };
     return { path: u.pathname.endsWith("/") ? u.pathname : `${u.pathname}/` };
   }
   return { external: u.href.split("#")[0] };

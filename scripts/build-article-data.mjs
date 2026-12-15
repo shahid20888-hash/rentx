@@ -55,6 +55,7 @@ const ptaxSource = `${ACS}, tables B25103 and B25077. The percentage is RentX's 
 tables["ptax-highest-ratio"] = { caption: "Highest property tax relative to home value", columns: ptaxCols, rows: top(ptax, 10, (r) => r.ratio).map(ptaxRow), source: ptaxSource };
 tables["ptax-lowest-ratio"] = { caption: "Lowest property tax relative to home value", columns: ptaxCols, rows: top(ptax, 10, (r) => r.ratio, "asc").map(ptaxRow), source: ptaxSource };
 tables["ptax-highest-bill"] = { caption: "Largest median property tax bills", columns: ptaxCols, rows: top(ptax, 10, (r) => r.tax).map(ptaxRow), source: ptaxSource };
+tables["ptax-all"] = { caption: "Median property tax paid and home value, every state and DC", columns: ptaxCols, rows: [...ptax].sort((a, b) => a.s.name.localeCompare(b.s.name)).map(ptaxRow), source: ptaxSource };
 facts.ptax = { usTax: US.medianRealEstateTaxes, usValue: US.medianHomeValue, usRatio: (US.medianRealEstateTaxes / US.medianHomeValue) * 100, all: Object.fromEntries(ptax.map((r) => [r.s.slug, { tax: r.tax, value: r.value, ratio: +r.ratio.toFixed(2) }])) };
 
 // ---------- 2. Commute ----------
@@ -143,7 +144,79 @@ tables["renters-insurance-by-coverage"] = {
   rows: bands.map((b) => [b.coverage, usd(+b.ho4_avg_premium), pct((+b.ho4_policy_years / bandTotal) * 100)]),
   source: "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5, countrywide. Shares are of HO-4 policy-years (exposures)."
 };
-facts.insurance = { us: +cw.ho4_avg_premium, usPolicyYears: +cw.ho4_policy_years, all: Object.fromEntries(ins.map((r) => [r.s.slug, r.prem])) };
+// Every state, cheapest first, with a competition rank (equal premiums share a rank).
+const NAIC_URL = "https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf";
+const insSorted = [...ins].sort((a, b) => a.prem - b.prem || a.s.name.localeCompare(b.s.name));
+const insRank = new Map(insSorted.map((r) => [r.s.slug, insSorted.findIndex((x) => x.prem === r.prem) + 1]));
+tables["renters-insurance-all"] = {
+  caption: "Average renters insurance (HO-4) premium, every state and DC, 2023",
+  columns: ["State", "Average premium / year", "Per month (year ÷ 12)", "Rank (1 = cheapest)"],
+  rows: insSorted.map((r) => [stateLink(r.s), usd(r.prem), `$${r.monthly.toFixed(2)}`, String(insRank.get(r.s.slug))]),
+  source: "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5. Per month is the annual average divided by 12."
+};
+facts.insurance = {
+  year: 2023,
+  sourceUrl: NAIC_URL,
+  us: +cw.ho4_avg_premium,
+  usPolicyYears: +cw.ho4_policy_years,
+  all: Object.fromEntries(ins.map((r) => [r.s.slug, r.prem])),
+  rank: Object.fromEntries(insRank),
+  count: ins.length
+};
+// The same figures as a standalone data file, with the year and the source: public/data/ (served at
+// rentx.us/data/naic-ho4.json for the Dataset schema) and a copy in data/ next to the raw files.
+fs.mkdirSync(path.join(ROOT, "public", "data"), { recursive: true });
+fs.writeFileSync(
+  path.join(ROOT, "public", "data", "naic-ho4.json"),
+  JSON.stringify(
+    {
+      dataset: "Average renters insurance (HO-4) premium by state",
+      dataYear: 2023,
+      published: "July 2026",
+      source: "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023, Table 5",
+      sourceUrl: NAIC_URL,
+      extractedFrom: "data/raw/naic/ho4-average-premium-2023.csv",
+      note: "Average premium = written premium / written exposures (policy-years). Per month = annual / 12.",
+      countrywide: { annualPremium: +cw.ho4_avg_premium, monthlyPremium: +(+cw.ho4_avg_premium / 12).toFixed(2), policyYears: +cw.ho4_policy_years },
+      states: insSorted.map((r) => ({
+        state: r.s.name,
+        code: r.s.code,
+        slug: r.s.slug,
+        annualPremium: r.prem,
+        monthlyPremium: +r.monthly.toFixed(2),
+        rankCheapest: insRank.get(r.s.slug)
+      }))
+    },
+    null,
+    1
+  ) + "\n"
+);
+fs.copyFileSync(path.join(ROOT, "public", "data", "naic-ho4.json"), path.join(ROOT, "data", "naic-ho4.json"));
+
+// ---------- 6. Commute time bands (city pages) ----------
+// ACS 2020-2024 B08303: workers 16+ who do not work from home, by one-way travel time to work.
+const STATE_FIPS = { "01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC", "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT", "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT", "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY" };
+const b08303 = fs.readFileSync(path.join(ROOT, "data", "raw", "acs", "acsdt5y2024-b08303.psv"), "utf8").trim().split(/\r?\n/);
+const b08303Head = b08303[0].split("|");
+const col = (name) => b08303Head.indexOf(name);
+const bandsOf = (cells) => {
+  const v = (k) => +cells[col(`B08303_E${String(k).padStart(3, "0")}`)];
+  const total = v(1);
+  const sum = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => v(from + i)).reduce((a, b) => a + b, 0);
+  const share = (n) => +((n / total) * 100).toFixed(1);
+  // Bands: <15 min (002-004), 15-29 (005-007), 30-44 (008-010), 45-59 (011), 60+ (012-013).
+  return { workers: total, under15: share(sum(2, 4)), from15to29: share(sum(5, 7)), from30to44: share(sum(8, 10)), from45to59: share(v(11)), over60: share(sum(12, 13)) };
+};
+const commuteBands = { us: null, states: {}, metros: {} };
+const metroCodes = new Set(places.cities.map((c) => c.metro.code));
+for (const line of b08303.slice(1)) {
+  const cells = line.split("|");
+  const geo = cells[0];
+  if (geo === "0100000US") commuteBands.us = bandsOf(cells);
+  else if (geo.startsWith("0400000US") && STATE_FIPS[geo.slice(9)]) commuteBands.states[STATE_FIPS[geo.slice(9)]] = bandsOf(cells);
+  else if (geo.startsWith("310M700US") && metroCodes.has(geo.slice(9))) commuteBands.metros[geo.slice(9)] = bandsOf(cells);
+}
+facts.commuteBands = { source: "Census Bureau, American Community Survey 5-year estimates 2020–2024, table B08303", ...commuteBands };
 
 const out = path.join(ROOT, "lib", "generated", "article-data.json");
 fs.writeFileSync(out, JSON.stringify({ generatedFrom: "scripts/build-article-data.mjs", tables, facts }, null, 1) + "\n");
