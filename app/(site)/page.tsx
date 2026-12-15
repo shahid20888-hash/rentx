@@ -307,6 +307,13 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+          <p className="mt-6 text-[15px]">
+            Budgeting for a rental?{" "}
+            <Link href="/insights/renters-insurance-by-state" className="text-link">
+              See the average cost of renters insurance in every state
+            </Link>{" "}
+            (NAIC data).
+          </p>
         </section>
       )}
 

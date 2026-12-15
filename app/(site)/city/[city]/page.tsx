@@ -2,7 +2,7 @@ import type { Metadata, Route } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, US_ACS, getCities, getCityBySlug, getStateByCode } from "@/lib/data";
-import { buildMetadata } from "@/lib/seo";
+import { TITLE_YEAR, buildMetadata, fitTitle } from "@/lib/seo";
 import { PageHero } from "@/components/PageHero";
 import { Photo } from "@/components/Photo";
 import { Gallery } from "@/components/interactive/Gallery";
@@ -27,7 +27,10 @@ import { CompareBars, TrendChart } from "@/components/PriceCharts";
 import { SourceNote } from "@/components/SourceNote";
 import { PlaceAnalysis } from "@/components/PlaceAnalysis";
 import { buildCityNarrative, ordinal, populationLine } from "@/lib/placeNarrative";
-import { compareHref } from "@/lib/comparePairs";
+import { builtPairsFor, compareHref } from "@/lib/comparePairs";
+import { CommuteSection } from "@/components/CommuteSection";
+import { NextCompare } from "@/components/NextCompare";
+import { rentersInsurance } from "@/lib/insurance";
 import { budgetOrigins, cityRank, milesBetween, pctDiff, rentShareOfIncome, usd } from "@/lib/metrics";
 
 type CityPageProps = {
@@ -50,7 +53,11 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
   }
   const local = city.cityAcs ?? city.metro.acs;
   return buildMetadata({
-    title: `Cost of living in ${city.cityName}, ${city.stateCode}`,
+    title: fitTitle([
+      `Cost of Living in ${city.cityName}, ${city.stateCode} (${TITLE_YEAR}): Rent, Income & Prices`,
+      `Cost of Living in ${city.cityName}, ${city.stateCode} (${TITLE_YEAR}): Rent & Income`,
+      `Cost of Living in ${city.cityName}, ${city.stateCode} (${TITLE_YEAR})`
+    ]),
     description: `${city.cityName} metro prices are ${indexPhrase(city.metro.rpp.all)} (BEA ${LATEST_RPP_YEAR}). Median rent ${usd.format(
       local.medianRent
     )}/month, median household income ${usd.format(local.medianIncome)} (Census ACS).`,
@@ -91,6 +98,25 @@ export default async function CityPage({ params }: CityPageProps) {
   const nextCity = ordered[(ordered.findIndex((c) => c.slug === city.slug) + 1) % ordered.length];
   const comparePartner = nearest[0]?.c;
   const citySchema = cityPageSchema(city);
+  const insurance = state ? rentersInsurance(state.slug) : null;
+
+  // "Next, compare": up to two built comparison pages with this city (nearest partner first), topped up
+  // with the quick compare tool for the nearest cities, then the state page.
+  const ownPairs = builtPairsFor(city.slug)
+    .map((p) => ({ ...p, c: getCityBySlug(p.other) }))
+    .filter((p): p is typeof p & { c: NonNullable<typeof p.c> } => Boolean(p.c))
+    .sort((a, b) => Number(b.indexed) - Number(a.indexed) || milesBetween(city, a.c) - milesBetween(city, b.c))
+    .slice(0, 2)
+    .map((p) => ({ href: `/compare/${p.pair}/`, label: `${city.cityName} vs ${p.c.cityName}`, note: "Prices, rent, income and salary side by side" }));
+  const toolLinks = nearest
+    .filter(({ c }) => !ownPairs.some((p) => p.label.endsWith(` ${c.cityName}`)))
+    .slice(0, 2 - ownPairs.length)
+    .map(({ c, miles }) => ({ href: compareHref(city.slug, c.slug), label: `${city.cityName} vs ${c.cityName}`, note: `Nearby city, about ${Math.round(miles)} miles away` }));
+  const nextLinks = [
+    ...ownPairs,
+    ...toolLinks,
+    ...(state ? [{ href: `/state/${state.slug}/`, label: `${state.name} cost of living`, note: `Every large metro in ${state.name}, statewide rent and income` }] : [])
+  ];
 
   const faqs = [
     {
@@ -161,7 +187,11 @@ export default async function CityPage({ params }: CityPageProps) {
       </PageHero>
 
       <section className="grid gap-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
-        <CostBreakdownTable rpp={m.rpp} placeLabel={`the ${shortMetro} metro area`} />
+        <CostBreakdownTable
+          rpp={m.rpp}
+          placeLabel={`the ${shortMetro} metro area`}
+          insurance={insurance && state ? { annual: insurance.annual, year: insurance.year, stateName: state.name, cityName: city.cityName } : undefined}
+        />
         <div className="space-y-6 lg:sticky lg:top-24">
           <BudgetEstimator
             placeName={city.cityName}
@@ -258,6 +288,8 @@ export default async function CityPage({ params }: CityPageProps) {
         sections={narrative}
       />
 
+      <CommuteSection city={city} state={state} shortMetro={shortMetro} />
+
       <section aria-labelledby="nearby-heading">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 id="nearby-heading" className="section-title">
@@ -319,6 +351,8 @@ export default async function CityPage({ params }: CityPageProps) {
         <FAQ items={faqs} />
         <LeadForm city={city.slug} state={city.stateCode} compact />
       </section>
+
+      <NextCompare links={nextLinks} />
 
       <AdSlot format="multiplex" placement="city-multiplex" />
 

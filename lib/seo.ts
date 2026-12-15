@@ -125,3 +125,11 @@ export const defaultMetadata: Metadata = buildMetadata();
 export function ogAlt(photoAlt: string | undefined, headline: string) {
   return photoAlt ? `${photoAlt}, with the headline "${headline}"` : `RentX article card with the headline "${headline}"`;
 }
+
+/** Year shown in page titles: the year the site was built (the data years are stated on each page). */
+export const TITLE_YEAR = new Date().getUTCFullYear();
+
+/** The first (most descriptive) title variant that fits in 60 characters; the last one otherwise. */
+export function fitTitle(variants: string[]): string {
+  return variants.find((v) => v.length <= 60) ?? variants[variants.length - 1];
+}

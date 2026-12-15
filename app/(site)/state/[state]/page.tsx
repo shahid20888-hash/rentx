@@ -6,7 +6,10 @@ import { PageHero } from "@/components/PageHero";
 import { PlaceCard } from "@/components/interactive/PlaceCard";
 import { citySummary } from "@/lib/placeSummary";
 import { stateHero } from "@/lib/photos";
-import { buildMetadata } from "@/lib/seo";
+import { TITLE_YEAR, buildMetadata, fitTitle } from "@/lib/seo";
+import Link from "next/link";
+import { FAQ } from "@/components/FAQ";
+import { RENTERS_HUB_PATH, rentersInsurance } from "@/lib/insurance";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LeadForm } from "@/components/LeadForm";
 import { GUIDES } from "@/lib/guides";
@@ -42,7 +45,11 @@ export async function generateMetadata({ params }: StatePageProps): Promise<Meta
   }
   const { rank } = stateRank(state);
   return buildMetadata({
-    title: `${state.name} cost of living`,
+    title: fitTitle([
+      ...(getCitiesByStateSlug(state.slug).length > 1 ? [`Cost of Living in ${state.name} (${TITLE_YEAR}): Rent, Income & Cities Compared`, `Cost of Living in ${state.name} (${TITLE_YEAR}): Rent, Income & Cities`] : []),
+      `Cost of Living in ${state.name} (${TITLE_YEAR}): Rent & Income`,
+      `Cost of Living in ${state.name} (${TITLE_YEAR})`
+    ]),
     description: `${state.name} prices are ${indexPhrase(state.rpp.all)} (BEA ${LATEST_RPP_YEAR}), ${ordinal(
       rank
     )} lowest of 51. Median rent ${usd.format(state.acs.medianRent)}/month and median household income ${usd.format(state.acs.medianIncome)}.`,
@@ -65,6 +72,37 @@ export default async function StatePage({ params }: StatePageProps) {
   const resource = getStateResource(state.code);
   const { rank, of } = stateRank(state);
   const narrative = buildStateNarrative(state);
+  const insurance = rentersInsurance(state.slug);
+  const allStates = getStates();
+  const rentRank = 1 + allStates.filter((s) => s.acs.medianRent < state.acs.medianRent).length;
+  const rentVsUs = Math.round(((state.acs.medianRent - US_ACS.medianRent) / US_ACS.medianRent) * 100);
+  const incomeFor30 = Math.ceil((state.acs.medianRent * 12) / 0.3 / 1000) * 1000;
+  const cheapestCity = sorted[0];
+  const priciestCity = sorted[sorted.length - 1];
+  const stateFaqs = [
+    {
+      question: `How much is rent in ${state.name}?`,
+      answer: `The median gross rent in ${state.name} is ${usd.format(state.acs.medianRent)} a month (Census ACS 2020–2024), ${Math.abs(rentVsUs)}% ${
+        rentVsUs >= 0 ? "above" : "below"
+      } the US median of ${usd.format(US_ACS.medianRent)}. It is the ${ordinal(rentRank)} lowest of the 50 states and DC. Gross rent includes utilities the tenant pays.`
+    },
+    {
+      question: `Is ${state.name} expensive to live in?`,
+      answer: `BEA's ${LATEST_RPP_YEAR} price level for ${state.name} is ${state.rpp.all.toFixed(1)} (US = 100), ${indexPhrase(state.rpp.all)}. That ranks ${ordinal(rank)} of ${of}, where 1st is the least expensive. Rents alone have a price level of ${state.rpp.housing.toFixed(1)}.`
+    },
+    {
+      question: `What income do I need to rent in ${state.name}?`,
+      answer: `To keep the median rent at or under 30% of gross income, a household needs about ${usd.format(incomeFor30)} a year. The median household in ${state.name} earns ${usd.format(state.acs.medianIncome)}.`
+    },
+    ...(insurance
+      ? [
+          {
+            question: `How much is renters insurance in ${state.name}?`,
+            answer: `The average renters (HO-4) premium in ${state.name} was $${insurance.annual} a year in ${insurance.year}, about $${insurance.monthly.toFixed(2)} a month, according to the NAIC. That ranks ${ordinal(insurance.rank)} of ${insurance.count}, counting from the cheapest.`
+          }
+        ]
+      : [])
+  ];
 
   return (
     <div className="space-y-16 sm:space-y-20">
@@ -163,6 +201,49 @@ export default async function StatePage({ params }: StatePageProps) {
         ]}
       />
 
+      <section aria-labelledby="typical-rent-heading" className="max-w-3xl space-y-4 text-[16px] leading-relaxed text-ink/80">
+        <h2 id="typical-rent-heading" className="section-title text-ink">
+          Typical rent in {state.name}
+        </h2>
+        <p>
+          The median gross rent in {state.name} is <strong className="text-ink">{usd.format(state.acs.medianRent)} a month</strong>,{" "}
+          {Math.abs(rentVsUs)}% {rentVsUs >= 0 ? "above" : "below"} the US median of {usd.format(US_ACS.medianRent)} and the {ordinal(rentRank)} lowest of
+          the 50 states and DC. Gross rent is contract rent plus the utilities the tenant pays. To keep that rent at or under 30% of gross income, a
+          household needs about {usd.format(incomeFor30)} a year; the median household here earns {usd.format(state.acs.medianIncome)}.
+          {state.acs.rentBurdenedShare != null
+            ? ` ${state.acs.rentBurdenedShare.toFixed(1)}% of renter households in ${state.name} spend 30% or more of their income on rent.`
+            : ""}
+        </p>
+        {cities.length > 1 && cheapestCity && priciestCity ? (
+          <p>
+            Among the {cities.length} large metros in the table above, the {cheapestCity.cityName} area has the lowest overall price level (
+            {cheapestCity.metro.rpp.all.toFixed(1)}) and median rent of {usd.format(cheapestCity.metro.acs.medianRent)}, while the{" "}
+            {priciestCity.cityName} area has the highest ({priciestCity.metro.rpp.all.toFixed(1)}) and median rent of{" "}
+            {usd.format(priciestCity.metro.acs.medianRent)}.
+          </p>
+        ) : cities.length === 0 ? (
+          <p>
+            None of {state.name}&apos;s metro areas is among the 100 largest in the US, so RentX has no city-level comparison for {state.name}; the
+            figures above are statewide.
+          </p>
+        ) : null}
+        {insurance && (
+          <p>
+            Average renters insurance in {state.name}: <strong className="text-ink">${insurance.annual}/yr</strong> (NAIC, {insurance.year}), about $
+            {insurance.monthly.toFixed(2)} a month.{" "}
+            <Link href={RENTERS_HUB_PATH} className="text-link">
+              Compare renters insurance by state
+            </Link>
+          </p>
+        )}
+        <p className="text-sm text-muted">
+          Sources for the {state.name} figures: Census Bureau American Community Survey 5-year estimates 2020–2024 (tables B25064, B19013,
+          B25070); BEA Regional Price Parities{" "}
+          {LATEST_RPP_YEAR}
+          {insurance ? "; NAIC Homeowners Insurance Report, data for 2023" : ""}.
+        </p>
+      </section>
+
       <PlaceAnalysis
         title={`What the numbers say about ${state.name}`}
         intro={`Everything below is calculated from BEA's ${LATEST_RPP_YEAR} regional price parities and the Census Bureau's 2020–2024 American Community Survey for ${state.name}.`}
@@ -195,6 +276,10 @@ export default async function StatePage({ params }: StatePageProps) {
             Find a counselor by ZIP code
           </a>
         </div>
+      </section>
+
+      <section className="max-w-3xl">
+        <FAQ items={stateFaqs} />
       </section>
 
       {topCities.length > 0 && <InternalLinks kind="state" stateName={state.name} topCities={topCities} guideLinks={guides} />}

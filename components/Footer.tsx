@@ -21,6 +21,7 @@ const columns = [
     links: [
       { href: "/insights", label: "Insights" },
       { href: "/guides", label: "Moving guides" },
+      { href: "/insights/renters-insurance-by-state", label: "Renters insurance by state" },
       { href: "/methodology", label: "Methodology and sources" },
       { href: "/editorial-policy", label: "Editorial policy" },
       { href: "/about", label: "About RentX" },

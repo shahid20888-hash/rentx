@@ -1,4 +1,6 @@
+import Link from "next/link";
 import type { PriceParities } from "@/lib/data";
+import { RENTERS_HUB_PATH } from "@/lib/insurance";
 import { LATEST_RPP_YEAR } from "@/lib/data";
 import { BubbleCard } from "./BubbleCard";
 import { IndexMeter, indexSentence } from "./IndexMeter";
@@ -8,6 +10,8 @@ type CostBreakdownTableProps = {
   rpp: PriceParities;
   /** Whose prices these are, e.g. "the Denver metro area". */
   placeLabel: string;
+  /** NAIC average renters premium for the state, shown as a dollar row below the price levels. */
+  insurance?: { annual: number; year: number; stateName: string; cityName: string };
 };
 
 /** The five price levels BEA publishes for every state and metro area. */
@@ -19,7 +23,7 @@ export const COST_ROWS = [
   { label: "Other services", key: "otherServices", note: "Medical, transport, recreation, education and more" }
 ] as const satisfies readonly { label: string; key: keyof PriceParities; note: string }[];
 
-export function CostBreakdownTable({ rpp, placeLabel }: CostBreakdownTableProps) {
+export function CostBreakdownTable({ rpp, placeLabel, insurance }: CostBreakdownTableProps) {
   return (
     <BubbleCard as="section" aria-labelledby="breakdown-heading" className="p-6 sm:p-8">
       <div className="flex flex-wrap items-end justify-between gap-3">
@@ -52,6 +56,24 @@ export function CostBreakdownTable({ rpp, placeLabel }: CostBreakdownTableProps)
             </li>
           );
         })}
+        {insurance && (
+          <li className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[180px_minmax(0,1fr)_64px] sm:items-center">
+            <div>
+              <p className="font-semibold text-ink">Renters insurance (state average)</p>
+              <p className="text-sm text-muted">
+                Statewide average for {insurance.stateName}, not a figure for {insurance.cityName} alone
+              </p>
+            </div>
+            <p className="text-sm text-ink/80">
+              Average renters (HO-4) premium in {insurance.stateName}, {insurance.year}: ${insurance.annual} a year, about $
+              {(insurance.annual / 12).toFixed(2)} a month. Source: NAIC.{" "}
+              <Link href={RENTERS_HUB_PATH} className="text-link">
+                Renters insurance by state
+              </Link>
+            </p>
+            <p className="font-display text-2xl font-extrabold text-ink sm:text-right">${insurance.annual}</p>
+          </li>
+        )}
       </ul>
       <SourceNote sources={["bea"]} className="mt-4 border-t border-line pt-4" />
     </BubbleCard>
