@@ -11,7 +11,7 @@ const BASE_URL = "https://rentx.us";
 // Last real content change for pages without their own date (data pages, hubs, policies). A fixed date,
 // not the build time: a lastmod that changes on every deploy tells Google nothing. Update it when page
 // content actually changes.
-const NOW = new Date("2026-12-02T00:00:00.000Z");
+const NOW = new Date("2026-12-15T00:00:00.000Z");
 
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
 

@@ -223,8 +223,7 @@ export default async function StatePage({ params }: StatePageProps) {
           </p>
         ) : cities.length === 0 ? (
           <p>
-            None of {state.name}&apos;s metro areas is among the 100 largest in the US, so RentX has no city-level comparison for {state.name}; the
-            figures above are statewide.
+            RentX does not yet cover a metro area in {state.name}, so there is no city-level comparison here; the figures above are statewide.
           </p>
         ) : null}
         {insurance && (
