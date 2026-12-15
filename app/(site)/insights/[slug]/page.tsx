@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata, ogAlt } from "@/lib/seo";
 import { articleSchema, datasetSchema } from "@/lib/schema";
-import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
+import { getInsightBySlug, INSIGHTS, INSIGHTS_PUBLISHED, insightPublished } from "@/lib/insights";
 import { getCityBySlug } from "@/lib/data";
 import { citySummary } from "@/lib/placeSummary";
 import { TOPIC_LABEL, insightCover, readingMinutes } from "@/lib/articleInfo";
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: InsightPageProps): Promise<Me
     path: `/insights/${insight.slug}/`,
     imagePath: `/images/og/insight-${insight.slug}.jpg`,
     imageAlt: ogAlt(insightCover(insight.slug)?.alt, insight.meta.title),
-    article: { publishedTime: insight.meta.date, modifiedTime: insight.meta.updatedAt, author: insight.meta.author }
+    article: { publishedTime: insightPublished(insight.meta), modifiedTime: insight.meta.updatedAt ?? insightPublished(insight.meta), author: insight.meta.author }
   });
 }
 
@@ -68,7 +68,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
     title: meta.title,
     description: meta.description,
     slug: insight.slug,
-    datePublished: meta.date,
+    datePublished: insightPublished(meta),
     dateModified: meta.updatedAt,
     section: "insights",
     author: meta.author,
@@ -85,7 +85,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         description={meta.description}
         chip={TOPIC_LABEL[meta.topic]}
         author={meta.author}
-        date={meta.date}
+        date={insightPublished(meta)}
         updated={meta.updatedAt}
         minutes={readingMinutes("insights", insight.slug)}
         cover={insightCover(insight.slug)}
@@ -128,7 +128,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(datasetSchema({ ...meta.dataset, pagePath: `/insights/${insight.slug}/`, dateModified: meta.updatedAt ?? meta.date }))
+            __html: JSON.stringify(datasetSchema({ ...meta.dataset, pagePath: `/insights/${insight.slug}/`, dateModified: meta.updatedAt ?? insightPublished(meta) }))
           }}
         />
       )}

@@ -58,7 +58,7 @@ export type InsightDefinition = {
   Component: (props: Record<string, unknown>) => JSX.Element;
 };
 
-export const INSIGHTS: InsightDefinition[] = [
+const INSIGHT_LIST: InsightDefinition[] = [
   {
     slug: "property-taxes-by-state",
     meta: {
@@ -263,6 +263,7 @@ export const INSIGHTS: InsightDefinition[] = [
       title: "Moving From California to Texas: What Really Changes",
       description: "BEA price levels and Census rents for California and Texas, four metro-to-metro moves, and the income tax versus property tax trade-off.",
       date: "2026-11-30",
+      updatedAt: "2026-12-15",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-moving-from-california-to-texas.jpg",
       coverAlt: "Cover graphic: Moving From California to Texas: What Really Changes (110.7 \u2192 97.1)",
@@ -436,6 +437,24 @@ export const INSIGHTS: InsightDefinition[] = [
     Component: FirstTimeBuyerProgramsStateHousingFinanceAgencies
   }
 ];
+
+/** Publish date of an article: publishedAt when set, otherwise date. */
+export const insightPublished = (m: InsightMeta) => m.publishedAt ?? m.date;
+
+/**
+ * Every article, newest first: publish date descending, then last update descending (an article never
+ * updated counts as updated on its publish date), then title A–Z. All lists (insights index and its tabs,
+ * homepage, related articles, next article, sitemap) read this order.
+ */
+export const INSIGHTS: InsightDefinition[] = [...INSIGHT_LIST].sort((a, b) => {
+  const pa = insightPublished(a.meta);
+  const pb = insightPublished(b.meta);
+  if (pa !== pb) return pa < pb ? 1 : -1;
+  const ua = a.meta.updatedAt ?? pa;
+  const ub = b.meta.updatedAt ?? pb;
+  if (ua !== ub) return ua < ub ? 1 : -1;
+  return a.meta.title.localeCompare(b.meta.title);
+});
 
 export function getInsightBySlug(slug: string): InsightDefinition | undefined {
   return INSIGHTS.find((insight) => insight.slug === slug);

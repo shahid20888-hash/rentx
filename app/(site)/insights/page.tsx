@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata } from "@/lib/seo";
-import { INSIGHTS, INSIGHTS_PUBLISHED } from "@/lib/insights";
+import { INSIGHTS, INSIGHTS_PUBLISHED, insightPublished } from "@/lib/insights";
 import { getPhoto } from "@/lib/photos";
 import { TOPIC_LABEL, insightCover, readingMinutes } from "@/lib/articleInfo";
 import { PageHero } from "@/components/PageHero";
@@ -22,7 +22,7 @@ export default function InsightsPage() {
     description: i.meta.description,
     chip: TOPIC_LABEL[i.meta.topic],
     minutes: readingMinutes("insights", i.slug),
-    date: i.meta.date,
+    date: insightPublished(i.meta),
     updated: i.meta.updatedAt,
     photo: insightCover(i.slug)
   }));
