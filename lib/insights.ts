@@ -19,6 +19,8 @@ import CommuteTimesByMetro from "@/content/insights/commute-times-by-metro.mdx";
 import RentBurdenByStateAndMetro from "@/content/insights/rent-burden-by-state-and-metro.mdx";
 import ChildcareCostsByState from "@/content/insights/childcare-costs-by-state.mdx";
 import RentersInsuranceByState from "@/content/insights/renters-insurance-by-state.mdx";
+import CheapestStatesToRentIn from "@/content/insights/cheapest-states-to-rent-in.mdx";
+import IsRentersInsuranceWorthIt from "@/content/insights/is-renters-insurance-worth-it.mdx";
 /**
  * Original articles, each built on RentX data and checked with scripts/check-duplicates.ts.
  * Set to false to hide the section if an article ever fails the duplicate check.
@@ -64,6 +66,7 @@ export const INSIGHTS: InsightDefinition[] = [
       title: "Property Taxes by State: What Homeowners Actually Pay",
       description: "Median property tax bills and tax as a share of home value for every state, from Census data, with a worked example of what the gap means monthly.",
       date: "2026-12-01",
+      updatedAt: "2026-12-15",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-property-taxes-by-state.jpg",
       coverAlt: "Cover: Property Taxes by State: What Homeowners Actually Pay",
@@ -152,6 +155,42 @@ export const INSIGHTS: InsightDefinition[] = [
       }
     },
     Component: RentersInsuranceByState
+  },
+  {
+    slug: "cheapest-states-to-rent-in",
+    meta: {
+      slug: "cheapest-states-to-rent-in",
+      title: "The Cheapest States to Rent In: Median Rent in Every State",
+      seoTitle: "Cheapest States to Rent In (2026): Rent in Every State",
+      description: "West Virginia has the lowest median rent, $872 a month, against $1,413 for the US (Census ACS 2020–2024). Every state ranked, with rent as a share of income.",
+      date: "2026-12-15",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-cheapest-states-to-rent-in.jpg",
+      coverAlt: "Cover: The Cheapest States to Rent In",
+      topic: "housing",
+      relatedCities: ["little-rock-ar", "oklahoma-city-ok", "jackson-ms", "birmingham-al", "los-angeles-ca", "san-francisco-ca"],
+      keyNumbers: [{"value": "$872", "label": "Median gross rent in West Virginia, the lowest of any state"}, {"value": "$2,036", "label": "Median gross rent in California, the highest"}],
+      faq: [{"question": "What is the cheapest state to rent in?", "answer": "West Virginia. Its median gross rent is $872 a month, against $1,413 for the US, in Census ACS estimates for 2020–2024. It also has the lowest BEA rents price level of any state, 54.2 (US = 100) in 2024."}, {"question": "What is the most expensive state to rent in?", "answer": "California, with a median gross rent of $2,036 a month, followed by Hawaii ($1,971) and the District of Columbia ($1,954). On BEA's 2024 rents index, DC (155.0) and California (154.3) are the most expensive."}, {"question": "Which state has the most affordable rent relative to income?", "answer": "North Dakota. Its renters spend a median of 25.0% of household income on gross rent, the lowest share of any state, and 38.9% pay 30% or more. The US median share is 30.6%."}, {"question": "How much do I need to earn to afford rent?", "answer": "Under the common 30% rule, multiply the monthly rent by 40. At the US median rent of $1,413 that is about $56,500 a year; at West Virginia's $872 it is about $34,900, and at California's $2,036 about $81,400."}, {"question": "Why is rent cheap in some states but still hard to afford?", "answer": "Affordability depends on income as well as rent. Mississippi has the joint fourth-lowest median rent, but its renters spend a median of 30.7% of income on it, slightly more than the US figure, because incomes there are lower."}]
+    },
+    Component: CheapestStatesToRentIn
+  },
+  {
+    slug: "is-renters-insurance-worth-it",
+    meta: {
+      slug: "is-renters-insurance-worth-it",
+      title: "Is Renters Insurance Worth It? How to Decide, With the Numbers",
+      seoTitle: "Is Renters Insurance Worth It? (2023 NAIC Data)",
+      description: "Renters insurance averaged $173 a year in 2023 (NAIC). A four-step way to decide if it is worth it for you, with coverage costs and a worked example.",
+      date: "2026-12-15",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-is-renters-insurance-worth-it.jpg",
+      coverAlt: "Cover: Is Renters Insurance Worth It?",
+      topic: "housing",
+      relatedCities: ["jackson-ms", "new-orleans-la", "los-angeles-ca", "new-york-ny"],
+      keyNumbers: [{"value": "$173", "label": "Average US renters insurance premium per year, 2023 (NAIC)"}, {"value": "$156", "label": "Average premium for the most common coverage band, $20,000 to $24,999"}],
+      faq: [{"question": "Is renters insurance worth it?", "answer": "For most renters, yes, if they could not replace their belongings from savings or pay a liability claim themselves. The US average was $173 a year in 2023 (NAIC), about $14.42 a month. The case is weaker for people who own little and have savings to cover a loss."}, {"question": "How much renters insurance coverage do I need?", "answer": "Enough to replace what you own. List your belongings and price them at today's cost. In 2023 the most common coverage band was $20,000 to $24,999, with an average premium of $156 a year; premiums rise much more slowly than coverage."}, {"question": "Does renters insurance cover my roommate?", "answer": "Usually not, unless the roommate is named on the policy. Each roommate typically needs a policy of their own, or must be added by the insurer. Check with the insurer before relying on a shared policy."}, {"question": "Does the landlord's insurance cover my belongings?", "answer": "No. New York's Department of Financial Services explains that the landlord's insurance will not protect a tenant or their belongings; it covers the building."}, {"question": "Is renters insurance worth it if I don't own much?", "answer": "Possibly, because of the liability coverage. A policy also pays if you are responsible for injuring someone or damaging their property, a risk unrelated to how much you own."}]
+    },
+    Component: IsRentersInsuranceWorthIt
   },
   {
     slug: "most-and-least-expensive-states-2024",
@@ -337,6 +376,7 @@ export const INSIGHTS: InsightDefinition[] = [
       title: "The Hidden Costs of Moving to Another State",
       description: "Deposits, rent overlap, license and registration, utility deposits and part-year taxes: the costs that land around moving day, with a timeline to spread them out.",
       date: "2026-11-30",
+      updatedAt: "2026-12-15",
       author: "Shahid Saleem",
       coverImage: "/images/og/insight-hidden-costs-of-moving-to-another-state.jpg",
       coverAlt: "Cover graphic: The Hidden Costs of Moving to Another State ($4,650 before the truck is unloaded)",

@@ -45,6 +45,41 @@ const tables = {};
 const facts = {};
 const top = (arr, n, key, dir = "desc") => [...arr].sort((a, b) => (dir === "desc" ? key(b) - key(a) : key(a) - key(b))).slice(0, n);
 
+// ---------- 0. Rent by state (ACS median gross rent, BEA housing price level) ----------
+const RPP_YEAR = places.latestRppYear;
+const rentStates = states.filter((s) => s.acs.medianRent);
+const rentCols = ["State", "Median gross rent / month", "BEA rents price level (US = 100)", "Median renter's rent as % of income", "Renters paying 30%+ of income"];
+const rentRow = (s) => [
+  stateLink(s),
+  usd(s.acs.medianRent),
+  s.rpp.housing.toFixed(1),
+  s.acs.medianRentShareOfIncome != null ? pct(s.acs.medianRentShareOfIncome) : "No data",
+  s.acs.rentBurdenedShare != null ? pct(s.acs.rentBurdenedShare) : "No data"
+];
+const rentSource = `${ACS}, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities ${RPP_YEAR}, rents index.`;
+tables["rent-states-cheapest"] = { caption: "The 10 states with the lowest median rent", columns: rentCols, rows: top(rentStates, 10, (s) => s.acs.medianRent, "asc").map(rentRow), source: rentSource };
+tables["rent-states-priciest"] = { caption: "The 10 states with the highest median rent", columns: rentCols, rows: top(rentStates, 10, (s) => s.acs.medianRent).map(rentRow), source: rentSource };
+tables["rent-states-all"] = {
+  caption: "Median rent in every state, cheapest first",
+  columns: rentCols,
+  rows: top(rentStates, rentStates.length, (s) => s.acs.medianRent, "asc").map(rentRow),
+  source: rentSource
+};
+const rentShareCols = ["State", "Median renter's rent as % of income", "Median gross rent / month", "Median household income (all households)"];
+const shareStates = rentStates.filter((s) => s.acs.medianRentShareOfIncome != null);
+const shareRow = (s) => [stateLink(s), pct(s.acs.medianRentShareOfIncome), usd(s.acs.medianRent), usd(s.acs.medianIncome)];
+tables["rent-states-lowest-share"] = {
+  caption: "Where rent takes the smallest share of renters' income",
+  columns: rentShareCols,
+  rows: top(shareStates, 10, (s) => s.acs.medianRentShareOfIncome, "asc").map(shareRow),
+  source: `${ACS}, tables B25071, B25064 and B19013.`
+};
+facts.rent = {
+  us: { medianRent: US.medianRent, share: US.medianRentShareOfIncome, burdened: US.rentBurdenedShare },
+  rppYear: RPP_YEAR,
+  all: Object.fromEntries(rentStates.map((s) => [s.slug, { rent: s.acs.medianRent, housing: s.rpp.housing, share: s.acs.medianRentShareOfIncome, income: s.acs.medianIncome }]))
+};
+
 // ---------- 1. Property taxes ----------
 const ptax = states
   .filter((s) => s.acs.medianRealEstateTaxes && s.acs.medianHomeValue)
@@ -154,6 +189,12 @@ tables["renters-insurance-all"] = {
   rows: insSorted.map((r) => [stateLink(r.s), usd(r.prem), `$${r.monthly.toFixed(2)}`, String(insRank.get(r.s.slug))]),
   source: "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5. Per month is the annual average divided by 12."
 };
+// Renters premium against a year of the state's median gross rent (NAIC 2023 premium, ACS 2020–2024 rent).
+const insShareCols = ["State", "Average renters premium / year", "Median gross rent / year", "Premium as % of rent"];
+const insShareRow = (r) => [stateLink(r.s), usd(r.prem), usd(r.s.acs.medianRent * 12), pct(r.rentShare, 2)];
+tables["ins-rent-share-highest"] = { caption: "Where renters insurance is the largest share of rent", columns: insShareCols, rows: top(ins, 8, (r) => r.rentShare).map(insShareRow), source: insSource };
+tables["ins-rent-share-lowest"] = { caption: "Where renters insurance is the smallest share of rent", columns: insShareCols, rows: top(ins, 8, (r) => r.rentShare, "asc").map(insShareRow), source: insSource };
+
 facts.insurance = {
   year: 2023,
   sourceUrl: NAIC_URL,

@@ -4272,5 +4272,28 @@
   "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJZACdAEDlRFqgAD+4MfGUjbmH7kuefb3u9hUPGXHngD4wqArsF3OEfwUHUufvZx1W6i/Mit+kh0GmpynhYAA",
   "alt": "The entrance of an apartment building",
   "credit": "cover-renters-insurance-by-state"
+ },
+ "cover-cheapest-states-to-rent-in": {
+  "widths": [
+   400
+  ],
+  "width": 400,
+  "height": 533,
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZQCsIKnDF+Bdih4HssHWLrQAAP6D8vahZSkIv3h91WjbRXXy/tn1G0COoUrTQaLAufYVHlNfrIUkRmaWgL3ru8Xde1apF+YDZCp3Ktq5kugPJmf+rj/OSAy6uWpr3aaNMqeShVgKjg8PfveAAAAA",
+  "alt": "Rowhouses in Locust Point, Baltimore",
+  "credit": "cover-cheapest-states-to-rent-in"
+ },
+ "cover-is-renters-insurance-worth-it": {
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "width": 1600,
+  "height": 1188,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAwAA4BaJZQAAh3fnyKoAAD+zbtus4+H75L4rTAYv6hsw4p1nW9sLOxk+75tqZ+8tWXZvrrnZazo9Nb8pbJDmlzO395EsgEeU89ERbeT1mDwAAA=",
+  "alt": "An empty apartment living room",
+  "credit": "cover-is-renters-insurance-worth-it"
  }
 }

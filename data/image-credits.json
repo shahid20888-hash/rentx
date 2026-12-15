@@ -4090,5 +4090,29 @@
   "usedOn": [
    "/insights/renters-insurance-by-state/"
   ]
+ },
+ "cover-cheapest-states-to-rent-in": {
+  "source": "Wikimedia Commons",
+  "title": "Traditional rowhouses, Locust Point, Baltimore (100 0509).jpg",
+  "author": "Jeremai Smith ( Jeremai at en.wikipedia )",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_rowhouses,_Locust_Point,_Baltimore_(100_0509).jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/cheapest-states-to-rent-in/"
+  ]
+ },
+ "cover-is-renters-insurance-worth-it": {
+  "source": "Wikimedia Commons",
+  "title": "Empty apartment living room.jpg",
+  "author": "Downtowngal",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_apartment_living_room.jpg",
+  "changes": "Resized and converted to WebP",
+  "usedOn": [
+   "/insights/is-renters-insurance-worth-it/"
+  ]
  }
 }
