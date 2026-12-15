@@ -3,6 +3,14 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { PlaceSummary } from "@/lib/placeSummary";
 import { PlaceCard } from "./PlaceCard";
+import { feedAdsBefore, type FeedBreakpoint } from "../FeedAds";
+
+/** Grid columns: 2, then 3 from lg, then 4 from xl. */
+const FEED: FeedBreakpoint[] = [
+  { cols: 2, show: "lg:hidden" },
+  { cols: 3, show: "hidden lg:block xl:hidden" },
+  { cols: 4, show: "hidden xl:block" }
+];
 
 export type ExplorerItem = PlaceSummary & { region: string | null; population?: number };
 
@@ -84,11 +92,12 @@ export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; n
         <>
         <h2 className="sr-only">{`All ${noun}`}</h2>
         <ul className="mt-4 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
-          {shown.map((p, i) => (
+          {shown.map((p, i) => [
+            ...feedAdsBefore(i, shown.length, FEED),
             <li key={p.slug}>
               <PlaceCard place={p} compact priority={i < 4} sizes="(min-width: 1280px) 300px, (min-width: 1024px) 33vw, 50vw" />
             </li>
-          ))}
+          ])}
         </ul>
         </>
       )}

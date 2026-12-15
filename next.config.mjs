@@ -1,4 +1,5 @@
 import createMDX from "@next/mdx";
+import remarkInArticleAds from "./lib/remark-in-article-ads.mjs";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -25,7 +26,9 @@ const nextConfig = {
 
 const withMDX = createMDX({
   options: {
-    providerImportSource: "@/mdx-components"
+    providerImportSource: "@/mdx-components",
+    // In-article ads between paragraphs of every article (see the plugin for the placement rules).
+    remarkPlugins: [remarkInArticleAds]
   }
 });
 

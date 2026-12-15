@@ -7,6 +7,7 @@ import { buildMetadata, ogAlt } from "@/lib/seo";
 import { TOPIC_LABEL, guideCover, insightCover, readingMinutes } from "@/lib/articleInfo";
 import { tocFor } from "@/lib/toc";
 import { ArticleLayout } from "@/components/ArticleLayout";
+import { AdSlot } from "@/components/AdSlot";
 
 type GuidePageProps = {
   params: Promise<{
@@ -77,6 +78,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         cover={guideCover(guide.slug)}
         toc={tocFor("guides", guide.slug)}
         related={related}
+        after={<AdSlot format="multiplex" placement="article-multiplex" />}
         next={{ href: `/guides/${nextGuide.slug}/`, title: nextGuide.meta.title, minutes: readingMinutes("guides", nextGuide.slug), photo: guideCover(nextGuide.slug) }}
       >
         <Article />

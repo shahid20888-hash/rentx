@@ -4,6 +4,14 @@ import { useState } from "react";
 import type { Photo as PhotoData } from "@/lib/photos";
 import { Photo } from "../Photo";
 import { MorphLink } from "./MorphLink";
+import { feedAdsBefore, type FeedBreakpoint } from "../FeedAds";
+
+/** Grid columns: 1, then 2 from sm, then 3 from lg. */
+const FEED: FeedBreakpoint[] = [
+  { cols: 1, show: "sm:hidden" },
+  { cols: 2, show: "hidden sm:block lg:hidden" },
+  { cols: 3, show: "hidden lg:block" }
+];
 
 export type MagazineItem = { href: string; title: string; description: string; chip: string; minutes: number; date: string; updated?: string; photo: PhotoData | null };
 
@@ -46,7 +54,8 @@ export function Magazine({ items, categories }: { items: MagazineItem[]; categor
       )}
 
       <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {rest.map((i) => (
+        {rest.map((i, n) => [
+          ...feedAdsBefore(n, rest.length, FEED),
           <li key={i.href}>
             <MorphLink href={i.href} className="photo-card group flex h-full flex-col border border-line">
               <div className="relative aspect-[16/10]">
@@ -60,7 +69,7 @@ export function Magazine({ items, categories }: { items: MagazineItem[]; categor
               </div>
             </MorphLink>
           </li>
-        ))}
+        ])}
       </ul>
     </div>
   );

@@ -48,7 +48,12 @@
     "FCCDCF",
     "FCNEC",
     "couldn",
-    "doesn"
+    "doesn",
+    "autorelaxed",
+    "mdxjs",
+    "adservice",
+    "fundingchoices",
+    "networkidle"
   ],
   "ignorePaths": [
     "node_modules",

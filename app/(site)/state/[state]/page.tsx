@@ -1,3 +1,4 @@
+import { AdSlot } from "@/components/AdSlot";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LATEST_RPP_YEAR, US_ACS, getCitiesByStateSlug, getStateBySlug, getStates } from "@/lib/data";
@@ -151,6 +152,8 @@ export default async function StatePage({ params }: StatePageProps) {
         )}
       </section>
 
+      <AdSlot format="display" placement="state-after-cities" />
+
       <DollarTable
         title={`Rent, home values and income in ${state.name}`}
         rows={[
@@ -165,6 +168,8 @@ export default async function StatePage({ params }: StatePageProps) {
         intro={`Everything below is calculated from BEA's ${LATEST_RPP_YEAR} regional price parities and the Census Bureau's 2020–2024 American Community Survey for ${state.name}.`}
         sections={narrative}
       />
+
+      <AdSlot format="inArticle" placement="state-before-help" />
 
       <section aria-labelledby="state-help" className="grid gap-4 md:grid-cols-2">
         <h2 id="state-help" className="sr-only">

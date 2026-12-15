@@ -1,3 +1,4 @@
+import { AdSlot } from "@/components/AdSlot";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { getPhoto } from "@/lib/photos";
@@ -56,7 +57,12 @@ export default function ComparePage() {
         <QuickCompare prebuilt={getAllLinkedPairs()} />
       </Suspense>
 
-      {groups.map((group) => (
+      {groups.map((group, g) => [
+        // Ads go between groups, never inside a list of links: after the first group, and after the
+        // middle one when there are at least four.
+        g === 1 || (groups.length >= 4 && g === Math.ceil(groups.length / 2) && g > 2) ? (
+          <AdSlot key={`ad-${g}`} format="display" placement={g === 1 ? "list-after-first-group" : "list-middle"} />
+        ) : null,
         <section key={group.title} className="space-y-5">
           <div>
             <h2 className="section-title">{group.title}</h2>
@@ -87,7 +93,7 @@ export default function ComparePage() {
             })}
           </ul>
         </section>
-      ))}
+      ])}
     </div>
   );
 }

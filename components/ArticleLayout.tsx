@@ -1,3 +1,4 @@
+import { SidebarAd } from "./SidebarAd";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Photo as PhotoData } from "@/lib/photos";
@@ -123,9 +124,10 @@ export function ArticleLayout(props: ArticleLayoutProps) {
           </article>
           {after}
         </div>
-        {toc.length > 2 && (
-          <aside className="hidden lg:block">
-            <nav aria-label="On this page" className="sticky top-28">
+        <aside className="hidden lg:block">
+          <div className="sticky top-28">
+          {toc.length > 2 && (
+            <nav aria-label="On this page">
               <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-muted">On this page</p>
               <ol className="mt-3 space-y-1 border-l border-line">
                 {toc.map((h) => (
@@ -137,8 +139,10 @@ export function ArticleLayout(props: ArticleLayoutProps) {
                 ))}
               </ol>
             </nav>
-          </aside>
-        )}
+          )}
+          <SidebarAd />
+          </div>
+        </aside>
       </div>
 
       <section aria-label="About the author" className="flex flex-col gap-5 rounded-card border border-line p-6 sm:flex-row sm:items-center sm:justify-between">

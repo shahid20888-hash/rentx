@@ -1,6 +1,7 @@
 import type { MDXComponents } from "mdx/types";
 import type { AnchorHTMLAttributes, HTMLAttributes, ReactNode } from "react";
 import { Children, isValidElement } from "react";
+import { AdSlot } from "@/components/AdSlot";
 import { MetroBars, MetroTable, StateBars, StateTable } from "@/components/mdx/DataTables";
 import { LicenseLookupTable } from "@/components/mdx/LicenseLookupTable";
 import { PlacePhoto } from "@/components/mdx/PlacePhoto";
@@ -23,6 +24,11 @@ function textOf(node: ReactNode): string {
     .join("");
 }
 
+/** In-article ad inserted between paragraphs by lib/remark-in-article-ads.mjs. */
+function InArticleAd({ placement }: { placement?: string }) {
+  return <AdSlot format="inArticle" placement={placement} />;
+}
+
 /** Headings get stable ids so "On this page" links and shared anchors work. */
 function H2(props: HTMLAttributes<HTMLHeadingElement>) {
   return <h2 id={normalizeSlug(textOf(props.children))} {...props} />;
@@ -43,6 +49,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     MetroBars,
     LicenseLookupTable,
     PlacePhoto,
+    InArticleAd,
     ...components
   };
 }

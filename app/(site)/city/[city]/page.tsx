@@ -20,7 +20,6 @@ import { InternalLinks } from "@/components/InternalLinks";
 import { GUIDES } from "@/lib/guides";
 import { LeadForm } from "@/components/LeadForm";
 import { AdSlot } from "@/components/AdSlot";
-import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { LocalHelp } from "@/components/LocalHelp";
 import { indexPhrase, indexSentence } from "@/components/IndexMeter";
 import { DollarTable } from "@/components/DollarTable";
@@ -187,6 +186,8 @@ export default async function CityPage({ params }: CityPageProps) {
         </div>
       </section>
 
+      <AdSlot format="display" placement="city-after-costs" />
+
       <DollarTable
         title={`Rent, home values and income in ${city.cityName}`}
         caption={`The city itself, its metro area, ${state?.name ?? "the state"} and the US, side by side.`}
@@ -238,6 +239,8 @@ export default async function CityPage({ params }: CityPageProps) {
         <SourceNote sources={["bea"]} className="mt-6" />
       </section>
 
+      <AdSlot format="inArticle" placement="city-after-charts" />
+
       {gallery.length > 0 && (
         <section aria-labelledby="gallery-heading">
           <h2 id="gallery-heading" className="section-title">
@@ -248,8 +251,6 @@ export default async function CityPage({ params }: CityPageProps) {
           </div>
         </section>
       )}
-
-      <AdSlot slot={AD_SLOT_ARTICLE} />
 
       <PlaceAnalysis
         title={`What the numbers say about ${city.cityName}`}
@@ -300,6 +301,8 @@ export default async function CityPage({ params }: CityPageProps) {
 
       <LocalHelp cityName={city.cityName} stateCode={city.stateCode} stateName={state?.name} lat={city.lat} lng={city.lng} />
 
+      <AdSlot format="display" placement="city-before-faq" />
+
       {state && (
         <InternalLinks
           kind="city"
@@ -316,6 +319,8 @@ export default async function CityPage({ params }: CityPageProps) {
         <FAQ items={faqs} />
         <LeadForm city={city.slug} state={city.stateCode} compact />
       </section>
+
+      <AdSlot format="multiplex" placement="city-multiplex" />
 
       <MorphLink href={`/city/${nextCity.slug}/`} className="photo-card group relative block overflow-hidden rounded-[28px] text-white">
         <div className="relative aspect-[16/9] sm:aspect-[21/8]">

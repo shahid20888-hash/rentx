@@ -11,7 +11,6 @@ import { ArticleLayout } from "@/components/ArticleLayout";
 import { PlaceCard } from "@/components/interactive/PlaceCard";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
-import { AD_SLOT_ARTICLE } from "@/lib/ads";
 
 type InsightPageProps = {
   params: Promise<{
@@ -99,9 +98,7 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
                 <FAQ items={meta.faq} />
               </div>
             )}
-            <div className="mt-12">
-              <AdSlot slot={AD_SLOT_ARTICLE} />
-            </div>
+            <AdSlot format="multiplex" placement="article-multiplex" />
             {places.length > 0 && (
               <section aria-labelledby="places-heading" className="mt-14">
                 <h2 id="places-heading" className="section-title">

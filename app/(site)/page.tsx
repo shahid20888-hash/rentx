@@ -19,7 +19,7 @@ import { MorphLink } from "@/components/interactive/MorphLink";
 import { CompareWidget } from "@/components/CompareWidget";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
-import { AD_SLOT_HOME } from "@/lib/ads";
+import { AD_UNITS } from "@/lib/ads";
 import { secondaryButtonClass } from "@/components/ui/Button";
 import { compareHref } from "@/lib/comparePairs";
 
@@ -136,6 +136,8 @@ export default function HomePage() {
         </ul>
       </section>
 
+      <AdSlot slot={AD_UNITS.homeDisplay.slot} placement="home-after-explore" />
+
       {/* 3. Interactive map */}
       <section aria-labelledby="map-heading">
         <p className="eyebrow">Map</p>
@@ -158,8 +160,6 @@ export default function HomePage() {
         </p>
       </section>
 
-      <AdSlot slot={AD_SLOT_HOME} />
-
       {/* 4. Cheapest vs priciest */}
       <section aria-labelledby="rank-heading" className="full-bleed bg-mist py-20">
         <div className="mx-auto max-w-site px-5 sm:px-6 lg:px-8">
@@ -179,6 +179,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <AdSlot slot={AD_UNITS.homeDisplay.slot} placement="home-after-ranking" />
 
       {/* 5. Lifestyle band */}
       <section aria-labelledby="plan-heading" className="grid items-center gap-8 overflow-hidden rounded-[28px] bg-ink text-white lg:grid-cols-2">
@@ -307,6 +309,8 @@ export default function HomePage() {
           </ul>
         </section>
       )}
+
+      <AdSlot format="multiplex" placement="home-multiplex" />
 
       {/* 8. Trust strip */}
       <section aria-label="Why trust RentX" className="full-bleed border-y border-line bg-mist">

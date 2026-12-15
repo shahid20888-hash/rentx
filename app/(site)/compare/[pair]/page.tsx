@@ -10,7 +10,6 @@ import { COST_ROWS } from "@/components/CostBreakdownTable";
 import { IndexMeter } from "@/components/IndexMeter";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
-import { AD_SLOT_ARTICLE } from "@/lib/ads";
 import { SourceNote } from "@/components/SourceNote";
 import { primaryButtonClass, secondaryButtonClass } from "@/components/ui/Button";
 import { Photo } from "@/components/Photo";
@@ -216,6 +215,8 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <SourceNote sources={["bea"]} className="mt-4" />
       </section>
 
+      <AdSlot format="display" placement="compare-after-table" />
+
       <section aria-labelledby="dollars-heading" className="rounded-card border border-line bg-white p-6 sm:p-8">
         <h2 id="dollars-heading" className="section-title">
           Rent, home values and income
@@ -302,7 +303,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         </section>
       )}
 
-      <AdSlot slot={AD_SLOT_ARTICLE} />
+      <AdSlot format="inArticle" placement="compare-before-faq" />
 
       <FAQ items={faqs} />
 

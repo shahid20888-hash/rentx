@@ -243,21 +243,74 @@ select:-webkit-autofill {
   animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Ads: the "Advertisement" label and spacing appear only once AdSense has filled the slot. */
-.ad-slot .ad-label {
-  display: none;
+/*
+ * Ads (components/AdSlot.tsx). Each slot sits between thin dividers, centered, and reserves the ad's
+ * height before it loads so nothing below it moves (CLS). The "Advertisement" label keeps its space but
+ * is shown only once AdSense has filled the slot. An unfilled slot collapses to nothing.
+ */
+.ad-slot {
+  --ad-min: 0px;
+  display: grid;
+  grid-template-rows: 1fr;
+  margin-block: 2.5rem;
+  border-block: 1px solid theme("colors.line");
+  padding-block: 0.75rem;
+  text-align: center;
+  min-height: calc(var(--ad-min) + 2.75rem);
+  transition:
+    grid-template-rows 0.3s ease,
+    min-height 0.3s ease,
+    margin 0.3s ease,
+    padding 0.3s ease,
+    border-width 0.3s ease,
+    opacity 0.3s ease,
+    display 0.3s allow-discrete;
 }
-.ad-slot:has(ins[data-ad-status="filled"]),
-.ad-slot[data-ad-status="filled"] {
-  padding-block: 0.5rem;
+.ad-slot > .ad-inner {
+  min-height: 0;
+  min-width: 0;
+}
+.ad-slot .ad-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: theme("colors.muted");
+  visibility: hidden;
+}
+.ad-slot--display,
+.ad-slot--inArticle {
+  --ad-min: 280px;
+}
+@media (min-width: 768px) {
+  .ad-slot--display,
+  .ad-slot--inArticle {
+    --ad-min: 250px;
+  }
+}
+.ad-slot--multiplex {
+  --ad-min: 400px;
+}
+/* The sidebar box is sized by SidebarAd before the ad is requested. */
+.ad-slot--sidebar {
+  margin-block: 0;
+  min-height: 0;
 }
 .ad-slot:has(ins[data-ad-status="filled"]) .ad-label,
 .ad-slot[data-ad-status="filled"] .ad-label {
-  display: block;
+  visibility: visible;
 }
-/* Unfilled: hide the slot, its label and the ad element itself (also for Auto ads placed by Google). */
+/* Unfilled: collapse the slot, its label and the ad element itself (also for Auto ads placed by Google). */
 .ad-slot:has(ins[data-ad-status="unfilled"]),
-.ad-slot[data-ad-status="unfilled"],
+.ad-slot[data-ad-status="unfilled"] {
+  grid-template-rows: 0fr;
+  min-height: 0;
+  margin-block: 0;
+  padding-block: 0;
+  border-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  display: none;
+}
 ins.adsbygoogle[data-ad-status="unfilled"] {
   display: none !important;
 }
