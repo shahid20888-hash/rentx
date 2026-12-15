@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -19,6 +20,8 @@ export const metadata: Metadata = {
 
 export default function ThanksPage() {
   return (
+    <>
+      <NoAds />
     <div className="space-y-5">
       <header className="space-y-4 border-b border-line pb-10">
         <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Thanks for getting in touch</h1>
@@ -44,5 +47,6 @@ export default function ThanksPage() {
         </div>
       </BubbleCard>
     </div>
+    </>
   );
 }

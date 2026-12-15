@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { getPhoto } from "@/lib/photos";
@@ -39,6 +40,8 @@ const reasons = [
 
 export default function ContactPage() {
   return (
+    <>
+      <NoAds />
     <div className="space-y-14">
       <PageHero
         photo={getPhoto("page-contact")}
@@ -96,5 +99,6 @@ export default function ContactPage() {
         </section>
       </div>
     </div>
+    </>
   );
 }

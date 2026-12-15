@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -11,6 +12,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function TermsPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="Terms and Conditions"
       lead="These terms apply to everyone who uses rentx.us. By using the site you agree to them. If you do not agree, please do not use the site."
@@ -110,5 +113,6 @@ export default function TermsPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }

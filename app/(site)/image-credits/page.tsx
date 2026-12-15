@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { allCredits } from "@/lib/photos";
@@ -14,6 +15,8 @@ export default function ImageCreditsPage() {
   const bySource = credits.reduce<Record<string, number>>((acc, c) => ({ ...acc, [c.credit.source]: (acc[c.credit.source] ?? 0) + 1 }), {});
 
   return (
+    <>
+      <NoAds />
     <div className="space-y-10">
       <header className="space-y-4 border-b border-line pb-10">
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Image credits" }]} />
@@ -75,5 +78,6 @@ export default function ImageCreditsPage() {
         </table>
       </div>
     </div>
+    </>
   );
 }

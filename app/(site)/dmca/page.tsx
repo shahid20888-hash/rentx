@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -11,6 +12,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function DmcaPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="DMCA and Copyright Policy"
       lead="RentX respects copyright. Every photo is used under a license that allows reuse and is credited. If you believe something here infringes your rights, tell us and we will act quickly."
@@ -65,5 +68,6 @@ export default function DmcaPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }

@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SearchBar } from "@/components/SearchBar";
@@ -11,6 +12,8 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
+    <>
+      <NoAds />
     <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 text-center">
       <div className="max-w-md space-y-5">
         <BubbleCard className="space-y-5 p-8">
@@ -40,6 +43,7 @@ export default function NotFound() {
         </div>
       </div>
     </div>
+    </>
   );
 }
 

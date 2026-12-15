@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -22,6 +23,8 @@ const COOKIES: { name: string; set: string; purpose: string; kind: string }[] = 
 
 export default function CookiePolicyPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="Cookie Policy"
       lead="Cookies are small files a website stores in your browser. This page lists the cookies and scripts used on rentx.us, who sets them and how to change your choice."
@@ -114,5 +117,6 @@ export default function CookiePolicyPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }

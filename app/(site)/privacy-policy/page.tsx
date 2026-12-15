@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -14,6 +15,8 @@ const ext = { target: "_blank", rel: "noopener noreferrer", className: "text-lin
 
 export default function PrivacyPolicyPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="Privacy Policy"
       lead="This policy explains what information RentX collects when you visit rentx.us, why, who else receives it, how long it is kept and how you can control it."
@@ -185,5 +188,6 @@ export default function PrivacyPolicyPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }

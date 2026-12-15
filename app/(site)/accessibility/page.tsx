@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -11,6 +12,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function AccessibilityPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="Accessibility Statement"
       lead="RentX should be usable by everyone planning a move. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA."
@@ -52,5 +55,6 @@ export default function AccessibilityPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }

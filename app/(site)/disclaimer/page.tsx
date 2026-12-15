@@ -1,3 +1,4 @@
+import { NoAds } from "@/components/NoAds";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
@@ -12,6 +13,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function DisclaimerPage() {
   return (
+    <>
+      <NoAds />
     <LegalPage
       title="Disclaimer"
       lead="RentX publishes information for research and education. Read this before you rely on any figure for a decision."
@@ -71,5 +74,6 @@ export default function DisclaimerPage() {
         </p>
       </LegalSection>
     </LegalPage>
+    </>
   );
 }
