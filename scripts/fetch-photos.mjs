@@ -303,6 +303,7 @@ const ARTICLE_COVERS = [
   ["childcare-costs-by-state", "wooden toy blocks", "blocks", "Wooden toy blocks"],
   ["renters-insurance-by-state", "apartment building entrance door", "door", "The entrance of an apartment building"],
   ["cheapest-states-to-rent-in", "Baltimore rowhouses", "rowhouses", "Rowhouses in Locust Point, Baltimore"],
+  ["salary-comparison-by-city", "Chicago skyline", "Chicago", "The downtown Chicago skyline"],
   ["is-renters-insurance-worth-it", "empty apartment living room", "apartment", "An empty apartment living room"],
   ["most-and-least-expensive-states-2024", "Golden Gate Bridge San Francisco", "Golden Gate", "The Golden Gate Bridge in San Francisco"],
   ["where-income-goes-furthest", "Utah State Capitol Salt Lake City", "Utah State Capitol", "The Utah State Capitol in Salt Lake City"],

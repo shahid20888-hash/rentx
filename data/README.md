@@ -12,6 +12,7 @@ node scripts/build-data.mjs
 | --- | --- | --- |
 | `raw/bea/SARPP_STATE_2008_2024.csv` | BEA Regional Price Parities by state, 2008–2024 (updated Feb 19, 2026) | https://apps.bea.gov/regional/zip/SARPP.zip |
 | `raw/bea/MARPP_MSA_2008_2024.csv` | BEA Regional Price Parities by metro area, 2008–2024 (updated Feb 19, 2026) | https://apps.bea.gov/regional/zip/MARPP.zip |
+| `raw/bea/MARPP_MSA_2008_2025.csv` | BEA Regional Price Parities by metro area, 2008–2025 (released December 10, 2026; revises 2021–2024). Used only for `bea-rpp-30-metros.json` and the salary comparison article until the whole site moves to 2025 | https://apps.bea.gov/regional/zip/MARPP.zip |
 | `raw/bea/*__definition.xml`, `*__Footnotes.html` | BEA line definitions and footnotes from the same zips | same |
 | `raw/acs/acsdt5y2024-b25064.psv` | ACS 5-year 2020–2024, B25064 median gross rent | https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25064.dat |
 | `raw/acs/acsdt5y2024-b25077.psv` | ACS 5-year 2020–2024, B25077 median home value | …/acsdt5y2024-b25077.dat |

@@ -6,6 +6,7 @@ import { MetroBars, MetroTable, StateBars, StateTable } from "@/components/mdx/D
 import { LicenseLookupTable } from "@/components/mdx/LicenseLookupTable";
 import { PlacePhoto } from "@/components/mdx/PlacePhoto";
 import { InsuranceBars } from "@/components/mdx/InsuranceBars";
+import { SalaryCalculator } from "@/components/mdx/SalaryCalculator";
 import { SourceTable } from "@/components/mdx/SourceTable";
 import { normalizeSlug } from "@/lib/slug";
 
@@ -52,6 +53,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     PlacePhoto,
     InArticleAd,
     InsuranceBars,
+    SalaryCalculator,
     ...components
   };
 }

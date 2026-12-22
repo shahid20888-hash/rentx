@@ -19,6 +19,7 @@ import CommuteTimesByMetro from "@/content/insights/commute-times-by-metro.mdx";
 import RentBurdenByStateAndMetro from "@/content/insights/rent-burden-by-state-and-metro.mdx";
 import ChildcareCostsByState from "@/content/insights/childcare-costs-by-state.mdx";
 import RentersInsuranceByState from "@/content/insights/renters-insurance-by-state.mdx";
+import SalaryComparisonByCity from "@/content/insights/salary-comparison-by-city.mdx";
 import CheapestStatesToRentIn from "@/content/insights/cheapest-states-to-rent-in.mdx";
 import IsRentersInsuranceWorthIt from "@/content/insights/is-renters-insurance-worth-it.mdx";
 /**
@@ -59,6 +60,32 @@ export type InsightDefinition = {
 };
 
 const INSIGHT_LIST: InsightDefinition[] = [
+  {
+    slug: "salary-comparison-by-city",
+    meta: {
+      slug: "salary-comparison-by-city",
+      title: "Salary Comparison by City: What Your Pay Is Really Worth in 30 Major Metros (2025 Data)",
+      seoTitle: "Salary Comparison by City: 30 Major Metros (2025 Data)",
+      description: "See what your salary is worth in another city. Free calculator and table for the 30 largest US metros, using official BEA price data for 2025.",
+      date: "2026-12-22",
+      author: "Shahid Saleem",
+      coverImage: "/images/og/insight-salary-comparison-by-city.jpg",
+      coverAlt: "Cover: Salary Comparison by City",
+      topic: "prices",
+      relatedCities: ["san-francisco-ca", "austin-tx", "new-york-ny", "seattle-wa", "st-louis-mo"],
+      keyNumbers: [{"value": "93.6 to 116.5", "label": "Range of overall price levels across the 30 largest metros, 2025 (US = 100)"}, {"value": "24.5%", "label": "Raise needed to keep the same buying power moving from St. Louis to San Francisco"}],
+      faq: [{"question": "How do I compare salaries between cities?", "answer": "Multiply your salary by the price level of the new metro divided by the price level of your current one, using BEA's Regional Price Parities. For example, $100,000 in San Francisco (116.5) has about the same buying power as $83,519 in Austin (97.3), before taxes."}, {"question": "What is a $100,000 salary in New York worth in Atlanta?", "answer": "About $87,786 in Atlanta buys what $100,000 buys in the New York metro, based on BEA price levels of 99.9 and 113.8 for 2025. If you keep the full $100,000 and move, your buying power rises by about 14% before taxes."}, {"question": "Is my salary good for the city I live in?", "answer": "Divide your salary by the metro's price level and multiply by 100 to see it in national-average dollars. $80,000 in Denver (105.2) is worth about $76,046. Then compare it with local household income, and check that rent takes no more than about 30% of your gross pay."}, {"question": "What is a cost of living adjustment?", "answer": "It is a change in pay meant to protect buying power. It can follow prices over time, like the yearly increase in Social Security benefits, or differences between places, when an employer changes pay after a move. This article covers the second kind."}, {"question": "Which large US metro has the lowest cost of living?", "answer": "Among the 30 largest metros, St. Louis has the lowest overall price level, 93.6 in BEA's 2025 data, or 6.4% below the national average. San Antonio (94.0) and Cincinnati (94.7) follow. San Francisco is the most expensive at 116.5."}, {"question": "Does the salary calculator include taxes?", "answer": "No. Regional Price Parities compare the prices of goods, services and rent, so income taxes are not included. Compare take-home pay separately, using each state's published tax rules or a paycheck calculator."}],
+      dataset: {
+        name: "Regional Price Parities for the 30 largest US metropolitan areas, 2025",
+        description: "Overall and rent price levels (US = 100) for the 30 largest US metropolitan areas in 2025, extracted from the Bureau of Economic Analysis Regional Price Parities and used to compare salaries between cities.",
+        temporalCoverage: "2025",
+        sourceName: "U.S. Bureau of Economic Analysis",
+        sourceUrl: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+        filePath: "/data/bea-rpp-30-metros.json"
+      }
+    },
+    Component: SalaryComparisonByCity
+  },
   {
     slug: "property-taxes-by-state",
     meta: {

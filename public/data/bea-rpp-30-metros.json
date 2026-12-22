@@ -1,0 +1,282 @@
+{
+ "dataset": "Regional Price Parities, 30 largest US metropolitan areas",
+ "dataYear": 2025,
+ "published": "December 10, 2026",
+ "source": "U.S. Bureau of Economic Analysis, Regional Price Parities by MSA (table MARPP)",
+ "sourceUrl": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+ "downloadUrl": "https://apps.bea.gov/regional/zip/MARPP.zip",
+ "extractedFrom": "data/raw/bea/MARPP_MSA_2008_2025.csv",
+ "note": "Index, US = 100. BEA values rounded to one decimal. Metros are the 30 largest by Census Bureau population estimate, Vintage 2024.",
+ "metros": [
+  {
+   "city": "San Francisco, CA",
+   "slug": "san-francisco-ca",
+   "cbsa": "41860",
+   "metro": "San Francisco-Oakland-Fremont, CA",
+   "populationRank": 13,
+   "allItems": 116.5,
+   "rents": 194.8
+  },
+  {
+   "city": "New York, NY",
+   "slug": "new-york-ny",
+   "cbsa": "35620",
+   "metro": "New York-Newark-Jersey City, NY-NJ",
+   "populationRank": 1,
+   "allItems": 113.8,
+   "rents": 148.8
+  },
+  {
+   "city": "San Diego, CA",
+   "slug": "san-diego-ca",
+   "cbsa": "41740",
+   "metro": "San Diego-Chula Vista-Carlsbad, CA",
+   "populationRank": 18,
+   "allItems": 113.3,
+   "rents": 179.3
+  },
+  {
+   "city": "Miami, FL",
+   "slug": "miami-fl",
+   "cbsa": "33100",
+   "metro": "Miami-Fort Lauderdale-West Palm Beach, FL",
+   "populationRank": 6,
+   "allItems": 112.3,
+   "rents": 155.6
+  },
+  {
+   "city": "Seattle, WA",
+   "slug": "seattle-wa",
+   "cbsa": "42660",
+   "metro": "Seattle-Tacoma-Bellevue, WA",
+   "populationRank": 15,
+   "allItems": 111.9,
+   "rents": 151.1
+  },
+  {
+   "city": "Los Angeles, CA",
+   "slug": "los-angeles-ca",
+   "cbsa": "31080",
+   "metro": "Los Angeles-Long Beach-Anaheim, CA",
+   "populationRank": 2,
+   "allItems": 111.4,
+   "rents": 170.5
+  },
+  {
+   "city": "Boston, MA",
+   "slug": "boston-ma",
+   "cbsa": "14460",
+   "metro": "Boston-Cambridge-Newton, MA-NH",
+   "populationRank": 11,
+   "allItems": 109.9,
+   "rents": 148.2
+  },
+  {
+   "city": "Sacramento, CA",
+   "slug": "sacramento-ca",
+   "cbsa": "40900",
+   "metro": "Sacramento-Roseville-Folsom, CA",
+   "populationRank": 27,
+   "allItems": 109.4,
+   "rents": 130.4
+  },
+  {
+   "city": "Riverside, CA",
+   "slug": "riverside-ca",
+   "cbsa": "40140",
+   "metro": "Riverside-San Bernardino-Ontario, CA",
+   "populationRank": 12,
+   "allItems": 107.8,
+   "rents": 129.4
+  },
+  {
+   "city": "Washington, DC",
+   "slug": "washington-dc",
+   "cbsa": "47900",
+   "metro": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+   "populationRank": 7,
+   "allItems": 107.7,
+   "rents": 150.9
+  },
+  {
+   "city": "Portland, OR",
+   "slug": "portland-or",
+   "cbsa": "38900",
+   "metro": "Portland-Vancouver-Hillsboro, OR-WA",
+   "populationRank": 26,
+   "allItems": 107.5,
+   "rents": 125.1
+  },
+  {
+   "city": "Minneapolis, MN",
+   "slug": "minneapolis-mn",
+   "cbsa": "33460",
+   "metro": "Minneapolis-St. Paul-Bloomington, MN-WI",
+   "populationRank": 16,
+   "allItems": 105.3,
+   "rents": 112.2
+  },
+  {
+   "city": "Denver, CO",
+   "slug": "denver-co",
+   "cbsa": "19740",
+   "metro": "Denver-Aurora-Centennial, CO",
+   "populationRank": 19,
+   "allItems": 105.2,
+   "rents": 147.3
+  },
+  {
+   "city": "Baltimore, MD",
+   "slug": "baltimore-md",
+   "cbsa": "12580",
+   "metro": "Baltimore-Columbia-Towson, MD",
+   "populationRank": 22,
+   "allItems": 103.7,
+   "rents": 118
+  },
+  {
+   "city": "Chicago, IL",
+   "slug": "chicago-il",
+   "cbsa": "16980",
+   "metro": "Chicago-Naperville-Elgin, IL-IN",
+   "populationRank": 3,
+   "allItems": 103.6,
+   "rents": 112.1
+  },
+  {
+   "city": "Phoenix, AZ",
+   "slug": "phoenix-az",
+   "cbsa": "38060",
+   "metro": "Phoenix-Mesa-Chandler, AZ",
+   "populationRank": 10,
+   "allItems": 103.5,
+   "rents": 121.2
+  },
+  {
+   "city": "Tampa, FL",
+   "slug": "tampa-fl",
+   "cbsa": "45300",
+   "metro": "Tampa-St. Petersburg-Clearwater, FL",
+   "populationRank": 17,
+   "allItems": 103.4,
+   "rents": 125.7
+  },
+  {
+   "city": "Dallas, TX",
+   "slug": "dallas-tx",
+   "cbsa": "19100",
+   "metro": "Dallas-Fort Worth-Arlington, TX",
+   "populationRank": 4,
+   "allItems": 102.7,
+   "rents": 117.9
+  },
+  {
+   "city": "Philadelphia, PA",
+   "slug": "philadelphia-pa",
+   "cbsa": "37980",
+   "metro": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+   "populationRank": 9,
+   "allItems": 102.1,
+   "rents": 113.3
+  },
+  {
+   "city": "Las Vegas, NV",
+   "slug": "las-vegas-nv",
+   "cbsa": "29820",
+   "metro": "Las Vegas-Henderson-North Las Vegas, NV",
+   "populationRank": 29,
+   "allItems": 101.7,
+   "rents": 115.6
+  },
+  {
+   "city": "Atlanta, GA",
+   "slug": "atlanta-ga",
+   "cbsa": "12060",
+   "metro": "Atlanta-Sandy Springs-Roswell, GA",
+   "populationRank": 8,
+   "allItems": 99.9,
+   "rents": 111
+  },
+  {
+   "city": "Orlando, FL",
+   "slug": "orlando-fl",
+   "cbsa": "36740",
+   "metro": "Orlando-Kissimmee-Sanford, FL",
+   "populationRank": 20,
+   "allItems": 99.2,
+   "rents": 123.4
+  },
+  {
+   "city": "Houston, TX",
+   "slug": "houston-tx",
+   "cbsa": "26420",
+   "metro": "Houston-Pasadena-The Woodlands, TX",
+   "populationRank": 5,
+   "allItems": 98.9,
+   "rents": 104.5
+  },
+  {
+   "city": "Detroit, MI",
+   "slug": "detroit-mi",
+   "cbsa": "19820",
+   "metro": "Detroit-Warren-Dearborn, MI",
+   "populationRank": 14,
+   "allItems": 98.6,
+   "rents": 94.7
+  },
+  {
+   "city": "Austin, TX",
+   "slug": "austin-tx",
+   "cbsa": "12420",
+   "metro": "Austin-Round Rock-San Marcos, TX",
+   "populationRank": 25,
+   "allItems": 97.3,
+   "rents": 120.4
+  },
+  {
+   "city": "Charlotte, NC",
+   "slug": "charlotte-nc",
+   "cbsa": "16740",
+   "metro": "Charlotte-Concord-Gastonia, NC-SC",
+   "populationRank": 21,
+   "allItems": 95.2,
+   "rents": 97.4
+  },
+  {
+   "city": "Pittsburgh, PA",
+   "slug": "pittsburgh-pa",
+   "cbsa": "38300",
+   "metro": "Pittsburgh, PA",
+   "populationRank": 28,
+   "allItems": 95.2,
+   "rents": 72.1
+  },
+  {
+   "city": "Cincinnati, OH",
+   "slug": "cincinnati-oh",
+   "cbsa": "17140",
+   "metro": "Cincinnati, OH-KY-IN",
+   "populationRank": 30,
+   "allItems": 94.7,
+   "rents": 87.7
+  },
+  {
+   "city": "San Antonio, TX",
+   "slug": "san-antonio-tx",
+   "cbsa": "41700",
+   "metro": "San Antonio-New Braunfels, TX",
+   "populationRank": 24,
+   "allItems": 94,
+   "rents": 94.7
+  },
+  {
+   "city": "St. Louis, MO",
+   "slug": "st-louis-mo",
+   "cbsa": "41180",
+   "metro": "St. Louis, MO-IL",
+   "populationRank": 23,
+   "allItems": 93.6,
+   "rents": 78.9
+  }
+ ]
+}

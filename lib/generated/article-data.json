@@ -3502,6 +3502,288 @@
     ]
    ],
    "source": "NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023 (July 2026), Table 5; median gross rent: Census ACS 2020–2024, B25064."
+  },
+  "salary-30-metros": {
+   "caption": "Price levels and equivalent pay in the 30 largest US metros, 2025",
+   "columns": [
+    "Metro area (main city)",
+    "All items (US = 100)",
+    "Rents (US = 100)",
+    "Equals $75,000 at US-average prices"
+   ],
+   "rows": [
+    [
+     {
+      "text": "San Francisco, CA",
+      "href": "/city/san-francisco-ca/"
+     },
+     "116.5",
+     "194.8",
+     "$87,375"
+    ],
+    [
+     {
+      "text": "New York, NY",
+      "href": "/city/new-york-ny/"
+     },
+     "113.8",
+     "148.8",
+     "$85,350"
+    ],
+    [
+     {
+      "text": "San Diego, CA",
+      "href": "/city/san-diego-ca/"
+     },
+     "113.3",
+     "179.3",
+     "$84,975"
+    ],
+    [
+     {
+      "text": "Miami, FL",
+      "href": "/city/miami-fl/"
+     },
+     "112.3",
+     "155.6",
+     "$84,225"
+    ],
+    [
+     {
+      "text": "Seattle, WA",
+      "href": "/city/seattle-wa/"
+     },
+     "111.9",
+     "151.1",
+     "$83,925"
+    ],
+    [
+     {
+      "text": "Los Angeles, CA",
+      "href": "/city/los-angeles-ca/"
+     },
+     "111.4",
+     "170.5",
+     "$83,550"
+    ],
+    [
+     {
+      "text": "Boston, MA",
+      "href": "/city/boston-ma/"
+     },
+     "109.9",
+     "148.2",
+     "$82,425"
+    ],
+    [
+     {
+      "text": "Sacramento, CA",
+      "href": "/city/sacramento-ca/"
+     },
+     "109.4",
+     "130.4",
+     "$82,050"
+    ],
+    [
+     {
+      "text": "Riverside, CA",
+      "href": "/city/riverside-ca/"
+     },
+     "107.8",
+     "129.4",
+     "$80,850"
+    ],
+    [
+     {
+      "text": "Washington, DC",
+      "href": "/city/washington-dc/"
+     },
+     "107.7",
+     "150.9",
+     "$80,775"
+    ],
+    [
+     {
+      "text": "Portland, OR",
+      "href": "/city/portland-or/"
+     },
+     "107.5",
+     "125.1",
+     "$80,625"
+    ],
+    [
+     {
+      "text": "Minneapolis, MN",
+      "href": "/city/minneapolis-mn/"
+     },
+     "105.3",
+     "112.2",
+     "$78,975"
+    ],
+    [
+     {
+      "text": "Denver, CO",
+      "href": "/city/denver-co/"
+     },
+     "105.2",
+     "147.3",
+     "$78,900"
+    ],
+    [
+     {
+      "text": "Baltimore, MD",
+      "href": "/city/baltimore-md/"
+     },
+     "103.7",
+     "118.0",
+     "$77,775"
+    ],
+    [
+     {
+      "text": "Chicago, IL",
+      "href": "/city/chicago-il/"
+     },
+     "103.6",
+     "112.1",
+     "$77,700"
+    ],
+    [
+     {
+      "text": "Phoenix, AZ",
+      "href": "/city/phoenix-az/"
+     },
+     "103.5",
+     "121.2",
+     "$77,625"
+    ],
+    [
+     {
+      "text": "Tampa, FL",
+      "href": "/city/tampa-fl/"
+     },
+     "103.4",
+     "125.7",
+     "$77,550"
+    ],
+    [
+     {
+      "text": "Dallas, TX",
+      "href": "/city/dallas-tx/"
+     },
+     "102.7",
+     "117.9",
+     "$77,025"
+    ],
+    [
+     {
+      "text": "Philadelphia, PA",
+      "href": "/city/philadelphia-pa/"
+     },
+     "102.1",
+     "113.3",
+     "$76,575"
+    ],
+    [
+     {
+      "text": "Las Vegas, NV",
+      "href": "/city/las-vegas-nv/"
+     },
+     "101.7",
+     "115.6",
+     "$76,275"
+    ],
+    [
+     {
+      "text": "Atlanta, GA",
+      "href": "/city/atlanta-ga/"
+     },
+     "99.9",
+     "111.0",
+     "$74,925"
+    ],
+    [
+     {
+      "text": "Orlando, FL",
+      "href": "/city/orlando-fl/"
+     },
+     "99.2",
+     "123.4",
+     "$74,400"
+    ],
+    [
+     {
+      "text": "Houston, TX",
+      "href": "/city/houston-tx/"
+     },
+     "98.9",
+     "104.5",
+     "$74,175"
+    ],
+    [
+     {
+      "text": "Detroit, MI",
+      "href": "/city/detroit-mi/"
+     },
+     "98.6",
+     "94.7",
+     "$73,950"
+    ],
+    [
+     {
+      "text": "Austin, TX",
+      "href": "/city/austin-tx/"
+     },
+     "97.3",
+     "120.4",
+     "$72,975"
+    ],
+    [
+     {
+      "text": "Charlotte, NC",
+      "href": "/city/charlotte-nc/"
+     },
+     "95.2",
+     "97.4",
+     "$71,400"
+    ],
+    [
+     {
+      "text": "Pittsburgh, PA",
+      "href": "/city/pittsburgh-pa/"
+     },
+     "95.2",
+     "72.1",
+     "$71,400"
+    ],
+    [
+     {
+      "text": "Cincinnati, OH",
+      "href": "/city/cincinnati-oh/"
+     },
+     "94.7",
+     "87.7",
+     "$71,025"
+    ],
+    [
+     {
+      "text": "San Antonio, TX",
+      "href": "/city/san-antonio-tx/"
+     },
+     "94.0",
+     "94.7",
+     "$70,500"
+    ],
+    [
+     {
+      "text": "St. Louis, MO",
+      "href": "/city/st-louis-mo/"
+     },
+     "93.6",
+     "78.9",
+     "$70,200"
+    ]
+   ],
+   "source": "Bureau of Economic Analysis, Regional Price Parities by metropolitan area, 2025 (released December 10, 2026), rounded to one decimal. Last column: RentX calculation, $75,000 × all items ÷ 100. Metros: the 30 largest by Census Bureau population estimate, Vintage 2024."
   }
  },
  "facts": {
