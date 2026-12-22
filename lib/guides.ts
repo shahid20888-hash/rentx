@@ -28,7 +28,7 @@ export const GUIDES: GuideDefinition[] = [
       title: "How to Read a RentX City Page",
       description: "A walk through every part of a RentX city page: what each price level, dollar figure and chart means, and five practical ways to use them.",
       date: "2025-01-10",
-      updatedAt: "2026-11-30",
+      updatedAt: "2026-12-22",
       author: "Shahid Saleem",
       toc: [
         { id: "the-four-headline-figures", label: "The four headline figures" },

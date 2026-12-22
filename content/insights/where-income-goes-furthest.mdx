@@ -7,7 +7,7 @@ The answer is more interesting than the cliché. In some expensive places, incom
 We take two federal numbers for each place:
 
 - **Median household income** from the Census Bureau's [American Community Survey](https://data.census.gov/table/ACSDT5Y2024.B19013) (5-year estimates, 2020–2024, in 2024 dollars).
-- **The overall price level** from the Bureau of Economic Analysis's [Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) for 2024, where the US average is 100.
+- **The overall price level** from the Bureau of Economic Analysis's [Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) for 2025, where the US average is 100.
 
 Then we divide: income ÷ (price level ÷ 100). The result is the median income expressed in "national-average dollars," meaning what that income would be worth if prices in that state were exactly at the US average. BEA itself publishes a related measure, real personal income per capita, built the same way. We use household medians instead of per-capita averages because a median is closer to what a typical family experiences; averages are pulled up by very high earners.
 
@@ -17,28 +17,28 @@ For reference, the US median household income in the same survey is $80,734.
 
 <StateTable caption="Highest median household income after adjusting for prices" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="desc" limit={12} rank />
 
-The top of this list is not the cheap states. It is the expensive, high-income ones. The District of Columbia has the second-highest price level in the country (109.9), yet its median household income of $109,870 still works out to $99,973 in national-average dollars, the highest of any state. Maryland ($98,741), Massachusetts ($98,261) and Utah ($96,224) follow.
+The top of this list is not the cheap states. It is the expensive, high-income ones. The District of Columbia has the fifth-highest price level in the country (108.6), yet its median household income of $109,870 still works out to $101,169 in national-average dollars, the highest of any state. Maryland ($99,690), Massachusetts ($97,432) and New Hampshire ($94,857) follow.
 
-Utah is the most interesting name in that group. Its price level of 98.9 is just below average, and its median income of $95,166 is well above it, so it lands near the top without the high prices that come with the Northeast entries. Minnesota ($90,327) is similar: a price level of 98.6, an income of $89,062, and a comfortable position above the national median.
+Utah, in seventh place at $93,575, is the most interesting name near the top. Its price level of 101.7 is just above average, but its median income of $95,166 is far above the national figure, so it ranks high without the steep prices that come with the Northeast entries. Minnesota ($89,420) is similar: a price level of 99.6, an income of $89,062, and a comfortable position above the national median.
 
 ## States where the typical household is worst off
 
 <StateTable caption="Lowest median household income after adjusting for prices" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="asc" limit={12} rank />
 
-Mississippi has the second-lowest price level in the country (87.0), but its median income of $56,447 is so low that the adjustment cannot close the gap: in national-average dollars it is $64,882, the lowest of any state. West Virginia ($66,601), Louisiana ($68,884), New Mexico ($69,478) and Arkansas ($69,934) follow.
+Mississippi has the fifth-lowest price level in the country (88.0), but its median income of $56,447 is so low that the adjustment cannot close the gap: in national-average dollars it is $64,144, the lowest of any state. West Virginia ($68,201), New Mexico ($68,439), Louisiana ($69,198) and Kentucky ($70,183) follow.
 
-The surprise is **Florida**. With a price level of 103.4 and a median household income of $74,568, Florida's adjusted figure is $72,116, the eighth-lowest in the country and the lowest of any state on the East Coast. Florida combines above-average prices, driven by a rent level of 122.1, with below-average incomes. Its renters feel this most directly: a year of median rent takes 26.9% of median household income, the highest share of any state.
+The surprise is **Florida**. With a price level of 102.1 and a median household income of $74,568, Florida's adjusted figure is $73,034, the eighth-lowest in the country and the lowest of any state on the East Coast. Florida combines above-average prices, driven by a rent level of 122.0, with below-average incomes. Its renters feel this most directly: a year of median rent takes 26.9% of median household income, the highest share of any state.
 
 ## Expensive but worth it, cheap but not
 
 Plot income against prices and four groups appear.
 
-1. **Expensive and still ahead**: DC, Maryland, Massachusetts, New Jersey ($95,180), New Hampshire ($95,039), Connecticut ($92,453), Washington ($91,721), Colorado ($92,599). Prices are well above average, but incomes are higher still.
-2. **Cheap and ahead**: Iowa ($85,489), North Dakota ($86,131), South Dakota ($84,742), Nebraska ($84,878), Kansas ($82,436). These Plains states combine prices about 10% below average with incomes near the national median.
-3. **Cheap but behind**: Mississippi, West Virginia, Louisiana, Arkansas, Kentucky ($70,650), Alabama ($72,071). Low prices, but lower incomes.
-4. **Expensive and behind**: Florida, and to a smaller degree New York ($79,679) and Nevada ($78,260). New York is worth a closer look: its nominal median income of $85,974 is above the national median, but after its 107.9 price level, it falls just below.
+1. **Expensive and still ahead**: DC, Maryland, Massachusetts, New Hampshire ($94,857), New Jersey ($94,227), Colorado ($92,153), Connecticut ($92,009), Washington ($90,536). Prices are well above average, but incomes are higher still.
+2. **Cheap and ahead**: North Dakota ($83,962), Iowa ($83,771), Nebraska ($82,945), South Dakota ($82,507), Kansas ($81,264). These Plains states combine prices about 8% to 10% below average with incomes near the national median.
+3. **Cheap but behind**: Mississippi, West Virginia, Louisiana, Arkansas, Kentucky ($70,183), Alabama ($71,189). Low prices, but lower incomes.
+4. **Expensive and behind**: Florida, and to a smaller degree New York ($79,020) and Nevada ($77,103). New York is worth a closer look: its nominal median income of $85,974 is above the national median, but after its 108.8 price level, it falls just below.
 
-California sits on the border of groups one and four. Its median income of $99,122 becomes $89,541 after adjustment, still above the national median, but far less impressive than the nominal figure.
+California sits on the border of groups one and four. Its median income of $99,122 becomes $89,058 after adjustment, still above the national median, but far less impressive than the nominal figure.
 
 <PlacePhoto state="utah" caption="Utah combines a near-average price level with a median household income well above the national figure." />
 
@@ -48,11 +48,11 @@ States average together very different places, so the same calculation for metro
 
 <MetroTable caption="Large metros with the highest price-adjusted median income" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="desc" limit={10} rank />
 
-San Jose is in a league of its own. Its median household income of $162,111 is the highest of any large metro, and even after a price level of 110.4 it is worth $146,840 in national-average dollars. San Francisco ($117,670) and Washington, DC ($116,331) follow. Further down the top ten are some less obvious names: Provo, Utah ($102,550), Austin ($102,376), Raleigh ($101,938) and Ogden, Utah ($100,900) all clear $100,000 and sit just behind Seattle ($103,670).
+San Jose is in a league of its own. Its median household income of $162,111 is the highest of any large metro, and even after a price level of 113.1 it is worth $143,334 in national-average dollars. Washington, DC ($117,627) and San Francisco ($116,761) follow. Further down the top ten are some less obvious names: Raleigh ($104,383) and Austin ($103,218) edge out Seattle ($102,929), Denver ($100,534) also clears $100,000, and Provo, Utah ($99,608) comes close.
 
 <MetroTable caption="Large metros with the lowest price-adjusted median income" columns={["income", "all", "adjIncome"]} sortBy="adjIncome" order="asc" limit={10} rank />
 
-McAllen, Texas has the lowest price level of any large metro (85.9), and still the lowest adjusted income ($63,257). Miami is the striking entry. It has the second-highest price level of the 100 largest metros (114.2), behind only San Francisco, but a median household income of $76,527, so its adjusted figure is $67,011, third-lowest on the list. Four other Florida metros, Lakeland, Cape Coral, Deltona and Tampa, appear in the bottom 20.
+McAllen, Texas has the lowest price level of any large metro (85.6), and still the lowest adjusted income ($63,479). Miami is the striking entry. It has the sixth-highest price level of the 100 largest metros (112.3), but a median household income of $76,527, so its adjusted figure is $68,145, fifth-lowest on the list. Three other Florida metros, Lakeland, Tampa and Deltona, appear in the bottom 20.
 
 ## The renter's version of the same question
 
@@ -70,10 +70,10 @@ The ranking is still a useful filter. If two states have similar adjusted income
 
 Suppose you have two offers: $95,000 in Raleigh, North Carolina and $120,000 in Boston.
 
-- Raleigh's metro price level is 98.2. $95,000 ÷ 0.982 = **$96,741** in national-average dollars.
-- Boston's metro price level is 108.3. $120,000 ÷ 1.083 = **$110,803** in national-average dollars.
+- Raleigh's metro price level is 95.9. $95,000 ÷ 0.959 = **$99,062** in national-average dollars.
+- Boston's metro price level is 109.9. $120,000 ÷ 1.099 = **$109,190** in national-average dollars.
 
-On prices alone, the Boston offer is still worth about $14,000 more. Now look at rent separately, because the overall price level understates rent differences. Boston's rent level is 148.4 and Raleigh's is 103.5. If you would pay $1,600 a month in Raleigh, a comparable home in Boston would cost roughly $1,600 × (148.4 ÷ 103.5) = $2,294 a month, or $8,329 a year more. For a renter, that one line item eats more than half of the Boston offer's $14,062 advantage.
+On prices alone, the Boston offer is still worth about $10,000 more. Now look at rent separately, because the overall price level understates rent differences. Boston's rent level is 148.2 and Raleigh's is 103.4. If you would pay $1,600 a month in Raleigh, a comparable home in Boston would cost roughly $1,600 × (148.2 ÷ 103.4) = $2,293 a month, or $8,319 a year more. For a renter, that one line item eats most of the Boston offer's $10,128 advantage.
 
 Then add taxes. North Carolina and Massachusetts both tax income, at different rates, and neither is included in price levels. Use each state revenue department's published rates, not a rule of thumb, before you decide.
 
@@ -90,6 +90,6 @@ Price-adjusted median income is a description of a typical household, not a fore
 
 - If you can work from anywhere at a fixed salary, look for places with **low price levels**, regardless of local incomes. The adjusted-income table is less relevant to you.
 - If you will take a local job, look for places with **high adjusted incomes**, because local pay is what you will earn.
-- If you are deciding whether to leave an expensive state, compare its adjusted income with the destination's. Moving from Massachusetts to Florida lowers prices by about 2.3%, but the typical household's adjusted income falls by about $26,000.
+- If you are deciding whether to leave an expensive state, compare its adjusted income with the destination's. Moving from Massachusetts to Florida lowers prices by about 4.3%, but the typical household's adjusted income falls by about $24,000.
 
 Every state and city page on RentX shows the same adjusted-income figure, along with rent as a share of income. Start from the [states ranking](/states/) or read how the figures are built on the [methodology page](/methodology/).
