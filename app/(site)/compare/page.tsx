@@ -7,13 +7,13 @@ import { getCities } from "@/lib/data";
 import { Suspense } from "react";
 import { getAllLinkedPairs, getFeaturedPairs } from "@/lib/comparePairs";
 import { QuickCompare } from "@/components/QuickCompare";
-import { buildMetadata } from "@/lib/seo";
+import { TITLE_YEAR, buildMetadata } from "@/lib/seo";
 import { CompareWidget } from "@/components/CompareWidget";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Compare the cost of living between two cities",
+  title: `Cost of Living Comparison: Compare 100+ US Cities (${TITLE_YEAR})`,
   description:
-    "Pick any two of the 100 largest US metros and compare price levels, rents, home values and incomes side by side, plus the salary you would need.",
+    "Compare the cost of living between any two of 100+ US cities: prices, rent, income and the salary you would need. Free, from official BEA and Census data.",
   path: "/compare/"
 });
 
@@ -47,8 +47,8 @@ export default function ComparePage() {
         photo={getPhoto("page-compare")}
         size="compact"
         eyebrow="Compare"
-        title="Compare two cities"
-        lead="Every comparison shows BEA price levels for five categories, Census rents, home values and incomes, and the salary you would need in the new city to keep the same buying power."
+        title="Cost of living comparison between US cities"
+        lead="Compare the cost of living between any two of 100+ US cities. Each comparison shows official BEA price levels in five categories, Census rents and household incomes, and the salary you would need in the new city to keep the same buying power."
       />
 
       <CompareWidget cities={cities.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
