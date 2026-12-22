@@ -29,7 +29,7 @@ export default function MethodologyPage() {
             <Breadcrumbs tone="dark" items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
           </div>
         }
-        eyebrow="Last updated: December 1, 2026 · Data rebuilt from source files the same day"
+        eyebrow="Last updated: December 22, 2026 · Data rebuilt from source files the same day"
         title="Methodology"
         lead="Every number on RentX is either published by a US federal statistical agency or calculated from those published figures with a formula shown on this page. We do not survey prices ourselves and we do not estimate missing values."
       />

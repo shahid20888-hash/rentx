@@ -30,9 +30,9 @@ const gaz = raw("census/gaz2024-places.tsv").split(/\r?\n/).slice(1).map((l) => 
 const placeId = (usps, name) => gaz.find((r) => r[0] === usps && (r[2] === `${name} city` || r[2] === `${name} city (balance)` || r[2].startsWith(`${name} city`)))?.[1];
 const stateFips = (usps) => gaz.find((r) => r[0] === usps)?.[1].slice(0, 2);
 
-// BEA RPP, all items, 2024, by GeoFIPS (metro CBSA or state).
+// BEA RPP, all items, 2025, by GeoFIPS (metro CBSA or state).
 const rpp = new Map();
-for (const file of ["bea/MARPP_MSA_2008_2024.csv", "bea/SARPP_STATE_2008_2024.csv"])
+for (const file of ["bea/MARPP_MSA_2008_2025.csv", "bea/SARPP_STATE_2008_2025.csv"])
   for (const line of raw(file).split(/\r?\n/).slice(1)) {
     const cells = line.match(/("[^"]*"|[^,]*)(,|$)/g)?.map((c) => c.replace(/,$/, "").replace(/"/g, "").trim()) ?? [];
     if (cells[4] === "1") rpp.set(cells[0], Number(cells[cells.length - 2] || cells[cells.length - 1]));
@@ -62,7 +62,7 @@ for (const [slug, st, name, cbsa] of cities) {
     ["city median gross rent (B25064)", usd(rent.get(g))],
     ["city median household income (B19013)", usd(income.get(g))],
     ["city median home value (B25077)", usd(home.get(g))],
-    ["metro RPP all items 2024 (BEA MARPP)", rppOf(cbsa)?.toFixed(1)]
+    ["metro RPP all items 2025 (BEA MARPP)", rppOf(cbsa)?.toFixed(1)]
   ] });
 }
 for (const [slug, st] of [["texas", "TX"], ["california", "CA"], ["vermont", "VT"]]) {
@@ -71,7 +71,7 @@ for (const [slug, st] of [["texas", "TX"], ["california", "CA"], ["vermont", "VT
   checks.push({ page: `/state/${slug}/`, items: [
     ["state median gross rent (B25064)", usd(rent.get(g))],
     ["state median household income (B19013)", usd(income.get(g))],
-    ["state RPP all items 2024 (BEA SARPP)", rppOf(f)?.toFixed(1)]
+    ["state RPP all items 2025 (BEA SARPP)", rppOf(f)?.toFixed(1)]
   ] });
 }
 {

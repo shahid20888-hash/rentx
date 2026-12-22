@@ -17,7 +17,7 @@
       "href": "/state/west-virginia/"
      },
      "$872",
-     "54.2",
+     "54.4",
      "29.4%",
      "48.9%"
     ],
@@ -27,7 +27,7 @@
       "href": "/state/south-dakota/"
      },
      "$946",
-     "67.6",
+     "68.1",
      "25.9%",
      "39.8%"
     ],
@@ -47,7 +47,7 @@
       "href": "/state/mississippi/"
      },
      "$954",
-     "56.5",
+     "56.9",
      "30.7%",
      "51.3%"
     ],
@@ -67,7 +67,7 @@
       "href": "/state/kentucky/"
      },
      "$967",
-     "64.3",
+     "64.5",
      "28.1%",
      "45.4%"
     ],
@@ -77,7 +77,7 @@
       "href": "/state/iowa/"
      },
      "$972",
-     "65.3",
+     "65.5",
      "27.4%",
      "43.9%"
     ],
@@ -87,7 +87,7 @@
       "href": "/state/wyoming/"
      },
      "$992",
-     "71.1",
+     "71.3",
      "27.0%",
      "43.1%"
     ],
@@ -97,7 +97,7 @@
       "href": "/state/alabama/"
      },
      "$1,007",
-     "61.8",
+     "61.9",
      "29.5%",
      "48.8%"
     ],
@@ -107,12 +107,12 @@
       "href": "/state/oklahoma/"
      },
      "$1,014",
-     "62.8",
+     "62.7",
      "28.4%",
      "46.3%"
     ]
    ],
-   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2024, rents index."
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2025, rents index."
   },
   "rent-states-priciest": {
    "caption": "The 10 states with the highest median rent",
@@ -130,7 +130,7 @@
       "href": "/state/california/"
      },
      "$2,036",
-     "154.3",
+     "153.8",
      "32.8%",
      "55.3%"
     ],
@@ -140,7 +140,7 @@
       "href": "/state/hawaii/"
      },
      "$1,971",
-     "125.3",
+     "125.0",
      "33.2%",
      "56.7%"
     ],
@@ -150,7 +150,7 @@
       "href": "/state/district-of-columbia/"
      },
      "$1,954",
-     "155.0",
+     "155.7",
      "28.6%",
      "46.6%"
     ],
@@ -160,7 +160,7 @@
       "href": "/state/massachusetts/"
      },
      "$1,762",
-     "128.1",
+     "128.0",
      "30.9%",
      "51.8%"
     ],
@@ -180,7 +180,7 @@
       "href": "/state/washington/"
      },
      "$1,760",
-     "126.0",
+     "125.5",
      "30.0%",
      "49.9%"
     ],
@@ -200,7 +200,7 @@
       "href": "/state/maryland/"
      },
      "$1,705",
-     "121.1",
+     "120.8",
      "30.8%",
      "51.5%"
     ],
@@ -210,7 +210,7 @@
       "href": "/state/florida/"
      },
      "$1,669",
-     "122.1",
+     "122.0",
      "35.2%",
      "60.1%"
     ],
@@ -220,12 +220,12 @@
       "href": "/state/new-york/"
      },
      "$1,621",
-     "122.2",
+     "121.8",
      "31.2%",
      "52.1%"
     ]
    ],
-   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2024, rents index."
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2025, rents index."
   },
   "rent-states-all": {
    "caption": "Median rent in every state, cheapest first",
@@ -243,7 +243,7 @@
       "href": "/state/west-virginia/"
      },
      "$872",
-     "54.2",
+     "54.4",
      "29.4%",
      "48.9%"
     ],
@@ -253,7 +253,7 @@
       "href": "/state/south-dakota/"
      },
      "$946",
-     "67.6",
+     "68.1",
      "25.9%",
      "39.8%"
     ],
@@ -273,7 +273,7 @@
       "href": "/state/mississippi/"
      },
      "$954",
-     "56.5",
+     "56.9",
      "30.7%",
      "51.3%"
     ],
@@ -293,7 +293,7 @@
       "href": "/state/kentucky/"
      },
      "$967",
-     "64.3",
+     "64.5",
      "28.1%",
      "45.4%"
     ],
@@ -303,7 +303,7 @@
       "href": "/state/iowa/"
      },
      "$972",
-     "65.3",
+     "65.5",
      "27.4%",
      "43.9%"
     ],
@@ -313,7 +313,7 @@
       "href": "/state/wyoming/"
      },
      "$992",
-     "71.1",
+     "71.3",
      "27.0%",
      "43.1%"
     ],
@@ -323,7 +323,7 @@
       "href": "/state/alabama/"
      },
      "$1,007",
-     "61.8",
+     "61.9",
      "29.5%",
      "48.8%"
     ],
@@ -333,7 +333,7 @@
       "href": "/state/oklahoma/"
      },
      "$1,014",
-     "62.8",
+     "62.7",
      "28.4%",
      "46.3%"
     ],
@@ -343,7 +343,7 @@
       "href": "/state/missouri/"
      },
      "$1,033",
-     "69.9",
+     "69.8",
      "28.1%",
      "45.6%"
     ],
@@ -353,7 +353,7 @@
       "href": "/state/ohio/"
      },
      "$1,034",
-     "73.0",
+     "73.1",
      "28.3%",
      "45.9%"
     ],
@@ -363,7 +363,7 @@
       "href": "/state/kansas/"
      },
      "$1,060",
-     "71.2",
+     "71.3",
      "27.1%",
      "43.5%"
     ],
@@ -373,7 +373,7 @@
       "href": "/state/indiana/"
      },
      "$1,062",
-     "73.9",
+     "74.2",
      "29.1%",
      "48.1%"
     ],
@@ -383,7 +383,7 @@
       "href": "/state/louisiana/"
      },
      "$1,064",
-     "63.1",
+     "63.3",
      "32.8%",
      "54.8%"
     ],
@@ -393,7 +393,7 @@
       "href": "/state/new-mexico/"
      },
      "$1,067",
-     "73.6",
+     "73.9",
      "30.1%",
      "50.2%"
     ],
@@ -403,7 +403,7 @@
       "href": "/state/nebraska/"
      },
      "$1,072",
-     "75.2",
+     "75.6",
      "27.9%",
      "45.1%"
     ],
@@ -413,7 +413,7 @@
       "href": "/state/montana/"
      },
      "$1,081",
-     "84.6",
+     "85.1",
      "27.8%",
      "44.8%"
     ],
@@ -423,7 +423,7 @@
       "href": "/state/wisconsin/"
      },
      "$1,087",
-     "79.3",
+     "79.4",
      "27.2%",
      "43.7%"
     ],
@@ -443,7 +443,7 @@
       "href": "/state/maine/"
      },
      "$1,139",
-     "78.9",
+     "78.5",
      "29.4%",
      "48.4%"
     ],
@@ -453,7 +453,7 @@
       "href": "/state/south-carolina/"
      },
      "$1,180",
-     "80.5",
+     "80.9",
      "31.1%",
      "52.1%"
     ],
@@ -473,7 +473,7 @@
       "href": "/state/pennsylvania/"
      },
      "$1,209",
-     "85.1",
+     "85.2",
      "29.2%",
      "48.2%"
     ],
@@ -483,7 +483,7 @@
       "href": "/state/north-carolina/"
      },
      "$1,228",
-     "81.4",
+     "81.5",
      "29.5%",
      "48.9%"
     ],
@@ -493,7 +493,7 @@
       "href": "/state/vermont/"
      },
      "$1,234",
-     "86.5",
+     "87.1",
      "29.4%",
      "48.4%"
     ],
@@ -503,7 +503,7 @@
       "href": "/state/idaho/"
      },
      "$1,238",
-     "90.0",
+     "90.4",
      "28.7%",
      "46.9%"
     ],
@@ -523,7 +523,7 @@
       "href": "/state/minnesota/"
      },
      "$1,280",
-     "91.3",
+     "91.8",
      "29.2%",
      "48.1%"
     ],
@@ -533,7 +533,7 @@
       "href": "/state/rhode-island/"
      },
      "$1,342",
-     "105.6",
+     "104.8",
      "29.2%",
      "48.0%"
     ],
@@ -543,7 +543,7 @@
       "href": "/state/georgia/"
      },
      "$1,393",
-     "88.7",
+     "88.9",
      "31.3%",
      "52.4%"
     ],
@@ -553,7 +553,7 @@
       "href": "/state/delaware/"
      },
      "$1,401",
-     "102.0",
+     "101.9",
      "29.9%",
      "49.6%"
     ],
@@ -563,7 +563,7 @@
       "href": "/state/texas/"
      },
      "$1,403",
-     "96.5",
+     "96.8",
      "30.9%",
      "51.7%"
     ],
@@ -573,7 +573,7 @@
       "href": "/state/alaska/"
      },
      "$1,419",
-     "93.8",
+     "94.3",
      "27.7%",
      "44.6%"
     ],
@@ -583,7 +583,7 @@
       "href": "/state/connecticut/"
      },
      "$1,488",
-     "117.0",
+     "117.5",
      "31.4%",
      "52.6%"
     ],
@@ -593,7 +593,7 @@
       "href": "/state/new-hampshire/"
      },
      "$1,491",
-     "114.9",
+     "115.0",
      "29.4%",
      "48.2%"
     ],
@@ -613,7 +613,7 @@
       "href": "/state/oregon/"
      },
      "$1,525",
-     "108.6",
+     "108.7",
      "31.3%",
      "52.5%"
     ],
@@ -623,7 +623,7 @@
       "href": "/state/arizona/"
      },
      "$1,543",
-     "106.8",
+     "106.7",
      "30.8%",
      "51.4%"
     ],
@@ -633,7 +633,7 @@
       "href": "/state/virginia/"
      },
      "$1,579",
-     "106.8",
+     "106.6",
      "29.4%",
      "48.5%"
     ],
@@ -643,7 +643,7 @@
       "href": "/state/nevada/"
      },
      "$1,597",
-     "114.1",
+     "114.2",
      "33.1%",
      "55.9%"
     ],
@@ -653,7 +653,7 @@
       "href": "/state/new-york/"
      },
      "$1,621",
-     "122.2",
+     "121.8",
      "31.2%",
      "52.1%"
     ],
@@ -663,7 +663,7 @@
       "href": "/state/florida/"
      },
      "$1,669",
-     "122.1",
+     "122.0",
      "35.2%",
      "60.1%"
     ],
@@ -673,7 +673,7 @@
       "href": "/state/maryland/"
      },
      "$1,705",
-     "121.1",
+     "120.8",
      "30.8%",
      "51.5%"
     ],
@@ -693,7 +693,7 @@
       "href": "/state/washington/"
      },
      "$1,760",
-     "126.0",
+     "125.5",
      "30.0%",
      "49.9%"
     ],
@@ -713,7 +713,7 @@
       "href": "/state/massachusetts/"
      },
      "$1,762",
-     "128.1",
+     "128.0",
      "30.9%",
      "51.8%"
     ],
@@ -723,7 +723,7 @@
       "href": "/state/district-of-columbia/"
      },
      "$1,954",
-     "155.0",
+     "155.7",
      "28.6%",
      "46.6%"
     ],
@@ -733,7 +733,7 @@
       "href": "/state/hawaii/"
      },
      "$1,971",
-     "125.3",
+     "125.0",
      "33.2%",
      "56.7%"
     ],
@@ -743,12 +743,12 @@
       "href": "/state/california/"
      },
      "$2,036",
-     "154.3",
+     "153.8",
      "32.8%",
      "55.3%"
     ]
    ],
-   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2024, rents index."
+   "source": "Census Bureau, American Community Survey 5-year estimates, 2020–2024, tables B25064 (median gross rent), B25071 (median gross rent as a percentage of household income) and B25070 (rent burden); Bureau of Economic Analysis, Regional Price Parities 2025, rents index."
   },
   "rent-states-lowest-share": {
    "caption": "Where rent takes the smallest share of renters' income",
@@ -3793,23 +3793,23 @@
     "share": 30.6,
     "burdened": 51.1
    },
-   "rppYear": 2024,
+   "rppYear": 2025,
    "all": {
     "alabama": {
      "rent": 1007,
-     "housing": 61.8,
+     "housing": 61.9,
      "share": 29.5,
      "income": 63999
     },
     "alaska": {
      "rent": 1419,
-     "housing": 93.8,
+     "housing": 94.3,
      "share": 27.7,
      "income": 92788
     },
     "arizona": {
      "rent": 1543,
-     "housing": 106.8,
+     "housing": 106.7,
      "share": 30.8,
      "income": 79964
     },
@@ -3821,7 +3821,7 @@
     },
     "california": {
      "rent": 2036,
-     "housing": 154.3,
+     "housing": 153.8,
      "share": 32.8,
      "income": 99122
     },
@@ -3833,43 +3833,43 @@
     },
     "connecticut": {
      "rent": 1488,
-     "housing": 117,
+     "housing": 117.5,
      "share": 31.4,
      "income": 95781
     },
     "delaware": {
      "rent": 1401,
-     "housing": 102,
+     "housing": 101.9,
      "share": 29.9,
      "income": 84954
     },
     "district-of-columbia": {
      "rent": 1954,
-     "housing": 155,
+     "housing": 155.7,
      "share": 28.6,
      "income": 109870
     },
     "florida": {
      "rent": 1669,
-     "housing": 122.1,
+     "housing": 122,
      "share": 35.2,
      "income": 74568
     },
     "georgia": {
      "rent": 1393,
-     "housing": 88.7,
+     "housing": 88.9,
      "share": 31.3,
      "income": 77353
     },
     "hawaii": {
      "rent": 1971,
-     "housing": 125.3,
+     "housing": 125,
      "share": 33.2,
      "income": 100389
     },
     "idaho": {
      "rent": 1238,
-     "housing": 90,
+     "housing": 90.4,
      "share": 28.7,
      "income": 77800
     },
@@ -3881,49 +3881,49 @@
     },
     "indiana": {
      "rent": 1062,
-     "housing": 73.9,
+     "housing": 74.2,
      "share": 29.1,
      "income": 71957
     },
     "iowa": {
      "rent": 972,
-     "housing": 65.3,
+     "housing": 65.5,
      "share": 27.4,
      "income": 75059
     },
     "kansas": {
      "rent": 1060,
-     "housing": 71.2,
+     "housing": 71.3,
      "share": 27.1,
      "income": 74275
     },
     "kentucky": {
      "rent": 967,
-     "housing": 64.3,
+     "housing": 64.5,
      "share": 28.1,
      "income": 63726
     },
     "louisiana": {
      "rent": 1064,
-     "housing": 63.1,
+     "housing": 63.3,
      "share": 32.8,
      "income": 60756
     },
     "maine": {
      "rent": 1139,
-     "housing": 78.9,
+     "housing": 78.5,
      "share": 29.4,
      "income": 74733
     },
     "maryland": {
      "rent": 1705,
-     "housing": 121.1,
+     "housing": 120.8,
      "share": 30.8,
      "income": 103678
     },
     "massachusetts": {
      "rent": 1762,
-     "housing": 128.1,
+     "housing": 128,
      "share": 30.9,
      "income": 103960
     },
@@ -3935,43 +3935,43 @@
     },
     "minnesota": {
      "rent": 1280,
-     "housing": 91.3,
+     "housing": 91.8,
      "share": 29.2,
      "income": 89062
     },
     "mississippi": {
      "rent": 954,
-     "housing": 56.5,
+     "housing": 56.9,
      "share": 30.7,
      "income": 56447
     },
     "missouri": {
      "rent": 1033,
-     "housing": 69.9,
+     "housing": 69.8,
      "share": 28.1,
      "income": 70702
     },
     "montana": {
      "rent": 1081,
-     "housing": 84.6,
+     "housing": 85.1,
      "share": 27.8,
      "income": 72509
     },
     "nebraska": {
      "rent": 1072,
-     "housing": 75.2,
+     "housing": 75.6,
      "share": 27.9,
      "income": 76475
     },
     "nevada": {
      "rent": 1597,
-     "housing": 114.1,
+     "housing": 114.2,
      "share": 33.1,
      "income": 78260
     },
     "new-hampshire": {
      "rent": 1491,
-     "housing": 114.9,
+     "housing": 115,
      "share": 29.4,
      "income": 99031
     },
@@ -3983,19 +3983,19 @@
     },
     "new-mexico": {
      "rent": 1067,
-     "housing": 73.6,
+     "housing": 73.9,
      "share": 30.1,
      "income": 64059
     },
     "new-york": {
      "rent": 1621,
-     "housing": 122.2,
+     "housing": 121.8,
      "share": 31.2,
      "income": 85974
     },
     "north-carolina": {
      "rent": 1228,
-     "housing": 81.4,
+     "housing": 81.5,
      "share": 29.5,
      "income": 72388
     },
@@ -4007,43 +4007,43 @@
     },
     "ohio": {
      "rent": 1034,
-     "housing": 73,
+     "housing": 73.1,
      "share": 28.3,
      "income": 71389
     },
     "oklahoma": {
      "rent": 1014,
-     "housing": 62.8,
+     "housing": 62.7,
      "share": 28.4,
      "income": 65039
     },
     "oregon": {
      "rent": 1525,
-     "housing": 108.6,
+     "housing": 108.7,
      "share": 31.3,
      "income": 83011
     },
     "pennsylvania": {
      "rent": 1209,
-     "housing": 85.1,
+     "housing": 85.2,
      "share": 29.2,
      "income": 77971
     },
     "rhode-island": {
      "rent": 1342,
-     "housing": 105.6,
+     "housing": 104.8,
      "share": 29.2,
      "income": 87796
     },
     "south-carolina": {
      "rent": 1180,
-     "housing": 80.5,
+     "housing": 80.9,
      "share": 31.1,
      "income": 69324
     },
     "south-dakota": {
      "rent": 946,
-     "housing": 67.6,
+     "housing": 68.1,
      "share": 25.9,
      "income": 75081
     },
@@ -4055,7 +4055,7 @@
     },
     "texas": {
      "rent": 1403,
-     "housing": 96.5,
+     "housing": 96.8,
      "share": 30.9,
      "income": 78476
     },
@@ -4067,37 +4067,37 @@
     },
     "vermont": {
      "rent": 1234,
-     "housing": 86.5,
+     "housing": 87.1,
      "share": 29.4,
      "income": 81203
     },
     "virginia": {
      "rent": 1579,
-     "housing": 106.8,
+     "housing": 106.6,
      "share": 29.4,
      "income": 93170
     },
     "washington": {
      "rent": 1760,
-     "housing": 126,
+     "housing": 125.5,
      "share": 30,
      "income": 98141
     },
     "west-virginia": {
      "rent": 872,
-     "housing": 54.2,
+     "housing": 54.4,
      "share": 29.4,
      "income": 59608
     },
     "wisconsin": {
      "rent": 1087,
-     "housing": 79.3,
+     "housing": 79.4,
      "share": 27.2,
      "income": 77485
     },
     "wyoming": {
      "rent": 992,
-     "housing": 71.1,
+     "housing": 71.3,
      "share": 27,
      "income": 76176
     }

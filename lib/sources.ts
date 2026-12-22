@@ -20,8 +20,8 @@ export const SOURCES = {
   bea: {
     key: "bea",
     name: "U.S. Bureau of Economic Analysis, Regional Price Parities by State and Metro Area (tables SARPP and MARPP)",
-    short: "BEA Regional Price Parities 2024",
-    period: "2024 (files last updated February 19, 2026)",
+    short: "BEA Regional Price Parities 2025",
+    period: "2025 (released December 10, 2026)",
     url: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
     usedFor: "Overall price level and the goods, housing (rents), utilities and other-services price levels, US = 100."
   },

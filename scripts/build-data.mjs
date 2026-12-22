@@ -4,8 +4,8 @@
  *   node scripts/build-data.mjs
  *
  * Inputs (see data/README.md for where each file comes from):
- *   data/raw/bea/SARPP_STATE_2008_2024.csv     BEA Regional Price Parities, states
- *   data/raw/bea/MARPP_MSA_2008_2024.csv       BEA Regional Price Parities, metro areas
+ *   data/raw/bea/SARPP_STATE_2008_2025.csv     BEA Regional Price Parities, states
+ *   data/raw/bea/MARPP_MSA_2008_2025.csv       BEA Regional Price Parities, metro areas
  *   data/raw/acs/acsdt5y2024-b25064.psv        ACS 5-year 2020-2024, median gross rent
  *   data/raw/acs/acsdt5y2024-b25077.psv        ACS 5-year 2020-2024, median home value
  *   data/raw/acs/acsdt5y2024-b19013.psv        ACS 5-year 2020-2024, median household income
@@ -22,8 +22,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const raw = (...p) => path.join(ROOT, "data", "raw", ...p);
 
 const TOP_METROS = 100;
-const RPP_YEARS = Array.from({ length: 2024 - 2008 + 1 }, (_, i) => 2008 + i);
-const LATEST = 2024;
+const LATEST = 2025; // newest year in the BEA files above
+const RPP_YEARS = Array.from({ length: LATEST - 2008 + 1 }, (_, i) => 2008 + i);
 
 const STATE_CODES = {
   "01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC",
@@ -251,8 +251,8 @@ const metroPop = fs
   .sort((a, b) => b.population - a.population)
   .map((m, i) => ({ ...m, popRank: i + 1 }));
 
-const stateRpp = readRpp("SARPP_STATE_2008_2024.csv");
-const metroRpp = readRpp("MARPP_MSA_2008_2024.csv");
+const stateRpp = readRpp("SARPP_STATE_2008_2025.csv");
+const metroRpp = readRpp("MARPP_MSA_2008_2025.csv");
 
 function firstCity(metroName) {
   const [citiesPart, statesPart] = metroName.split(", ");

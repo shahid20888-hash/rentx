@@ -87,7 +87,7 @@ export function QuickCompare({ prebuilt }: { prebuilt: string[] }) {
         </table>
       </div>
       <p className="mt-4 text-sm text-muted">
-        Price levels: BEA Regional Price Parities 2024 (metro, US = 100). Rent and income: Census ACS 2020–2024 (city).
+        Price levels: BEA Regional Price Parities 2025 (metro, US = 100). Rent and income: Census ACS 2020–2024 (city).
       </p>
       <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
         {prebuilt.includes(pair) && (

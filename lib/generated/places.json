@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01",
- "latestRppYear": 2024,
+ "generatedAt": "2026-12-22",
+ "latestRppYear": 2025,
  "acsPeriod": "2020-2024",
  "us": {
   "acs": {
@@ -22,11 +22,11 @@
    "code": "AL",
    "slug": "alabama",
    "rpp": {
-    "all": 88.8,
-    "goods": 96.4,
-    "housing": 61.8,
-    "utilities": 84.6,
-    "otherServices": 96.7
+    "all": 89.9,
+    "goods": 96,
+    "housing": 61.9,
+    "utilities": 89.7,
+    "otherServices": 99.2
    },
    "rppHistory": {
     "2008": {
@@ -82,11 +82,11 @@
      "housing": 59.6
     },
     "2021": {
-     "all": 88.1,
+     "all": 88.3,
      "housing": 60.6
     },
     "2022": {
-     "all": 88,
+     "all": 88.1,
      "housing": 57.5
     },
     "2023": {
@@ -94,8 +94,12 @@
      "housing": 61.6
     },
     "2024": {
-     "all": 88.8,
+     "all": 89.4,
      "housing": 61.8
+    },
+    "2025": {
+     "all": 89.9,
+     "housing": 61.9
     }
    },
    "acs": {
@@ -116,11 +120,11 @@
    "code": "AK",
    "slug": "alaska",
    "rpp": {
-    "all": 102.4,
-    "goods": 106.3,
-    "housing": 93.8,
-    "utilities": 119,
-    "otherServices": 102.2
+    "all": 104,
+    "goods": 111.9,
+    "housing": 94.3,
+    "utilities": 114.6,
+    "otherServices": 102.7
    },
    "rppHistory": {
     "2008": {
@@ -184,12 +188,16 @@
      "housing": 96.6
     },
     "2023": {
-     "all": 103.3,
+     "all": 103.2,
      "housing": 96.7
     },
     "2024": {
-     "all": 102.4,
-     "housing": 93.8
+     "all": 102.2,
+     "housing": 93.7
+    },
+    "2025": {
+     "all": 104,
+     "housing": 94.3
     }
    },
    "acs": {
@@ -210,11 +218,11 @@
    "code": "AZ",
    "slug": "arizona",
    "rpp": {
-    "all": 100.7,
-    "goods": 95.4,
-    "housing": 106.8,
-    "utilities": 92.3,
-    "otherServices": 102.8
+    "all": 101.3,
+    "goods": 95.7,
+    "housing": 106.7,
+    "utilities": 88.5,
+    "otherServices": 104.3
    },
    "rppHistory": {
     "2008": {
@@ -270,20 +278,24 @@
      "housing": 97.9
     },
     "2021": {
-     "all": 96.6,
+     "all": 96.7,
      "housing": 102.3
     },
     "2022": {
-     "all": 100,
+     "all": 100.1,
      "housing": 106.2
     },
     "2023": {
-     "all": 100.7,
+     "all": 101,
      "housing": 108.6
     },
     "2024": {
-     "all": 100.7,
+     "all": 100.5,
      "housing": 106.8
+    },
+    "2025": {
+     "all": 101.3,
+     "housing": 106.7
     }
    },
    "acs": {
@@ -304,11 +316,11 @@
    "code": "AR",
    "slug": "arkansas",
    "rpp": {
-    "all": 86.9,
-    "goods": 93.6,
+    "all": 86.1,
+    "goods": 91.8,
     "housing": 58.2,
-    "utilities": 74.7,
-    "otherServices": 95.3
+    "utilities": 78.3,
+    "otherServices": 94.7
    },
    "rppHistory": {
     "2008": {
@@ -364,19 +376,23 @@
      "housing": 56.9
     },
     "2021": {
-     "all": 88.9,
+     "all": 88.7,
      "housing": 59.4
     },
     "2022": {
-     "all": 86.9,
+     "all": 87,
      "housing": 55.7
     },
     "2023": {
-     "all": 86.8,
+     "all": 86.9,
      "housing": 56.7
     },
     "2024": {
-     "all": 86.9,
+     "all": 86.8,
+     "housing": 58.2
+    },
+    "2025": {
+     "all": 86.1,
      "housing": 58.2
     }
    },
@@ -398,11 +414,11 @@
    "code": "CA",
    "slug": "california",
    "rpp": {
-    "all": 110.7,
-    "goods": 106.1,
-    "housing": 154.3,
-    "utilities": 158.9,
-    "otherServices": 102.6
+    "all": 111.3,
+    "goods": 104.6,
+    "housing": 153.8,
+    "utilities": 158.6,
+    "otherServices": 104.4
    },
    "rppHistory": {
     "2008": {
@@ -458,11 +474,11 @@
      "housing": 166.3
     },
     "2021": {
-     "all": 111.9,
+     "all": 112.1,
      "housing": 165
     },
     "2022": {
-     "all": 112.6,
+     "all": 112.4,
      "housing": 160.1
     },
     "2023": {
@@ -470,8 +486,12 @@
      "housing": 157.8
     },
     "2024": {
-     "all": 110.7,
-     "housing": 154.3
+     "all": 110.9,
+     "housing": 154.4
+    },
+    "2025": {
+     "all": 111.3,
+     "housing": 153.8
     }
    },
    "acs": {
@@ -492,11 +512,11 @@
    "code": "CO",
    "slug": "colorado",
    "rpp": {
-    "all": 103.1,
-    "goods": 98.7,
+    "all": 103.6,
+    "goods": 100.8,
     "housing": 127.4,
-    "utilities": 85,
-    "otherServices": 99.6
+    "utilities": 80.5,
+    "otherServices": 99.4
    },
    "rppHistory": {
     "2008": {
@@ -556,15 +576,19 @@
      "housing": 129.4
     },
     "2022": {
-     "all": 102.3,
+     "all": 102.6,
      "housing": 129.5
     },
     "2023": {
-     "all": 101.9,
+     "all": 102,
      "housing": 130.5
     },
     "2024": {
-     "all": 103.1,
+     "all": 102.9,
+     "housing": 127.5
+    },
+    "2025": {
+     "all": 103.6,
      "housing": 127.4
     }
    },
@@ -586,11 +610,11 @@
    "code": "CT",
    "slug": "connecticut",
    "rpp": {
-    "all": 103.6,
-    "goods": 97.3,
-    "housing": 117,
-    "utilities": 146.5,
-    "otherServices": 102.7
+    "all": 104.1,
+    "goods": 100.4,
+    "housing": 117.5,
+    "utilities": 141.1,
+    "otherServices": 101.4
    },
    "rppHistory": {
     "2008": {
@@ -646,20 +670,24 @@
      "housing": 123.2
     },
     "2021": {
-     "all": 102.9,
+     "all": 102.5,
      "housing": 120.9
     },
     "2022": {
-     "all": 106.4,
+     "all": 106.2,
      "housing": 119.8
     },
     "2023": {
-     "all": 104.2,
+     "all": 104,
      "housing": 116.6
     },
     "2024": {
-     "all": 103.6,
-     "housing": 117
+     "all": 104,
+     "housing": 117.3
+    },
+    "2025": {
+     "all": 104.1,
+     "housing": 117.5
     }
    },
    "acs": {
@@ -680,11 +708,11 @@
    "code": "DE",
    "slug": "delaware",
    "rpp": {
-    "all": 99.8,
-    "goods": 96.2,
-    "housing": 102,
-    "utilities": 103.8,
-    "otherServices": 101.2
+    "all": 98.3,
+    "goods": 96.6,
+    "housing": 101.9,
+    "utilities": 102.9,
+    "otherServices": 97.9
    },
    "rppHistory": {
     "2008": {
@@ -740,20 +768,24 @@
      "housing": 91.9
     },
     "2021": {
-     "all": 97.4,
+     "all": 97.2,
      "housing": 97
     },
     "2022": {
-     "all": 98,
+     "all": 97.7,
      "housing": 99.1
     },
     "2023": {
-     "all": 98.8,
+     "all": 99.1,
      "housing": 98.9
     },
     "2024": {
-     "all": 99.8,
+     "all": 99.5,
      "housing": 102
+    },
+    "2025": {
+     "all": 98.3,
+     "housing": 101.9
     }
    },
    "acs": {
@@ -774,11 +806,11 @@
    "code": "DC",
    "slug": "district-of-columbia",
    "rpp": {
-    "all": 109.9,
-    "goods": 106.5,
-    "housing": 155,
-    "utilities": 112.8,
-    "otherServices": 103
+    "all": 108.6,
+    "goods": 106.9,
+    "housing": 155.7,
+    "utilities": 131.3,
+    "otherServices": 100.6
    },
    "rppHistory": {
     "2008": {
@@ -838,7 +870,7 @@
      "housing": 175.5
     },
     "2022": {
-     "all": 112.6,
+     "all": 112.3,
      "housing": 176.8
     },
     "2023": {
@@ -846,8 +878,12 @@
      "housing": 168.1
     },
     "2024": {
-     "all": 109.9,
-     "housing": 155
+     "all": 109.7,
+     "housing": 155.7
+    },
+    "2025": {
+     "all": 108.6,
+     "housing": 155.7
     }
    },
    "acs": {
@@ -868,11 +904,11 @@
    "code": "FL",
    "slug": "florida",
    "rpp": {
-    "all": 103.4,
-    "goods": 98.1,
-    "housing": 122.1,
-    "utilities": 90.1,
-    "otherServices": 101.3
+    "all": 102.1,
+    "goods": 97.7,
+    "housing": 122,
+    "utilities": 89.9,
+    "otherServices": 98.8
    },
    "rppHistory": {
     "2008": {
@@ -928,20 +964,24 @@
      "housing": 113.6
     },
     "2021": {
-     "all": 101.4,
+     "all": 101.3,
      "housing": 112.9
     },
     "2022": {
-     "all": 102.3,
+     "all": 102.2,
      "housing": 116.3
     },
     "2023": {
-     "all": 103.6,
+     "all": 103.8,
      "housing": 123.2
     },
     "2024": {
      "all": 103.4,
      "housing": 122.1
+    },
+    "2025": {
+     "all": 102.1,
+     "housing": 122
     }
    },
    "acs": {
@@ -962,11 +1002,11 @@
    "code": "GA",
    "slug": "georgia",
    "rpp": {
-    "all": 96.3,
-    "goods": 98.9,
-    "housing": 88.7,
-    "utilities": 92.8,
-    "otherServices": 97.3
+    "all": 95.4,
+    "goods": 96.5,
+    "housing": 88.9,
+    "utilities": 91,
+    "otherServices": 97.4
    },
    "rppHistory": {
     "2008": {
@@ -1026,16 +1066,20 @@
      "housing": 85.4
     },
     "2022": {
-     "all": 95.7,
+     "all": 95.6,
      "housing": 87.6
     },
     "2023": {
-     "all": 96.5,
+     "all": 96.6,
      "housing": 88.3
     },
     "2024": {
-     "all": 96.3,
+     "all": 96.2,
      "housing": 88.7
+    },
+    "2025": {
+     "all": 95.4,
+     "housing": 88.9
     }
    },
    "acs": {
@@ -1056,11 +1100,11 @@
    "code": "HI",
    "slug": "hawaii",
    "rpp": {
-    "all": 110,
-    "goods": 111.6,
-    "housing": 125.3,
-    "utilities": 190.2,
-    "otherServices": 102.9
+    "all": 109.8,
+    "goods": 113.7,
+    "housing": 125,
+    "utilities": 170.6,
+    "otherServices": 102.4
    },
    "rppHistory": {
     "2008": {
@@ -1116,20 +1160,24 @@
      "housing": 136.4
     },
     "2021": {
-     "all": 112.6,
+     "all": 112.5,
      "housing": 140.3
     },
     "2022": {
-     "all": 111.1,
+     "all": 111,
      "housing": 132.3
     },
     "2023": {
-     "all": 109.7,
+     "all": 109.4,
      "housing": 128.7
     },
     "2024": {
-     "all": 110,
-     "housing": 125.3
+     "all": 109.7,
+     "housing": 125.4
+    },
+    "2025": {
+     "all": 109.8,
+     "housing": 125
     }
    },
    "acs": {
@@ -1150,11 +1198,11 @@
    "code": "ID",
    "slug": "idaho",
    "rpp": {
-    "all": 95.5,
-    "goods": 96.3,
-    "housing": 90,
-    "utilities": 70.4,
-    "otherServices": 99
+    "all": 97.4,
+    "goods": 99.4,
+    "housing": 90.4,
+    "utilities": 66.1,
+    "otherServices": 101.6
    },
    "rppHistory": {
     "2008": {
@@ -1210,20 +1258,24 @@
      "housing": 76.3
     },
     "2021": {
-     "all": 91.6,
+     "all": 91.8,
      "housing": 84.2
     },
     "2022": {
-     "all": 91.8,
+     "all": 92.2,
      "housing": 87.7
     },
     "2023": {
-     "all": 92.2,
+     "all": 92.5,
      "housing": 86.9
     },
     "2024": {
      "all": 95.5,
-     "housing": 90
+     "housing": 90.1
+    },
+    "2025": {
+     "all": 97.4,
+     "housing": 90.4
     }
    },
    "acs": {
@@ -1244,11 +1296,11 @@
    "code": "IL",
    "slug": "illinois",
    "rpp": {
-    "all": 100,
-    "goods": 103.8,
+    "all": 99.7,
+    "goods": 104.7,
     "housing": 93.9,
-    "utilities": 85,
-    "otherServices": 100.2
+    "utilities": 84.2,
+    "otherServices": 99.5
    },
    "rppHistory": {
     "2008": {
@@ -1304,19 +1356,23 @@
      "housing": 97.6
     },
     "2021": {
-     "all": 101.3,
+     "all": 101.1,
      "housing": 96.2
     },
     "2022": {
-     "all": 101.2,
+     "all": 100.9,
      "housing": 94.1
     },
     "2023": {
-     "all": 98.8,
+     "all": 98.6,
      "housing": 92.4
     },
     "2024": {
-     "all": 100,
+     "all": 99.8,
+     "housing": 94
+    },
+    "2025": {
+     "all": 99.7,
      "housing": 93.9
     }
    },
@@ -1338,11 +1394,11 @@
    "code": "IN",
    "slug": "indiana",
    "rpp": {
-    "all": 93.3,
-    "goods": 95.5,
-    "housing": 73.9,
-    "utilities": 85.5,
-    "otherServices": 99.1
+    "all": 92.5,
+    "goods": 96.2,
+    "housing": 74.2,
+    "utilities": 85.8,
+    "otherServices": 96.9
    },
    "rppHistory": {
     "2008": {
@@ -1398,7 +1454,7 @@
      "housing": 71
     },
     "2021": {
-     "all": 92.6,
+     "all": 92.5,
      "housing": 71.4
     },
     "2022": {
@@ -1406,12 +1462,16 @@
      "housing": 70.7
     },
     "2023": {
-     "all": 92.1,
+     "all": 92,
      "housing": 71.3
     },
     "2024": {
-     "all": 93.3,
+     "all": 93.1,
      "housing": 73.9
+    },
+    "2025": {
+     "all": 92.5,
+     "housing": 74.2
     }
    },
    "acs": {
@@ -1432,11 +1492,11 @@
    "code": "IA",
    "slug": "iowa",
    "rpp": {
-    "all": 87.8,
-    "goods": 93.7,
-    "housing": 65.3,
-    "utilities": 83.3,
-    "otherServices": 92.9
+    "all": 89.6,
+    "goods": 93.3,
+    "housing": 65.5,
+    "utilities": 81.2,
+    "otherServices": 96.9
    },
    "rppHistory": {
     "2008": {
@@ -1492,20 +1552,24 @@
      "housing": 67.2
     },
     "2021": {
-     "all": 89.8,
+     "all": 90.1,
      "housing": 66.2
     },
     "2022": {
-     "all": 88.4,
+     "all": 88.7,
      "housing": 67.1
     },
     "2023": {
-     "all": 88.8,
+     "all": 88.7,
      "housing": 66
     },
     "2024": {
-     "all": 87.8,
-     "housing": 65.3
+     "all": 87.9,
+     "housing": 65.4
+    },
+    "2025": {
+     "all": 89.6,
+     "housing": 65.5
     }
    },
    "acs": {
@@ -1526,11 +1590,11 @@
    "code": "KS",
    "slug": "kansas",
    "rpp": {
-    "all": 90.1,
-    "goods": 94,
-    "housing": 71.2,
-    "utilities": 88.4,
-    "otherServices": 93.8
+    "all": 91.4,
+    "goods": 93.6,
+    "housing": 71.3,
+    "utilities": 89.2,
+    "otherServices": 97.4
    },
    "rppHistory": {
     "2008": {
@@ -1586,11 +1650,11 @@
      "housing": 72.2
     },
     "2021": {
-     "all": 91.3,
+     "all": 91.5,
      "housing": 69.8
     },
     "2022": {
-     "all": 89.6,
+     "all": 89.8,
      "housing": 69.9
     },
     "2023": {
@@ -1598,8 +1662,12 @@
      "housing": 68.6
     },
     "2024": {
-     "all": 90.1,
+     "all": 89.7,
      "housing": 71.2
+    },
+    "2025": {
+     "all": 91.4,
+     "housing": 71.3
     }
    },
    "acs": {
@@ -1620,11 +1688,11 @@
    "code": "KY",
    "slug": "kentucky",
    "rpp": {
-    "all": 90.2,
+    "all": 90.8,
     "goods": 96,
-    "housing": 64.3,
-    "utilities": 75.3,
-    "otherServices": 97.3
+    "housing": 64.5,
+    "utilities": 77.9,
+    "otherServices": 98.4
    },
    "rppHistory": {
     "2008": {
@@ -1680,7 +1748,7 @@
      "housing": 64.8
     },
     "2021": {
-     "all": 89.2,
+     "all": 89.4,
      "housing": 63.4
     },
     "2022": {
@@ -1692,8 +1760,12 @@
      "housing": 62.9
     },
     "2024": {
-     "all": 90.2,
+     "all": 90.4,
      "housing": 64.3
+    },
+    "2025": {
+     "all": 90.8,
+     "housing": 64.5
     }
    },
    "acs": {
@@ -1714,11 +1786,11 @@
    "code": "LA",
    "slug": "louisiana",
    "rpp": {
-    "all": 88.2,
-    "goods": 93.7,
-    "housing": 63.1,
-    "utilities": 71.5,
-    "otherServices": 95.7
+    "all": 87.8,
+    "goods": 92.3,
+    "housing": 63.3,
+    "utilities": 74.8,
+    "otherServices": 95
    },
    "rppHistory": {
     "2008": {
@@ -1774,11 +1846,11 @@
      "housing": 68
     },
     "2021": {
-     "all": 91.4,
+     "all": 90.8,
      "housing": 66.8
     },
     "2022": {
-     "all": 90.5,
+     "all": 90.2,
      "housing": 66.9
     },
     "2023": {
@@ -1786,8 +1858,12 @@
      "housing": 65.1
     },
     "2024": {
-     "all": 88.2,
+     "all": 88.3,
      "housing": 63.1
+    },
+    "2025": {
+     "all": 87.8,
+     "housing": 63.3
     }
    },
    "acs": {
@@ -1809,10 +1885,10 @@
    "slug": "maine",
    "rpp": {
     "all": 97.1,
-    "goods": 97.2,
-    "housing": 78.9,
-    "utilities": 135.2,
-    "otherServices": 103.2
+    "goods": 98.9,
+    "housing": 78.5,
+    "utilities": 143.8,
+    "otherServices": 101.7
    },
    "rppHistory": {
     "2008": {
@@ -1868,20 +1944,24 @@
      "housing": 81
     },
     "2021": {
-     "all": 97.3,
+     "all": 97,
      "housing": 80.9
     },
     "2022": {
-     "all": 100.7,
+     "all": 100.5,
      "housing": 83.5
     },
     "2023": {
-     "all": 98,
+     "all": 97.6,
      "housing": 80.4
     },
     "2024": {
+     "all": 97.3,
+     "housing": 78.8
+    },
+    "2025": {
      "all": 97.1,
-     "housing": 78.9
+     "housing": 78.5
     }
    },
    "acs": {
@@ -1902,11 +1982,11 @@
    "code": "MD",
    "slug": "maryland",
    "rpp": {
-    "all": 105,
-    "goods": 102.5,
-    "housing": 121.1,
-    "utilities": 110.9,
-    "otherServices": 101.6
+    "all": 104,
+    "goods": 102.6,
+    "housing": 120.8,
+    "utilities": 114.3,
+    "otherServices": 99.5
    },
    "rppHistory": {
     "2008": {
@@ -1966,16 +2046,20 @@
      "housing": 124.2
     },
     "2022": {
-     "all": 104.9,
+     "all": 104.8,
      "housing": 123
     },
     "2023": {
-     "all": 104.6,
+     "all": 104.5,
      "housing": 119.9
     },
     "2024": {
-     "all": 105,
+     "all": 104.9,
      "housing": 121.1
+    },
+    "2025": {
+     "all": 104,
+     "housing": 120.8
     }
    },
    "acs": {
@@ -1996,11 +2080,11 @@
    "code": "MA",
    "slug": "massachusetts",
    "rpp": {
-    "all": 105.8,
-    "goods": 98.8,
-    "housing": 128.1,
-    "utilities": 152.1,
-    "otherServices": 102.9
+    "all": 106.7,
+    "goods": 101.7,
+    "housing": 128,
+    "utilities": 157.3,
+    "otherServices": 103
    },
    "rppHistory": {
     "2008": {
@@ -2056,20 +2140,24 @@
      "housing": 134.7
     },
     "2021": {
-     "all": 106.7,
+     "all": 106.5,
      "housing": 129
     },
     "2022": {
-     "all": 109.4,
+     "all": 109.3,
      "housing": 128.5
     },
     "2023": {
-     "all": 107.7,
-     "housing": 130.1
+     "all": 107.4,
+     "housing": 130.2
     },
     "2024": {
-     "all": 105.8,
-     "housing": 128.1
+     "all": 105.7,
+     "housing": 128
+    },
+    "2025": {
+     "all": 106.7,
+     "housing": 128
     }
    },
    "acs": {
@@ -2090,11 +2178,11 @@
    "code": "MI",
    "slug": "michigan",
    "rpp": {
-    "all": 96.2,
-    "goods": 96,
+    "all": 95.1,
+    "goods": 96.4,
     "housing": 82.3,
-    "utilities": 100.2,
-    "otherServices": 100.9
+    "utilities": 98.8,
+    "otherServices": 98.5
    },
    "rppHistory": {
     "2008": {
@@ -2150,19 +2238,23 @@
      "housing": 80.7
     },
     "2021": {
-     "all": 94.3,
+     "all": 94.2,
      "housing": 80.7
     },
     "2022": {
-     "all": 93.6,
+     "all": 93.4,
      "housing": 80.8
     },
     "2023": {
-     "all": 94.3,
+     "all": 93.8,
      "housing": 78.9
     },
     "2024": {
-     "all": 96.2,
+     "all": 96.1,
+     "housing": 82.3
+    },
+    "2025": {
+     "all": 95.1,
      "housing": 82.3
     }
    },
@@ -2184,11 +2276,11 @@
    "code": "MN",
    "slug": "minnesota",
    "rpp": {
-    "all": 98.6,
-    "goods": 100.5,
-    "housing": 91.3,
-    "utilities": 90.8,
-    "otherServices": 100.2
+    "all": 99.6,
+    "goods": 103.6,
+    "housing": 91.8,
+    "utilities": 85.6,
+    "otherServices": 100.5
    },
    "rppHistory": {
     "2008": {
@@ -2248,16 +2340,20 @@
      "housing": 93.1
     },
     "2022": {
-     "all": 97.5,
+     "all": 97.7,
      "housing": 97.3
     },
     "2023": {
-     "all": 98.3,
+     "all": 98.4,
      "housing": 90.7
     },
     "2024": {
      "all": 98.6,
      "housing": 91.3
+    },
+    "2025": {
+     "all": 99.6,
+     "housing": 91.8
     }
    },
    "acs": {
@@ -2278,11 +2374,11 @@
    "code": "MS",
    "slug": "mississippi",
    "rpp": {
-    "all": 87,
-    "goods": 96.2,
-    "housing": 56.5,
-    "utilities": 78.4,
-    "otherServices": 96.1
+    "all": 88,
+    "goods": 96,
+    "housing": 56.9,
+    "utilities": 82.6,
+    "otherServices": 98.9
    },
    "rppHistory": {
     "2008": {
@@ -2338,11 +2434,11 @@
      "housing": 55.3
     },
     "2021": {
-     "all": 86.2,
+     "all": 86.4,
      "housing": 56.1
     },
     "2022": {
-     "all": 87.3,
+     "all": 87.4,
      "housing": 56.8
     },
     "2023": {
@@ -2350,8 +2446,12 @@
      "housing": 54.9
     },
     "2024": {
-     "all": 87,
+     "all": 87.2,
      "housing": 56.5
+    },
+    "2025": {
+     "all": 88,
+     "housing": 56.9
     }
    },
    "acs": {
@@ -2372,11 +2472,11 @@
    "code": "MO",
    "slug": "missouri",
    "rpp": {
-    "all": 90.8,
-    "goods": 96.3,
-    "housing": 69.9,
-    "utilities": 79.4,
-    "otherServices": 95.2
+    "all": 91.1,
+    "goods": 96.8,
+    "housing": 69.8,
+    "utilities": 77.3,
+    "otherServices": 95.8
    },
    "rppHistory": {
     "2008": {
@@ -2432,11 +2532,11 @@
      "housing": 70.3
     },
     "2021": {
-     "all": 92,
+     "all": 92.5,
      "housing": 70.1
     },
     "2022": {
-     "all": 91,
+     "all": 91.2,
      "housing": 69.3
     },
     "2023": {
@@ -2444,8 +2544,12 @@
      "housing": 70.5
     },
     "2024": {
-     "all": 90.8,
+     "all": 90.7,
      "housing": 69.9
+    },
+    "2025": {
+     "all": 91.1,
+     "housing": 69.8
     }
    },
    "acs": {
@@ -2466,11 +2570,11 @@
    "code": "MT",
    "slug": "montana",
    "rpp": {
-    "all": 94.6,
-    "goods": 96,
-    "housing": 84.6,
-    "utilities": 72.3,
-    "otherServices": 98.7
+    "all": 96.8,
+    "goods": 98.6,
+    "housing": 85.1,
+    "utilities": 70.1,
+    "otherServices": 101.7
    },
    "rppHistory": {
     "2008": {
@@ -2526,20 +2630,24 @@
      "housing": 75.7
     },
     "2021": {
-     "all": 91.3,
+     "all": 91.7,
      "housing": 79.3
     },
     "2022": {
-     "all": 90.2,
+     "all": 90.8,
      "housing": 74.3
     },
     "2023": {
-     "all": 91,
+     "all": 91.4,
      "housing": 76.8
     },
     "2024": {
-     "all": 94.6,
-     "housing": 84.6
+     "all": 94.7,
+     "housing": 84.8
+    },
+    "2025": {
+     "all": 96.8,
+     "housing": 85.1
     }
    },
    "acs": {
@@ -2560,11 +2668,11 @@
    "code": "NE",
    "slug": "nebraska",
    "rpp": {
-    "all": 90.1,
-    "goods": 94.1,
-    "housing": 75.2,
-    "utilities": 75.6,
-    "otherServices": 93
+    "all": 92.2,
+    "goods": 94,
+    "housing": 75.6,
+    "utilities": 76,
+    "otherServices": 97.2
    },
    "rppHistory": {
     "2008": {
@@ -2620,20 +2728,24 @@
      "housing": 76.4
     },
     "2021": {
-     "all": 92,
+     "all": 92.2,
      "housing": 75.6
     },
     "2022": {
-     "all": 89.8,
+     "all": 90,
      "housing": 73.3
     },
     "2023": {
-     "all": 90.3,
-     "housing": 74.3
+     "all": 90.2,
+     "housing": 74.4
     },
     "2024": {
-     "all": 90.1,
+     "all": 90,
      "housing": 75.2
+    },
+    "2025": {
+     "all": 92.2,
+     "housing": 75.6
     }
    },
    "acs": {
@@ -2654,11 +2766,11 @@
    "code": "NV",
    "slug": "nevada",
    "rpp": {
-    "all": 100,
-    "goods": 96.3,
-    "housing": 114.1,
-    "utilities": 90.5,
-    "otherServices": 98.7
+    "all": 101.5,
+    "goods": 98.2,
+    "housing": 114.2,
+    "utilities": 77.2,
+    "otherServices": 101.5
    },
    "rppHistory": {
     "2008": {
@@ -2714,20 +2826,24 @@
      "housing": 105.9
     },
     "2021": {
-     "all": 95.4,
+     "all": 96,
      "housing": 107.9
     },
     "2022": {
-     "all": 96.3,
+     "all": 97.4,
      "housing": 111.7
     },
     "2023": {
-     "all": 97.9,
+     "all": 98.4,
      "housing": 113.3
     },
     "2024": {
-     "all": 100,
+     "all": 99.9,
      "housing": 114.1
+    },
+    "2025": {
+     "all": 101.5,
+     "housing": 114.2
     }
    },
    "acs": {
@@ -2748,11 +2864,11 @@
    "code": "NH",
    "slug": "new-hampshire",
    "rpp": {
-    "all": 104.2,
-    "goods": 98.6,
-    "housing": 114.9,
-    "utilities": 133.7,
-    "otherServices": 103.9
+    "all": 104.4,
+    "goods": 100.7,
+    "housing": 115,
+    "utilities": 131.1,
+    "otherServices": 102.9
    },
    "rppHistory": {
     "2008": {
@@ -2808,7 +2924,7 @@
      "housing": 115.8
     },
     "2021": {
-     "all": 102.6,
+     "all": 102.4,
      "housing": 107
     },
     "2022": {
@@ -2816,12 +2932,16 @@
      "housing": 121.5
     },
     "2023": {
-     "all": 105.4,
+     "all": 105.3,
      "housing": 114.5
     },
     "2024": {
-     "all": 104.2,
-     "housing": 114.9
+     "all": 104.3,
+     "housing": 115
+    },
+    "2025": {
+     "all": 104.4,
+     "housing": 115
     }
    },
    "acs": {
@@ -2842,11 +2962,11 @@
    "code": "NJ",
    "slug": "new-jersey",
    "rpp": {
-    "all": 108.8,
-    "goods": 107.1,
+    "all": 109.9,
+    "goods": 108.5,
     "housing": 134.3,
-    "utilities": 114.2,
-    "otherServices": 103.5
+    "utilities": 117.8,
+    "otherServices": 104.6
    },
    "rppHistory": {
     "2008": {
@@ -2902,19 +3022,23 @@
      "housing": 139.5
     },
     "2021": {
-     "all": 109.2,
+     "all": 109.1,
      "housing": 134.9
     },
     "2022": {
-     "all": 108.8,
+     "all": 108.6,
      "housing": 135.7
     },
     "2023": {
-     "all": 108.9,
+     "all": 108.6,
      "housing": 134.1
     },
     "2024": {
-     "all": 108.8,
+     "all": 108.7,
+     "housing": 134.2
+    },
+    "2025": {
+     "all": 109.9,
      "housing": 134.3
     }
    },
@@ -2936,11 +3060,11 @@
    "code": "NM",
    "slug": "new-mexico",
    "rpp": {
-    "all": 92.2,
-    "goods": 96.1,
-    "housing": 73.6,
-    "utilities": 77.9,
-    "otherServices": 98.5
+    "all": 93.6,
+    "goods": 97.5,
+    "housing": 73.9,
+    "utilities": 76.1,
+    "otherServices": 100.8
    },
    "rppHistory": {
     "2008": {
@@ -2996,20 +3120,24 @@
      "housing": 75.4
     },
     "2021": {
-     "all": 89.7,
+     "all": 90.1,
      "housing": 72.9
     },
     "2022": {
-     "all": 90.9,
+     "all": 91.6,
      "housing": 75.7
     },
     "2023": {
-     "all": 91,
+     "all": 91.4,
      "housing": 75.3
     },
     "2024": {
      "all": 92.2,
-     "housing": 73.6
+     "housing": 73.7
+    },
+    "2025": {
+     "all": 93.6,
+     "housing": 73.9
     }
    },
    "acs": {
@@ -3030,11 +3158,11 @@
    "code": "NY",
    "slug": "new-york",
    "rpp": {
-    "all": 107.9,
-    "goods": 107.3,
-    "housing": 122.2,
-    "utilities": 134.4,
-    "otherServices": 104.1
+    "all": 108.8,
+    "goods": 108.1,
+    "housing": 121.8,
+    "utilities": 133.9,
+    "otherServices": 105.3
    },
    "rppHistory": {
     "2008": {
@@ -3090,20 +3218,24 @@
      "housing": 132.3
     },
     "2021": {
-     "all": 109.6,
+     "all": 109.5,
      "housing": 131.5
     },
     "2022": {
-     "all": 107.6,
+     "all": 107.5,
      "housing": 124.7
     },
     "2023": {
-     "all": 107.8,
+     "all": 107.5,
      "housing": 122
     },
     "2024": {
      "all": 107.9,
      "housing": 122.2
+    },
+    "2025": {
+     "all": 108.8,
+     "housing": 121.8
     }
    },
    "acs": {
@@ -3124,11 +3256,11 @@
    "code": "NC",
    "slug": "north-carolina",
    "rpp": {
-    "all": 94.3,
-    "goods": 96.6,
-    "housing": 81.4,
-    "utilities": 88.6,
-    "otherServices": 98.2
+    "all": 92.2,
+    "goods": 94.8,
+    "housing": 81.5,
+    "utilities": 87.8,
+    "otherServices": 94.9
    },
    "rppHistory": {
     "2008": {
@@ -3184,20 +3316,24 @@
      "housing": 75
     },
     "2021": {
-     "all": 93.7,
+     "all": 93.5,
      "housing": 76
     },
     "2022": {
-     "all": 94,
+     "all": 93.7,
      "housing": 78.8
     },
     "2023": {
-     "all": 94.4,
-     "housing": 80.8
+     "all": 94.8,
+     "housing": 80.9
     },
     "2024": {
-     "all": 94.3,
+     "all": 94.2,
      "housing": 81.4
+    },
+    "2025": {
+     "all": 92.2,
+     "housing": 81.5
     }
    },
    "acs": {
@@ -3218,11 +3354,11 @@
    "code": "ND",
    "slug": "north-dakota",
    "rpp": {
-    "all": 89,
-    "goods": 95.7,
+    "all": 91.3,
+    "goods": 95.1,
     "housing": 71.4,
-    "utilities": 73.7,
-    "otherServices": 91.2
+    "utilities": 73.1,
+    "otherServices": 96.3
    },
    "rppHistory": {
     "2008": {
@@ -3278,11 +3414,11 @@
      "housing": 72.1
     },
     "2021": {
-     "all": 91,
+     "all": 91.2,
      "housing": 70.8
     },
     "2022": {
-     "all": 88.7,
+     "all": 88.8,
      "housing": 65.8
     },
     "2023": {
@@ -3290,7 +3426,11 @@
      "housing": 69.3
     },
     "2024": {
-     "all": 89,
+     "all": 88.8,
+     "housing": 71.3
+    },
+    "2025": {
+     "all": 91.3,
      "housing": 71.4
     }
    },
@@ -3312,11 +3452,11 @@
    "code": "OH",
    "slug": "ohio",
    "rpp": {
-    "all": 92.8,
-    "goods": 93.7,
-    "housing": 73,
-    "utilities": 95.8,
-    "otherServices": 98.9
+    "all": 92.1,
+    "goods": 95.1,
+    "housing": 73.1,
+    "utilities": 92.6,
+    "otherServices": 96.7
    },
    "rppHistory": {
     "2008": {
@@ -3376,16 +3516,20 @@
      "housing": 72.8
     },
     "2022": {
-     "all": 91.5,
+     "all": 91.6,
      "housing": 72.8
     },
     "2023": {
-     "all": 91.9,
+     "all": 91.8,
      "housing": 72.1
     },
     "2024": {
-     "all": 92.8,
+     "all": 92.6,
      "housing": 73
+    },
+    "2025": {
+     "all": 92.1,
+     "housing": 73.1
     }
    },
    "acs": {
@@ -3406,11 +3550,11 @@
    "code": "OK",
    "slug": "oklahoma",
    "rpp": {
-    "all": 87.8,
-    "goods": 93.8,
-    "housing": 62.8,
-    "utilities": 73.9,
-    "otherServices": 95.5
+    "all": 87.2,
+    "goods": 91.8,
+    "housing": 62.7,
+    "utilities": 77.7,
+    "otherServices": 94.9
    },
    "rppHistory": {
     "2008": {
@@ -3466,7 +3610,7 @@
      "housing": 63.5
     },
     "2021": {
-     "all": 89.9,
+     "all": 89.5,
      "housing": 63.9
     },
     "2022": {
@@ -3474,12 +3618,16 @@
      "housing": 63.2
     },
     "2023": {
-     "all": 88.7,
+     "all": 88.8,
      "housing": 65
     },
     "2024": {
-     "all": 87.8,
+     "all": 88,
      "housing": 62.8
+    },
+    "2025": {
+     "all": 87.2,
+     "housing": 62.7
     }
    },
    "acs": {
@@ -3500,11 +3648,11 @@
    "code": "OR",
    "slug": "oregon",
    "rpp": {
-    "all": 103.4,
-    "goods": 105.3,
-    "housing": 108.6,
-    "utilities": 107,
-    "otherServices": 100.3
+    "all": 105.3,
+    "goods": 106,
+    "housing": 108.7,
+    "utilities": 102.9,
+    "otherServices": 103.9
    },
    "rppHistory": {
     "2008": {
@@ -3560,20 +3708,24 @@
      "housing": 110
     },
     "2021": {
-     "all": 103.2,
+     "all": 104.1,
      "housing": 109.2
     },
     "2022": {
-     "all": 106.6,
+     "all": 106.7,
      "housing": 110.4
     },
     "2023": {
-     "all": 104.8,
+     "all": 105,
      "housing": 109.2
     },
     "2024": {
-     "all": 103.4,
-     "housing": 108.6
+     "all": 103.5,
+     "housing": 108.7
+    },
+    "2025": {
+     "all": 105.3,
+     "housing": 108.7
     }
    },
    "acs": {
@@ -3594,11 +3746,11 @@
    "code": "PA",
    "slug": "pennsylvania",
    "rpp": {
-    "all": 97.6,
-    "goods": 99.4,
-    "housing": 85.1,
-    "utilities": 109.3,
-    "otherServices": 99.8
+    "all": 97.7,
+    "goods": 100.7,
+    "housing": 85.2,
+    "utilities": 110.1,
+    "otherServices": 99.3
    },
    "rppHistory": {
     "2008": {
@@ -3654,11 +3806,11 @@
      "housing": 86.8
     },
     "2021": {
-     "all": 96.1,
+     "all": 96.2,
      "housing": 86.7
     },
     "2022": {
-     "all": 96.3,
+     "all": 96.4,
      "housing": 86.4
     },
     "2023": {
@@ -3666,8 +3818,12 @@
      "housing": 85.8
     },
     "2024": {
-     "all": 97.6,
+     "all": 97.8,
      "housing": 85.1
+    },
+    "2025": {
+     "all": 97.7,
+     "housing": 85.2
     }
    },
    "acs": {
@@ -3688,11 +3844,11 @@
    "code": "RI",
    "slug": "rhode-island",
    "rpp": {
-    "all": 102.3,
-    "goods": 97.2,
-    "housing": 105.6,
-    "utilities": 146.7,
-    "otherServices": 102.8
+    "all": 102,
+    "goods": 100.2,
+    "housing": 104.8,
+    "utilities": 142.2,
+    "otherServices": 100.8
    },
    "rppHistory": {
     "2008": {
@@ -3748,20 +3904,24 @@
      "housing": 102.9
     },
     "2021": {
-     "all": 102.2,
+     "all": 101.8,
      "housing": 109.1
     },
     "2022": {
-     "all": 104.5,
+     "all": 104.3,
      "housing": 104.2
     },
     "2023": {
-     "all": 102.1,
+     "all": 101.8,
      "housing": 102.7
     },
     "2024": {
-     "all": 102.3,
-     "housing": 105.6
+     "all": 102.5,
+     "housing": 104.7
+    },
+    "2025": {
+     "all": 102,
+     "housing": 104.8
     }
    },
    "acs": {
@@ -3782,11 +3942,11 @@
    "code": "SC",
    "slug": "south-carolina",
    "rpp": {
-    "all": 93.7,
-    "goods": 96.3,
-    "housing": 80.5,
-    "utilities": 88.3,
-    "otherServices": 98.3
+    "all": 92,
+    "goods": 94.4,
+    "housing": 80.9,
+    "utilities": 90.8,
+    "otherServices": 95.3
    },
    "rppHistory": {
     "2008": {
@@ -3842,20 +4002,24 @@
      "housing": 74.6
     },
     "2021": {
-     "all": 93.6,
+     "all": 93.3,
      "housing": 76.1
     },
     "2022": {
-     "all": 93.3,
+     "all": 93,
      "housing": 78.7
     },
     "2023": {
-     "all": 93.5,
+     "all": 94.2,
      "housing": 80.5
     },
     "2024": {
      "all": 93.7,
      "housing": 80.5
+    },
+    "2025": {
+     "all": 92,
+     "housing": 80.9
     }
    },
    "acs": {
@@ -3876,11 +4040,11 @@
    "code": "SD",
    "slug": "south-dakota",
    "rpp": {
-    "all": 88.6,
-    "goods": 95.5,
-    "housing": 67.6,
-    "utilities": 79.7,
-    "otherServices": 91.9
+    "all": 91,
+    "goods": 94.1,
+    "housing": 68.1,
+    "utilities": 78.3,
+    "otherServices": 97.7
    },
    "rppHistory": {
     "2008": {
@@ -3936,11 +4100,11 @@
      "housing": 63.6
     },
     "2021": {
-     "all": 90.1,
+     "all": 90.3,
      "housing": 64.9
     },
     "2022": {
-     "all": 87.9,
+     "all": 88,
      "housing": 65.1
     },
     "2023": {
@@ -3948,8 +4112,12 @@
      "housing": 64.8
     },
     "2024": {
-     "all": 88.6,
-     "housing": 67.6
+     "all": 88.4,
+     "housing": 67.8
+    },
+    "2025": {
+     "all": 91,
+     "housing": 68.1
     }
    },
    "acs": {
@@ -3970,11 +4138,11 @@
    "code": "TN",
    "slug": "tennessee",
    "rpp": {
-    "all": 91.9,
-    "goods": 96.2,
+    "all": 93.1,
+    "goods": 95.7,
     "housing": 79.1,
-    "utilities": 72.1,
-    "otherServices": 95.1
+    "utilities": 76,
+    "otherServices": 98.1
    },
    "rppHistory": {
     "2008": {
@@ -4030,7 +4198,7 @@
      "housing": 75.8
     },
     "2021": {
-     "all": 90.6,
+     "all": 90.8,
      "housing": 76.3
     },
     "2022": {
@@ -4042,7 +4210,11 @@
      "housing": 77.9
     },
     "2024": {
-     "all": 91.9,
+     "all": 92.4,
+     "housing": 79.1
+    },
+    "2025": {
+     "all": 93.1,
      "housing": 79.1
     }
    },
@@ -4064,11 +4236,11 @@
    "code": "TX",
    "slug": "texas",
    "rpp": {
-    "all": 97.1,
-    "goods": 98.1,
-    "housing": 96.5,
-    "utilities": 87.5,
-    "otherServices": 97.1
+    "all": 96.7,
+    "goods": 96.2,
+    "housing": 96.8,
+    "utilities": 89.6,
+    "otherServices": 97.5
    },
    "rppHistory": {
     "2008": {
@@ -4124,20 +4296,24 @@
      "housing": 95.8
     },
     "2021": {
-     "all": 98.4,
+     "all": 98.2,
      "housing": 95.6
     },
     "2022": {
-     "all": 97.4,
+     "all": 97.7,
      "housing": 97
     },
     "2023": {
-     "all": 97.1,
+     "all": 97.2,
      "housing": 97.5
     },
     "2024": {
      "all": 97.1,
      "housing": 96.5
+    },
+    "2025": {
+     "all": 96.7,
+     "housing": 96.8
     }
    },
    "acs": {
@@ -4158,11 +4334,11 @@
    "code": "UT",
    "slug": "utah",
    "rpp": {
-    "all": 98.9,
-    "goods": 96.4,
+    "all": 101.7,
+    "goods": 101.3,
     "housing": 107.8,
-    "utilities": 78.7,
-    "otherServices": 99
+    "utilities": 72.3,
+    "otherServices": 101.9
    },
    "rppHistory": {
     "2008": {
@@ -4218,19 +4394,23 @@
      "housing": 97.3
     },
     "2021": {
-     "all": 94.5,
+     "all": 94.7,
      "housing": 99.2
     },
     "2022": {
-     "all": 94.6,
+     "all": 95.1,
      "housing": 105.3
     },
     "2023": {
-     "all": 95.7,
+     "all": 96,
      "housing": 106.2
     },
     "2024": {
-     "all": 98.9,
+     "all": 98.8,
+     "housing": 107.9
+    },
+    "2025": {
+     "all": 101.7,
      "housing": 107.8
     }
    },
@@ -4253,10 +4433,10 @@
    "slug": "vermont",
    "rpp": {
     "all": 98,
-    "goods": 97.3,
-    "housing": 86.5,
-    "utilities": 125.8,
-    "otherServices": 101.6
+    "goods": 98.7,
+    "housing": 87.1,
+    "utilities": 123.2,
+    "otherServices": 100.4
    },
    "rppHistory": {
     "2008": {
@@ -4312,7 +4492,7 @@
      "housing": 105.3
     },
     "2021": {
-     "all": 98.7,
+     "all": 98.4,
      "housing": 92.9
     },
     "2022": {
@@ -4320,12 +4500,16 @@
      "housing": 88.9
     },
     "2023": {
-     "all": 97.1,
+     "all": 97,
      "housing": 82.3
     },
     "2024": {
+     "all": 98.2,
+     "housing": 86.3
+    },
+    "2025": {
      "all": 98,
-     "housing": 86.5
+     "housing": 87.1
     }
    },
    "acs": {
@@ -4346,11 +4530,11 @@
    "code": "VA",
    "slug": "virginia",
    "rpp": {
-    "all": 101.1,
-    "goods": 100.4,
-    "housing": 106.8,
-    "utilities": 92.2,
-    "otherServices": 100.2
+    "all": 99.3,
+    "goods": 99.3,
+    "housing": 106.6,
+    "utilities": 95.9,
+    "otherServices": 97.3
    },
    "rppHistory": {
     "2008": {
@@ -4406,20 +4590,24 @@
      "housing": 111.4
     },
     "2021": {
-     "all": 102.3,
+     "all": 102.1,
      "housing": 110.1
     },
     "2022": {
-     "all": 102,
+     "all": 101.8,
      "housing": 107.7
     },
     "2023": {
-     "all": 101.3,
+     "all": 101.6,
      "housing": 105.6
     },
     "2024": {
-     "all": 101.1,
+     "all": 101,
      "housing": 106.8
+    },
+    "2025": {
+     "all": 99.3,
+     "housing": 106.6
     }
    },
    "acs": {
@@ -4440,11 +4628,11 @@
    "code": "WA",
    "slug": "washington",
    "rpp": {
-    "all": 107,
-    "goods": 104.4,
-    "housing": 126,
-    "utilities": 92.9,
-    "otherServices": 103.9
+    "all": 108.4,
+    "goods": 106.3,
+    "housing": 125.5,
+    "utilities": 95.4,
+    "otherServices": 105.3
    },
    "rppHistory": {
     "2008": {
@@ -4500,20 +4688,24 @@
      "housing": 126.1
     },
     "2021": {
-     "all": 108.8,
+     "all": 109.4,
      "housing": 125.6
     },
     "2022": {
-     "all": 110,
+     "all": 110.6,
      "housing": 127.6
     },
     "2023": {
-     "all": 108.4,
-     "housing": 125.5
+     "all": 108.5,
+     "housing": 125.6
     },
     "2024": {
      "all": 107,
      "housing": 126
+    },
+    "2025": {
+     "all": 108.4,
+     "housing": 125.5
     }
    },
    "acs": {
@@ -4534,11 +4726,11 @@
    "code": "WV",
    "slug": "west-virginia",
    "rpp": {
-    "all": 89.5,
-    "goods": 96.5,
-    "housing": 54.2,
-    "utilities": 92.2,
-    "otherServices": 99.9
+    "all": 87.4,
+    "goods": 94.8,
+    "housing": 54.4,
+    "utilities": 90.6,
+    "otherServices": 95.7
    },
    "rppHistory": {
     "2008": {
@@ -4594,20 +4786,24 @@
      "housing": 56.5
     },
     "2021": {
-     "all": 91,
+     "all": 90.7,
      "housing": 59.1
     },
     "2022": {
-     "all": 89.2,
+     "all": 88.9,
      "housing": 53.8
     },
     "2023": {
-     "all": 89.6,
+     "all": 90.1,
      "housing": 56.2
     },
     "2024": {
      "all": 89.5,
-     "housing": 54.2
+     "housing": 54.3
+    },
+    "2025": {
+     "all": 87.4,
+     "housing": 54.4
     }
    },
    "acs": {
@@ -4628,11 +4824,11 @@
    "code": "WI",
    "slug": "wisconsin",
    "rpp": {
-    "all": 94.1,
-    "goods": 94.3,
-    "housing": 79.3,
-    "utilities": 89.9,
-    "otherServices": 99.5
+    "all": 93.5,
+    "goods": 96,
+    "housing": 79.4,
+    "utilities": 90.6,
+    "otherServices": 97.1
    },
    "rppHistory": {
     "2008": {
@@ -4696,12 +4892,16 @@
      "housing": 77.5
     },
     "2023": {
-     "all": 93.2,
+     "all": 93.1,
      "housing": 78.3
     },
     "2024": {
      "all": 94.1,
      "housing": 79.3
+    },
+    "2025": {
+     "all": 93.5,
+     "housing": 79.4
     }
    },
    "acs": {
@@ -4722,11 +4922,11 @@
    "code": "WY",
    "slug": "wyoming",
    "rpp": {
-    "all": 92.7,
-    "goods": 95.4,
-    "housing": 71.1,
-    "utilities": 78.4,
-    "otherServices": 100.4
+    "all": 93.8,
+    "goods": 97.1,
+    "housing": 71.3,
+    "utilities": 75.9,
+    "otherServices": 102.8
    },
    "rppHistory": {
     "2008": {
@@ -4782,20 +4982,24 @@
      "housing": 73.5
     },
     "2021": {
-     "all": 91.4,
+     "all": 91.6,
      "housing": 78
     },
     "2022": {
-     "all": 91.8,
+     "all": 92.1,
      "housing": 78.9
     },
     "2023": {
-     "all": 91.6,
-     "housing": 75.7
+     "all": 91.8,
+     "housing": 75.8
     },
     "2024": {
-     "all": 92.7,
+     "all": 92.5,
      "housing": 71.1
+    },
+    "2025": {
+     "all": 93.8,
+     "housing": 71.3
     }
    },
    "acs": {
@@ -4825,11 +5029,11 @@
     "population": 19940274,
     "popRank": 1,
     "rpp": {
-     "all": 112.6,
-     "goods": 110.3,
-     "housing": 148.6,
-     "utilities": 127,
-     "otherServices": 105.8
+     "all": 113.8,
+     "goods": 111.2,
+     "housing": 148.8,
+     "utilities": 128.1,
+     "otherServices": 107.4
     },
     "rppHistory": {
      "2008": {
@@ -4885,20 +5089,24 @@
       "housing": 163.8
      },
      "2021": {
-      "all": 114.8,
+      "all": 114.6,
       "housing": 160.5
      },
      "2022": {
-      "all": 113,
+      "all": 112.7,
       "housing": 154.3
      },
      "2023": {
-      "all": 112.6,
+      "all": 112.1,
       "housing": 149.7
      },
      "2024": {
-      "all": 112.6,
-      "housing": 148.6
+      "all": 112.3,
+      "housing": 148.7
+     },
+     "2025": {
+      "all": 113.8,
+      "housing": 148.8
      }
     },
     "acs": {
@@ -4939,11 +5147,11 @@
     "population": 12927614,
     "popRank": 2,
     "rpp": {
-     "all": 113.6,
-     "goods": 106.6,
-     "housing": 170.4,
-     "utilities": 158.6,
-     "otherServices": 104.4
+     "all": 111.4,
+     "goods": 101.7,
+     "housing": 170.5,
+     "utilities": 164.6,
+     "otherServices": 103.5
     },
     "rppHistory": {
      "2008": {
@@ -4999,20 +5207,24 @@
       "housing": 183.6
      },
      "2021": {
-      "all": 114.2,
+      "all": 113.4,
       "housing": 181.5
      },
      "2022": {
-      "all": 113.3,
+      "all": 113.1,
       "housing": 176.9
      },
      "2023": {
-      "all": 114.7,
+      "all": 114.8,
       "housing": 173
      },
      "2024": {
-      "all": 113.6,
+      "all": 113.8,
       "housing": 170.4
+     },
+     "2025": {
+      "all": 111.4,
+      "housing": 170.5
      }
     },
     "acs": {
@@ -5054,9 +5266,9 @@
     "popRank": 3,
     "rpp": {
      "all": 103.6,
-     "goods": 107.3,
-     "housing": 112,
-     "utilities": 83.6,
+     "goods": 107.6,
+     "housing": 112.1,
+     "utilities": 82.5,
      "otherServices": 100.5
     },
     "rppHistory": {
@@ -5113,20 +5325,24 @@
       "housing": 117.3
      },
      "2021": {
-      "all": 105.5,
+      "all": 105.1,
       "housing": 114
      },
      "2022": {
-      "all": 105.7,
+      "all": 105.3,
       "housing": 111.2
      },
      "2023": {
-      "all": 102.5,
+      "all": 102.4,
       "housing": 111
      },
      "2024": {
+      "all": 103.5,
+      "housing": 112.1
+     },
+     "2025": {
       "all": 103.6,
-      "housing": 112
+      "housing": 112.1
      }
     },
     "acs": {
@@ -5167,11 +5383,11 @@
     "population": 8344032,
     "popRank": 4,
     "rpp": {
-     "all": 103.1,
-     "goods": 102.8,
+     "all": 102.7,
+     "goods": 100,
      "housing": 117.9,
-     "utilities": 90.7,
-     "otherServices": 99.7
+     "utilities": 94.3,
+     "otherServices": 100.6
     },
     "rppHistory": {
      "2008": {
@@ -5227,19 +5443,23 @@
       "housing": 114.5
      },
      "2021": {
-      "all": 104,
+      "all": 103.7,
       "housing": 114.3
      },
      "2022": {
-      "all": 103.4,
+      "all": 103.6,
       "housing": 116.3
      },
      "2023": {
-      "all": 102.5,
-      "housing": 117.8
+      "all": 102.2,
+      "housing": 117.9
      },
      "2024": {
-      "all": 103.1,
+      "all": 102.9,
+      "housing": 117.9
+     },
+     "2025": {
+      "all": 102.7,
       "housing": 117.9
      }
     },
@@ -5281,11 +5501,11 @@
     "population": 7796182,
     "popRank": 5,
     "rpp": {
-     "all": 98.6,
-     "goods": 100.6,
+     "all": 98.9,
+     "goods": 99.2,
      "housing": 104.5,
-     "utilities": 95.3,
-     "otherServices": 95.6
+     "utilities": 92.8,
+     "otherServices": 97.4
     },
     "rppHistory": {
      "2008": {
@@ -5341,19 +5561,23 @@
       "housing": 107.5
      },
      "2021": {
-      "all": 99.7,
+      "all": 100.1,
       "housing": 105.6
      },
      "2022": {
-      "all": 98.8,
+      "all": 99.7,
       "housing": 107.8
      },
      "2023": {
-      "all": 99.7,
+      "all": 100,
       "housing": 106.3
      },
      "2024": {
       "all": 98.6,
+      "housing": 104.6
+     },
+     "2025": {
+      "all": 98.9,
       "housing": 104.5
      }
     },
@@ -5395,11 +5619,11 @@
     "population": 6457988,
     "popRank": 6,
     "rpp": {
-     "all": 114.2,
-     "goods": 103.6,
+     "all": 112.3,
+     "goods": 104.1,
      "housing": 155.6,
-     "utilities": 97.2,
-     "otherServices": 109.1
+     "utilities": 85.9,
+     "otherServices": 105.8
     },
     "rppHistory": {
      "2008": {
@@ -5469,6 +5693,10 @@
      "2024": {
       "all": 114.2,
       "housing": 155.6
+     },
+     "2025": {
+      "all": 112.3,
+      "housing": 155.6
      }
     },
     "acs": {
@@ -5509,11 +5737,11 @@
     "population": 6436489,
     "popRank": 7,
     "rpp": {
-     "all": 108.9,
-     "goods": 104.8,
-     "housing": 151.1,
-     "utilities": 106.7,
-     "otherServices": 102.3
+     "all": 107.7,
+     "goods": 105.1,
+     "housing": 150.9,
+     "utilities": 114.5,
+     "otherServices": 99.9
     },
     "rppHistory": {
      "2008": {
@@ -5573,7 +5801,7 @@
       "housing": 162.5
      },
      "2022": {
-      "all": 111.2,
+      "all": 111,
       "housing": 157.1
      },
      "2023": {
@@ -5581,8 +5809,12 @@
       "housing": 151.9
      },
      "2024": {
-      "all": 108.9,
-      "housing": 151.1
+      "all": 108.8,
+      "housing": 151.2
+     },
+     "2025": {
+      "all": 107.7,
+      "housing": 150.9
      }
     },
     "acs": {
@@ -5623,11 +5855,11 @@
     "population": 6411149,
     "popRank": 8,
     "rpp": {
-     "all": 100.1,
-     "goods": 100.4,
+     "all": 99.9,
+     "goods": 97.6,
      "housing": 111,
-     "utilities": 96.2,
-     "otherServices": 96.7
+     "utilities": 91.7,
+     "otherServices": 98.5
     },
     "rppHistory": {
      "2008": {
@@ -5683,7 +5915,7 @@
       "housing": 102.7
      },
      "2021": {
-      "all": 99,
+      "all": 99.1,
       "housing": 105.5
      },
      "2022": {
@@ -5691,11 +5923,15 @@
       "housing": 107.3
      },
      "2023": {
-      "all": 100.5,
+      "all": 100.3,
       "housing": 110.9
      },
      "2024": {
-      "all": 100.1,
+      "all": 100,
+      "housing": 111.1
+     },
+     "2025": {
+      "all": 99.9,
       "housing": 111
      }
     },
@@ -5737,11 +5973,11 @@
     "population": 6330422,
     "popRank": 9,
     "rpp": {
-     "all": 102.6,
-     "goods": 96.8,
-     "housing": 113.1,
-     "utilities": 114.4,
-     "otherServices": 103.1
+     "all": 102.1,
+     "goods": 98.7,
+     "housing": 113.3,
+     "utilities": 115.2,
+     "otherServices": 100.8
     },
     "rppHistory": {
      "2008": {
@@ -5801,16 +6037,20 @@
       "housing": 114.7
      },
      "2022": {
-      "all": 100.7,
+      "all": 100.4,
       "housing": 115.8
      },
      "2023": {
-      "all": 102.4,
+      "all": 102.3,
       "housing": 117.8
      },
      "2024": {
-      "all": 102.6,
+      "all": 102.4,
       "housing": 113.1
+     },
+     "2025": {
+      "all": 102.1,
+      "housing": 113.3
      }
     },
     "acs": {
@@ -5851,11 +6091,11 @@
     "population": 5186958,
     "popRank": 10,
     "rpp": {
-     "all": 103.3,
-     "goods": 95,
+     "all": 103.5,
+     "goods": 94.7,
      "housing": 121.2,
-     "utilities": 93.3,
-     "otherServices": 104
+     "utilities": 89.3,
+     "otherServices": 105
     },
     "rppHistory": {
      "2008": {
@@ -5915,15 +6155,19 @@
       "housing": 116.1
      },
      "2022": {
-      "all": 103.9,
+      "all": 103.8,
       "housing": 122.8
      },
      "2023": {
-      "all": 104.7,
+      "all": 104.9,
       "housing": 124.3
      },
      "2024": {
-      "all": 103.3,
+      "all": 103.1,
+      "housing": 121.3
+     },
+     "2025": {
+      "all": 103.5,
       "housing": 121.2
      }
     },
@@ -5965,11 +6209,11 @@
     "population": 5025517,
     "popRank": 11,
     "rpp": {
-     "all": 108.3,
-     "goods": 99.7,
-     "housing": 148.4,
-     "utilities": 148.8,
-     "otherServices": 103.6
+     "all": 109.9,
+     "goods": 102.6,
+     "housing": 148.2,
+     "utilities": 155.5,
+     "otherServices": 104.8
     },
     "rppHistory": {
      "2008": {
@@ -6025,20 +6269,24 @@
       "housing": 156.7
      },
      "2021": {
-      "all": 109.8,
+      "all": 109.7,
       "housing": 147
      },
      "2022": {
-      "all": 112.2,
+      "all": 112,
       "housing": 150.2
      },
      "2023": {
-      "all": 110.4,
-      "housing": 148.2
+      "all": 110.2,
+      "housing": 148.3
      },
      "2024": {
-      "all": 108.3,
-      "housing": 148.4
+      "all": 108.1,
+      "housing": 148.3
+     },
+     "2025": {
+      "all": 109.9,
+      "housing": 148.2
      }
     },
     "acs": {
@@ -6079,11 +6327,11 @@
     "population": 4744214,
     "popRank": 12,
     "rpp": {
-     "all": 106.4,
-     "goods": 101.4,
-     "housing": 129.3,
-     "utilities": 148.6,
-     "otherServices": 101.3
+     "all": 107.8,
+     "goods": 104.5,
+     "housing": 129.4,
+     "utilities": 133.6,
+     "otherServices": 102.3
     },
     "rppHistory": {
      "2008": {
@@ -6139,20 +6387,24 @@
       "housing": 126.3
      },
      "2021": {
-      "all": 105.6,
-      "housing": 129.6
+      "all": 105.3,
+      "housing": 129.5
      },
      "2022": {
-      "all": 106.7,
+      "all": 106.2,
       "housing": 129.2
      },
      "2023": {
-      "all": 107.3,
+      "all": 107,
       "housing": 132
      },
      "2024": {
-      "all": 106.4,
+      "all": 106.3,
       "housing": 129.3
+     },
+     "2025": {
+      "all": 107.8,
+      "housing": 129.4
      }
     },
     "acs": {
@@ -6193,11 +6445,11 @@
     "population": 4648486,
     "popRank": 13,
     "rpp": {
-     "all": 115.6,
-     "goods": 108.5,
-     "housing": 194.7,
-     "utilities": 172.6,
-     "otherServices": 106.2
+     "all": 116.5,
+     "goods": 104.6,
+     "housing": 194.8,
+     "utilities": 171.3,
+     "otherServices": 110
     },
     "rppHistory": {
      "2008": {
@@ -6253,20 +6505,24 @@
       "housing": 227.1
      },
      "2021": {
-      "all": 120,
+      "all": 119.9,
       "housing": 213.5
      },
      "2022": {
-      "all": 118,
+      "all": 117.8,
       "housing": 206.3
      },
      "2023": {
-      "all": 117.6,
+      "all": 117.4,
       "housing": 200.1
      },
      "2024": {
-      "all": 115.6,
+      "all": 115.8,
       "housing": 194.7
+     },
+     "2025": {
+      "all": 116.5,
+      "housing": 194.8
      }
     },
     "acs": {
@@ -6307,11 +6563,11 @@
     "population": 4400578,
     "popRank": 14,
     "rpp": {
-     "all": 100.3,
-     "goods": 98.8,
+     "all": 98.6,
+     "goods": 97.6,
      "housing": 94.7,
-     "utilities": 107,
-     "otherServices": 102.6
+     "utilities": 105.8,
+     "otherServices": 100.2
     },
     "rppHistory": {
      "2008": {
@@ -6367,19 +6623,23 @@
       "housing": 95.7
      },
      "2021": {
-      "all": 96.4,
+      "all": 96.2,
       "housing": 90.3
      },
      "2022": {
-      "all": 96.3,
+      "all": 95.8,
       "housing": 94.2
      },
      "2023": {
-      "all": 98.2,
+      "all": 97.4,
       "housing": 93.1
      },
      "2024": {
       "all": 100.3,
+      "housing": 94.7
+     },
+     "2025": {
+      "all": 98.6,
       "housing": 94.7
      }
     },
@@ -6421,11 +6681,11 @@
     "population": 4145494,
     "popRank": 15,
     "rpp": {
-     "all": 111.1,
-     "goods": 104,
-     "housing": 151.3,
-     "utilities": 92.8,
-     "otherServices": 106.8
+     "all": 111.9,
+     "goods": 106.7,
+     "housing": 151.1,
+     "utilities": 97.2,
+     "otherServices": 106.5
     },
     "rppHistory": {
      "2008": {
@@ -6481,20 +6741,24 @@
       "housing": 156.6
      },
      "2021": {
-      "all": 114.5,
+      "all": 114.7,
       "housing": 153
      },
      "2022": {
-      "all": 114,
+      "all": 115,
       "housing": 154.7
      },
      "2023": {
-      "all": 112.7,
+      "all": 112.8,
       "housing": 151.6
      },
      "2024": {
-      "all": 111.1,
-      "housing": 151.3
+      "all": 110.9,
+      "housing": 151.2
+     },
+     "2025": {
+      "all": 111.9,
+      "housing": 151.1
      }
     },
     "acs": {
@@ -6535,11 +6799,11 @@
     "population": 3757952,
     "popRank": 16,
     "rpp": {
-     "all": 104.8,
-     "goods": 103.1,
-     "housing": 111.8,
-     "utilities": 93.5,
-     "otherServices": 104.4
+     "all": 105.3,
+     "goods": 108.3,
+     "housing": 112.2,
+     "utilities": 85.8,
+     "otherServices": 102.7
     },
     "rppHistory": {
      "2008": {
@@ -6595,20 +6859,24 @@
       "housing": 112
      },
      "2021": {
-      "all": 103.5,
+      "all": 103.4,
       "housing": 114.7
      },
      "2022": {
-      "all": 102.6,
+      "all": 102.9,
       "housing": 119
      },
      "2023": {
-      "all": 104.3,
+      "all": 104.5,
       "housing": 110.3
      },
      "2024": {
-      "all": 104.8,
-      "housing": 111.8
+      "all": 104.9,
+      "housing": 111.9
+     },
+     "2025": {
+      "all": 105.3,
+      "housing": 112.2
      }
     },
     "acs": {
@@ -6649,11 +6917,11 @@
     "population": 3424560,
     "popRank": 17,
     "rpp": {
-     "all": 100.9,
-     "goods": 95.5,
-     "housing": 125.8,
-     "utilities": 88.5,
-     "otherServices": 97.6
+     "all": 103.4,
+     "goods": 99,
+     "housing": 125.7,
+     "utilities": 93.2,
+     "otherServices": 99.9
     },
     "rppHistory": {
      "2008": {
@@ -6713,16 +6981,20 @@
       "housing": 111.3
      },
      "2022": {
-      "all": 99.9,
+      "all": 100,
       "housing": 118.6
      },
      "2023": {
-      "all": 102.5,
+      "all": 102.6,
       "housing": 123.5
      },
      "2024": {
       "all": 100.9,
-      "housing": 125.8
+      "housing": 125.9
+     },
+     "2025": {
+      "all": 103.4,
+      "housing": 125.7
      }
     },
     "acs": {
@@ -6763,11 +7035,11 @@
     "population": 3298799,
     "popRank": 18,
     "rpp": {
-     "all": 111.9,
-     "goods": 108,
+     "all": 113.3,
+     "goods": 109.2,
      "housing": 179.3,
-     "utilities": 174.2,
-     "otherServices": 99.6
+     "utilities": 184,
+     "otherServices": 101.2
     },
     "rppHistory": {
      "2008": {
@@ -6823,11 +7095,11 @@
       "housing": 184.7
      },
      "2021": {
-      "all": 115.1,
+      "all": 115,
       "housing": 190
      },
      "2022": {
-      "all": 114.6,
+      "all": 114.3,
       "housing": 183.9
      },
      "2023": {
@@ -6835,7 +7107,11 @@
       "housing": 185.8
      },
      "2024": {
-      "all": 111.9,
+      "all": 112,
+      "housing": 179.3
+     },
+     "2025": {
+      "all": 113.3,
       "housing": 179.3
      }
     },
@@ -6877,11 +7153,11 @@
     "population": 3052498,
     "popRank": 19,
     "rpp": {
-     "all": 105.8,
-     "goods": 101,
-     "housing": 146.9,
-     "utilities": 87.9,
-     "otherServices": 99.4
+     "all": 105.2,
+     "goods": 103,
+     "housing": 147.3,
+     "utilities": 80.5,
+     "otherServices": 97.3
     },
     "rppHistory": {
      "2008": {
@@ -6937,20 +7213,24 @@
       "housing": 152.6
      },
      "2021": {
-      "all": 109.1,
+      "all": 108.7,
       "housing": 146.2
      },
      "2022": {
-      "all": 107.3,
+      "all": 107.2,
       "housing": 145.6
      },
      "2023": {
-      "all": 105.8,
+      "all": 105.7,
       "housing": 146.1
      },
      "2024": {
-      "all": 105.8,
-      "housing": 146.9
+      "all": 105.5,
+      "housing": 147.1
+     },
+     "2025": {
+      "all": 105.2,
+      "housing": 147.3
      }
     },
     "acs": {
@@ -6991,11 +7271,11 @@
     "population": 2940513,
     "popRank": 20,
     "rpp": {
-     "all": 101.4,
-     "goods": 96.2,
+     "all": 99.2,
+     "goods": 94.6,
      "housing": 123.4,
-     "utilities": 87.2,
-     "otherServices": 98.9
+     "utilities": 90.5,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -7051,19 +7331,23 @@
       "housing": 115.2
      },
      "2021": {
-      "all": 99.8,
+      "all": 99.6,
       "housing": 112.5
      },
      "2022": {
-      "all": 100.5,
+      "all": 100.3,
       "housing": 118.5
      },
      "2023": {
-      "all": 101.6,
+      "all": 101.9,
       "housing": 121.2
      },
      "2024": {
-      "all": 101.4,
+      "all": 101.3,
+      "housing": 123.4
+     },
+     "2025": {
+      "all": 99.2,
       "housing": 123.4
      }
     },
@@ -7105,11 +7389,11 @@
     "population": 2883370,
     "popRank": 21,
     "rpp": {
-     "all": 97.3,
-     "goods": 96.6,
-     "housing": 97.6,
-     "utilities": 89.2,
-     "otherServices": 98.2
+     "all": 95.2,
+     "goods": 94.8,
+     "housing": 97.4,
+     "utilities": 89.1,
+     "otherServices": 95
     },
     "rppHistory": {
      "2008": {
@@ -7165,20 +7449,24 @@
       "housing": 88.5
      },
      "2021": {
-      "all": 96.6,
+      "all": 96.3,
       "housing": 90.6
      },
      "2022": {
-      "all": 96.8,
+      "all": 96.5,
       "housing": 93.9
      },
      "2023": {
-      "all": 97.3,
+      "all": 97.8,
       "housing": 97.1
      },
      "2024": {
-      "all": 97.3,
-      "housing": 97.6
+      "all": 97.2,
+      "housing": 97.7
+     },
+     "2025": {
+      "all": 95.2,
+      "housing": 97.4
      }
     },
     "acs": {
@@ -7219,11 +7507,11 @@
     "population": 2859024,
     "popRank": 22,
     "rpp": {
-     "all": 104.5,
-     "goods": 102.4,
-     "housing": 118.2,
-     "utilities": 110.2,
-     "otherServices": 101.5
+     "all": 103.7,
+     "goods": 102.1,
+     "housing": 118,
+     "utilities": 110.9,
+     "otherServices": 100
     },
     "rppHistory": {
      "2008": {
@@ -7283,16 +7571,20 @@
       "housing": 120.9
      },
      "2022": {
-      "all": 102.4,
+      "all": 102.3,
       "housing": 120.5
      },
      "2023": {
-      "all": 103.2,
-      "housing": 116.8
+      "all": 103,
+      "housing": 116.9
      },
      "2024": {
       "all": 104.5,
-      "housing": 118.2
+      "housing": 118.3
+     },
+     "2025": {
+      "all": 103.7,
+      "housing": 118
      }
     },
     "acs": {
@@ -7333,11 +7625,11 @@
     "population": 2811927,
     "popRank": 23,
     "rpp": {
-     "all": 95.1,
-     "goods": 100,
-     "housing": 79,
-     "utilities": 69.9,
-     "otherServices": 98.6
+     "all": 93.6,
+     "goods": 102.3,
+     "housing": 78.9,
+     "utilities": 68.9,
+     "otherServices": 94.7
     },
     "rppHistory": {
      "2008": {
@@ -7393,11 +7685,11 @@
       "housing": 78.4
      },
      "2021": {
-      "all": 96.3,
+      "all": 97.1,
       "housing": 80.1
      },
      "2022": {
-      "all": 96.6,
+      "all": 96.7,
       "housing": 79.8
      },
      "2023": {
@@ -7405,8 +7697,12 @@
       "housing": 80.6
      },
      "2024": {
-      "all": 95.1,
+      "all": 95,
       "housing": 79
+     },
+     "2025": {
+      "all": 93.6,
+      "housing": 78.9
      }
     },
     "acs": {
@@ -7447,11 +7743,11 @@
     "population": 2763006,
     "popRank": 24,
     "rpp": {
-     "all": 94.7,
-     "goods": 93.8,
-     "housing": 94.6,
-     "utilities": 82.2,
-     "otherServices": 96.2
+     "all": 94,
+     "goods": 92.2,
+     "housing": 94.7,
+     "utilities": 84.8,
+     "otherServices": 95.7
     },
     "rppHistory": {
      "2008": {
@@ -7507,20 +7803,24 @@
       "housing": 93.4
      },
      "2021": {
-      "all": 96.2,
+      "all": 95.8,
       "housing": 92.6
      },
      "2022": {
-      "all": 95,
+      "all": 94.9,
       "housing": 94.6
      },
      "2023": {
-      "all": 94.3,
+      "all": 94.4,
       "housing": 94.2
      },
      "2024": {
-      "all": 94.7,
+      "all": 94.8,
       "housing": 94.6
+     },
+     "2025": {
+      "all": 94,
+      "housing": 94.7
      }
     },
     "acs": {
@@ -7561,11 +7861,11 @@
     "population": 2550637,
     "popRank": 25,
     "rpp": {
-     "all": 98.1,
-     "goods": 93.8,
+     "all": 97.3,
+     "goods": 92.2,
      "housing": 120.4,
-     "utilities": 82,
-     "otherServices": 96.2
+     "utilities": 85.6,
+     "otherServices": 95.7
     },
     "rppHistory": {
      "2008": {
@@ -7621,19 +7921,23 @@
       "housing": 124.5
      },
      "2021": {
-      "all": 100,
+      "all": 99.5,
       "housing": 122.5
      },
      "2022": {
-      "all": 98.8,
+      "all": 98.7,
       "housing": 126.3
      },
      "2023": {
-      "all": 98.3,
+      "all": 98.4,
       "housing": 126.4
      },
      "2024": {
       "all": 98.1,
+      "housing": 120.4
+     },
+     "2025": {
+      "all": 97.3,
       "housing": 120.4
      }
     },
@@ -7675,11 +7979,11 @@
     "population": 2537904,
     "popRank": 26,
     "rpp": {
-     "all": 105.4,
-     "goods": 105.2,
+     "all": 107.5,
+     "goods": 105.9,
      "housing": 125.1,
-     "utilities": 107,
-     "otherServices": 100.1
+     "utilities": 103.2,
+     "otherServices": 103.8
     },
     "rppHistory": {
      "2008": {
@@ -7735,19 +8039,23 @@
       "housing": 129.3
      },
      "2021": {
-      "all": 105.4,
+      "all": 106.4,
       "housing": 127.8
      },
      "2022": {
-      "all": 108.8,
+      "all": 108.9,
       "housing": 128.4
      },
      "2023": {
-      "all": 106.7,
+      "all": 106.9,
       "housing": 124.8
      },
      "2024": {
-      "all": 105.4,
+      "all": 105.6,
+      "housing": 125.1
+     },
+     "2025": {
+      "all": 107.5,
       "housing": 125.1
      }
     },
@@ -7789,11 +8097,11 @@
     "population": 2463127,
     "popRank": 27,
     "rpp": {
-     "all": 106.7,
-     "goods": 105.2,
-     "housing": 130.2,
-     "utilities": 151.3,
-     "otherServices": 100.3
+     "all": 109.4,
+     "goods": 106.5,
+     "housing": 130.4,
+     "utilities": 151.7,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -7849,7 +8157,7 @@
       "housing": 134
      },
      "2021": {
-      "all": 106.3,
+      "all": 107.6,
       "housing": 132.6
      },
      "2022": {
@@ -7857,12 +8165,16 @@
       "housing": 131.5
      },
      "2023": {
-      "all": 109.1,
-      "housing": 133.4
+      "all": 109.3,
+      "housing": 133.5
      },
      "2024": {
-      "all": 106.7,
-      "housing": 130.2
+      "all": 106.9,
+      "housing": 130.3
+     },
+     "2025": {
+      "all": 109.4,
+      "housing": 130.4
      }
     },
     "acs": {
@@ -7903,11 +8215,11 @@
     "population": 2429917,
     "popRank": 28,
     "rpp": {
-     "all": 94.7,
-     "goods": 100.7,
-     "housing": 72,
-     "utilities": 107.7,
-     "otherServices": 97.7
+     "all": 95.2,
+     "goods": 101.8,
+     "housing": 72.1,
+     "utilities": 108.3,
+     "otherServices": 98.2
     },
     "rppHistory": {
      "2008": {
@@ -7963,20 +8275,24 @@
       "housing": 76.7
      },
      "2021": {
-      "all": 94.8,
+      "all": 95,
       "housing": 75.3
      },
      "2022": {
-      "all": 93.7,
+      "all": 94.1,
       "housing": 74
      },
      "2023": {
-      "all": 94.7,
+      "all": 94.8,
       "housing": 72.6
      },
      "2024": {
-      "all": 94.7,
+      "all": 95.1,
       "housing": 72
+     },
+     "2025": {
+      "all": 95.2,
+      "housing": 72.1
      }
     },
     "acs": {
@@ -8017,11 +8333,11 @@
     "population": 2398871,
     "popRank": 29,
     "rpp": {
-     "all": 100.2,
-     "goods": 96.3,
-     "housing": 115.5,
-     "utilities": 90.6,
-     "otherServices": 98.7
+     "all": 101.7,
+     "goods": 98.2,
+     "housing": 115.6,
+     "utilities": 77.2,
+     "otherServices": 101.5
     },
     "rppHistory": {
      "2008": {
@@ -8077,20 +8393,24 @@
       "housing": 109.6
      },
      "2021": {
-      "all": 95.4,
+      "all": 96,
       "housing": 107.6
      },
      "2022": {
-      "all": 96.5,
+      "all": 97.5,
       "housing": 112.6
      },
      "2023": {
-      "all": 98.3,
+      "all": 98.8,
       "housing": 116.1
      },
      "2024": {
       "all": 100.2,
       "housing": 115.5
+     },
+     "2025": {
+      "all": 101.7,
+      "housing": 115.6
      }
     },
     "acs": {
@@ -8131,11 +8451,11 @@
     "population": 2302815,
     "popRank": 30,
     "rpp": {
-     "all": 95.4,
-     "goods": 93.8,
-     "housing": 87.6,
-     "utilities": 91,
-     "otherServices": 99
+     "all": 94.7,
+     "goods": 95.1,
+     "housing": 87.7,
+     "utilities": 90.2,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -8199,12 +8519,16 @@
       "housing": 83.8
      },
      "2023": {
-      "all": 94.2,
+      "all": 94.1,
       "housing": 83.8
      },
      "2024": {
-      "all": 95.4,
+      "all": 95.3,
       "housing": 87.6
+     },
+     "2025": {
+      "all": 94.7,
+      "housing": 87.7
      }
     },
     "acs": {
@@ -8245,11 +8569,11 @@
     "population": 2253579,
     "popRank": 31,
     "rpp": {
-     "all": 92.5,
-     "goods": 94.1,
-     "housing": 86.6,
-     "utilities": 89,
-     "otherServices": 93.4
+     "all": 94.2,
+     "goods": 93.7,
+     "housing": 86.9,
+     "utilities": 87.6,
+     "otherServices": 97
     },
     "rppHistory": {
      "2008": {
@@ -8305,11 +8629,11 @@
       "housing": 87.6
      },
      "2021": {
-      "all": 93.6,
+      "all": 93.9,
       "housing": 84.8
      },
      "2022": {
-      "all": 92,
+      "all": 92.2,
       "housing": 85.6
      },
      "2023": {
@@ -8317,8 +8641,12 @@
       "housing": 88
      },
      "2024": {
-      "all": 92.5,
-      "housing": 86.6
+      "all": 92.4,
+      "housing": 86.8
+     },
+     "2025": {
+      "all": 94.2,
+      "housing": 86.9
      }
     },
     "acs": {
@@ -8359,11 +8687,11 @@
     "population": 2225377,
     "popRank": 32,
     "rpp": {
-     "all": 95.5,
-     "goods": 93.6,
-     "housing": 87.9,
-     "utilities": 95.5,
-     "otherServices": 98.9
+     "all": 94.8,
+     "goods": 95.1,
+     "housing": 88,
+     "utilities": 92.7,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -8419,20 +8747,24 @@
       "housing": 86.2
      },
      "2021": {
-      "all": 94.9,
+      "all": 94.8,
       "housing": 87.4
      },
      "2022": {
-      "all": 94.1,
+      "all": 94.2,
       "housing": 87.6
      },
      "2023": {
-      "all": 94.6,
+      "all": 94.5,
       "housing": 87.1
      },
      "2024": {
-      "all": 95.5,
-      "housing": 87.9
+      "all": 95.4,
+      "housing": 88
+     },
+     "2025": {
+      "all": 94.8,
+      "housing": 88
      }
     },
     "acs": {
@@ -8473,11 +8805,11 @@
     "population": 2174833,
     "popRank": 33,
     "rpp": {
-     "all": 95.7,
-     "goods": 94.3,
-     "housing": 88.9,
-     "utilities": 86.4,
-     "otherServices": 99.1
+     "all": 94.6,
+     "goods": 95.1,
+     "housing": 89,
+     "utilities": 86.6,
+     "otherServices": 96.3
     },
     "rppHistory": {
      "2008": {
@@ -8533,20 +8865,24 @@
       "housing": 82.2
      },
      "2021": {
-      "all": 94.9,
+      "all": 94.8,
       "housing": 86.5
      },
      "2022": {
-      "all": 93.8,
+      "all": 93.9,
       "housing": 84.6
      },
      "2023": {
-      "all": 94.7,
+      "all": 94.5,
       "housing": 87
      },
      "2024": {
-      "all": 95.7,
-      "housing": 88.9
+      "all": 95.6,
+      "housing": 89
+     },
+     "2025": {
+      "all": 94.6,
+      "housing": 89
      }
     },
     "acs": {
@@ -8587,11 +8923,11 @@
     "population": 2171877,
     "popRank": 34,
     "rpp": {
-     "all": 93.9,
-     "goods": 93.6,
-     "housing": 79.4,
-     "utilities": 96,
-     "otherServices": 98.9
+     "all": 93.3,
+     "goods": 95.1,
+     "housing": 79.5,
+     "utilities": 91.9,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -8655,12 +8991,16 @@
       "housing": 81.8
      },
      "2023": {
-      "all": 92.9,
+      "all": 92.8,
       "housing": 78.2
      },
      "2024": {
-      "all": 93.9,
-      "housing": 79.4
+      "all": 93.8,
+      "housing": 79.5
+     },
+     "2025": {
+      "all": 93.3,
+      "housing": 79.5
      }
     },
     "acs": {
@@ -8701,11 +9041,11 @@
     "population": 2150553,
     "popRank": 35,
     "rpp": {
-     "all": 96.3,
-     "goods": 96.2,
-     "housing": 104.6,
-     "utilities": 72,
-     "otherServices": 95.1
+     "all": 97.7,
+     "goods": 95.7,
+     "housing": 104.4,
+     "utilities": 76.1,
+     "otherServices": 98.1
     },
     "rppHistory": {
      "2008": {
@@ -8761,7 +9101,7 @@
       "housing": 107
      },
      "2021": {
-      "all": 95.2,
+      "all": 95.4,
       "housing": 104.4
      },
      "2022": {
@@ -8773,8 +9113,12 @@
       "housing": 106.9
      },
      "2024": {
-      "all": 96.3,
-      "housing": 104.6
+      "all": 97,
+      "housing": 104.7
+     },
+     "2025": {
+      "all": 97.7,
+      "housing": 104.4
      }
     },
     "acs": {
@@ -8815,11 +9159,11 @@
     "population": 1995484,
     "popRank": 36,
     "rpp": {
-     "all": 110.4,
-     "goods": 105.2,
-     "housing": 211.9,
-     "utilities": 156.7,
-     "otherServices": 100.3
+     "all": 113.1,
+     "goods": 106.5,
+     "housing": 211.4,
+     "utilities": 152.3,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -8875,7 +9219,7 @@
       "housing": 245.5
      },
      "2021": {
-      "all": 111.6,
+      "all": 113.2,
       "housing": 241.3
      },
      "2022": {
@@ -8883,12 +9227,16 @@
       "housing": 233.2
      },
      "2023": {
-      "all": 113.1,
+      "all": 113.3,
       "housing": 213
      },
      "2024": {
-      "all": 110.4,
+      "all": 110.7,
       "housing": 211.9
+     },
+     "2025": {
+      "all": 113.1,
+      "housing": 211.4
      }
     },
     "acs": {
@@ -8929,11 +9277,11 @@
     "population": 1794278,
     "popRank": 37,
     "rpp": {
-     "all": 97.9,
-     "goods": 96.8,
-     "housing": 99.8,
-     "utilities": 89.6,
-     "otherServices": 98.6
+     "all": 95.9,
+     "goods": 95,
+     "housing": 100,
+     "utilities": 92.8,
+     "otherServices": 95.2
     },
     "rppHistory": {
      "2008": {
@@ -8989,20 +9337,24 @@
       "housing": 98.4
      },
      "2021": {
-      "all": 97.9,
+      "all": 97.5,
       "housing": 99.3
      },
      "2022": {
-      "all": 97.9,
+      "all": 97.6,
       "housing": 99.9
      },
      "2023": {
-      "all": 97.7,
+      "all": 98.2,
       "housing": 97.7
      },
      "2024": {
-      "all": 97.9,
+      "all": 97.8,
       "housing": 99.8
+     },
+     "2025": {
+      "all": 95.9,
+      "housing": 100
      }
     },
     "acs": {
@@ -9043,11 +9395,11 @@
     "population": 1760548,
     "popRank": 38,
     "rpp": {
-     "all": 99.5,
-     "goods": 96.2,
-     "housing": 109.8,
-     "utilities": 87.5,
-     "otherServices": 98.9
+     "all": 97.4,
+     "goods": 94.6,
+     "housing": 110,
+     "utilities": 91.2,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -9103,20 +9455,24 @@
       "housing": 101.7
      },
      "2021": {
-      "all": 98.7,
+      "all": 98.5,
       "housing": 105
      },
      "2022": {
-      "all": 98.5,
+      "all": 98.3,
       "housing": 103.3
      },
      "2023": {
-      "all": 99.6,
+      "all": 99.9,
       "housing": 108.1
      },
      "2024": {
-      "all": 99.5,
+      "all": 99.4,
       "housing": 109.8
+     },
+     "2025": {
+      "all": 97.4,
+      "housing": 110
      }
     },
     "acs": {
@@ -9157,11 +9513,11 @@
     "population": 1700901,
     "popRank": 39,
     "rpp": {
-     "all": 101.8,
-     "goods": 97.1,
-     "housing": 103.9,
-     "utilities": 148.8,
-     "otherServices": 102.3
+     "all": 101.4,
+     "goods": 99.9,
+     "housing": 103.3,
+     "utilities": 146,
+     "otherServices": 100.2
     },
     "rppHistory": {
      "2008": {
@@ -9217,20 +9573,24 @@
       "housing": 101.9
      },
      "2021": {
-      "all": 101.4,
-      "housing": 105.8
+      "all": 101,
+      "housing": 105.7
      },
      "2022": {
-      "all": 103.6,
+      "all": 103.5,
       "housing": 98.3
      },
      "2023": {
-      "all": 101.5,
+      "all": 101.2,
       "housing": 99
      },
      "2024": {
-      "all": 101.8,
-      "housing": 103.9
+      "all": 102,
+      "housing": 103.3
+     },
+     "2025": {
+      "all": 101.4,
+      "housing": 103.3
      }
     },
     "acs": {
@@ -9271,11 +9631,11 @@
     "population": 1574452,
     "popRank": 40,
     "rpp": {
-     "all": 96.9,
-     "goods": 93.8,
-     "housing": 97.1,
-     "utilities": 91.6,
-     "otherServices": 99.4
+     "all": 96.3,
+     "goods": 95.4,
+     "housing": 97.3,
+     "utilities": 92.6,
+     "otherServices": 96.8
     },
     "rppHistory": {
      "2008": {
@@ -9331,20 +9691,24 @@
       "housing": 93
      },
      "2021": {
-      "all": 95.6,
+      "all": 95.5,
       "housing": 89.9
      },
      "2022": {
-      "all": 95.1,
+      "all": 95.2,
       "housing": 95.6
      },
      "2023": {
-      "all": 95.7,
+      "all": 95.5,
       "housing": 94
      },
      "2024": {
-      "all": 96.9,
+      "all": 97,
       "housing": 97.1
+     },
+     "2025": {
+      "all": 96.3,
+      "housing": 97.3
      }
     },
     "acs": {
@@ -9385,11 +9749,11 @@
     "population": 1562009,
     "popRank": 41,
     "rpp": {
-     "all": 98.2,
-     "goods": 96.6,
-     "housing": 103.5,
-     "utilities": 89,
-     "otherServices": 98.2
+     "all": 95.9,
+     "goods": 94.8,
+     "housing": 103.4,
+     "utilities": 88.4,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -9445,20 +9809,24 @@
       "housing": 96.2
      },
      "2021": {
-      "all": 97.6,
+      "all": 97.3,
       "housing": 97
      },
      "2022": {
-      "all": 98.3,
+      "all": 98,
       "housing": 104.4
      },
      "2023": {
-      "all": 98.4,
+      "all": 98.8,
       "housing": 104
      },
      "2024": {
-      "all": 98.2,
-      "housing": 103.5
+      "all": 98,
+      "housing": 103.6
+     },
+     "2025": {
+      "all": 95.9,
+      "housing": 103.4
      }
     },
     "acs": {
@@ -9499,11 +9867,11 @@
     "population": 1497821,
     "popRank": 42,
     "rpp": {
-     "all": 90.4,
-     "goods": 93.8,
+     "all": 89.8,
+     "goods": 91.8,
      "housing": 73.9,
-     "utilities": 74.1,
-     "otherServices": 95.5
+     "utilities": 77.9,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -9559,19 +9927,23 @@
       "housing": 75.9
      },
      "2021": {
-      "all": 92.4,
+      "all": 92.1,
       "housing": 75.2
      },
      "2022": {
-      "all": 91.4,
+      "all": 91.3,
       "housing": 74.5
      },
      "2023": {
-      "all": 91.4,
+      "all": 91.5,
       "housing": 78.1
      },
      "2024": {
-      "all": 90.4,
+      "all": 90.6,
+      "housing": 74
+     },
+     "2025": {
+      "all": 89.8,
       "housing": 73.9
      }
     },
@@ -9613,11 +9985,11 @@
     "population": 1394234,
     "popRank": 43,
     "rpp": {
-     "all": 93.1,
+     "all": 94.1,
      "goods": 96.2,
      "housing": 78.6,
-     "utilities": 75,
-     "otherServices": 96.8
+     "utilities": 78.7,
+     "otherServices": 98.7
     },
     "rppHistory": {
      "2008": {
@@ -9673,7 +10045,7 @@
       "housing": 77.2
      },
      "2021": {
-      "all": 91.6,
+      "all": 91.8,
       "housing": 76.4
      },
      "2022": {
@@ -9682,10 +10054,14 @@
      },
      "2023": {
       "all": 93.2,
-      "housing": 79.5
+      "housing": 79.6
      },
      "2024": {
-      "all": 93.1,
+      "all": 93.4,
+      "housing": 78.5
+     },
+     "2025": {
+      "all": 94.1,
       "housing": 78.6
      }
     },
@@ -9727,11 +10103,11 @@
     "population": 1370165,
     "popRank": 44,
     "rpp": {
-     "all": 97.9,
-     "goods": 96.8,
-     "housing": 99.1,
-     "utilities": 89.2,
-     "otherServices": 98.6
+     "all": 95.7,
+     "goods": 95,
+     "housing": 99,
+     "utilities": 92.2,
+     "otherServices": 95.2
     },
     "rppHistory": {
      "2008": {
@@ -9787,20 +10163,24 @@
       "housing": 100.8
      },
      "2021": {
-      "all": 98,
+      "all": 97.6,
       "housing": 99.5
      },
      "2022": {
-      "all": 97.6,
+      "all": 97.3,
       "housing": 98.1
      },
      "2023": {
-      "all": 98.3,
-      "housing": 101
+      "all": 98.8,
+      "housing": 101.1
      },
      "2024": {
-      "all": 97.9,
+      "all": 97.7,
       "housing": 99.1
+     },
+     "2025": {
+      "all": 95.7,
+      "housing": 99
      }
     },
     "acs": {
@@ -9841,11 +10221,11 @@
     "population": 1339345,
     "popRank": 45,
     "rpp": {
-     "all": 92.2,
-     "goods": 96.2,
+     "all": 93.4,
+     "goods": 95.8,
      "housing": 79.8,
-     "utilities": 74.1,
-     "otherServices": 95.4
+     "utilities": 77.3,
+     "otherServices": 98.3
     },
     "rppHistory": {
      "2008": {
@@ -9901,7 +10281,7 @@
       "housing": 74.2
      },
      "2021": {
-      "all": 90.3,
+      "all": 90.5,
       "housing": 74.3
      },
      "2022": {
@@ -9909,11 +10289,15 @@
       "housing": 76.4
      },
      "2023": {
-      "all": 91.9,
+      "all": 92,
       "housing": 77.3
      },
      "2024": {
-      "all": 92.2,
+      "all": 92.7,
+      "housing": 79.8
+     },
+     "2025": {
+      "all": 93.4,
       "housing": 79.8
      }
     },
@@ -9955,11 +10339,11 @@
     "population": 1300762,
     "popRank": 46,
     "rpp": {
-     "all": 100.9,
-     "goods": 96.4,
-     "housing": 123.3,
-     "utilities": 79,
-     "otherServices": 99
+     "all": 103.9,
+     "goods": 101.3,
+     "housing": 123.2,
+     "utilities": 72.2,
+     "otherServices": 101.9
     },
     "rppHistory": {
      "2008": {
@@ -10015,20 +10399,24 @@
       "housing": 112.5
      },
      "2021": {
-      "all": 96.1,
+      "all": 96.4,
       "housing": 112.3
      },
      "2022": {
-      "all": 95.8,
+      "all": 96.3,
       "housing": 116.5
      },
      "2023": {
-      "all": 97.1,
+      "all": 97.5,
       "housing": 118.5
      },
      "2024": {
-      "all": 100.9,
-      "housing": 123.3
+      "all": 100.8,
+      "housing": 123.4
+     },
+     "2025": {
+      "all": 103.9,
+      "housing": 123.2
      }
     },
     "acs": {
@@ -10069,11 +10457,11 @@
     "population": 1192583,
     "popRank": 47,
     "rpp": {
-     "all": 91.6,
-     "goods": 96.4,
-     "housing": 71.9,
-     "utilities": 83.8,
-     "otherServices": 96.7
+     "all": 92.7,
+     "goods": 96,
+     "housing": 71.5,
+     "utilities": 89.3,
+     "otherServices": 99.2
     },
     "rppHistory": {
      "2008": {
@@ -10129,20 +10517,24 @@
       "housing": 74.3
      },
      "2021": {
-      "all": 90.4,
+      "all": 90.6,
       "housing": 70.3
      },
      "2022": {
-      "all": 91,
+      "all": 91.1,
       "housing": 68.9
      },
      "2023": {
       "all": 91.8,
-      "housing": 71.7
+      "housing": 71.8
      },
      "2024": {
-      "all": 91.6,
+      "all": 92.2,
       "housing": 71.9
+     },
+     "2025": {
+      "all": 92.7,
+      "housing": 71.5
      }
     },
     "acs": {
@@ -10183,11 +10575,11 @@
     "population": 1189557,
     "popRank": 48,
     "rpp": {
-     "all": 102.2,
-     "goods": 105.2,
+     "all": 104.6,
+     "goods": 106.5,
      "housing": 95.7,
-     "utilities": 161,
-     "otherServices": 100.3
+     "utilities": 158.9,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -10243,7 +10635,7 @@
       "housing": 88.3
      },
      "2021": {
-      "all": 101.3,
+      "all": 102.6,
       "housing": 94.2
      },
      "2022": {
@@ -10251,11 +10643,15 @@
       "housing": 94.7
      },
      "2023": {
-      "all": 104,
+      "all": 104.2,
       "housing": 95.7
      },
      "2024": {
-      "all": 102.2,
+      "all": 102.4,
+      "housing": 95.7
+     },
+     "2025": {
+      "all": 104.6,
       "housing": 95.7
      }
     },
@@ -10297,11 +10693,11 @@
     "population": 1178826,
     "popRank": 49,
     "rpp": {
-     "all": 95.5,
-     "goods": 93.7,
+     "all": 94.8,
+     "goods": 95.3,
      "housing": 86.6,
-     "utilities": 93.8,
-     "otherServices": 99.6
+     "utilities": 92.8,
+     "otherServices": 97.2
     },
     "rppHistory": {
      "2008": {
@@ -10357,7 +10753,7 @@
       "housing": 85
      },
      "2021": {
-      "all": 96.2,
+      "all": 96.1,
       "housing": 94.4
      },
      "2022": {
@@ -10365,11 +10761,15 @@
       "housing": 85.8
      },
      "2023": {
-      "all": 95,
+      "all": 94.8,
       "housing": 88.8
      },
      "2024": {
       "all": 95.5,
+      "housing": 86.6
+     },
+     "2025": {
+      "all": 94.8,
       "housing": 86.6
      }
     },
@@ -10411,11 +10811,11 @@
     "population": 1169048,
     "popRank": 50,
     "rpp": {
-     "all": 102.7,
-     "goods": 97.3,
-     "housing": 110.2,
-     "utilities": 144.9,
-     "otherServices": 102.7
+     "all": 103.1,
+     "goods": 100.4,
+     "housing": 110.5,
+     "utilities": 140.3,
+     "otherServices": 101.4
     },
     "rppHistory": {
      "2008": {
@@ -10471,20 +10871,24 @@
       "housing": 114.3
      },
      "2021": {
-      "all": 102.1,
+      "all": 101.7,
       "housing": 114
      },
      "2022": {
-      "all": 105.1,
+      "all": 104.9,
       "housing": 110.1
      },
      "2023": {
-      "all": 103.3,
+      "all": 103,
       "housing": 109.7
      },
      "2024": {
-      "all": 102.7,
-      "housing": 110.2
+      "all": 103.1,
+      "housing": 110.5
+     },
+     "2025": {
+      "all": 103.1,
+      "housing": 110.5
      }
     },
     "acs": {
@@ -10525,11 +10929,11 @@
     "population": 1160172,
     "popRank": 51,
     "rpp": {
-     "all": 95.8,
-     "goods": 99.7,
+     "all": 96.5,
+     "goods": 100.8,
      "housing": 81,
-     "utilities": 129.5,
-     "otherServices": 97.8
+     "utilities": 129.4,
+     "otherServices": 98.6
     },
     "rppHistory": {
      "2008": {
@@ -10585,19 +10989,23 @@
       "housing": 71.1
      },
      "2021": {
-      "all": 94.9,
+      "all": 95.2,
       "housing": 76.2
      },
      "2022": {
-      "all": 94,
+      "all": 94.5,
       "housing": 78.6
      },
      "2023": {
-      "all": 94.9,
+      "all": 95,
       "housing": 76
      },
      "2024": {
-      "all": 95.8,
+      "all": 96.5,
+      "housing": 81
+     },
+     "2025": {
+      "all": 96.5,
       "housing": 81
      }
     },
@@ -10639,11 +11047,11 @@
     "population": 1080149,
     "popRank": 52,
     "rpp": {
-     "all": 96.9,
-     "goods": 96.2,
+     "all": 98.7,
+     "goods": 98.1,
      "housing": 91.8,
-     "utilities": 89.5,
-     "otherServices": 99.8
+     "utilities": 86.1,
+     "otherServices": 102.7
     },
     "rppHistory": {
      "2008": {
@@ -10699,19 +11107,23 @@
       "housing": 88.2
      },
      "2021": {
-      "all": 92.8,
+      "all": 93.1,
       "housing": 88.7
      },
      "2022": {
-      "all": 93.8,
+      "all": 94.3,
       "housing": 91
      },
      "2023": {
-      "all": 94.9,
+      "all": 95.3,
       "housing": 97.9
      },
      "2024": {
       "all": 96.9,
+      "housing": 91.7
+     },
+     "2025": {
+      "all": 98.7,
       "housing": 91.8
      }
     },
@@ -10753,11 +11165,11 @@
     "population": 1059803,
     "popRank": 53,
     "rpp": {
-     "all": 89.2,
-     "goods": 93.8,
-     "housing": 68.2,
-     "utilities": 73.9,
-     "otherServices": 95.5
+     "all": 88.7,
+     "goods": 91.8,
+     "housing": 68.5,
+     "utilities": 77.8,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -10813,20 +11225,24 @@
       "housing": 71.3
      },
      "2021": {
-      "all": 91.7,
+      "all": 91.3,
       "housing": 71.3
      },
      "2022": {
-      "all": 90.6,
+      "all": 90.5,
       "housing": 70.6
      },
      "2023": {
-      "all": 89.9,
+      "all": 90,
       "housing": 69.4
      },
      "2024": {
-      "all": 89.2,
-      "housing": 68.2
+      "all": 89.4,
+      "housing": 68.3
+     },
+     "2025": {
+      "all": 88.7,
+      "housing": 68.5
      }
     },
     "acs": {
@@ -10867,11 +11283,11 @@
     "population": 1057218,
     "popRank": 54,
     "rpp": {
-     "all": 97,
-     "goods": 99.7,
+     "all": 97.7,
+     "goods": 100.8,
      "housing": 87.5,
-     "utilities": 133.2,
-     "otherServices": 97.8
+     "utilities": 133.7,
+     "otherServices": 98.6
     },
     "rppHistory": {
      "2008": {
@@ -10927,19 +11343,23 @@
       "housing": 86.4
      },
      "2021": {
-      "all": 97.5,
+      "all": 97.9,
       "housing": 90.6
      },
      "2022": {
-      "all": 95.4,
+      "all": 95.9,
       "housing": 85.8
      },
      "2023": {
-      "all": 98.4,
+      "all": 98.5,
       "housing": 94.4
      },
      "2024": {
-      "all": 97,
+      "all": 97.7,
+      "housing": 87.5
+     },
+     "2025": {
+      "all": 97.7,
       "housing": 87.5
      }
     },
@@ -10981,11 +11401,11 @@
     "population": 1001010,
     "popRank": 55,
     "rpp": {
-     "all": 91.9,
-     "goods": 94.1,
-     "housing": 86.4,
-     "utilities": 76.4,
-     "otherServices": 93
+     "all": 94,
+     "goods": 94,
+     "housing": 86.7,
+     "utilities": 76.5,
+     "otherServices": 97.2
     },
     "rppHistory": {
      "2008": {
@@ -11041,20 +11461,24 @@
       "housing": 88.6
      },
      "2021": {
-      "all": 93.8,
+      "all": 94.1,
       "housing": 86.5
      },
      "2022": {
-      "all": 92,
+      "all": 92.2,
       "housing": 87
      },
      "2023": {
-      "all": 92.5,
+      "all": 92.4,
       "housing": 87.3
      },
      "2024": {
       "all": 91.9,
-      "housing": 86.4
+      "housing": 86.8
+     },
+     "2025": {
+      "all": 94,
+      "housing": 86.7
      }
     },
     "acs": {
@@ -11095,11 +11519,11 @@
     "population": 998747,
     "popRank": 56,
     "rpp": {
-     "all": 111,
-     "goods": 111.6,
-     "housing": 135.5,
-     "utilities": 187.3,
-     "otherServices": 102.9
+     "all": 110.8,
+     "goods": 113.7,
+     "housing": 135.9,
+     "utilities": 167.9,
+     "otherServices": 102.4
     },
     "rppHistory": {
      "2008": {
@@ -11155,20 +11579,24 @@
       "housing": 159
      },
      "2021": {
-      "all": 114.1,
+      "all": 114,
       "housing": 155.3
      },
      "2022": {
-      "all": 113.1,
+      "all": 113,
       "housing": 148.6
      },
      "2023": {
-      "all": 111.4,
+      "all": 111.1,
       "housing": 143.4
      },
      "2024": {
-      "all": 111,
-      "housing": 135.5
+      "all": 110.6,
+      "housing": 135.8
+     },
+     "2025": {
+      "all": 110.8,
+      "housing": 135.9
      }
     },
     "acs": {
@@ -11209,11 +11637,11 @@
     "population": 996680,
     "popRank": 57,
     "rpp": {
-     "all": 93.3,
-     "goods": 96.3,
-     "housing": 76.8,
-     "utilities": 88.8,
-     "otherServices": 98.3
+     "all": 91.6,
+     "goods": 94.4,
+     "housing": 77.6,
+     "utilities": 91.1,
+     "otherServices": 95.3
     },
     "rppHistory": {
      "2008": {
@@ -11269,20 +11697,24 @@
       "housing": 70.6
      },
      "2021": {
-      "all": 93.4,
+      "all": 93.1,
       "housing": 73.7
      },
      "2022": {
-      "all": 93,
+      "all": 92.6,
       "housing": 76.1
      },
      "2023": {
-      "all": 93.1,
+      "all": 93.8,
       "housing": 76.9
      },
      "2024": {
-      "all": 93.3,
+      "all": 93.2,
       "housing": 76.8
+     },
+     "2025": {
+      "all": 91.6,
+      "housing": 77.6
      }
     },
     "acs": {
@@ -11323,11 +11755,11 @@
     "population": 972679,
     "popRank": 58,
     "rpp": {
-     "all": 106.9,
-     "goods": 97.3,
-     "housing": 150.5,
-     "utilities": 147.1,
-     "otherServices": 102.7
+     "all": 107.6,
+     "goods": 100.4,
+     "housing": 151.6,
+     "utilities": 140.9,
+     "otherServices": 101.4
     },
     "rppHistory": {
      "2008": {
@@ -11383,20 +11815,24 @@
       "housing": 160.1
      },
      "2021": {
-      "all": 106.2,
+      "all": 105.8,
       "housing": 157
      },
      "2022": {
-      "all": 109.9,
+      "all": 109.8,
       "housing": 155.4
      },
      "2023": {
-      "all": 107,
-      "housing": 144.2
+      "all": 106.8,
+      "housing": 144.3
      },
      "2024": {
-      "all": 106.9,
-      "housing": 150.5
+      "all": 107.5,
+      "housing": 150.7
+     },
+     "2025": {
+      "all": 107.6,
+      "housing": 151.6
      }
     },
     "acs": {
@@ -11437,11 +11873,11 @@
     "population": 966230,
     "popRank": 59,
     "rpp": {
-     "all": 92.6,
-     "goods": 93.7,
+     "all": 92.1,
+     "goods": 92.3,
      "housing": 86,
-     "utilities": 71.2,
-     "otherServices": 95.7
+     "utilities": 74.9,
+     "otherServices": 95
     },
     "rppHistory": {
      "2008": {
@@ -11497,11 +11933,11 @@
       "housing": 91.5
      },
      "2021": {
-      "all": 94.4,
+      "all": 93.9,
       "housing": 83.2
      },
      "2022": {
-      "all": 93.7,
+      "all": 93.5,
       "housing": 84.7
      },
      "2023": {
@@ -11509,7 +11945,11 @@
       "housing": 77.8
      },
      "2024": {
-      "all": 92.6,
+      "all": 92.7,
+      "housing": 86
+     },
+     "2025": {
+      "all": 92.1,
       "housing": 86
      }
     },
@@ -11551,11 +11991,11 @@
     "population": 957608,
     "popRank": 60,
     "rpp": {
-     "all": 92.6,
-     "goods": 96.2,
+     "all": 93.8,
+     "goods": 95.7,
      "housing": 82.8,
-     "utilities": 71.9,
-     "otherServices": 95.1
+     "utilities": 76.1,
+     "otherServices": 98.1
     },
     "rppHistory": {
      "2008": {
@@ -11611,7 +12051,7 @@
       "housing": 70
      },
      "2021": {
-      "all": 89.9,
+      "all": 90.1,
       "housing": 72.5
      },
      "2022": {
@@ -11623,7 +12063,11 @@
       "housing": 78.6
      },
      "2024": {
-      "all": 92.6,
+      "all": 93.1,
+      "housing": 82.8
+     },
+     "2025": {
+      "all": 93.8,
       "housing": 82.8
      }
     },
@@ -11665,11 +12109,11 @@
     "population": 934956,
     "popRank": 61,
     "rpp": {
-     "all": 102.4,
-     "goods": 96.2,
-     "housing": 128,
-     "utilities": 88.2,
-     "otherServices": 98.9
+     "all": 100.3,
+     "goods": 94.6,
+     "housing": 128.1,
+     "utilities": 92.1,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -11725,20 +12169,24 @@
       "housing": 121.2
      },
      "2021": {
-      "all": 99.3,
+      "all": 99.1,
       "housing": 107.7
      },
      "2022": {
-      "all": 101.6,
+      "all": 101.4,
       "housing": 123.2
      },
      "2023": {
-      "all": 104.2,
+      "all": 104.5,
       "housing": 137.8
      },
      "2024": {
-      "all": 102.4,
+      "all": 102.3,
       "housing": 128
+     },
+     "2025": {
+      "all": 100.3,
+      "housing": 128.1
      }
     },
     "acs": {
@@ -11779,11 +12227,11 @@
     "population": 926303,
     "popRank": 62,
     "rpp": {
-     "all": 95.5,
-     "goods": 96.1,
+     "all": 97,
+     "goods": 97.5,
      "housing": 89.2,
-     "utilities": 77.9,
-     "otherServices": 98.5
+     "utilities": 75.9,
+     "otherServices": 100.8
     },
     "rppHistory": {
      "2008": {
@@ -11839,19 +12287,23 @@
       "housing": 86.2
      },
      "2021": {
-      "all": 92.1,
+      "all": 92.5,
       "housing": 84.4
      },
      "2022": {
-      "all": 93.4,
+      "all": 94.1,
       "housing": 88.7
      },
      "2023": {
-      "all": 93.6,
+      "all": 94,
       "housing": 88.7
      },
      "2024": {
-      "all": 95.5,
+      "all": 95.6,
+      "housing": 89.3
+     },
+     "2025": {
+      "all": 97,
       "housing": 89.2
      }
     },
@@ -11893,11 +12345,11 @@
     "population": 922529,
     "popRank": 63,
     "rpp": {
-     "all": 100.9,
-     "goods": 105.2,
-     "housing": 90.3,
-     "utilities": 158.3,
-     "otherServices": 100.3
+     "all": 103.2,
+     "goods": 106.5,
+     "housing": 90.4,
+     "utilities": 157.7,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -11953,20 +12405,24 @@
       "housing": 89.1
      },
      "2021": {
-      "all": 100.9,
+      "all": 102.1,
       "housing": 92.4
      },
      "2022": {
-      "all": 104.5,
+      "all": 104.4,
       "housing": 93.1
      },
      "2023": {
-      "all": 102.4,
+      "all": 102.6,
       "housing": 88
      },
      "2024": {
-      "all": 100.9,
+      "all": 101.2,
       "housing": 90.3
+     },
+     "2025": {
+      "all": 103.2,
+      "housing": 90.4
      }
     },
     "acs": {
@@ -12007,11 +12463,11 @@
     "population": 914820,
     "popRank": 64,
     "rpp": {
-     "all": 85.9,
-     "goods": 93.8,
+     "all": 85.6,
+     "goods": 92.2,
      "housing": 55.9,
-     "utilities": 81.2,
-     "otherServices": 96.2
+     "utilities": 83.7,
+     "otherServices": 95.7
     },
     "rppHistory": {
      "2008": {
@@ -12067,7 +12523,7 @@
       "housing": 56.4
      },
      "2021": {
-      "all": 87.2,
+      "all": 86.9,
       "housing": 56.3
      },
      "2022": {
@@ -12075,11 +12531,15 @@
       "housing": 57.6
      },
      "2023": {
-      "all": 86.1,
+      "all": 86.2,
       "housing": 57
      },
      "2024": {
-      "all": 85.9,
+      "all": 86.1,
+      "housing": 55.9
+     },
+     "2025": {
+      "all": 85.6,
       "housing": 55.9
      }
     },
@@ -12121,11 +12581,11 @@
     "population": 913485,
     "popRank": 65,
     "rpp": {
-     "all": 99.6,
-     "goods": 99.7,
-     "housing": 102.6,
-     "utilities": 134,
-     "otherServices": 97.8
+     "all": 100.5,
+     "goods": 100.8,
+     "housing": 103.3,
+     "utilities": 134.6,
+     "otherServices": 98.6
     },
     "rppHistory": {
      "2008": {
@@ -12181,20 +12641,24 @@
       "housing": 95.7
      },
      "2021": {
-      "all": 99,
+      "all": 99.4,
       "housing": 100.2
      },
      "2022": {
-      "all": 96.6,
+      "all": 97.1,
       "housing": 92.4
      },
      "2023": {
-      "all": 98.2,
+      "all": 98.3,
       "housing": 92.8
      },
      "2024": {
-      "all": 99.6,
-      "housing": 102.6
+      "all": 100.4,
+      "housing": 102.7
+     },
+     "2025": {
+      "all": 100.5,
+      "housing": 103.3
      }
     },
     "acs": {
@@ -12235,11 +12699,11 @@
     "population": 886418,
     "popRank": 66,
     "rpp": {
-     "all": 100,
-     "goods": 100.6,
-     "housing": 105.5,
-     "utilities": 107.6,
-     "otherServices": 97.8
+     "all": 100.6,
+     "goods": 101.6,
+     "housing": 105.4,
+     "utilities": 108.9,
+     "otherServices": 98.2
     },
     "rppHistory": {
      "2008": {
@@ -12295,20 +12759,24 @@
       "housing": 101.5
      },
      "2021": {
-      "all": 98.1,
+      "all": 98.3,
       "housing": 96.1
      },
      "2022": {
-      "all": 98.1,
+      "all": 98.4,
       "housing": 102.9
      },
      "2023": {
-      "all": 98.9,
+      "all": 99,
       "housing": 98.9
      },
      "2024": {
-      "all": 100,
-      "housing": 105.5
+      "all": 100.6,
+      "housing": 105.3
+     },
+     "2025": {
+      "all": 100.6,
+      "housing": 105.4
      }
     },
     "acs": {
@@ -12349,11 +12817,11 @@
     "population": 882652,
     "popRank": 67,
     "rpp": {
-     "all": 90.8,
-     "goods": 93.7,
-     "housing": 74.2,
-     "utilities": 71.2,
-     "otherServices": 95.7
+     "all": 90.3,
+     "goods": 92.3,
+     "housing": 74.6,
+     "utilities": 74.4,
+     "otherServices": 95
     },
     "rppHistory": {
      "2008": {
@@ -12409,20 +12877,24 @@
       "housing": 76.5
      },
      "2021": {
-      "all": 93.2,
+      "all": 92.6,
       "housing": 75.3
      },
      "2022": {
-      "all": 92.4,
+      "all": 92.2,
       "housing": 75.7
      },
      "2023": {
-      "all": 91.2,
+      "all": 91.3,
       "housing": 77.2
      },
      "2024": {
-      "all": 90.8,
+      "all": 90.9,
       "housing": 74.2
+     },
+     "2025": {
+      "all": 90.3,
+      "housing": 74.6
      }
     },
     "acs": {
@@ -12463,11 +12935,11 @@
     "population": 881248,
     "popRank": 68,
     "rpp": {
-     "all": 102.5,
-     "goods": 97,
-     "housing": 113,
-     "utilities": 155.2,
-     "otherServices": 101.2
+     "all": 102,
+     "goods": 99.5,
+     "housing": 112.7,
+     "utilities": 155.8,
+     "otherServices": 99.1
     },
     "rppHistory": {
      "2008": {
@@ -12523,20 +12995,24 @@
       "housing": 102.8
      },
      "2021": {
-      "all": 100.4,
+      "all": 100,
       "housing": 104.8
      },
      "2022": {
-      "all": 105.1,
+      "all": 104.9,
       "housing": 106.8
      },
      "2023": {
-      "all": 103,
+      "all": 102.7,
       "housing": 109.2
      },
      "2024": {
-      "all": 102.5,
-      "housing": 113
+      "all": 102.7,
+      "housing": 112.7
+     },
+     "2025": {
+      "all": 102,
+      "housing": 112.7
      }
     },
     "acs": {
@@ -12577,11 +13053,11 @@
     "population": 879392,
     "popRank": 69,
     "rpp": {
-     "all": 89.9,
-     "goods": 93.8,
+     "all": 89.5,
+     "goods": 92.2,
      "housing": 71.2,
-     "utilities": 82.6,
-     "otherServices": 96.2
+     "utilities": 87.4,
+     "otherServices": 95.7
     },
     "rppHistory": {
      "2008": {
@@ -12637,19 +13113,23 @@
       "housing": 73.5
      },
      "2021": {
-      "all": 92.8,
+      "all": 92.4,
       "housing": 76
      },
      "2022": {
-      "all": 91,
+      "all": 90.9,
       "housing": 73.4
      },
      "2023": {
-      "all": 90.8,
+      "all": 90.9,
       "housing": 75.5
      },
      "2024": {
-      "all": 89.9,
+      "all": 90.1,
+      "housing": 71.3
+     },
+     "2025": {
+      "all": 89.5,
       "housing": 71.2
      }
     },
@@ -12691,11 +13171,11 @@
     "population": 870193,
     "popRank": 70,
     "rpp": {
-     "all": 93.7,
-     "goods": 96.3,
-     "housing": 79.5,
-     "utilities": 88.3,
-     "otherServices": 98.3
+     "all": 91.9,
+     "goods": 94.4,
+     "housing": 79.7,
+     "utilities": 91.1,
+     "otherServices": 95.3
     },
     "rppHistory": {
      "2008": {
@@ -12751,20 +13231,24 @@
       "housing": 69.6
      },
      "2021": {
-      "all": 93.2,
+      "all": 92.9,
       "housing": 74.8
      },
      "2022": {
-      "all": 93.4,
+      "all": 93.1,
       "housing": 78.8
      },
      "2023": {
-      "all": 93.2,
-      "housing": 78.4
+      "all": 93.9,
+      "housing": 78.5
      },
      "2024": {
-      "all": 93.7,
+      "all": 93.6,
       "housing": 79.5
+     },
+     "2025": {
+      "all": 91.9,
+      "housing": 79.7
      }
     },
     "acs": {
@@ -12805,11 +13289,11 @@
     "population": 869940,
     "popRank": 71,
     "rpp": {
-     "all": 101,
-     "goods": 96.3,
-     "housing": 119.8,
-     "utilities": 88.2,
-     "otherServices": 98.3
+     "all": 99.1,
+     "goods": 94.4,
+     "housing": 119.6,
+     "utilities": 90.9,
+     "otherServices": 95.3
     },
     "rppHistory": {
      "2008": {
@@ -12865,20 +13349,24 @@
       "housing": 112.5
      },
      "2021": {
-      "all": 99.2,
+      "all": 98.8,
       "housing": 106.1
      },
      "2022": {
-      "all": 99.1,
+      "all": 98.8,
       "housing": 110.9
      },
      "2023": {
-      "all": 101.1,
+      "all": 101.9,
       "housing": 123.4
      },
      "2024": {
-      "all": 101,
+      "all": 100.9,
       "housing": 119.8
+     },
+     "2025": {
+      "all": 99.1,
+      "housing": 119.6
      }
     },
     "acs": {
@@ -12919,11 +13407,11 @@
     "population": 860959,
     "popRank": 72,
     "rpp": {
-     "all": 102.3,
-     "goods": 96.2,
-     "housing": 125.1,
-     "utilities": 86.9,
-     "otherServices": 98.9
+     "all": 100.3,
+     "goods": 94.6,
+     "housing": 125.3,
+     "utilities": 90.2,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -12979,20 +13467,24 @@
       "housing": 110.6
      },
      "2021": {
-      "all": 99.9,
+      "all": 99.7,
       "housing": 111.6
      },
      "2022": {
-      "all": 101.8,
+      "all": 101.6,
       "housing": 123.2
      },
      "2023": {
-      "all": 103.1,
+      "all": 103.4,
       "housing": 126.8
      },
      "2024": {
-      "all": 102.3,
-      "housing": 125.1
+      "all": 102.2,
+      "housing": 125.2
+     },
+     "2025": {
+      "all": 100.3,
+      "housing": 125.3
      }
     },
     "acs": {
@@ -13033,11 +13525,11 @@
     "population": 852878,
     "popRank": 73,
     "rpp": {
-     "all": 97.1,
-     "goods": 96.2,
-     "housing": 95.9,
-     "utilities": 86.9,
-     "otherServices": 98.9
+     "all": 95.2,
+     "goods": 94.6,
+     "housing": 96,
+     "utilities": 90.1,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -13093,20 +13585,24 @@
       "housing": 84.6
      },
      "2021": {
-      "all": 96.1,
+      "all": 95.9,
       "housing": 89.6
      },
      "2022": {
-      "all": 96.1,
+      "all": 96,
       "housing": 89.9
      },
      "2023": {
-      "all": 97.7,
+      "all": 98,
       "housing": 96
      },
      "2024": {
       "all": 97.1,
-      "housing": 95.9
+      "housing": 96
+     },
+     "2025": {
+      "all": 95.2,
+      "housing": 96
      }
     },
     "acs": {
@@ -13147,11 +13643,11 @@
     "population": 845877,
     "popRank": 74,
     "rpp": {
-     "all": 98.4,
-     "goods": 96.2,
-     "housing": 105.6,
-     "utilities": 70.7,
-     "otherServices": 99
+     "all": 100.4,
+     "goods": 99.3,
+     "housing": 105.7,
+     "utilities": 66.4,
+     "otherServices": 101.5
     },
     "rppHistory": {
      "2008": {
@@ -13207,20 +13703,24 @@
       "housing": 88.3
      },
      "2021": {
-      "all": 93.8,
+      "all": 93.9,
       "housing": 97.3
      },
      "2022": {
-      "all": 94.2,
+      "all": 94.6,
       "housing": 102.4
      },
      "2023": {
-      "all": 94.2,
+      "all": 94.5,
       "housing": 98.2
      },
      "2024": {
-      "all": 98.4,
+      "all": 98.3,
       "housing": 105.6
+     },
+     "2025": {
+      "all": 100.4,
+      "housing": 105.7
      }
     },
     "acs": {
@@ -13261,11 +13761,11 @@
     "population": 835427,
     "popRank": 75,
     "rpp": {
-     "all": 110.5,
-     "goods": 105.2,
-     "housing": 171.1,
-     "utilities": 152.9,
-     "otherServices": 100.3
+     "all": 113.2,
+     "goods": 106.5,
+     "housing": 171.2,
+     "utilities": 152.8,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -13321,7 +13821,7 @@
       "housing": 176.1
      },
      "2021": {
-      "all": 111.4,
+      "all": 112.9,
       "housing": 188.2
      },
      "2022": {
@@ -13329,12 +13829,16 @@
       "housing": 174.8
      },
      "2023": {
-      "all": 113.7,
+      "all": 114,
       "housing": 177.6
      },
      "2024": {
-      "all": 110.5,
+      "all": 110.8,
       "housing": 171.1
+     },
+     "2025": {
+      "all": 113.2,
+      "housing": 171.2
      }
     },
     "acs": {
@@ -13375,11 +13879,11 @@
     "population": 821740,
     "popRank": 76,
     "rpp": {
-     "all": 92.7,
-     "goods": 93.6,
-     "housing": 72.7,
-     "utilities": 95.4,
-     "otherServices": 98.9
+     "all": 92,
+     "goods": 95.1,
+     "housing": 72.3,
+     "utilities": 92.5,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -13443,12 +13947,16 @@
       "housing": 72.9
      },
      "2023": {
-      "all": 92.4,
+      "all": 92.2,
       "housing": 75
      },
      "2024": {
-      "all": 92.7,
+      "all": 92.6,
       "housing": 72.7
+     },
+     "2025": {
+      "all": 92,
+      "housing": 72.3
      }
     },
     "acs": {
@@ -13489,11 +13997,11 @@
     "population": 816108,
     "popRank": 77,
     "rpp": {
-     "all": 105.1,
-     "goods": 105.2,
-     "housing": 115.6,
-     "utilities": 158.2,
-     "otherServices": 100.3
+     "all": 107.7,
+     "goods": 106.5,
+     "housing": 115.7,
+     "utilities": 156.5,
+     "otherServices": 104.1
     },
     "rppHistory": {
      "2008": {
@@ -13549,7 +14057,7 @@
       "housing": 118.8
      },
      "2021": {
-      "all": 104.6,
+      "all": 105.9,
       "housing": 118
      },
      "2022": {
@@ -13557,12 +14065,16 @@
       "housing": 119.3
      },
      "2023": {
-      "all": 107.6,
-      "housing": 120.1
+      "all": 107.8,
+      "housing": 120.2
      },
      "2024": {
-      "all": 105.1,
-      "housing": 115.6
+      "all": 105.4,
+      "housing": 115.7
+     },
+     "2025": {
+      "all": 107.7,
+      "housing": 115.7
      }
     },
     "acs": {
@@ -13603,11 +14115,11 @@
     "population": 800722,
     "popRank": 78,
     "rpp": {
-     "all": 92.9,
-     "goods": 96.6,
-     "housing": 74.5,
-     "utilities": 89.1,
-     "otherServices": 98.2
+     "all": 90.8,
+     "goods": 94.8,
+     "housing": 74.4,
+     "utilities": 89.2,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -13663,20 +14175,24 @@
       "housing": 65.2
      },
      "2021": {
-      "all": 92.7,
+      "all": 92.5,
       "housing": 71
      },
      "2022": {
-      "all": 92.5,
+      "all": 92.2,
       "housing": 71.1
      },
      "2023": {
-      "all": 92.9,
+      "all": 93.3,
       "housing": 74
      },
      "2024": {
-      "all": 92.9,
-      "housing": 74.5
+      "all": 92.7,
+      "housing": 74.6
+     },
+     "2025": {
+      "all": 90.8,
+      "housing": 74.4
      }
     },
     "acs": {
@@ -13717,11 +14233,11 @@
     "population": 777634,
     "popRank": 79,
     "rpp": {
-     "all": 100.7,
-     "goods": 96.1,
-     "housing": 116.2,
-     "utilities": 83.2,
-     "otherServices": 99.8
+     "all": 102.6,
+     "goods": 98.1,
+     "housing": 116.3,
+     "utilities": 81.5,
+     "otherServices": 102.1
     },
     "rppHistory": {
      "2008": {
@@ -13777,20 +14293,24 @@
       "housing": 119.7
      },
      "2021": {
-      "all": 96.5,
+      "all": 96.9,
       "housing": 119.7
      },
      "2022": {
-      "all": 96.8,
+      "all": 97.6,
       "housing": 119.3
      },
      "2023": {
-      "all": 98.1,
+      "all": 98.6,
       "housing": 123.2
      },
      "2024": {
       "all": 100.7,
-      "housing": 116.2
+      "housing": 116.4
+     },
+     "2025": {
+      "all": 102.6,
+      "housing": 116.3
      }
     },
     "acs": {
@@ -13831,11 +14351,11 @@
     "population": 769258,
     "popRank": 80,
     "rpp": {
-     "all": 89.4,
-     "goods": 93.6,
+     "all": 88.6,
+     "goods": 91.7,
      "housing": 68.3,
-     "utilities": 74.6,
-     "otherServices": 95.3
+     "utilities": 78.3,
+     "otherServices": 94.7
     },
     "rppHistory": {
      "2008": {
@@ -13891,19 +14411,23 @@
       "housing": 65.3
      },
      "2021": {
-      "all": 91.6,
+      "all": 91.4,
       "housing": 70.3
      },
      "2022": {
-      "all": 89.3,
+      "all": 89.4,
       "housing": 65.1
      },
      "2023": {
-      "all": 89.5,
+      "all": 89.6,
       "housing": 67.3
      },
      "2024": {
-      "all": 89.4,
+      "all": 89.3,
+      "housing": 68.3
+     },
+     "2025": {
+      "all": 88.6,
       "housing": 68.3
      }
     },
@@ -13945,11 +14469,11 @@
     "population": 760531,
     "popRank": 81,
     "rpp": {
-     "all": 98.2,
-     "goods": 96.4,
-     "housing": 104.1,
-     "utilities": 78.6,
-     "otherServices": 99
+     "all": 101.1,
+     "goods": 101.3,
+     "housing": 104.2,
+     "utilities": 72.2,
+     "otherServices": 101.9
     },
     "rppHistory": {
      "2008": {
@@ -14005,20 +14529,24 @@
       "housing": 94.5
      },
      "2021": {
-      "all": 95.7,
+      "all": 96,
       "housing": 109.6
      },
      "2022": {
-      "all": 94.9,
+      "all": 95.4,
       "housing": 108.9
      },
      "2023": {
-      "all": 95.7,
+      "all": 96.1,
       "housing": 107.3
      },
      "2024": {
       "all": 98.2,
-      "housing": 104.1
+      "housing": 104.2
+     },
+     "2025": {
+      "all": 101.1,
+      "housing": 104.2
      }
     },
     "acs": {
@@ -14059,11 +14587,11 @@
     "population": 753913,
     "popRank": 82,
     "rpp": {
-     "all": 91.7,
-     "goods": 93.7,
-     "housing": 84.7,
-     "utilities": 84.6,
-     "otherServices": 92.9
+     "all": 93.4,
+     "goods": 93.3,
+     "housing": 84.6,
+     "utilities": 82.4,
+     "otherServices": 96.9
     },
     "rppHistory": {
      "2008": {
@@ -14119,20 +14647,24 @@
       "housing": 81.8
      },
      "2021": {
-      "all": 93.4,
+      "all": 93.8,
       "housing": 85
      },
      "2022": {
-      "all": 92.1,
+      "all": 92.5,
       "housing": 87.6
      },
      "2023": {
-      "all": 92.8,
+      "all": 92.7,
       "housing": 86
      },
      "2024": {
       "all": 91.7,
       "housing": 84.7
+     },
+     "2025": {
+      "all": 93.4,
+      "housing": 84.6
      }
     },
     "acs": {
@@ -14173,11 +14705,11 @@
     "population": 739516,
     "popRank": 83,
     "rpp": {
-     "all": 99.4,
-     "goods": 96.2,
+     "all": 97.3,
+     "goods": 94.6,
      "housing": 108.4,
-     "utilities": 87.6,
-     "otherServices": 98.9
+     "utilities": 91.1,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -14233,19 +14765,23 @@
       "housing": 102.9
      },
      "2021": {
-      "all": 97.8,
+      "all": 97.6,
       "housing": 99.1
      },
      "2022": {
-      "all": 98.8,
+      "all": 98.6,
       "housing": 105
      },
      "2023": {
-      "all": 99.1,
-      "housing": 104.1
+      "all": 99.4,
+      "housing": 104.2
      },
      "2024": {
-      "all": 99.4,
+      "all": 99.3,
+      "housing": 108.4
+     },
+     "2025": {
+      "all": 97.3,
       "housing": 108.4
      }
     },
@@ -14287,11 +14823,11 @@
     "population": 711730,
     "popRank": 84,
     "rpp": {
-     "all": 109.4,
-     "goods": 110.3,
-     "housing": 115.8,
-     "utilities": 136.8,
-     "otherServices": 106.5
+     "all": 110.5,
+     "goods": 111,
+     "housing": 115.7,
+     "utilities": 136.5,
+     "otherServices": 108
     },
     "rppHistory": {
      "2016": {
@@ -14315,20 +14851,24 @@
       "housing": 112.6
      },
      "2021": {
-      "all": 110.2,
+      "all": 110,
       "housing": 117
      },
      "2022": {
-      "all": 109.9,
+      "all": 109.6,
       "housing": 121.2
      },
      "2023": {
-      "all": 109.7,
+      "all": 109.2,
       "housing": 119
      },
      "2024": {
-      "all": 109.4,
-      "housing": 115.8
+      "all": 109.1,
+      "housing": 115.9
+     },
+     "2025": {
+      "all": 110.5,
+      "housing": 115.7
      }
     },
     "acs": {
@@ -14369,11 +14909,11 @@
     "population": 707606,
     "popRank": 85,
     "rpp": {
-     "all": 97.3,
-     "goods": 93.8,
-     "housing": 99.7,
-     "utilities": 89.8,
-     "otherServices": 99.4
+     "all": 96.6,
+     "goods": 95.4,
+     "housing": 99.6,
+     "utilities": 90.7,
+     "otherServices": 96.8
     },
     "rppHistory": {
      "2008": {
@@ -14433,16 +14973,20 @@
       "housing": 97.5
      },
      "2022": {
-      "all": 95.5,
+      "all": 95.6,
       "housing": 99
      },
      "2023": {
-      "all": 95.9,
-      "housing": 95.9
+      "all": 95.8,
+      "housing": 96
      },
      "2024": {
       "all": 97.3,
-      "housing": 99.7
+      "housing": 99.8
+     },
+     "2025": {
+      "all": 96.6,
+      "housing": 99.6
      }
     },
     "acs": {
@@ -14483,11 +15027,11 @@
     "population": 705187,
     "popRank": 86,
     "rpp": {
-     "all": 92,
-     "goods": 96.6,
-     "housing": 71.4,
-     "utilities": 88.4,
-     "otherServices": 98.2
+     "all": 90,
+     "goods": 94.8,
+     "housing": 71.5,
+     "utilities": 87.6,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -14543,20 +15087,24 @@
       "housing": 67.5
      },
      "2021": {
-      "all": 91.6,
+      "all": 91.4,
       "housing": 66.3
      },
      "2022": {
-      "all": 92.1,
+      "all": 91.9,
       "housing": 69.6
      },
      "2023": {
-      "all": 91.6,
+      "all": 92,
       "housing": 68.8
      },
      "2024": {
-      "all": 92,
+      "all": 91.9,
       "housing": 71.4
+     },
+     "2025": {
+      "all": 90,
+      "housing": 71.5
      }
     },
     "acs": {
@@ -14597,11 +15145,11 @@
     "population": 702209,
     "popRank": 87,
     "rpp": {
-     "all": 93.4,
-     "goods": 93.6,
-     "housing": 76.8,
-     "utilities": 96.4,
-     "otherServices": 98.9
+     "all": 92.7,
+     "goods": 95.1,
+     "housing": 76.9,
+     "utilities": 92.2,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -14661,16 +15209,20 @@
       "housing": 80.3
      },
      "2022": {
-      "all": 92.1,
+      "all": 92.2,
       "housing": 76.6
      },
      "2023": {
-      "all": 92.9,
+      "all": 92.8,
       "housing": 77.5
      },
      "2024": {
-      "all": 93.4,
+      "all": 93.2,
       "housing": 76.8
+     },
+     "2025": {
+      "all": 92.7,
+      "housing": 76.9
      }
     },
     "acs": {
@@ -14711,11 +15263,11 @@
     "population": 667681,
     "popRank": 88,
     "rpp": {
-     "all": 100.3,
-     "goods": 96.4,
-     "housing": 117.9,
-     "utilities": 78.8,
-     "otherServices": 99
+     "all": 103.3,
+     "goods": 101.3,
+     "housing": 118,
+     "utilities": 72.4,
+     "otherServices": 101.9
     },
     "rppHistory": {
      "2008": {
@@ -14771,20 +15323,24 @@
       "housing": 100.8
      },
      "2021": {
-      "all": 94,
+      "all": 94.3,
       "housing": 96.1
      },
      "2022": {
-      "all": 94.9,
+      "all": 95.4,
       "housing": 107.8
      },
      "2023": {
-      "all": 96.1,
+      "all": 96.5,
       "housing": 109.1
      },
      "2024": {
       "all": 100.3,
-      "housing": 117.9
+      "housing": 118
+     },
+     "2025": {
+      "all": 103.3,
+      "housing": 118
      }
     },
     "acs": {
@@ -14825,11 +15381,11 @@
     "population": 661217,
     "popRank": 89,
     "rpp": {
-     "all": 88.9,
-     "goods": 94,
-     "housing": 66.2,
-     "utilities": 88.5,
-     "otherServices": 93.8
+     "all": 90.4,
+     "goods": 93.6,
+     "housing": 66.3,
+     "utilities": 89.3,
+     "otherServices": 97.4
     },
     "rppHistory": {
      "2008": {
@@ -14885,11 +15441,11 @@
       "housing": 71.3
      },
      "2021": {
-      "all": 91,
+      "all": 91.2,
       "housing": 69.9
      },
      "2022": {
-      "all": 88.8,
+      "all": 88.9,
       "housing": 67.4
      },
      "2023": {
@@ -14897,8 +15453,12 @@
       "housing": 66
      },
      "2024": {
-      "all": 88.9,
-      "housing": 66.2
+      "all": 88.6,
+      "housing": 66.3
+     },
+     "2025": {
+      "all": 90.4,
+      "housing": 66.3
      }
     },
     "acs": {
@@ -14939,11 +15499,11 @@
     "population": 658447,
     "popRank": 90,
     "rpp": {
-     "all": 100,
-     "goods": 96.2,
-     "housing": 111.7,
-     "utilities": 88.1,
-     "otherServices": 98.9
+     "all": 97.9,
+     "goods": 94.6,
+     "housing": 111.8,
+     "utilities": 91.7,
+     "otherServices": 95.4
     },
     "rppHistory": {
      "2008": {
@@ -14999,20 +15559,24 @@
       "housing": 104.5
      },
      "2021": {
-      "all": 98.9,
+      "all": 98.7,
       "housing": 105.9
      },
      "2022": {
-      "all": 99.4,
+      "all": 99.2,
       "housing": 108.6
      },
      "2023": {
-      "all": 101.3,
+      "all": 101.6,
       "housing": 119
      },
      "2024": {
-      "all": 100,
-      "housing": 111.7
+      "all": 99.9,
+      "housing": 111.8
+     },
+     "2025": {
+      "all": 97.9,
+      "housing": 111.8
      }
     },
     "acs": {
@@ -15053,11 +15617,11 @@
     "population": 655189,
     "popRank": 91,
     "rpp": {
-     "all": 95.7,
-     "goods": 99.7,
-     "housing": 80.7,
-     "utilities": 133.4,
-     "otherServices": 97.8
+     "all": 96.4,
+     "goods": 100.8,
+     "housing": 80.9,
+     "utilities": 133.6,
+     "otherServices": 98.6
     },
     "rppHistory": {
      "2008": {
@@ -15113,20 +15677,24 @@
       "housing": 79.7
      },
      "2021": {
-      "all": 96.3,
+      "all": 96.6,
       "housing": 83.5
      },
      "2022": {
-      "all": 93.5,
+      "all": 94,
       "housing": 76.1
      },
      "2023": {
-      "all": 95.7,
+      "all": 95.8,
       "housing": 79.6
      },
      "2024": {
-      "all": 95.7,
+      "all": 96.4,
       "housing": 80.7
+     },
+     "2025": {
+      "all": 96.4,
+      "housing": 80.9
      }
     },
     "acs": {
@@ -15167,11 +15735,11 @@
     "population": 636760,
     "popRank": 92,
     "rpp": {
-     "all": 91.9,
-     "goods": 96.3,
-     "housing": 70.6,
-     "utilities": 89.5,
-     "otherServices": 98.5
+     "all": 89.9,
+     "goods": 94.4,
+     "housing": 70.9,
+     "utilities": 91.1,
+     "otherServices": 95.2
     },
     "rppHistory": {
      "2008": {
@@ -15227,20 +15795,24 @@
       "housing": 69.2
      },
      "2021": {
-      "all": 91.9,
+      "all": 91.6,
       "housing": 67.9
      },
      "2022": {
-      "all": 91.8,
+      "all": 91.5,
       "housing": 69
      },
      "2023": {
-      "all": 91.2,
+      "all": 91.8,
       "housing": 67.8
      },
      "2024": {
-      "all": 91.9,
-      "housing": 70.6
+      "all": 91.8,
+      "housing": 70.7
+     },
+     "2025": {
+      "all": 89.9,
+      "housing": 70.9
      }
     },
     "acs": {
@@ -15281,11 +15853,11 @@
     "population": 620522,
     "popRank": 93,
     "rpp": {
-     "all": 97.6,
-     "goods": 96.6,
-     "housing": 98.9,
-     "utilities": 89.3,
-     "otherServices": 98.2
+     "all": 95.3,
+     "goods": 94.8,
+     "housing": 98.4,
+     "utilities": 89.2,
+     "otherServices": 94.9
     },
     "rppHistory": {
      "2008": {
@@ -15341,20 +15913,24 @@
       "housing": 92.4
      },
      "2021": {
-      "all": 96.6,
+      "all": 96.3,
       "housing": 90.3
      },
      "2022": {
-      "all": 97.1,
+      "all": 96.8,
       "housing": 95.3
      },
      "2023": {
-      "all": 97.3,
+      "all": 97.8,
       "housing": 96.4
      },
      "2024": {
-      "all": 97.6,
-      "housing": 98.9
+      "all": 97.4,
+      "housing": 99
+     },
+     "2025": {
+      "all": 95.3,
+      "housing": 98.4
      }
     },
     "acs": {
@@ -15395,11 +15971,11 @@
     "population": 615361,
     "popRank": 94,
     "rpp": {
-     "all": 98.7,
-     "goods": 100.7,
-     "housing": 96.3,
-     "utilities": 108.1,
-     "otherServices": 97.7
+     "all": 99.2,
+     "goods": 101.8,
+     "housing": 96.5,
+     "utilities": 108.8,
+     "otherServices": 98.2
     },
     "rppHistory": {
      "2008": {
@@ -15455,20 +16031,24 @@
       "housing": 80
      },
      "2021": {
-      "all": 97.3,
+      "all": 97.5,
       "housing": 90.4
      },
      "2022": {
-      "all": 95.9,
+      "all": 96.3,
       "housing": 87.2
      },
      "2023": {
-      "all": 97,
+      "all": 97.1,
       "housing": 85.7
      },
      "2024": {
-      "all": 98.7,
+      "all": 99.2,
       "housing": 96.3
+     },
+     "2025": {
+      "all": 99.2,
+      "housing": 96.5
      }
     },
     "acs": {
@@ -15509,11 +16089,11 @@
     "population": 606178,
     "popRank": 95,
     "rpp": {
-     "all": 89,
-     "goods": 96.2,
-     "housing": 64.8,
-     "utilities": 78.1,
-     "otherServices": 96.1
+     "all": 90.2,
+     "goods": 96,
+     "housing": 65.4,
+     "utilities": 82.6,
+     "otherServices": 98.9
     },
     "rppHistory": {
      "2008": {
@@ -15569,7 +16149,7 @@
       "housing": 66.3
      },
      "2021": {
-      "all": 88.5,
+      "all": 88.7,
       "housing": 64.4
      },
      "2022": {
@@ -15577,12 +16157,16 @@
       "housing": 67.3
      },
      "2023": {
-      "all": 89.8,
-      "housing": 65.6
+      "all": 89.9,
+      "housing": 65.7
      },
      "2024": {
-      "all": 89,
-      "housing": 64.8
+      "all": 89.4,
+      "housing": 64.7
+     },
+     "2025": {
+      "all": 90.2,
+      "housing": 65.4
      }
     },
     "acs": {
@@ -15623,11 +16207,11 @@
     "population": 605615,
     "popRank": 96,
     "rpp": {
-     "all": 91.4,
-     "goods": 93.6,
-     "housing": 76.9,
-     "utilities": 75.1,
-     "otherServices": 95.3
+     "all": 90.5,
+     "goods": 91.7,
+     "housing": 77,
+     "utilities": 79.1,
+     "otherServices": 94.7
     },
     "rppHistory": {
      "2008": {
@@ -15683,11 +16267,11 @@
       "housing": 71.9
      },
      "2021": {
-      "all": 93,
+      "all": 92.8,
       "housing": 75.5
      },
      "2022": {
-      "all": 90.8,
+      "all": 90.9,
       "housing": 71.6
      },
      "2023": {
@@ -15695,8 +16279,12 @@
       "housing": 75.9
      },
      "2024": {
-      "all": 91.4,
+      "all": 91.3,
       "housing": 76.9
+     },
+     "2025": {
+      "all": 90.5,
+      "housing": 77
      }
     },
     "acs": {
@@ -15737,11 +16325,11 @@
     "population": 604962,
     "popRank": 97,
     "rpp": {
-     "all": 100.3,
-     "goods": 105,
-     "housing": 97.1,
-     "utilities": 91.2,
-     "otherServices": 99.5
+     "all": 102.5,
+     "goods": 105.6,
+     "housing": 97,
+     "utilities": 91.6,
+     "otherServices": 103.5
     },
     "rppHistory": {
      "2008": {
@@ -15797,7 +16385,7 @@
       "housing": 86.2
      },
      "2021": {
-      "all": 98.7,
+      "all": 99.7,
       "housing": 86.9
      },
      "2022": {
@@ -15805,12 +16393,16 @@
       "housing": 92.1
      },
      "2023": {
-      "all": 100.9,
+      "all": 101.2,
       "housing": 93.6
      },
      "2024": {
-      "all": 100.3,
-      "housing": 97.1
+      "all": 100.5,
+      "housing": 97
+     },
+     "2025": {
+      "all": 102.5,
+      "housing": 97
      }
     },
     "acs": {
@@ -15851,11 +16443,11 @@
     "population": 601396,
     "popRank": 98,
     "rpp": {
-     "all": 91.5,
-     "goods": 93.6,
-     "housing": 67.3,
-     "utilities": 96.3,
-     "otherServices": 98.9
+     "all": 90.8,
+     "goods": 95.1,
+     "housing": 67.5,
+     "utilities": 92.2,
+     "otherServices": 96.7
     },
     "rppHistory": {
      "2008": {
@@ -15911,20 +16503,24 @@
       "housing": 69.9
      },
      "2021": {
-      "all": 90.1,
+      "all": 90,
       "housing": 63.9
      },
      "2022": {
-      "all": 90.6,
+      "all": 90.7,
       "housing": 68.1
      },
      "2023": {
-      "all": 90.6,
+      "all": 90.5,
       "housing": 66.4
      },
      "2024": {
-      "all": 91.5,
-      "housing": 67.3
+      "all": 91.3,
+      "housing": 67.4
+     },
+     "2025": {
+      "all": 90.8,
+      "housing": 67.5
      }
     },
     "acs": {
@@ -15965,11 +16561,11 @@
     "population": 588050,
     "popRank": 99,
     "rpp": {
-     "all": 91.5,
-     "goods": 96,
-     "housing": 76.6,
-     "utilities": 74.2,
-     "otherServices": 95.3
+     "all": 92.7,
+     "goods": 95.5,
+     "housing": 76.5,
+     "utilities": 78.8,
+     "otherServices": 98.1
     },
     "rppHistory": {
      "2008": {
@@ -16025,7 +16621,7 @@
       "housing": 72.5
      },
      "2021": {
-      "all": 90,
+      "all": 90.2,
       "housing": 73.4
      },
      "2022": {
@@ -16033,12 +16629,16 @@
       "housing": 79.6
      },
      "2023": {
-      "all": 92.4,
+      "all": 92.3,
       "housing": 78.3
      },
      "2024": {
-      "all": 91.5,
-      "housing": 76.6
+      "all": 92,
+      "housing": 76.5
+     },
+     "2025": {
+      "all": 92.7,
+      "housing": 76.5
      }
     },
     "acs": {
@@ -16079,11 +16679,11 @@
     "population": 576718,
     "popRank": 100,
     "rpp": {
-     "all": 104.6,
-     "goods": 97.3,
-     "housing": 124.3,
-     "utilities": 144.8,
-     "otherServices": 102.7
+     "all": 105,
+     "goods": 100.4,
+     "housing": 124.8,
+     "utilities": 139.6,
+     "otherServices": 101.4
     },
     "rppHistory": {
      "2008": {
@@ -16139,20 +16739,24 @@
       "housing": 113
      },
      "2021": {
-      "all": 102.7,
+      "all": 102.3,
       "housing": 117.8
      },
      "2022": {
-      "all": 106.3,
+      "all": 106.2,
       "housing": 119.5
      },
      "2023": {
-      "all": 105.4,
-      "housing": 124.1
+      "all": 105.1,
+      "housing": 124.2
      },
      "2024": {
-      "all": 104.6,
-      "housing": 124.3
+      "all": 105,
+      "housing": 124.6
+     },
+     "2025": {
+      "all": 105,
+      "housing": 124.8
      }
     },
     "acs": {
@@ -16193,11 +16797,11 @@
     "population": 5025517,
     "popRank": 11,
     "rpp": {
-     "all": 108.3,
-     "goods": 99.7,
-     "housing": 148.4,
-     "utilities": 148.8,
-     "otherServices": 103.6
+     "all": 109.9,
+     "goods": 102.6,
+     "housing": 148.2,
+     "utilities": 155.5,
+     "otherServices": 104.8
     },
     "rppHistory": {
      "2008": {
@@ -16253,20 +16857,24 @@
       "housing": 156.7
      },
      "2021": {
-      "all": 109.8,
+      "all": 109.7,
       "housing": 147
      },
      "2022": {
-      "all": 112.2,
+      "all": 112,
       "housing": 150.2
      },
      "2023": {
-      "all": 110.4,
-      "housing": 148.2
+      "all": 110.2,
+      "housing": 148.3
      },
      "2024": {
-      "all": 108.3,
-      "housing": 148.4
+      "all": 108.1,
+      "housing": 148.3
+     },
+     "2025": {
+      "all": 109.9,
+      "housing": 148.2
      }
     },
     "acs": {
@@ -16307,11 +16915,11 @@
     "population": 330262,
     "popRank": 162,
     "rpp": {
-     "all": 105.2,
-     "goods": 96.1,
-     "housing": 157,
-     "utilities": 82.7,
-     "otherServices": 99.8
+     "all": 107,
+     "goods": 98.1,
+     "housing": 157.4,
+     "utilities": 80.7,
+     "otherServices": 102.1
     },
     "rppHistory": {
      "2008": {
@@ -16367,20 +16975,24 @@
       "housing": 146.5
      },
      "2021": {
-      "all": 100.9,
+      "all": 101.4,
       "housing": 166.3
      },
      "2022": {
-      "all": 99.9,
+      "all": 100.8,
       "housing": 150.3
      },
      "2023": {
-      "all": 100.6,
+      "all": 101.1,
       "housing": 148.6
      },
      "2024": {
       "all": 105.2,
-      "housing": 157
+      "housing": 157.4
+     },
+     "2025": {
+      "all": 107,
+      "housing": 157.4
      }
     },
     "acs": {

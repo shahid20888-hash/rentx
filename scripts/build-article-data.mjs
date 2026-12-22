@@ -260,39 +260,25 @@ for (const line of b08303.slice(1)) {
 facts.commuteBands = { source: "Census Bureau, American Community Survey 5-year estimates 2020–2024, table B08303", ...commuteBands };
 
 // ---------- 7. Salary comparison: BEA price levels in the 30 largest metros ----------
-// Newest BEA release (December 10, 2026: new 2025 statistics, revised 2021-2024). The rest of the site
-// still uses the previous release (data year 2024, places.json), so this table keeps its own raw file.
-const RPP30_YEAR = 2025;
 const RPP30_URL = "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area";
-const RPP30_RAW = "data/raw/bea/MARPP_MSA_2008_2025.csv";
-const rppCells = (line) => [...line.matchAll(/(?:^|,)(?:\s*"([^"]*)"|([^,]*))/g)].map((m) => (m[1] ?? m[2]).trim());
-const rppLines = fs.readFileSync(path.join(ROOT, RPP30_RAW), "latin1").split(/\r?\n/);
-const rppCol = rppCells(rppLines[0]).indexOf(String(RPP30_YEAR));
-const rpp30 = new Map(); // CBSA code -> { "1": all items, "3": rents }
-for (const line of rppLines.slice(1)) {
-  const c = rppCells(line);
-  const v = c[rppCol] === undefined || c[rppCol] === "" ? NaN : Number(c[rppCol]);
-  if (!/^\d{5}$/.test(c[0]) || !Number.isFinite(v)) continue;
-  if (!rpp30.has(c[0])) rpp30.set(c[0], {});
-  rpp30.get(c[0])[c[4]] = Math.round(v * 10) / 10;
-}
+const RPP30_RAW = "data/raw/bea/MARPP_MSA_2008_2025.csv"; // read by build-data.mjs into places.json
 const salaryMetros = [...metros.values()]
   .sort((a, b) => a.metro.popRank - b.metro.popRank)
   .slice(0, 30)
-  .map((c) => ({ c, all: rpp30.get(c.metro.code)?.["1"], rents: rpp30.get(c.metro.code)?.["3"] }))
+  .map((c) => ({ c, all: c.metro.rpp.all, rents: c.metro.rpp.housing }))
   .filter((r) => r.all !== undefined && r.rents !== undefined) // no value published: leave the metro out
   .sort((a, b) => b.all - a.all || a.c.cityName.localeCompare(b.c.cityName));
 tables["salary-30-metros"] = {
-  caption: `Price levels and equivalent pay in the ${salaryMetros.length} largest US metros, ${RPP30_YEAR}`,
+  caption: `Price levels and equivalent pay in the ${salaryMetros.length} largest US metros, ${RPP_YEAR}`,
   columns: ["Metro area (main city)", "All items (US = 100)", "Rents (US = 100)", "Equals $75,000 at US-average prices"],
   rows: salaryMetros.map((r) => [cityLink(r.c), r.all.toFixed(1), r.rents.toFixed(1), usd((75000 * r.all) / 100)]),
-  source: `Bureau of Economic Analysis, Regional Price Parities by metropolitan area, ${RPP30_YEAR} (released December 10, 2026), rounded to one decimal. Last column: RentX calculation, $75,000 × all items ÷ 100. Metros: the ${salaryMetros.length} largest by Census Bureau population estimate, Vintage 2024.`
+  source: `Bureau of Economic Analysis, Regional Price Parities by metropolitan area, ${RPP_YEAR} (released December 10, 2026), rounded to one decimal. Last column: RentX calculation, $75,000 × all items ÷ 100. Metros: the ${salaryMetros.length} largest by Census Bureau population estimate, Vintage 2024.`
 };
 const rpp30Json =
   JSON.stringify(
     {
       dataset: `Regional Price Parities, ${salaryMetros.length} largest US metropolitan areas`,
-      dataYear: RPP30_YEAR,
+      dataYear: RPP_YEAR,
       published: "December 10, 2026",
       source: "U.S. Bureau of Economic Analysis, Regional Price Parities by MSA (table MARPP)",
       sourceUrl: RPP30_URL,
