@@ -32,16 +32,16 @@ export function RankToggle({ cheapest, priciest }: { cheapest: PlaceSummary[]; p
         ))}
       </div>
       <div role="tabpanel" aria-label={tab === "cheap" ? "Least expensive" : "Most expensive"}>
-      <ol className="mt-6 grid gap-3 sm:grid-cols-2">
+      <ol className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
         {list.map((p, i) => (
           <li key={p.slug}>
-            <MorphLink href={p.href} className="photo-card flex items-center gap-4 border border-line p-2.5 pr-4">
-              <span className="w-7 shrink-0 text-center font-display text-xl font-semibold text-muted">{i + 1}</span>
-              <span className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl">
+            <MorphLink href={p.href} className="photo-card flex items-center gap-2.5 border border-line p-2.5 sm:gap-4 sm:pr-4">
+              <span className="w-5 shrink-0 sm:w-7 text-center font-display text-xl font-semibold text-muted">{i + 1}</span>
+              <span className="relative h-16 w-16 shrink-0 sm:w-24 overflow-hidden rounded-xl">
                 <Photo photo={p.photo} sizes="96px" fill credit="none" alt="" />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block truncate font-semibold text-ink">
+                <span className="block font-semibold text-ink sm:truncate">
                   {p.name}, {p.sub}
                 </span>
                 <span className="text-sm text-muted">Median rent ${p.medianRent.toLocaleString("en-US")}</span>
