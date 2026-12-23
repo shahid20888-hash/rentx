@@ -1,5 +1,6 @@
 "use client";
 
+import { urlParam } from "@/lib/compareParams";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { PlaceSummary } from "@/lib/placeSummary";
 import { PlaceCard } from "./PlaceCard";
@@ -17,7 +18,7 @@ export type ExplorerItem = PlaceSummary & { region: string | null; population?: 
 type Sort = "popular" | "az" | "cheapest" | "priciest";
 
 /**
- * Photo grid with live search, sort and region filter. An optional table view (?view=table)
+ * Photo grid with live search, sort and region filter. An optional table view (#view=table)
  * shows the full ranking passed in as `table`.
  */
 export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; noun: string; table?: ReactNode }) {
@@ -26,11 +27,10 @@ export function PlaceExplorer({ items, noun, table }: { items: ExplorerItem[]; n
   const [region, setRegion] = useState<string>("All");
   const [view, setView] = useState<"grid" | "table">("grid");
 
-  // Read ?view= and ?q= after hydration (not useSearchParams), so the full list is in the static HTML.
+  // Read #view= and ?q= after hydration (not useSearchParams), so the full list is in the static HTML.
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("view") === "table" && table) setView("table");
-    const fromUrl = params.get("q");
+    if (urlParam("view") === "table" && table) setView("table");
+    const fromUrl = urlParam("q");
     if (fromUrl) setQ(fromUrl);
   }, [table]);
 

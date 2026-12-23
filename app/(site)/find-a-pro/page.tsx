@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { getPhoto } from "@/lib/photos";
-import { Suspense } from "react";
 import { LeadForm } from "@/components/LeadForm";
 import { buildMetadata } from "@/lib/seo";
 import { getStates } from "@/lib/data";
@@ -75,10 +74,8 @@ export default function FindAProPage() {
         </p>
       </div>
 
-      {/* Static page: the form reads ?city= in the browser. */}
-      <Suspense fallback={<LeadForm />}>
-        <LeadForm cityFromQuery />
-      </Suspense>
+      {/* Static page: the form reads #city= in the browser. */}
+      <LeadForm cityFromQuery />
     </div>
 
       <section aria-labelledby="self-serve" className="space-y-5">

@@ -3,22 +3,33 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Route } from "next";
+import { compareToolHref, urlParam } from "@/lib/compareParams";
 import { Button } from "./ui/Button";
 
 type CompareWidgetProps = {
   cities: { slug: string; cityName: string; stateCode: string }[];
+  /** Pairs that have their own page, as "a-vs-b". */
+  pairs: string[];
 };
 
-export function CompareWidget({ cities }: CompareWidgetProps) {
+export function CompareWidget({ cities, pairs }: CompareWidgetProps) {
   const router = useRouter();
   const [fromSlug, setFromSlug] = useState<string>("");
   const [toSlug, setToSlug] = useState<string>("");
   const [error, setError] = useState<string>("");
 
-  // Prefill from ?from= (the "Compare" button in a city's quick view links here).
+  // Prefill from the URL (links to the compare tool carry one or both cities).
   useEffect(() => {
-    const from = new URLSearchParams(window.location.search).get("from");
-    if (from && cities.some((c) => c.slug === from)) setFromSlug(from);
+    const prefill = () => {
+      const known = (slug: string) => cities.some((c) => c.slug === slug);
+      const from = urlParam("from");
+      const to = urlParam("to");
+      if (known(from)) setFromSlug(from);
+      if (known(to)) setToSlug(to);
+    };
+    prefill();
+    window.addEventListener("hashchange", prefill);
+    return () => window.removeEventListener("hashchange", prefill);
   }, [cities]);
 
   const handleSubmit = (event: React.FormEvent) => {
@@ -32,8 +43,20 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
       return;
     }
     setError("");
-    // Static site: the /compare/ page shows any pair in the browser and links to a full page when one exists.
-    router.push(`/compare/?from=${fromSlug}&to=${toSlug}#quick-compare` as Route);
+    const pair = `${fromSlug}-vs-${toSlug}`;
+    if (pairs.includes(pair)) {
+      router.push(`/compare/${pair}/` as Route);
+      return;
+    }
+    // No page for this pair: the summary on /compare/ shows it in the browser.
+    const href = compareToolHref(fromSlug, toSlug);
+    if (window.location.pathname !== "/compare/") {
+      router.push(href as Route);
+      return;
+    }
+    const hash = href.slice(href.indexOf("#"));
+    if (window.location.hash === hash) document.getElementById("quick-compare")?.scrollIntoView({ block: "start" });
+    else window.location.hash = hash;
   };
 
   const options = cities.map((city) => (
@@ -47,10 +70,10 @@ export function CompareWidget({ cities }: CompareWidgetProps) {
       <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] lg:items-end">
         <div className="space-y-2">
           <h2 id="compare-heading" className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
-            Compare two cities
+            Pick two cities
           </h2>
           <p className="max-w-md text-[15px] leading-relaxed text-white/80">
-            See price levels, rents and incomes side by side before you pack a single box.
+            See prices, rent, income and property tax side by side before you pack a single box.
           </p>
         </div>
 

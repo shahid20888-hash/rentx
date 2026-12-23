@@ -44,7 +44,7 @@ export function InternalLinks(props: InternalLinksProps) {
                 </Link>
               </li>
               <li>
-                <Link href={`/find-a-pro?city=${encodeURIComponent(props.citySlug)}`} className={linkCls}>
+                <Link href={`/find-a-pro/#city=${encodeURIComponent(props.citySlug)}` as Route} className={linkCls}>
                   Request local help
                 </Link>
               </li>

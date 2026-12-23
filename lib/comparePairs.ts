@@ -1,3 +1,4 @@
+import { compareToolHref } from "./compareParams";
 import { getCityBySlug } from "./data";
 
 /**
@@ -117,7 +118,7 @@ const isBuilt = (pair: string) => (built ??= new Set(getAllLinkedPairs())).has(p
 export function compareHref(fromSlug: string, toSlug: string): string {
   if (isBuilt(`${fromSlug}-vs-${toSlug}`)) return `/compare/${fromSlug}-vs-${toSlug}/`;
   if (isBuilt(`${toSlug}-vs-${fromSlug}`)) return `/compare/${toSlug}-vs-${fromSlug}/`;
-  return `/compare/?from=${fromSlug}&to=${toSlug}#quick-compare`;
+  return compareToolHref(fromSlug, toSlug);
 }
 
 /** True when the pair has its own page. */

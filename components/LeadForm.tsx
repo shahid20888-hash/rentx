@@ -1,8 +1,9 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
+import { urlParam } from "@/lib/compareParams";
 import { BubbleCard } from "./BubbleCard";
 import { Button } from "./ui/Button";
 
@@ -11,7 +12,7 @@ type LeadFormProps = {
   state?: string;
   compact?: boolean;
   className?: string;
-  /** Fill the city from ?city= (find-a-pro page). Must be rendered inside <Suspense>. */
+  /** Fill the city from #city= in the URL (find-a-pro page). */
   cityFromQuery?: boolean;
 };
 
@@ -20,8 +21,9 @@ export function LeadForm({ cityFromQuery, ...props }: LeadFormProps) {
 }
 
 function LeadFormWithQuery(props: LeadFormProps) {
-  const params = useSearchParams();
-  return <LeadFormInner {...props} city={(params.get("city") ?? "").trim()} />;
+  const [city, setCity] = useState("");
+  useEffect(() => setCity(urlParam("city")), []);
+  return <LeadFormInner {...props} city={city} />;
 }
 
 function LeadFormInner({ city = "", state = "", compact = false, className = "" }: LeadFormProps) {

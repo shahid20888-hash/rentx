@@ -2,6 +2,7 @@ import type { City, State } from "./data";
 import { US_ACS } from "./data";
 import { cityHero, stateHero, type Photo } from "./photos";
 
+import { compareToolHref } from "./compareParams";
 import { pctDiff } from "./metrics";
 
 /** Cards are client components; drop the inline blur data so it is not serialized into every page. */
@@ -40,7 +41,7 @@ export function citySummary(c: City): PlaceSummary {
     name: c.cityName,
     sub: c.stateCode,
     href: `/city/${c.slug}/`,
-    compareHref: `/compare/?from=${c.slug}`,
+    compareHref: compareToolHref(c.slug),
     photo: lite(cityHero(c.slug)),
     priceLevel: c.metro.rpp.all,
     medianRent: acs.medianRent,
