@@ -10,7 +10,7 @@ import { usd } from "@/lib/metrics";
 
 export const metadata: Metadata = buildMetadata({
   title: "Methodology: where RentX numbers come from",
-  description: `Every RentX figure comes from BEA Regional Price Parities (${LATEST_RPP_YEAR}) or the Census ACS (${ACS_PERIOD}). Sources, formulas and limits explained.`,
+  description: `Every RentX figure comes from BEA Regional Price Parities (${LATEST_RPP_YEAR}), the Census ACS (${ACS_PERIOD}) or HUD Fair Market Rents. Sources and limits explained.`,
   path: "/methodology/"
 });
 
@@ -29,7 +29,7 @@ export default function MethodologyPage() {
             <Breadcrumbs tone="dark" items={[{ label: "Home", href: "/" }, { label: "Methodology" }]} />
           </div>
         }
-        eyebrow="Last updated: December 22, 2026 · Data rebuilt from source files the same day"
+        eyebrow="Last updated: December 23, 2026 · Data rebuilt from source files the same day"
         title="Methodology"
         lead="Every number on RentX is either published by a US federal statistical agency or calculated from those published figures with a formula shown on this page. We do not survey prices ourselves and we do not estimate missing values."
       />

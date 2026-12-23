@@ -1,0 +1,103 @@
+slug,fiscal_year,hud_area_name,fmr_0,fmr_1,fmr_2,fmr_3,fmr_4
+new-york-ny,2027,"New York, NY HUD Metro FMR Area",2593,2729,2971,3760,4121
+los-angeles-ca,2027,"Los Angeles-Long Beach-Glendale, CA HUD Metro FMR Area",2151,2402,2964,3760,4208
+chicago-il,2027,"Chicago-Joliet-Naperville, IL HUD Metro FMR Area",1678,1780,2011,2586,2954
+dallas-tx,2027,"Dallas, TX HUD Metro FMR Area",1491,1536,1807,2275,2892
+houston-tx,2027,"Houston-The Woodlands-Sugar Land, TX HUD Metro FMR Area",1233,1261,1497,2017,2502
+miami-fl,2027,"Miami-Miami Beach-Kendall, FL HUD Metro FMR Area",1953,2121,2564,3277,3749
+washington-dc,2027,"Washington-Arlington-Alexandria, DC-VA-MD HUD Metro FMR Area",2111,2204,2438,3107,3658
+atlanta-ga,2027,"Atlanta-Sandy Springs-Roswell, GA HUD Metro FMR Area",1554,1619,1762,2099,2493
+philadelphia-pa,2027,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD MSA",1438,1558,1860,2216,2445
+phoenix-az,2027,"Phoenix-Mesa-Chandler, AZ MSA",1390,1493,1734,2287,2537
+boston-ma,2027,"Boston-Cambridge-Quincy, MA-NH HUD Metro FMR Area",2440,2518,3008,3584,3953
+riverside-ca,2027,"Riverside-San Bernardino-Ontario, CA MSA",1605,1705,2103,2771,3336
+san-francisco-ca,2027,"San Francisco, CA HUD Metro FMR Area",2574,3003,3697,4832,5439
+detroit-mi,2027,"Detroit-Warren-Livonia, MI HUD Metro FMR Area",1047,1167,1459,1777,1929
+seattle-wa,2027,"Seattle-Bellevue, WA HUD Metro FMR Area",2091,2180,2549,3324,3954
+minneapolis-mn,2027,"Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",1265,1427,1734,2264,2538
+tampa-fl,2027,"Tampa-St. Petersburg-Clearwater, FL MSA",1597,1648,1917,2448,2977
+san-diego-ca,2027,"San Diego-Chula Vista-Carlsbad, CA MSA",2192,2335,2823,3743,4526
+denver-co,2027,"Denver-Aurora-Centennial, CO MSA",1751,1831,2169,2846,3183
+orlando-fl,2027,"Orlando-Kissimmee-Sanford, FL MSA",1658,1726,1959,2445,2856
+charlotte-nc,2027,"Charlotte-Concord-Gastonia, NC-SC HUD Metro FMR Area",1574,1640,1785,2179,2773
+baltimore-md,2027,"Baltimore-Columbia-Towson, MD MSA",1523,1625,2006,2509,2789
+st-louis-mo,2027,"St. Louis, MO-IL HUD Metro FMR Area",1064,1104,1349,1731,1997
+san-antonio-tx,2027,"San Antonio-New Braunfels, TX HUD Metro FMR Area",1099,1196,1441,1864,2163
+austin-tx,2027,"Austin-Round Rock-San Marcos, TX MSA",1447,1530,1817,2292,2689
+portland-or,2027,"Portland-Vancouver-Hillsboro, OR-WA MSA",1527,1633,1878,2550,3069
+sacramento-ca,2027,"Sacramento--Roseville--Arden-Arcade, CA HUD Metro FMR Area",1742,1793,2201,2887,3329
+pittsburgh-pa,2027,"Pittsburgh, PA HUD Metro FMR Area",1075,1146,1389,1773,1925
+las-vegas-nv,2027,"Las Vegas-Henderson-North Las Vegas, NV MSA",1310,1435,1686,2317,2652
+cincinnati-oh,2027,"Cincinnati, OH-KY-IN  HUD Metro FMR Area",1052,1128,1442,1897,2141
+kansas-city-mo,2027,"Kansas City, MO-KS HUD Metro FMR Area",1257,1366,1546,2020,2419
+columbus-oh,2027,"Columbus, OH HUD Metro FMR Area",1258,1346,1602,1909,2172
+indianapolis-in,2027,"Indianapolis-Carmel, IN HUD Metro FMR Area",1187,1336,1536,1991,2425
+cleveland-oh,2027,"Cleveland, OH HUD Metro FMR Area",924,1050,1274,1628,1756
+nashville-tn,2027,"Nashville-Davidson--Murfreesboro--Franklin, TN HUD Metro FMR Area",1585,1650,1798,2309,2799
+san-jose-ca,2026,"San Jose-Sunnyvale-Santa Clara, CA HUD Metro FMR Area",2621,2982,3483,4602,5010
+virginia-beach-va,2027,"Virginia Beach-Norfolk-Newport News, VA-NC HUD Metro FMR Area",1470,1488,1667,2298,2710
+jacksonville-fl,2027,"Jacksonville, FL HUD Metro FMR Area",1401,1421,1694,2077,2594
+providence-ri,2027,"Providence-Fall River, RI-MA HUD Metro FMR Area",1423,1509,1879,2302,2615
+milwaukee-wi,2026,"Milwaukee-Waukesha, WI MSA",1027,1119,1338,1648,1784
+raleigh-nc,2027,"Raleigh-Cary, NC MSA",1489,1552,1689,2103,2823
+oklahoma-city-ok,2027,"Oklahoma City, OK HUD Metro FMR Area",958,1040,1264,1713,1923
+louisville-ky,2027,"Louisville, KY-IN HUD Metro FMR Area",976,1058,1276,1629,1874
+richmond-va,2027,"Richmond, VA HUD Metro FMR Area",1456,1517,1651,2039,2499
+memphis-tn,2027,"Memphis, TN-MS-AR HUD Metro FMR Area",1095,1191,1301,1717,1981
+salt-lake-city-ut,2027,"Salt Lake City, UT HUD Metro FMR Area",1202,1349,1615,2143,2439
+birmingham-al,2027,"Birmingham-Hoover, AL HUD Metro FMR Area",1177,1263,1375,1727,1941
+fresno-ca,2027,"Fresno, CA HUD Metro FMR Area",1354,1363,1685,2333,2671
+grand-rapids-mi,2027,"Grand Rapids-Wyoming, MI HUD Metro FMR Area",1306,1365,1630,2113,2417
+hartford-ct,2027,"Hartford-West Hartford-East Hartford, CT MSA",1346,1543,1933,2303,2542
+buffalo-ny,2027,"Buffalo-Cheektowaga, NY MSA",1178,1203,1423,1732,1977
+tucson-az,2027,"Tucson, AZ MSA",978,1092,1405,1946,2211
+tulsa-ok,2027,"Tulsa, OK HUD Metro FMR Area",947,1007,1229,1611,1882
+rochester-ny,2027,"Rochester, NY MSA",1005,1131,1416,1706,1875
+omaha-ne,2027,"Omaha-Council Bluffs, NE-IA HUD Metro FMR Area",1167,1219,1450,1924,2179
+honolulu-hi,2027,"Urban Honolulu, HI MSA",1836,1951,2542,3520,4249
+greenville-sc,2027,"Greenville-Mauldin-Easley, SC HUD Metro FMR Area",1329,1384,1507,1801,2124
+bridgeport-ct,2027,"Bridgeport-Stamford-Danbury, CT MSA",1671,2071,2399,2878,3573
+new-orleans-la,2027,"New Orleans-Metairie, LA HUD Metro FMR Area",1096,1229,1480,1900,2233
+knoxville-tn,2027,"Knoxville, TN HUD Metro FMR Area",1171,1178,1475,1844,2122
+north-port-fl,2027,"North Port-Bradenton-Sarasota, FL MSA",1749,1876,2188,2775,3309
+albuquerque-nm,2027,"Albuquerque, NM MSA",977,1112,1384,1902,2242
+bakersfield-ca,2027,"Bakersfield-Delano, CA MSA",1265,1273,1656,2293,2768
+mcallen-tx,2027,"McAllen-Edinburg-Mission, TX MSA",801,806,1017,1305,1439
+albany-ny,2027,"Albany-Schenectady-Troy, NY MSA",1238,1425,1711,2039,2249
+allentown-pa,2027,"Allentown-Bethlehem-Easton, PA HUD Metro FMR Area",1302,1519,1839,2306,2482
+baton-rouge-la,2027,"Baton Rouge, LA HUD Metro FMR Area",992,1014,1149,1456,1842
+worcester-ma,2027,"Worcester, MA HUD Metro FMR Area",1577,1587,2043,2560,2915
+el-paso-tx,2027,"El Paso, TX HUD Metro FMR Area",798,969,1146,1559,1915
+columbia-sc,2027,"Columbia, SC HUD Metro FMR Area",992,1126,1226,1546,1754
+charleston-sc,2027,"Charleston-North Charleston, SC MSA",1661,1731,1884,2336,2687
+cape-coral-fl,2027,"Cape Coral-Fort Myers, FL MSA",1555,1564,1835,2373,2615
+lakeland-fl,2027,"Lakeland-Winter Haven, FL MSA",1258,1338,1608,2212,2688
+boise-id,2027,"Boise City, ID HUD Metro FMR Area",1152,1295,1540,2132,2574
+oxnard-ca,2026,"Oxnard-Thousand Oaks-Ventura, CA MSA",1998,2250,2693,3652,4240
+dayton-oh,2027,"Dayton-Kettering-Beavercreek, OH MSA",909,1008,1248,1623,1774
+stockton-ca,2027,"Stockton-Lodi, CA MSA",1525,1628,2015,2790,3368
+greensboro-nc,2027,"Greensboro-High Point, NC HUD Metro FMR Area",1121,1168,1271,1644,1932
+colorado-springs-co,2027,"Colorado Springs, CO HUD Metro FMR Area",1129,1380,1621,2245,2574
+little-rock-ar,2027,"Little Rock-North Little Rock-Conway, AR HUD Metro FMR Area",964,969,1121,1504,1810
+provo-ut,2027,"Provo-Orem-Lehi, UT MSA",1186,1192,1363,1887,2278
+des-moines-ia,2027,"Des Moines-West Des Moines, IA HUD Metro FMR Area",1102,1145,1360,1856,1901
+deltona-fl,2027,"Deltona-Daytona Beach-Ormond Beach, FL HUD Metro FMR Area",1258,1363,1673,2204,2403
+poughkeepsie-ny,2027,"Kiryas Joel-Poughkeepsie-Newburgh, NY MSA",1484,1659,2131,2685,2824
+madison-wi,2026,"Madison, WI HUD Metro FMR Area",1268,1482,1694,2236,2509
+winston-salem-nc,2027,"Winston-Salem, NC HUD Metro FMR Area",1079,1224,1332,1754,2135
+akron-oh,2027,"Akron, OH MSA",886,952,1231,1474,1618
+ogden-ut,2027,"Ogden, UT MSA",1184,1251,1591,2132,2550
+wichita-ks,2027,"Wichita, KS HUD Metro FMR Area",778,823,1043,1382,1712
+palm-bay-fl,2027,"Palm Bay-Melbourne-Titusville, FL MSA",1327,1525,1779,2382,2707
+syracuse-ny,2027,"Syracuse, NY MSA",1050,1196,1493,1808,1962
+augusta-ga,2027,"Augusta-Richmond County, GA-SC HUD Metro FMR Area",997,1202,1329,1672,2035
+durham-nc,2027,"Durham-Chapel Hill, NC HUD Metro FMR Area",1498,1554,1745,2161,2486
+harrisburg-pa,2027,"Harrisburg-Carlisle, PA MSA",1166,1285,1598,2055,2100
+jackson-ms,2027,"Jackson, MS HUD Metro FMR Area",1099,1105,1289,1536,1694
+fayetteville-ar,2027,"Fayetteville-Springdale-Rogers, AR MSA",916,1056,1256,1739,2099
+spokane-wa,2027,"Spokane, WA HUD Metro FMR Area",1116,1173,1494,2047,2497
+toledo-oh,2027,"Toledo, OH MSA",822,875,1145,1461,1558
+chattanooga-tn,2027,"Chattanooga, TN-GA MSA",1181,1231,1340,1657,1761
+new-haven-ct,2027,"New Haven, CT MSA",1609,1743,2091,2602,2935
+cambridge-ma,2027,"Boston-Cambridge-Quincy, MA-NH HUD Metro FMR Area",2440,2518,3008,3584,3953
+boulder-co,2027,"Boulder, CO MSA",1520,1735,2033,2703,3146

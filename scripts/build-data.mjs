@@ -302,6 +302,20 @@ for (const extra of EXTRA_CITIES) {
   cities.push({ cityName: extra.cityName, stateCode: extra.stateCode, placeGeoId: place.geoid, lat: place.lat, lng: place.lng, metro: metroRecord(m) });
 }
 
+// HUD Fair Market Rents by bedroom count, one HUD area per city (scripts/extract-fmr.py).
+const fmrBySlug = new Map(
+  fs
+    .readFileSync(raw("hud", "fmr-cities.csv"), "utf8")
+    .trim()
+    .split(/\r?\n/)
+    .slice(1)
+    .map((line) => {
+      const m = line.match(/^([^,]+),(\d{4}),"?(.+?)"?,(\d+),(\d+),(\d+),(\d+),(\d+)$/);
+      if (!m) throw new Error(`Bad FMR row: ${line}`);
+      return [m[1], { year: Number(m[2]), area: m[3], rents: m.slice(4, 9).map(Number) }];
+    })
+);
+
 const outCities = cities.map((c) => {
   const slug = `${slugify(c.cityName)}-${c.stateCode.toLowerCase()}`;
   const coords = COORD_OVERRIDES[slug] ?? { lat: c.lat, lng: c.lng };
@@ -312,7 +326,8 @@ const outCities = cities.map((c) => {
   lat: Math.round(coords.lat * 10000) / 10000,
   lng: Math.round(coords.lng * 10000) / 10000,
   metro: c.metro,
-  cityAcs: acsFor(`1600000US${c.placeGeoId}`)
+  cityAcs: acsFor(`1600000US${c.placeGeoId}`),
+  fmr: fmrBySlug.get(slug) ?? null
   };
 });
 
@@ -359,7 +374,7 @@ fs.writeFileSync(path.join(ROOT, "lib", "generated", "search-index.json"), JSON.
 // Compact figures for the in-browser comparison on /compare/ (any pair, no page needed).
 const compareIndex = outCities.map((c) => {
   const a = c.cityAcs ?? c.metro.acs;
-  return [c.slug, c.cityName, c.stateCode, c.metro.rpp.all, c.metro.rpp.housing, c.metro.rpp.goods, c.metro.rpp.utilities, c.metro.rpp.otherServices, a.medianRent, a.medianIncome, a.medianHomeValue];
+  return [c.slug, c.cityName, c.stateCode, c.metro.rpp.all, c.metro.rpp.housing, c.metro.rpp.goods, c.metro.rpp.utilities, c.metro.rpp.otherServices, a.medianRent, a.medianIncome, a.medianHomeValue, a.medianRealEstateTaxes ?? null];
 });
 fs.writeFileSync(path.join(ROOT, "lib", "generated", "compare-index.json"), JSON.stringify(compareIndex) + "\n");
 

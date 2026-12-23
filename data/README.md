@@ -30,8 +30,12 @@ node scripts/build-data.mjs
 The ACS `.psv` files keep only the national (`0100000US`), state (`0400000US…`), metro (`310M700US…`)
 and place (`1600000US…`) rows of the original pipe-separated files.
 
-Not used yet: HUD Fair Market Rents. huduser.gov refuses automated downloads, so the FY2026 file
-has to be downloaded by hand before it can be added.
+HUD Fair Market Rents: `raw/hud/FY27_FMRs.xlsx` (fiscal year 2027, in effect from October 1, 2026) and
+`raw/hud/FY26_FMRs_revised.xlsx`, both from https://www.huduser.gov/portal/datasets/fmr.html.
+`scripts/extract-fmr.py` (Python, needs `openpyxl`) picks the HUD area of each city and writes
+`raw/hud/fmr-cities.csv`, which `build-data.mjs` reads. Madison, Milwaukee, Oxnard and San Jose use the
+revised 2026 rents, which HUD kept in effect there while it reevaluates the 2027 ones
+(Reevaluation-Requests-FY27-FMRs.pdf on the same page; decisions follow after January 8, 2027).
 
 ## Yearly update
 

@@ -13,6 +13,7 @@ import { citySummary } from "@/lib/placeSummary";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FAQ } from "@/components/FAQ";
 import { cityPageSchema } from "@/lib/schema";
+import { RentPrices } from "@/components/RentPrices";
 import { StatPills } from "@/components/StatPills";
 import { CostBreakdownTable } from "@/components/CostBreakdownTable";
 import { BudgetEstimator } from "@/components/BudgetEstimator";
@@ -172,7 +173,8 @@ export default async function CityPage({ params }: CityPageProps) {
         }
         lead={
           <>
-            Prices across the {shortMetro} metro area are {indexPhrase(m.rpp.all)}, and rents are {indexPhrase(m.rpp.housing)}.
+            Prices across the {shortMetro} metro area are {indexPhrase(m.rpp.all)}, and rents are {indexPhrase(m.rpp.housing)} (BEA, {LATEST_RPP_YEAR}). The
+            median rent in {city.cityName} is {usd.format(local.medianRent)} a month (Census, 2020–2024).
           </>
         }
       >
@@ -228,6 +230,8 @@ export default async function CityPage({ params }: CityPageProps) {
           { label: "United States", acs: US_ACS }
         ]}
       />
+
+      <RentPrices city={city} />
 
       <section aria-labelledby="charts-heading" className="rounded-xl border border-line bg-white p-6 sm:p-8">
         <h2 id="charts-heading" className="section-title">

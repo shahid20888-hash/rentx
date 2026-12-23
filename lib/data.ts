@@ -79,6 +79,8 @@ export type City = {
   metro: Metro;
   /** ACS figures for the city itself (Census place). */
   cityAcs: AcsFigures | null;
+  /** HUD Fair Market Rents (gross rent) for the HUD area the city is in: studio, 1, 2, 3 and 4 bedrooms. */
+  fmr: { year: number; area: string; rents: number[] } | null;
 };
 
 type RawData = {

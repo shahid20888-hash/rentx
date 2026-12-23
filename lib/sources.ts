@@ -33,6 +33,14 @@ export const SOURCES = {
     url: "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
     usedFor: "Median gross rent, median home value and median household income for the US, states, metro areas and cities."
   },
+  hud: {
+    key: "hud",
+    name: "U.S. Department of Housing and Urban Development, Fair Market Rents, fiscal year 2027 (revised fiscal year 2026 where HUD kept those rents in effect)",
+    short: "HUD Fair Market Rents",
+    period: "Fiscal year 2027, in effect from October 1, 2026",
+    url: "https://www.huduser.gov/portal/datasets/fmr.html",
+    usedFor: "Fair Market Rents by number of bedrooms on city pages."
+  },
   popest: {
     key: "popest",
     name: "U.S. Census Bureau, Population Estimates Program, Vintage 2024 metropolitan area totals",
