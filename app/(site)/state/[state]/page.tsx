@@ -125,7 +125,8 @@ export default async function StatePage({ params }: StatePageProps) {
         title={`Cost of living in ${state.name}`}
         lead={
           <>
-            Prices in {state.name} are {indexPhrase(state.rpp.all)} in BEA&apos;s {LATEST_RPP_YEAR} figures, and rents are {indexPhrase(state.rpp.housing)}.
+            Prices in {state.name} are {indexPhrase(state.rpp.all)} in BEA&apos;s {LATEST_RPP_YEAR} figures, and rents are {indexPhrase(state.rpp.housing)}. The
+            median rent is {usd.format(state.acs.medianRent)} a month (Census, 2020–2024).
           </>
         }
       >
@@ -244,7 +245,7 @@ export default async function StatePage({ params }: StatePageProps) {
       </section>
 
       <PlaceAnalysis
-        title={`What the numbers say about ${state.name}`}
+        title={`Cost of living in ${state.name}: what the numbers say`}
         intro={`Everything below is calculated from BEA's ${LATEST_RPP_YEAR} regional price parities and the Census Bureau's 2020–2024 American Community Survey for ${state.name}.`}
         sections={narrative}
       />

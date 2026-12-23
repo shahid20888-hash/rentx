@@ -12,6 +12,7 @@ import { PlaceCard } from "@/components/interactive/PlaceCard";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
 import { NextCompare } from "@/components/NextCompare";
+import { SalaryCalculator } from "@/components/mdx/SalaryCalculator";
 import { articleNextLinks } from "@/lib/nextLinks";
 
 type InsightPageProps = {
@@ -91,6 +92,11 @@ export default async function InsightDetailPage({ params }: InsightPageProps) {
         cover={insightCover(insight.slug)}
         toc={tocFor("insights", insight.slug)}
         keyNumbers={meta.keyNumbers}
+        tool={
+          insight.slug === "salary-comparison-by-city"
+            ? { id: "salary-comparison-calculator", heading: "Salary comparison calculator", node: <SalaryCalculator /> }
+            : undefined
+        }
         related={related}
         next={next}
         after={

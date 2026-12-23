@@ -1,6 +1,6 @@
 # Numbers spot-check
 
-Run: 2026-12-22T07:55:36.506Z against http://localhost:3150
+Run: 2026-12-23T07:05:39.199Z against https://rentx.us
 
 | Page | Figure | Raw value | Shown on page |
 |---|---|---|---|

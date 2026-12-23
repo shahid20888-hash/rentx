@@ -14,6 +14,8 @@ const BASE_URL = "https://rentx.us";
 const NOW = new Date("2026-12-15T00:00:00.000Z");
 // Last rebuild of the BEA or Census figures: for the pages that show them (home, hubs, states, cities, comparisons).
 const DATA_UPDATED = new Date("2026-12-22T00:00:00.000Z");
+// Last change to the text or sections of the home, compare, blog, city, state and comparison pages.
+const PAGES_UPDATED = new Date("2026-12-23T00:00:00.000Z");
 
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
 
@@ -42,13 +44,13 @@ function resolveArticleDate(updatedAt?: string, publishedAt?: string, date?: str
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries: MetadataRoute.Sitemap = [
-    buildEntry("/", { lastModified: DATA_UPDATED, changeFrequency: "daily", priority: 1 }),
+    buildEntry("/", { lastModified: PAGES_UPDATED, changeFrequency: "daily", priority: 1 }),
     buildEntry("/states/", { lastModified: DATA_UPDATED, changeFrequency: "weekly", priority: 0.9 }),
     buildEntry("/cities/", { lastModified: DATA_UPDATED, changeFrequency: "weekly", priority: 0.9 }),
     buildEntry("/guides/", { changeFrequency: "weekly", priority: 0.9 }),
-    ...(INSIGHTS_PUBLISHED ? [buildEntry("/insights/", { lastModified: DATA_UPDATED, changeFrequency: "weekly", priority: 0.9 })] : []),
-    buildEntry("/compare/", { lastModified: DATA_UPDATED, changeFrequency: "weekly", priority: 0.8 }),
-    buildEntry("/methodology/", { lastModified: DATA_UPDATED, changeFrequency: "monthly", priority: 0.6 }),
+    ...(INSIGHTS_PUBLISHED ? [buildEntry("/insights/", { lastModified: PAGES_UPDATED, changeFrequency: "weekly", priority: 0.9 })] : []),
+    buildEntry("/compare/", { lastModified: PAGES_UPDATED, changeFrequency: "weekly", priority: 0.8 }),
+    buildEntry("/methodology/", { lastModified: PAGES_UPDATED, changeFrequency: "monthly", priority: 0.6 }),
     buildEntry("/image-credits/", { changeFrequency: "monthly", priority: 0.3 }),
     buildEntry("/find-a-pro/", { changeFrequency: "weekly", priority: 0.7 }),
     buildEntry("/about/", { changeFrequency: "monthly", priority: 0.5 }),
@@ -66,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const stateEntries = getStates().map((state) =>
     buildEntry(`/state/${state.slug}/`, {
-      lastModified: DATA_UPDATED,
+      lastModified: PAGES_UPDATED,
       changeFrequency: "weekly",
       priority: 0.8
     })
@@ -74,7 +76,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const cityEntries = getCities().map((city) =>
     buildEntry(`/city/${city.slug}/`, {
-      lastModified: DATA_UPDATED,
+      lastModified: PAGES_UPDATED,
       changeFrequency: "weekly",
       priority: 0.8
     })
@@ -99,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Only curated pairs go in the sitemap, so search engines are not flooded with near-duplicate URLs.
   const compareEntries = getIndexedPairs().map((pair) =>
     buildEntry(`/compare/${pair}/`, {
-      lastModified: DATA_UPDATED,
+      lastModified: PAGES_UPDATED,
       changeFrequency: "monthly",
       priority: 0.6
     })

@@ -27,6 +27,8 @@ type ArticleLayoutProps = {
   cover: PhotoData | null;
   toc: { id: string; label: string }[];
   keyNumbers?: KeyNumber[];
+  /** An interactive tool the article is about, shown right under the hero. */
+  tool?: { id: string; heading: string; node: ReactNode };
   children: ReactNode;
   after?: ReactNode;
   related: ArticleCard[];
@@ -62,12 +64,14 @@ function ShareLinks({ url, title }: { url: string; title: string }) {
 
 /** Magazine article layout shared by insights and guides. */
 export function ArticleLayout(props: ArticleLayoutProps) {
-  const { kind, basePath, slug, title, description, chip, author, date, updated, minutes, cover, toc, keyNumbers, children, after, related, next } = props;
+  const { kind, basePath, slug, title, description, chip, author, date, updated, minutes, cover, toc, keyNumbers, tool, children, after, related, next } = props;
   const url = `${SITE_URL}${basePath}/${slug}/`;
 
   return (
+    <>
+    {/* Outside the spaced column: as its first child it pushed the hero down from under the header. */}
+    <ReadingProgress targetId="article-body" />
     <div className="space-y-16">
-      <ReadingProgress targetId="article-body" />
       <PageHero
         photo={cover}
         morph
@@ -78,7 +82,8 @@ export function ArticleLayout(props: ArticleLayoutProps) {
         }
         eyebrow={chip}
         title={title}
-        lead={description}
+        size={tool ? "compact" : "standard"}
+        lead={tool ? undefined : description}
       >
         <p className="text-[15px] text-white/85">
           By{" "}
@@ -91,6 +96,15 @@ export function ArticleLayout(props: ArticleLayoutProps) {
           {` · ${minutes} min read`}
         </p>
       </PageHero>
+
+      {tool && (
+        <section aria-labelledby={tool.id} className="!mt-8 [&>section]:mb-0 [&>section]:mt-4">
+          <h2 id={tool.id} className="section-title scroll-mt-28">
+            {tool.heading}
+          </h2>
+          {tool.node}
+        </section>
+      )}
 
       {keyNumbers && keyNumbers.length > 0 && (
         <dl className="grid gap-4 sm:grid-cols-2">
@@ -201,5 +215,6 @@ export function ArticleLayout(props: ArticleLayoutProps) {
         </MorphLink>
       )}
     </div>
+    </>
   );
 }

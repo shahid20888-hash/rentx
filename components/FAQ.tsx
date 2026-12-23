@@ -4,6 +4,8 @@ import { faqSchema } from "@/lib/schema";
 export type FAQItem = {
   question: string;
   answer: ReactNode;
+  /** Same answer as plain text, for the structured data; needed when `answer` is not a string. */
+  text?: string;
 };
 
 type FAQProps = {
@@ -15,7 +17,7 @@ export function FAQ({ items, heading = "Frequently asked questions" }: FAQProps)
   const schema = faqSchema(
     items.map((item) => ({
       question: item.question,
-      answer: typeof item.answer === "string" ? item.answer : ""
+      answer: item.text ?? (typeof item.answer === "string" ? item.answer : "")
     }))
   );
 

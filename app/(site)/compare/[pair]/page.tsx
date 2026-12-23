@@ -178,7 +178,7 @@ export default async function ComparePairPage({ params }: ComparePairPageProps) 
         <p className="max-w-3xl text-lg leading-relaxed text-ink/80">
           {sameMetro
             ? `${from.cityName} and ${to.cityName} share a metro area, so BEA's price levels are identical. Rent and income differences between the two cities are in the table below.`
-            : `Moving from ${from.cityName} to ${to.cityName}, overall prices are ${describeChange(overallPct)}. ${categorySentence(biggestJump, biggestDrop)} Median rent goes from ${usd.format(a.medianRent)} to ${usd.format(b.medianRent)} a month.`}
+            : `Moving from ${from.cityName} to ${to.cityName}, overall prices are ${describeChange(overallPct)} (BEA, ${LATEST_RPP_YEAR}). ${categorySentence(biggestJump, biggestDrop)} Median rent goes from ${usd.format(a.medianRent)} to ${usd.format(b.medianRent)} a month (Census, 2020–2024).`}
         </p>
       </header>
 

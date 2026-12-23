@@ -62,7 +62,9 @@ export function buildMetadata({
 
   // Keep the whole <title> within 60 characters: drop the site suffix before cutting the headline.
   const fullTitle = title
-    ? `${title} | ${SITE_NAME}`.length <= 60
+    ? title.startsWith(SITE_NAME) && title.length <= 60
+      ? title
+      : `${title} | ${SITE_NAME}`.length <= 60
       ? `${title} | ${SITE_NAME}`
       : title.length <= 60
         ? title

@@ -16,12 +16,13 @@ import { PlaceCard } from "@/components/interactive/PlaceCard";
 import { USMap } from "@/components/interactive/USMap";
 import { RankToggle } from "@/components/interactive/RankToggle";
 import { MorphLink } from "@/components/interactive/MorphLink";
+import { PopularGuides } from "@/components/PopularGuides";
 import { CompareWidget } from "@/components/CompareWidget";
 import { FAQ } from "@/components/FAQ";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_UNITS } from "@/lib/ads";
 import { secondaryButtonClass } from "@/components/ui/Button";
-import { compareHref } from "@/lib/comparePairs";
+import { compareHref, getAllLinkedPairs } from "@/lib/comparePairs";
 
 export const metadata: Metadata = buildMetadata({
   title: "Compare the cost of living in US cities",
@@ -170,7 +171,7 @@ export default function HomePage() {
                 Cheapest and priciest big metros
               </h2>
             </div>
-            <Link href={"/cities/?view=table" as Route} className={secondaryButtonClass}>
+            <Link href={"/cities/#view=table" as Route} className={secondaryButtonClass}>
               Full ranking table
             </Link>
           </div>
@@ -243,7 +244,7 @@ export default function HomePage() {
           })}
         </ul>
         <div className="mt-8">
-          <CompareWidget cities={CITIES.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} />
+          <CompareWidget cities={CITIES.map((c) => ({ slug: c.slug, cityName: c.cityName, stateCode: c.stateCode }))} pairs={getAllLinkedPairs()} />
         </div>
       </section>
 
@@ -307,13 +308,9 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-[15px]">
-            Budgeting for a rental?{" "}
-            <Link href="/insights/renters-insurance-by-state" className="text-link">
-              See the average cost of renters insurance in every state
-            </Link>{" "}
-            (NAIC data).
-          </p>
+          <div className="mt-10">
+            <PopularGuides level="h3" />
+          </div>
         </section>
       )}
 

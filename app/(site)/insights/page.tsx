@@ -8,9 +8,9 @@ import { PageHero } from "@/components/PageHero";
 import { Magazine } from "@/components/interactive/Magazine";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Insights: cost-of-living analysis from federal data",
+  title: "RentX Blog: Cost of Living Insights & Guides",
   description:
-    "Original analysis of US prices, rents and incomes from BEA and Census data: state rankings, rent vs buy, moving costs, and where to find free help.",
+    "The RentX blog: original cost of living articles built on BEA and Census data. Salaries by city, state rankings, rent, property taxes and moving costs.",
   path: "/insights/"
 });
 
@@ -34,7 +34,7 @@ export default function InsightsPage() {
         photo={getPhoto("page-insights")}
         size="compact"
         eyebrow={`${INSIGHTS.length} articles`}
-        title="Insights"
+        title="RentX Blog: cost of living insights"
         lead="Analysis by Shahid Saleem, built on the same BEA and Census data behind every RentX page. Each article answers one question, shows its tables and cites its sources."
       />
       <Magazine items={items} categories={categories} />
